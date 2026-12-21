@@ -89,4 +89,23 @@ def patch_sjis_ui(rom_bytes: bytearray) -> int:
                 )
             rom_bytes[off : off + byte_len] = encode_fullwidth_sjis(en_text, byte_len // 2)
             count += 1
+
+    # Banks 0x76-0x78 (0x1D8000..0x1E0800): In-battle Shift-JIS demon & character names
+    # Stride = 0x40 bytes, name = 16 bytes (8 full-width CP932 chars) at +0x30.
+    # Record 0 is blank; records 1..540 match cards_en.json[0..539] 1-to-1.
+    cards_path = tr_dir / "cards_en.json"
+    if cards_path.exists():
+        cards = json.loads(cards_path.read_text(encoding="utf-8"))
+        for i, card in enumerate(cards):
+            en_name = card.get("en", "").strip()
+            if not en_name:
+                continue
+            off = 0x1D8000 + (i + 1) * 0x40 + 0x30
+            rom_bytes[off : off + 16] = encode_fullwidth_sjis(en_name[:8], 8)
+            count += 1
+        # Extra 3 records immediately after cards_en.json (indices 541..543)
+        for idx, extra_name in ((541, "Pazuzu"), (542, "Seiten T"), (543, "Juggler")):
+            off = 0x1D8000 + idx * 0x40 + 0x30
+            rom_bytes[off : off + 16] = encode_fullwidth_sjis(extra_name, 8)
+            count += 1
     return count
