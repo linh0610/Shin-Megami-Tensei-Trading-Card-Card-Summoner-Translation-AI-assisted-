@@ -1,0 +1,8 @@
+[
+  {"offset": "0x010628", "max_bytes": 10, "jp": "(デッキをへんしゅう", "en": "(Edit Deck"},
+  {"offset": "0x010634", "max_bytes": 8, "jp": " しようかな?)", "en": " now?)"},
+  {"offset": "0x01063F", "max_bytes": 8, "jp": " へんしゅうする", "en": " Edit"},
+  {"offset": "0x010649", "max_bytes": 4, "jp": " しない", "en": " No"},
+  {"offset": "0x010707", "max_bytes": 5, "jp": "(てふだは", "en": "(Hand"},
+  {"offset": "0x01070E", "max_bytes": 11, "jp": " 0まいだ・・・・)", "en": " 0 cards.)"}
+]

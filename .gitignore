@@ -1,0 +1,15 @@
+# Never commit copyrighted ROMs, save files, or upstream clone
+*.gbc
+*.gb
+*.gba
+*.sav
+*.srm
+rom/
+cardsummoner/
+
+# Generated dumps, previews, and caches
+dumps/
+__pycache__/
+*.pyc
+build/*.gbc
+!build/*.ips

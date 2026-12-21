@@ -1,0 +1,86 @@
+[
+  {
+    "offset": "0x0B40C2",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くーん",
+    "en": "<PLAYER>!!"
+  },
+  {
+    "offset": "0x0B40F2",
+    "max_bytes": 9,
+    "jp": "おそかったじゃない",
+    "en": "So late!"
+  },
+  {
+    "offset": "0x0B40FD",
+    "max_bytes": 10,
+    "jp": "ずっと まってたのよ",
+    "en": "I waited!"
+  },
+  {
+    "offset": "0x0B4128",
+    "max_bytes": 6,
+    "jp": "やだ <PLAYER>くん",
+    "en": "Hey <PLAYER>"
+  },
+  {
+    "offset": "0x0B4130",
+    "max_bytes": 8,
+    "jp": "わたしよ わたし",
+    "en": "It's me!"
+  },
+  {
+    "offset": "0x0B413A",
+    "max_bytes": 4,
+    "jp": "ミドリよ",
+    "en": "Mido"
+  },
+  {
+    "offset": "0x0B4141",
+    "max_bytes": 4,
+    "jp": "しばらく",
+    "en": "Long"
+  },
+  {
+    "offset": "0x0B4147",
+    "max_bytes": 7,
+    "jp": "あってないから",
+    "en": "time no"
+  },
+  {
+    "offset": "0x0B4150",
+    "max_bytes": 7,
+    "jp": "ムリもないわね",
+    "en": "see,eh?"
+  },
+  {
+    "offset": "0x0B415A",
+    "max_bytes": 3,
+    "jp": "ここが",
+    "en": "At:"
+  },
+  {
+    "offset": "0x0B415F",
+    "max_bytes": 13,
+    "jp": "カードサマナーアカデミーよ",
+    "en": "Card Summoner"
+  },
+  {
+    "offset": "0x0B416F",
+    "max_bytes": 10,
+    "jp": "さあ カードバトルを",
+    "en": "Academy!So"
+  },
+  {
+    "offset": "0x0B417B",
+    "max_bytes": 8,
+    "jp": "おしえてあげるわ",
+    "en": "let's go"
+  },
+  {
+    "offset": "0x0B4185",
+    "max_bytes": 8,
+    "jp": "ついてきて・・・",
+    "en": "follow.."
+  }
+]

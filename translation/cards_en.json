@@ -1,0 +1,3782 @@
+[
+  {
+    "id": 1,
+    "name_offset": "0x1B4118",
+    "max_name_bytes": 8,
+    "jp": "ヴィシュヌ",
+    "en": "Vishnu"
+  },
+  {
+    "id": 2,
+    "name_offset": "0x1B4218",
+    "max_name_bytes": 8,
+    "jp": "フェニックス",
+    "en": "Phoenix"
+  },
+  {
+    "id": 3,
+    "name_offset": "0x1B4318",
+    "max_name_bytes": 8,
+    "jp": "タケミカヅチ",
+    "en": "Mikazuch"
+  },
+  {
+    "id": 4,
+    "name_offset": "0x1B4418",
+    "max_name_bytes": 8,
+    "jp": "マサカド",
+    "en": "Masakado"
+  },
+  {
+    "id": 5,
+    "name_offset": "0x1B4518",
+    "max_name_bytes": 8,
+    "jp": "アザゼル",
+    "en": "Azazel"
+  },
+  {
+    "id": 6,
+    "name_offset": "0x1B4618",
+    "max_name_bytes": 8,
+    "jp": "ベルセルク",
+    "en": "Berserk"
+  },
+  {
+    "id": 7,
+    "name_offset": "0x1B4718",
+    "max_name_bytes": 8,
+    "jp": "ロンギヌス",
+    "en": "Longinus"
+  },
+  {
+    "id": 8,
+    "name_offset": "0x1B4818",
+    "max_name_bytes": 8,
+    "jp": "サタン",
+    "en": "Satan"
+  },
+  {
+    "id": 9,
+    "name_offset": "0x1B4918",
+    "max_name_bytes": 8,
+    "jp": "ガネーシャ",
+    "en": "Ganesha"
+  },
+  {
+    "id": 10,
+    "name_offset": "0x1B4A18",
+    "max_name_bytes": 8,
+    "jp": "シヴァ",
+    "en": "Shiva"
+  },
+  {
+    "id": 11,
+    "name_offset": "0x1B4B18",
+    "max_name_bytes": 8,
+    "jp": "セト",
+    "en": "Set"
+  },
+  {
+    "id": 12,
+    "name_offset": "0x1B4C18",
+    "max_name_bytes": 8,
+    "jp": "ナラシンハ",
+    "en": "Narasimh"
+  },
+  {
+    "id": 13,
+    "name_offset": "0x1B4D18",
+    "max_name_bytes": 8,
+    "jp": "フツヌシ",
+    "en": "Futsunsh"
+  },
+  {
+    "id": 14,
+    "name_offset": "0x1B4E18",
+    "max_name_bytes": 8,
+    "jp": "キュベレ",
+    "en": "Cybele"
+  },
+  {
+    "id": 15,
+    "name_offset": "0x1B4F18",
+    "max_name_bytes": 8,
+    "jp": "リュウ1ガタ",
+    "en": "Ryu-1"
+  },
+  {
+    "id": 16,
+    "name_offset": "0x1B5018",
+    "max_name_bytes": 8,
+    "jp": "スラオシャ",
+    "en": "Sraosha"
+  },
+  {
+    "id": 17,
+    "name_offset": "0x1B5118",
+    "max_name_bytes": 8,
+    "jp": "アメン・ラー",
+    "en": "Amen-Ra"
+  },
+  {
+    "id": 18,
+    "name_offset": "0x1B5218",
+    "max_name_bytes": 8,
+    "jp": "ボディコニアン",
+    "en": "Bodicon"
+  },
+  {
+    "id": 19,
+    "name_offset": "0x1B5318",
+    "max_name_bytes": 8,
+    "jp": "ダイアナ",
+    "en": "Diana"
+  },
+  {
+    "id": 20,
+    "name_offset": "0x1B5418",
+    "max_name_bytes": 8,
+    "jp": "アーマーン",
+    "en": "Ahriman"
+  },
+  {
+    "id": 21,
+    "name_offset": "0x1B5518",
+    "max_name_bytes": 8,
+    "jp": "オグン",
+    "en": "Ogun"
+  },
+  {
+    "id": 22,
+    "name_offset": "0x1B5618",
+    "max_name_bytes": 8,
+    "jp": "イルルヤンカシュ",
+    "en": "Illuyank"
+  },
+  {
+    "id": 23,
+    "name_offset": "0x1B5718",
+    "max_name_bytes": 8,
+    "jp": "バー",
+    "en": "Ba"
+  },
+  {
+    "id": 24,
+    "name_offset": "0x1B5818",
+    "max_name_bytes": 8,
+    "jp": "ルフ",
+    "en": "Rukh"
+  },
+  {
+    "id": 25,
+    "name_offset": "0x1B5918",
+    "max_name_bytes": 8,
+    "jp": "リリム",
+    "en": "Lilim"
+  },
+  {
+    "id": 26,
+    "name_offset": "0x1B5A18",
+    "max_name_bytes": 8,
+    "jp": "キョウツウ1ガタ",
+    "en": "Common-1"
+  },
+  {
+    "id": 27,
+    "name_offset": "0x1B5B18",
+    "max_name_bytes": 8,
+    "jp": "キキーモラ",
+    "en": "Kikimora"
+  },
+  {
+    "id": 28,
+    "name_offset": "0x1B5C18",
+    "max_name_bytes": 8,
+    "jp": "グレイマン",
+    "en": "Grayman"
+  },
+  {
+    "id": 29,
+    "name_offset": "0x1B5D18",
+    "max_name_bytes": 8,
+    "jp": "ドゥン",
+    "en": "Dullahan"
+  },
+  {
+    "id": 30,
+    "name_offset": "0x1B5E18",
+    "max_name_bytes": 8,
+    "jp": "バジリスク",
+    "en": "Basilisk"
+  },
+  {
+    "id": 31,
+    "name_offset": "0x1B5F18",
+    "max_name_bytes": 8,
+    "jp": "レギオン",
+    "en": "Legion"
+  },
+  {
+    "id": 32,
+    "name_offset": "0x1B6018",
+    "max_name_bytes": 8,
+    "jp": "プールソン",
+    "en": "Purson"
+  },
+  {
+    "id": 33,
+    "name_offset": "0x1B6118",
+    "max_name_bytes": 8,
+    "jp": "マカラ",
+    "en": "Makara"
+  },
+  {
+    "id": 34,
+    "name_offset": "0x1B6218",
+    "max_name_bytes": 8,
+    "jp": "タンガタ・マヌ",
+    "en": "Tangata"
+  },
+  {
+    "id": 35,
+    "name_offset": "0x1B6318",
+    "max_name_bytes": 8,
+    "jp": "アチェリ",
+    "en": "Acheri"
+  },
+  {
+    "id": 36,
+    "name_offset": "0x1B6418",
+    "max_name_bytes": 8,
+    "jp": "キクリヒメ",
+    "en": "Kikuri"
+  },
+  {
+    "id": 37,
+    "name_offset": "0x1B6518",
+    "max_name_bytes": 8,
+    "jp": "エンジェル",
+    "en": "Angel"
+  },
+  {
+    "id": 38,
+    "name_offset": "0x1B6618",
+    "max_name_bytes": 8,
+    "jp": "カラドリウス",
+    "en": "Caladri"
+  },
+  {
+    "id": 39,
+    "name_offset": "0x1B6718",
+    "max_name_bytes": 8,
+    "jp": "ピクシー",
+    "en": "Pixie"
+  },
+  {
+    "id": 40,
+    "name_offset": "0x1B6818",
+    "max_name_bytes": 8,
+    "jp": "カワンチャ",
+    "en": "Kwancha"
+  },
+  {
+    "id": 41,
+    "name_offset": "0x1B6918",
+    "max_name_bytes": 8,
+    "jp": "ヒュプノス",
+    "en": "Hypnos"
+  },
+  {
+    "id": 42,
+    "name_offset": "0x1B6A18",
+    "max_name_bytes": 8,
+    "jp": "ザントマン",
+    "en": "Sandman"
+  },
+  {
+    "id": 43,
+    "name_offset": "0x1B6B18",
+    "max_name_bytes": 8,
+    "jp": "ストラス",
+    "en": "Stolas"
+  },
+  {
+    "id": 44,
+    "name_offset": "0x1B6C18",
+    "max_name_bytes": 8,
+    "jp": "オシラサマ",
+    "en": "Oshira"
+  },
+  {
+    "id": 45,
+    "name_offset": "0x1B6D18",
+    "max_name_bytes": 8,
+    "jp": "ビャッコ",
+    "en": "Byakko"
+  },
+  {
+    "id": 46,
+    "name_offset": "0x1B6E18",
+    "max_name_bytes": 8,
+    "jp": "ヴァーチャー",
+    "en": "Virtue"
+  },
+  {
+    "id": 47,
+    "name_offset": "0x1B6F18",
+    "max_name_bytes": 8,
+    "jp": "コカクチョウ",
+    "en": "Kokakuch"
+  },
+  {
+    "id": 48,
+    "name_offset": "0x1B7018",
+    "max_name_bytes": 8,
+    "jp": "マルト",
+    "en": "Marut"
+  },
+  {
+    "id": 49,
+    "name_offset": "0x1B7118",
+    "max_name_bytes": 8,
+    "jp": "パチャカマク",
+    "en": "Pachacam"
+  },
+  {
+    "id": 50,
+    "name_offset": "0x1B7218",
+    "max_name_bytes": 8,
+    "jp": "ジャックランタン",
+    "en": "PyroJack"
+  },
+  {
+    "id": 51,
+    "name_offset": "0x1B7318",
+    "max_name_bytes": 8,
+    "jp": "ジャックフロスト",
+    "en": "J.Frost"
+  },
+  {
+    "id": 52,
+    "name_offset": "0x1B7418",
+    "max_name_bytes": 8,
+    "jp": "ネコマタ",
+    "en": "Nekomata"
+  },
+  {
+    "id": 53,
+    "name_offset": "0x1B7518",
+    "max_name_bytes": 8,
+    "jp": "ニュクス",
+    "en": "Nyx"
+  },
+  {
+    "id": 54,
+    "name_offset": "0x1B7618",
+    "max_name_bytes": 8,
+    "jp": "ヴィゾフニル",
+    "en": "Vidofnir"
+  },
+  {
+    "id": 55,
+    "name_offset": "0x1B7718",
+    "max_name_bytes": 8,
+    "jp": "ヤツフサ",
+    "en": "Yatsufus"
+  },
+  {
+    "id": 56,
+    "name_offset": "0x1B7818",
+    "max_name_bytes": 8,
+    "jp": "ガルガンチュアQ",
+    "en": "GargantQ"
+  },
+  {
+    "id": 57,
+    "name_offset": "0x1B7918",
+    "max_name_bytes": 8,
+    "jp": "スチュパリデス",
+    "en": "Stymphal"
+  },
+  {
+    "id": 58,
+    "name_offset": "0x1B7A18",
+    "max_name_bytes": 8,
+    "jp": "ザックーム",
+    "en": "Zaqqum"
+  },
+  {
+    "id": 59,
+    "name_offset": "0x1B7B18",
+    "max_name_bytes": 8,
+    "jp": "アルラウネ",
+    "en": "Alraune"
+  },
+  {
+    "id": 60,
+    "name_offset": "0x1B7C18",
+    "max_name_bytes": 8,
+    "jp": "モスマン",
+    "en": "Mothman"
+  },
+  {
+    "id": 61,
+    "name_offset": "0x1B7D18",
+    "max_name_bytes": 8,
+    "jp": "アークエンジェル",
+    "en": "Archangl"
+  },
+  {
+    "id": 62,
+    "name_offset": "0x1B7E18",
+    "max_name_bytes": 8,
+    "jp": "シルキー",
+    "en": "Silky"
+  },
+  {
+    "id": 63,
+    "name_offset": "0x1B7F18",
+    "max_name_bytes": 8,
+    "jp": "ヴィヴィアン",
+    "en": "Vivian"
+  },
+  {
+    "id": 64,
+    "name_offset": "0x1B8018",
+    "max_name_bytes": 8,
+    "jp": "グルル",
+    "en": "Gurulu"
+  },
+  {
+    "id": 65,
+    "name_offset": "0x1B8118",
+    "max_name_bytes": 8,
+    "jp": "ジャージーデビル",
+    "en": "JerseyDv"
+  },
+  {
+    "id": 66,
+    "name_offset": "0x1B8218",
+    "max_name_bytes": 8,
+    "jp": "ウンディーネ",
+    "en": "Undine"
+  },
+  {
+    "id": 67,
+    "name_offset": "0x1B8318",
+    "max_name_bytes": 8,
+    "jp": "サラスヴァティ",
+    "en": "Sarasvat"
+  },
+  {
+    "id": 68,
+    "name_offset": "0x1B8418",
+    "max_name_bytes": 8,
+    "jp": "エロス",
+    "en": "Eros"
+  },
+  {
+    "id": 69,
+    "name_offset": "0x1B8518",
+    "max_name_bytes": 8,
+    "jp": "ロキ",
+    "en": "Loki"
+  },
+  {
+    "id": 70,
+    "name_offset": "0x1B8618",
+    "max_name_bytes": 8,
+    "jp": "シウテクトリ",
+    "en": "Xiuhtec"
+  },
+  {
+    "id": 71,
+    "name_offset": "0x1B8718",
+    "max_name_bytes": 8,
+    "jp": "トドメキ",
+    "en": "Todomeki"
+  },
+  {
+    "id": 72,
+    "name_offset": "0x1B8818",
+    "max_name_bytes": 8,
+    "jp": "コンス",
+    "en": "Khonsu"
+  },
+  {
+    "id": 73,
+    "name_offset": "0x1B8918",
+    "max_name_bytes": 8,
+    "jp": "ブラーク",
+    "en": "Buraq"
+  },
+  {
+    "id": 74,
+    "name_offset": "0x1B8A18",
+    "max_name_bytes": 8,
+    "jp": "ハニエル",
+    "en": "Haniel"
+  },
+  {
+    "id": 75,
+    "name_offset": "0x1B8B18",
+    "max_name_bytes": 8,
+    "jp": "トナティウ",
+    "en": "Tonatiuh"
+  },
+  {
+    "id": 76,
+    "name_offset": "0x1B8C18",
+    "max_name_bytes": 8,
+    "jp": "ワイルド・ハント",
+    "en": "WildHunt"
+  },
+  {
+    "id": 77,
+    "name_offset": "0x1B8D18",
+    "max_name_bytes": 8,
+    "jp": "ジャヒー",
+    "en": "Jahi"
+  },
+  {
+    "id": 78,
+    "name_offset": "0x1B8E18",
+    "max_name_bytes": 8,
+    "jp": "ヤクシャ",
+    "en": "Yaksha"
+  },
+  {
+    "id": 79,
+    "name_offset": "0x1B8F18",
+    "max_name_bytes": 8,
+    "jp": "オンモラキ",
+    "en": "Onmoraki"
+  },
+  {
+    "id": 80,
+    "name_offset": "0x1B9018",
+    "max_name_bytes": 8,
+    "jp": "ジュボッコ",
+    "en": "Jubokko"
+  },
+  {
+    "id": 81,
+    "name_offset": "0x1B9118",
+    "max_name_bytes": 8,
+    "jp": "フェンリル",
+    "en": "Fenrir"
+  },
+  {
+    "id": 82,
+    "name_offset": "0x1B9218",
+    "max_name_bytes": 8,
+    "jp": "パドロック",
+    "en": "Padlock"
+  },
+  {
+    "id": 83,
+    "name_offset": "0x1B9318",
+    "max_name_bytes": 8,
+    "jp": "カウ",
+    "en": "Kau"
+  },
+  {
+    "id": 84,
+    "name_offset": "0x1B9418",
+    "max_name_bytes": 8,
+    "jp": "ヌエ",
+    "en": "Nue"
+  },
+  {
+    "id": 85,
+    "name_offset": "0x1B9518",
+    "max_name_bytes": 8,
+    "jp": "アシナガ",
+    "en": "Ashinaga"
+  },
+  {
+    "id": 86,
+    "name_offset": "0x1B9618",
+    "max_name_bytes": 8,
+    "jp": "スピーディー",
+    "en": "Speedy"
+  },
+  {
+    "id": 87,
+    "name_offset": "0x1B9718",
+    "max_name_bytes": 8,
+    "jp": "シルフ",
+    "en": "Sylph"
+  },
+  {
+    "id": 88,
+    "name_offset": "0x1B9818",
+    "max_name_bytes": 8,
+    "jp": "スライム",
+    "en": "Slime"
+  },
+  {
+    "id": 89,
+    "name_offset": "0x1B9918",
+    "max_name_bytes": 8,
+    "jp": "スパルナ",
+    "en": "Suparna"
+  },
+  {
+    "id": 90,
+    "name_offset": "0x1B9A18",
+    "max_name_bytes": 8,
+    "jp": "アヌビス",
+    "en": "Anubis"
+  },
+  {
+    "id": 91,
+    "name_offset": "0x1B9B18",
+    "max_name_bytes": 8,
+    "jp": "ラクシュミ",
+    "en": "Lakshmi"
+  },
+  {
+    "id": 92,
+    "name_offset": "0x1B9C18",
+    "max_name_bytes": 8,
+    "jp": "ククノチ",
+    "en": "Kukunoch"
+  },
+  {
+    "id": 93,
+    "name_offset": "0x1B9D18",
+    "max_name_bytes": 8,
+    "jp": "キマイラ",
+    "en": "Chimera"
+  },
+  {
+    "id": 94,
+    "name_offset": "0x1B9E18",
+    "max_name_bytes": 8,
+    "jp": "スレイプニル",
+    "en": "Sleipnir"
+  },
+  {
+    "id": 95,
+    "name_offset": "0x1B9F18",
+    "max_name_bytes": 8,
+    "jp": "ジークフリード",
+    "en": "Siegfrd"
+  },
+  {
+    "id": 96,
+    "name_offset": "0x1BA018",
+    "max_name_bytes": 8,
+    "jp": "トール",
+    "en": "Thor"
+  },
+  {
+    "id": 97,
+    "name_offset": "0x1BA118",
+    "max_name_bytes": 8,
+    "jp": "リャナンシー",
+    "en": "Leanan"
+  },
+  {
+    "id": 98,
+    "name_offset": "0x1BA218",
+    "max_name_bytes": 8,
+    "jp": "カナロア",
+    "en": "Kanaloa"
+  },
+  {
+    "id": 99,
+    "name_offset": "0x1BA318",
+    "max_name_bytes": 8,
+    "jp": "スサノオ",
+    "en": "Susano-o"
+  },
+  {
+    "id": 100,
+    "name_offset": "0x1BA418",
+    "max_name_bytes": 8,
+    "jp": "メタトロン",
+    "en": "Metatron"
+  },
+  {
+    "id": 101,
+    "name_offset": "0x1BA518",
+    "max_name_bytes": 8,
+    "jp": "フリアイ",
+    "en": "Furiae"
+  },
+  {
+    "id": 102,
+    "name_offset": "0x1BA618",
+    "max_name_bytes": 8,
+    "jp": "ムーウィス",
+    "en": "MuuShuwu"
+  },
+  {
+    "id": 103,
+    "name_offset": "0x1BA718",
+    "max_name_bytes": 8,
+    "jp": "ヨーウィー",
+    "en": "Yowie"
+  },
+  {
+    "id": 104,
+    "name_offset": "0x1BA818",
+    "max_name_bytes": 8,
+    "jp": "ギリメカラ",
+    "en": "Girimehk"
+  },
+  {
+    "id": 105,
+    "name_offset": "0x1BA918",
+    "max_name_bytes": 8,
+    "jp": "ウワバミ",
+    "en": "Uwabami"
+  },
+  {
+    "id": 106,
+    "name_offset": "0x1BAA18",
+    "max_name_bytes": 8,
+    "jp": "クドラク",
+    "en": "Kudlak"
+  },
+  {
+    "id": 107,
+    "name_offset": "0x1BAB18",
+    "max_name_bytes": 8,
+    "jp": "ナタタイシ",
+    "en": "Nezha"
+  },
+  {
+    "id": 108,
+    "name_offset": "0x1BAC18",
+    "max_name_bytes": 8,
+    "jp": "ペレ",
+    "en": "Pele"
+  },
+  {
+    "id": 109,
+    "name_offset": "0x1BAD18",
+    "max_name_bytes": 8,
+    "jp": "タイホウ",
+    "en": "Taihou"
+  },
+  {
+    "id": 110,
+    "name_offset": "0x1BAE18",
+    "max_name_bytes": 8,
+    "jp": "イナバシロウサギ",
+    "en": "Inaba"
+  },
+  {
+    "id": 111,
+    "name_offset": "0x1BAF18",
+    "max_name_bytes": 8,
+    "jp": "トケビ",
+    "en": "Dokkaebi"
+  },
+  {
+    "id": 112,
+    "name_offset": "0x1BB018",
+    "max_name_bytes": 8,
+    "jp": "ペルセポネー",
+    "en": "Persephn"
+  },
+  {
+    "id": 113,
+    "name_offset": "0x1BB118",
+    "max_name_bytes": 8,
+    "jp": "ブリジット",
+    "en": "Brigid"
+  },
+  {
+    "id": 114,
+    "name_offset": "0x1BB218",
+    "max_name_bytes": 8,
+    "jp": "アイラーヴァタ",
+    "en": "Airavata"
+  },
+  {
+    "id": 115,
+    "name_offset": "0x1BB318",
+    "max_name_bytes": 8,
+    "jp": "ガン 2P",
+    "en": "Gun 2P"
+  },
+  {
+    "id": 116,
+    "name_offset": "0x1BB418",
+    "max_name_bytes": 8,
+    "jp": "ガン 3P",
+    "en": "Gun 3P"
+  },
+  {
+    "id": 117,
+    "name_offset": "0x1BB518",
+    "max_name_bytes": 8,
+    "jp": "カタパルト",
+    "en": "Catapult"
+  },
+  {
+    "id": 118,
+    "name_offset": "0x1BB618",
+    "max_name_bytes": 8,
+    "jp": "サプライズ A",
+    "en": "SurprisA"
+  },
+  {
+    "id": 119,
+    "name_offset": "0x1BB718",
+    "max_name_bytes": 8,
+    "jp": "プログラム",
+    "en": "Program"
+  },
+  {
+    "id": 120,
+    "name_offset": "0x1BB818",
+    "max_name_bytes": 8,
+    "jp": "きずぐすり 3P",
+    "en": "Med 3P"
+  },
+  {
+    "id": 121,
+    "name_offset": "0x1BB918",
+    "max_name_bytes": 8,
+    "jp": "バロン",
+    "en": "Barong"
+  },
+  {
+    "id": 122,
+    "name_offset": "0x1BBA18",
+    "max_name_bytes": 8,
+    "jp": "ケツアルカトル",
+    "en": "Quetzal"
+  },
+  {
+    "id": 123,
+    "name_offset": "0x1BBB18",
+    "max_name_bytes": 8,
+    "jp": "プリンシパリティ",
+    "en": "Princip"
+  },
+  {
+    "id": 124,
+    "name_offset": "0x1BBC18",
+    "max_name_bytes": 8,
+    "jp": "ランダ",
+    "en": "Rangda"
+  },
+  {
+    "id": 125,
+    "name_offset": "0x1BBD18",
+    "max_name_bytes": 8,
+    "jp": "モー・ショボー",
+    "en": "MohShuvu"
+  },
+  {
+    "id": 126,
+    "name_offset": "0x1BBE18",
+    "max_name_bytes": 8,
+    "jp": "オーガ",
+    "en": "Ogre"
+  },
+  {
+    "id": 127,
+    "name_offset": "0x1BBF18",
+    "max_name_bytes": 8,
+    "jp": "ゾンビコップ",
+    "en": "ZombCop"
+  },
+  {
+    "id": 128,
+    "name_offset": "0x1BC018",
+    "max_name_bytes": 8,
+    "jp": "マカーブル",
+    "en": "Macabre"
+  },
+  {
+    "id": 129,
+    "name_offset": "0x1BC118",
+    "max_name_bytes": 8,
+    "jp": "ダフネ",
+    "en": "Daphne"
+  },
+  {
+    "id": 130,
+    "name_offset": "0x1BC218",
+    "max_name_bytes": 8,
+    "jp": "トウテツ",
+    "en": "Taotie"
+  },
+  {
+    "id": 131,
+    "name_offset": "0x1BC318",
+    "max_name_bytes": 8,
+    "jp": "ケモシ",
+    "en": "Cemosi"
+  },
+  {
+    "id": 132,
+    "name_offset": "0x1BC418",
+    "max_name_bytes": 8,
+    "jp": "ビルヴィス",
+    "en": "Bilwis"
+  },
+  {
+    "id": 133,
+    "name_offset": "0x1BC518",
+    "max_name_bytes": 8,
+    "jp": "マンドレイク",
+    "en": "Mandrake"
+  },
+  {
+    "id": 134,
+    "name_offset": "0x1BC618",
+    "max_name_bytes": 8,
+    "jp": "トウコツ",
+    "en": "Taowu"
+  },
+  {
+    "id": 135,
+    "name_offset": "0x1BC718",
+    "max_name_bytes": 8,
+    "jp": "ワイラ",
+    "en": "Waira"
+  },
+  {
+    "id": 136,
+    "name_offset": "0x1BC818",
+    "max_name_bytes": 8,
+    "jp": "アゴニー",
+    "en": "Agony"
+  },
+  {
+    "id": 137,
+    "name_offset": "0x1BC918",
+    "max_name_bytes": 8,
+    "jp": "テスカトリポカ",
+    "en": "Tezcatl"
+  },
+  {
+    "id": 138,
+    "name_offset": "0x1BCA18",
+    "max_name_bytes": 8,
+    "jp": "エリゴール",
+    "en": "Eligor"
+  },
+  {
+    "id": 139,
+    "name_offset": "0x1BCB18",
+    "max_name_bytes": 8,
+    "jp": "ビリケン",
+    "en": "Billiken"
+  },
+  {
+    "id": 140,
+    "name_offset": "0x1BCC18",
+    "max_name_bytes": 8,
+    "jp": "イッポンダタラ",
+    "en": "IpponDat"
+  },
+  {
+    "id": 141,
+    "name_offset": "0x1BCD18",
+    "max_name_bytes": 8,
+    "jp": "ナルキッソス",
+    "en": "Narciss"
+  },
+  {
+    "id": 142,
+    "name_offset": "0x1BCE18",
+    "max_name_bytes": 8,
+    "jp": "トラロック",
+    "en": "Tlaloc"
+  },
+  {
+    "id": 143,
+    "name_offset": "0x1BCF18",
+    "max_name_bytes": 8,
+    "jp": "ゲンブ",
+    "en": "Genbu"
+  },
+  {
+    "id": 144,
+    "name_offset": "0x1BD018",
+    "max_name_bytes": 8,
+    "jp": "カマプアア",
+    "en": "Kamapuaa"
+  },
+  {
+    "id": 145,
+    "name_offset": "0x1BD118",
+    "max_name_bytes": 8,
+    "jp": "ヘケト",
+    "en": "Heket"
+  },
+  {
+    "id": 146,
+    "name_offset": "0x1BD218",
+    "max_name_bytes": 8,
+    "jp": "ロルウイ",
+    "en": "Lollui"
+  },
+  {
+    "id": 147,
+    "name_offset": "0x1BD318",
+    "max_name_bytes": 8,
+    "jp": "オルトロス",
+    "en": "Orthrus"
+  },
+  {
+    "id": 148,
+    "name_offset": "0x1BD418",
+    "max_name_bytes": 8,
+    "jp": "テンシ2ガタ",
+    "en": "Angel-2"
+  },
+  {
+    "id": 149,
+    "name_offset": "0x1BD518",
+    "max_name_bytes": 8,
+    "jp": "サンショウ",
+    "en": "Sanshou"
+  },
+  {
+    "id": 150,
+    "name_offset": "0x1BD618",
+    "max_name_bytes": 8,
+    "jp": "ドミニオン",
+    "en": "Dominion"
+  },
+  {
+    "id": 151,
+    "name_offset": "0x1BD718",
+    "max_name_bytes": 8,
+    "jp": "ティール",
+    "en": "Tyr"
+  },
+  {
+    "id": 152,
+    "name_offset": "0x1BD818",
+    "max_name_bytes": 8,
+    "jp": "オベロン",
+    "en": "Oberon"
+  },
+  {
+    "id": 153,
+    "name_offset": "0x1BD918",
+    "max_name_bytes": 8,
+    "jp": "アプスー",
+    "en": "Apsu"
+  },
+  {
+    "id": 154,
+    "name_offset": "0x1BDA18",
+    "max_name_bytes": 8,
+    "jp": "カンバリ",
+    "en": "Kanbari"
+  },
+  {
+    "id": 155,
+    "name_offset": "0x1BDB18",
+    "max_name_bytes": 8,
+    "jp": "インキュバス",
+    "en": "Incubus"
+  },
+  {
+    "id": 156,
+    "name_offset": "0x1BDC18",
+    "max_name_bytes": 8,
+    "jp": "アマゾーン",
+    "en": "Amazon"
+  },
+  {
+    "id": 157,
+    "name_offset": "0x1BDD18",
+    "max_name_bytes": 8,
+    "jp": "ケルヌンノス",
+    "en": "Cernunns"
+  },
+  {
+    "id": 158,
+    "name_offset": "0x1BDE18",
+    "max_name_bytes": 8,
+    "jp": "マメダヌキ",
+    "en": "Mamedanu"
+  },
+  {
+    "id": 159,
+    "name_offset": "0x1BDF18",
+    "max_name_bytes": 8,
+    "jp": "チャグリン",
+    "en": "Chagrin"
+  },
+  {
+    "id": 160,
+    "name_offset": "0x1BE018",
+    "max_name_bytes": 8,
+    "jp": "ドッペルゲンガー",
+    "en": "Doppelg"
+  },
+  {
+    "id": 161,
+    "name_offset": "0x1BE118",
+    "max_name_bytes": 8,
+    "jp": "かみおとこ",
+    "en": "Kamiotok"
+  },
+  {
+    "id": 162,
+    "name_offset": "0x1BE218",
+    "max_name_bytes": 8,
+    "jp": "タクヒ",
+    "en": "Takuhi"
+  },
+  {
+    "id": 163,
+    "name_offset": "0x1BE318",
+    "max_name_bytes": 8,
+    "jp": "サキュバス",
+    "en": "Succubus"
+  },
+  {
+    "id": 164,
+    "name_offset": "0x1BE418",
+    "max_name_bytes": 8,
+    "jp": "パレス",
+    "en": "Pales"
+  },
+  {
+    "id": 165,
+    "name_offset": "0x1BE518",
+    "max_name_bytes": 8,
+    "jp": "ムシュフシュ",
+    "en": "Mushussu"
+  },
+  {
+    "id": 166,
+    "name_offset": "0x1BE618",
+    "max_name_bytes": 8,
+    "jp": "メルキセデク",
+    "en": "Melchizd"
+  },
+  {
+    "id": 167,
+    "name_offset": "0x1BE718",
+    "max_name_bytes": 8,
+    "jp": "ヤタガラス",
+    "en": "Yatagara"
+  },
+  {
+    "id": 168,
+    "name_offset": "0x1BE818",
+    "max_name_bytes": 8,
+    "jp": "ハオマ",
+    "en": "Haoma"
+  },
+  {
+    "id": 169,
+    "name_offset": "0x1BE918",
+    "max_name_bytes": 8,
+    "jp": "セイリュウ",
+    "en": "Seiryu"
+  },
+  {
+    "id": 170,
+    "name_offset": "0x1BEA18",
+    "max_name_bytes": 8,
+    "jp": "ケルプ",
+    "en": "Kelpie"
+  },
+  {
+    "id": 171,
+    "name_offset": "0x1BEB18",
+    "max_name_bytes": 8,
+    "jp": "ヴァルキリー",
+    "en": "Valkyrie"
+  },
+  {
+    "id": 172,
+    "name_offset": "0x1BEC18",
+    "max_name_bytes": 8,
+    "jp": "サトゥルヌス",
+    "en": "Saturnus"
+  },
+  {
+    "id": 173,
+    "name_offset": "0x1BED18",
+    "max_name_bytes": 8,
+    "jp": "フレスベルグ",
+    "en": "Hresvelg"
+  },
+  {
+    "id": 174,
+    "name_offset": "0x1BEE18",
+    "max_name_bytes": 8,
+    "jp": "アールキング",
+    "en": "Erlkonig"
+  },
+  {
+    "id": 175,
+    "name_offset": "0x1BEF18",
+    "max_name_bytes": 8,
+    "jp": "カシマレイコ",
+    "en": "Kashima"
+  },
+  {
+    "id": 176,
+    "name_offset": "0x1BF018",
+    "max_name_bytes": 8,
+    "jp": "プロメテウス",
+    "en": "Prometh"
+  },
+  {
+    "id": 177,
+    "name_offset": "0x1BF118",
+    "max_name_bytes": 8,
+    "jp": "サラマンダー",
+    "en": "Salamndr"
+  },
+  {
+    "id": 178,
+    "name_offset": "0x1BF218",
+    "max_name_bytes": 8,
+    "jp": "ガルガンチュアX",
+    "en": "GargantX"
+  },
+  {
+    "id": 179,
+    "name_offset": "0x1BF318",
+    "max_name_bytes": 8,
+    "jp": "パトリムパス",
+    "en": "Patrimpa"
+  },
+  {
+    "id": 180,
+    "name_offset": "0x1BF418",
+    "max_name_bytes": 8,
+    "jp": "カタキラウワ",
+    "en": "Katakira"
+  },
+  {
+    "id": 181,
+    "name_offset": "0x1BF518",
+    "max_name_bytes": 8,
+    "jp": "ドワーフ",
+    "en": "Dwarf"
+  },
+  {
+    "id": 182,
+    "name_offset": "0x1BF618",
+    "max_name_bytes": 8,
+    "jp": "ユキジョロウ",
+    "en": "YukiJoro"
+  },
+  {
+    "id": 183,
+    "name_offset": "0x1BF718",
+    "max_name_bytes": 8,
+    "jp": "バロール",
+    "en": "Balor"
+  },
+  {
+    "id": 184,
+    "name_offset": "0x1BF818",
+    "max_name_bytes": 8,
+    "jp": "ピュートーン",
+    "en": "Python"
+  },
+  {
+    "id": 185,
+    "name_offset": "0x1BF918",
+    "max_name_bytes": 8,
+    "jp": "ストリゴイイ",
+    "en": "Strigoii"
+  },
+  {
+    "id": 186,
+    "name_offset": "0x1BFA18",
+    "max_name_bytes": 8,
+    "jp": "パールヴァティ",
+    "en": "Parvati"
+  },
+  {
+    "id": 187,
+    "name_offset": "0x1BFB18",
+    "max_name_bytes": 8,
+    "jp": "ナンディ",
+    "en": "Nandi"
+  },
+  {
+    "id": 188,
+    "name_offset": "0x1BFC18",
+    "max_name_bytes": 8,
+    "jp": "ヒトコトヌシ",
+    "en": "Hitokoto"
+  },
+  {
+    "id": 189,
+    "name_offset": "0x1BFD18",
+    "max_name_bytes": 8,
+    "jp": "モリーアン",
+    "en": "Morrigan"
+  },
+  {
+    "id": 190,
+    "name_offset": "0x1BFE18",
+    "max_name_bytes": 8,
+    "jp": "ヤマチチ",
+    "en": "Yamachch"
+  },
+  {
+    "id": 191,
+    "name_offset": "0x1BFF18",
+    "max_name_bytes": 8,
+    "jp": "ナジャ",
+    "en": "Nadja"
+  },
+  {
+    "id": 192,
+    "name_offset": "0x1C0018",
+    "max_name_bytes": 8,
+    "jp": "アリス",
+    "en": "Alice"
+  },
+  {
+    "id": 193,
+    "name_offset": "0x1C0118",
+    "max_name_bytes": 8,
+    "jp": "ジャグラー",
+    "en": "Juggler"
+  },
+  {
+    "id": 194,
+    "name_offset": "0x1C0218",
+    "max_name_bytes": 8,
+    "jp": "くびなしライダー",
+    "en": "Dullahan"
+  },
+  {
+    "id": 195,
+    "name_offset": "0x1C0318",
+    "max_name_bytes": 8,
+    "jp": "パワー",
+    "en": "Power"
+  },
+  {
+    "id": 196,
+    "name_offset": "0x1C0418",
+    "max_name_bytes": 8,
+    "jp": "ハルパス",
+    "en": "Halphas"
+  },
+  {
+    "id": 197,
+    "name_offset": "0x1C0518",
+    "max_name_bytes": 8,
+    "jp": "パピルサグ",
+    "en": "Pabilsag"
+  },
+  {
+    "id": 198,
+    "name_offset": "0x1C0618",
+    "max_name_bytes": 8,
+    "jp": "ユルング",
+    "en": "Yurlung"
+  },
+  {
+    "id": 199,
+    "name_offset": "0x1C0718",
+    "max_name_bytes": 8,
+    "jp": "ジャンヌダルク",
+    "en": "Jeanne"
+  },
+  {
+    "id": 200,
+    "name_offset": "0x1C0818",
+    "max_name_bytes": 8,
+    "jp": "ハヌマーン",
+    "en": "Hanuman"
+  },
+  {
+    "id": 201,
+    "name_offset": "0x1C0918",
+    "max_name_bytes": 8,
+    "jp": "ユリア",
+    "en": "Yuria"
+  },
+  {
+    "id": 202,
+    "name_offset": "0x1C0A18",
+    "max_name_bytes": 8,
+    "jp": "サキミタマ",
+    "en": "SakiMitm"
+  },
+  {
+    "id": 203,
+    "name_offset": "0x1C0B18",
+    "max_name_bytes": 8,
+    "jp": "クシミタマ",
+    "en": "KushiMit"
+  },
+  {
+    "id": 204,
+    "name_offset": "0x1C0C18",
+    "max_name_bytes": 8,
+    "jp": "アラミタマ",
+    "en": "AraMitam"
+  },
+  {
+    "id": 205,
+    "name_offset": "0x1C0D18",
+    "max_name_bytes": 8,
+    "jp": "ニギミタマ",
+    "en": "NigiMitm"
+  },
+  {
+    "id": 206,
+    "name_offset": "0x1C0E18",
+    "max_name_bytes": 8,
+    "jp": "ショウキ",
+    "en": "Shouki"
+  },
+  {
+    "id": 207,
+    "name_offset": "0x1C0F18",
+    "max_name_bytes": 8,
+    "jp": "オオヤマツミ",
+    "en": "Ooyamats"
+  },
+  {
+    "id": 208,
+    "name_offset": "0x1C1018",
+    "max_name_bytes": 8,
+    "jp": "ヘルハウンド",
+    "en": "Hellhnd"
+  },
+  {
+    "id": 209,
+    "name_offset": "0x1C1118",
+    "max_name_bytes": 8,
+    "jp": "オオマガツヒ",
+    "en": "Oomagats"
+  },
+  {
+    "id": 210,
+    "name_offset": "0x1C1218",
+    "max_name_bytes": 8,
+    "jp": "オバリヨン",
+    "en": "Obariyon"
+  },
+  {
+    "id": 211,
+    "name_offset": "0x1C1318",
+    "max_name_bytes": 8,
+    "jp": "ケモノ1ガタ",
+    "en": "Beast-1"
+  },
+  {
+    "id": 212,
+    "name_offset": "0x1C1418",
+    "max_name_bytes": 8,
+    "jp": "モコイ",
+    "en": "Mokoi"
+  },
+  {
+    "id": 213,
+    "name_offset": "0x1C1518",
+    "max_name_bytes": 8,
+    "jp": "アズミ",
+    "en": "Azumi"
+  },
+  {
+    "id": 214,
+    "name_offset": "0x1C1618",
+    "max_name_bytes": 8,
+    "jp": "チョンチョン",
+    "en": "Chonchon"
+  },
+  {
+    "id": 215,
+    "name_offset": "0x1C1718",
+    "max_name_bytes": 8,
+    "jp": "オードリー",
+    "en": "Audrey"
+  },
+  {
+    "id": 216,
+    "name_offset": "0x1C1818",
+    "max_name_bytes": 8,
+    "jp": "ラダマンティス",
+    "en": "Rhadaman"
+  },
+  {
+    "id": 217,
+    "name_offset": "0x1C1918",
+    "max_name_bytes": 8,
+    "jp": "ドラッグクィーン",
+    "en": "DragQuen"
+  },
+  {
+    "id": 218,
+    "name_offset": "0x1C1A18",
+    "max_name_bytes": 8,
+    "jp": "ニーズホッグ",
+    "en": "Nidhogg"
+  },
+  {
+    "id": 219,
+    "name_offset": "0x1C1B18",
+    "max_name_bytes": 8,
+    "jp": "キラーチョッパー",
+    "en": "KChopper"
+  },
+  {
+    "id": 220,
+    "name_offset": "0x1C1C18",
+    "max_name_bytes": 8,
+    "jp": "ヴェスタ",
+    "en": "Vesta"
+  },
+  {
+    "id": 221,
+    "name_offset": "0x1C1D18",
+    "max_name_bytes": 8,
+    "jp": "ニャルモット",
+    "en": "Nyarlmot"
+  },
+  {
+    "id": 222,
+    "name_offset": "0x1C1E18",
+    "max_name_bytes": 8,
+    "jp": "サタナエル",
+    "en": "Satanael"
+  },
+  {
+    "id": 223,
+    "name_offset": "0x1C1F18",
+    "max_name_bytes": 8,
+    "jp": "ハクジョウシ",
+    "en": "BaiSuzhn"
+  },
+  {
+    "id": 224,
+    "name_offset": "0x1C2018",
+    "max_name_bytes": 8,
+    "jp": "ヤカー",
+    "en": "Yaka"
+  },
+  {
+    "id": 225,
+    "name_offset": "0x1C2118",
+    "max_name_bytes": 8,
+    "jp": "ライラ",
+    "en": "Lailah"
+  },
+  {
+    "id": 226,
+    "name_offset": "0x1C2218",
+    "max_name_bytes": 8,
+    "jp": "イツマデ",
+    "en": "Itsumade"
+  },
+  {
+    "id": 227,
+    "name_offset": "0x1C2318",
+    "max_name_bytes": 8,
+    "jp": "ハーピー",
+    "en": "Harpy"
+  },
+  {
+    "id": 228,
+    "name_offset": "0x1C2418",
+    "max_name_bytes": 8,
+    "jp": "ガン 4P",
+    "en": "Gun 4P"
+  },
+  {
+    "id": 229,
+    "name_offset": "0x1C2518",
+    "max_name_bytes": 8,
+    "jp": "マシンガン 2P",
+    "en": "MGun 2P"
+  },
+  {
+    "id": 230,
+    "name_offset": "0x1C2618",
+    "max_name_bytes": 8,
+    "jp": "マシンガン 3P",
+    "en": "MGun 3P"
+  },
+  {
+    "id": 231,
+    "name_offset": "0x1C2718",
+    "max_name_bytes": 8,
+    "jp": "エネミーソナー",
+    "en": "EnSonar"
+  },
+  {
+    "id": 232,
+    "name_offset": "0x1C2818",
+    "max_name_bytes": 8,
+    "jp": "GUMP",
+    "en": "GUMP"
+  },
+  {
+    "id": 233,
+    "name_offset": "0x1C2918",
+    "max_name_bytes": 8,
+    "jp": "イカロスのつばさ",
+    "en": "IcarusWg"
+  },
+  {
+    "id": 234,
+    "name_offset": "0x1C2A18",
+    "max_name_bytes": 8,
+    "jp": "サプライズ B",
+    "en": "SurprisB"
+  },
+  {
+    "id": 235,
+    "name_offset": "0x1C2B18",
+    "max_name_bytes": 8,
+    "jp": "イテンのけん",
+    "en": "ItenSwd"
+  },
+  {
+    "id": 236,
+    "name_offset": "0x1C2C18",
+    "max_name_bytes": 8,
+    "jp": "セイコウのけん",
+    "en": "SeikoSwd"
+  },
+  {
+    "id": 237,
+    "name_offset": "0x1C2D18",
+    "max_name_bytes": 8,
+    "jp": "ぐしゃのいし",
+    "en": "FoolStn"
+  },
+  {
+    "id": 238,
+    "name_offset": "0x1C2E18",
+    "max_name_bytes": 8,
+    "jp": "きずぐすり 7P",
+    "en": "Med 7P"
+  },
+  {
+    "id": 239,
+    "name_offset": "0x1C2F18",
+    "max_name_bytes": 8,
+    "jp": "HIープログラム",
+    "en": "Hi-Prog"
+  },
+  {
+    "id": 240,
+    "name_offset": "0x1C3018",
+    "max_name_bytes": 8,
+    "jp": "イヌイ",
+    "en": "Inui"
+  },
+  {
+    "id": 241,
+    "name_offset": "0x1C3118",
+    "max_name_bytes": 8,
+    "jp": "シーサー",
+    "en": "Shiisaa"
+  },
+  {
+    "id": 242,
+    "name_offset": "0x1C3218",
+    "max_name_bytes": 8,
+    "jp": "ブラックマリア",
+    "en": "BlkMaria"
+  },
+  {
+    "id": 243,
+    "name_offset": "0x1C3318",
+    "max_name_bytes": 8,
+    "jp": "ビシャモンテン",
+    "en": "Bishamon"
+  },
+  {
+    "id": 244,
+    "name_offset": "0x1C3418",
+    "max_name_bytes": 8,
+    "jp": "ティターン",
+    "en": "Titan"
+  },
+  {
+    "id": 245,
+    "name_offset": "0x1C3518",
+    "max_name_bytes": 8,
+    "jp": "ヨモツシコメ",
+    "en": "Shikome"
+  },
+  {
+    "id": 246,
+    "name_offset": "0x1C3618",
+    "max_name_bytes": 8,
+    "jp": "ヒッポウ",
+    "en": "Hippou"
+  },
+  {
+    "id": 247,
+    "name_offset": "0x1C3718",
+    "max_name_bytes": 8,
+    "jp": "カトブレパス",
+    "en": "Catoblep"
+  },
+  {
+    "id": 248,
+    "name_offset": "0x1C3818",
+    "max_name_bytes": 8,
+    "jp": "オシリス",
+    "en": "Osiris"
+  },
+  {
+    "id": 249,
+    "name_offset": "0x1C3918",
+    "max_name_bytes": 8,
+    "jp": "ボルボ",
+    "en": "Borbo"
+  },
+  {
+    "id": 250,
+    "name_offset": "0x1C3A18",
+    "max_name_bytes": 8,
+    "jp": "アマテラス",
+    "en": "Amateras"
+  },
+  {
+    "id": 251,
+    "name_offset": "0x1C3B18",
+    "max_name_bytes": 8,
+    "jp": "セイテンタイセイ",
+    "en": "SeitenTs"
+  },
+  {
+    "id": 252,
+    "name_offset": "0x1C3C18",
+    "max_name_bytes": 8,
+    "jp": "チェルノボグ",
+    "en": "Chernobg"
+  },
+  {
+    "id": 253,
+    "name_offset": "0x1C3D18",
+    "max_name_bytes": 8,
+    "jp": "シュウ",
+    "en": "Shuu"
+  },
+  {
+    "id": 254,
+    "name_offset": "0x1C3E18",
+    "max_name_bytes": 8,
+    "jp": "スカアハ",
+    "en": "Scathach"
+  },
+  {
+    "id": 255,
+    "name_offset": "0x1C3F18",
+    "max_name_bytes": 8,
+    "jp": "アールマティ",
+    "en": "Armaiti"
+  },
+  {
+    "id": 256,
+    "name_offset": "0x1C4018",
+    "max_name_bytes": 8,
+    "jp": "パラスアテナ",
+    "en": "P.Athena"
+  },
+  {
+    "id": 257,
+    "name_offset": "0x1C4118",
+    "max_name_bytes": 8,
+    "jp": "カルティケーヤ",
+    "en": "Kartikey"
+  },
+  {
+    "id": 258,
+    "name_offset": "0x1C4218",
+    "max_name_bytes": 8,
+    "jp": "コトシロヌシ",
+    "en": "Kotoshir"
+  },
+  {
+    "id": 259,
+    "name_offset": "0x1C4318",
+    "max_name_bytes": 8,
+    "jp": "ヴリトラ",
+    "en": "Vritra"
+  },
+  {
+    "id": 260,
+    "name_offset": "0x1C4418",
+    "max_name_bytes": 8,
+    "jp": "ヤマタノオロチ",
+    "en": "Orochi"
+  },
+  {
+    "id": 261,
+    "name_offset": "0x1C4518",
+    "max_name_bytes": 8,
+    "jp": "オムパロス",
+    "en": "Omphalos"
+  },
+  {
+    "id": 262,
+    "name_offset": "0x1C4618",
+    "max_name_bytes": 8,
+    "jp": "グレムリン",
+    "en": "Gremlin"
+  },
+  {
+    "id": 263,
+    "name_offset": "0x1C4718",
+    "max_name_bytes": 8,
+    "jp": "むらさきカガミ",
+    "en": "Murasaki"
+  },
+  {
+    "id": 264,
+    "name_offset": "0x1C4818",
+    "max_name_bytes": 8,
+    "jp": "ファフニール",
+    "en": "Fafnir"
+  },
+  {
+    "id": 265,
+    "name_offset": "0x1C4918",
+    "max_name_bytes": 8,
+    "jp": "インティ",
+    "en": "Inti"
+  },
+  {
+    "id": 266,
+    "name_offset": "0x1C4A18",
+    "max_name_bytes": 8,
+    "jp": "ノーム",
+    "en": "Gnome"
+  },
+  {
+    "id": 267,
+    "name_offset": "0x1C4B18",
+    "max_name_bytes": 8,
+    "jp": "ティアマト",
+    "en": "Tiamat"
+  },
+  {
+    "id": 268,
+    "name_offset": "0x1C4C18",
+    "max_name_bytes": 8,
+    "jp": "ティターニア",
+    "en": "Titania"
+  },
+  {
+    "id": 269,
+    "name_offset": "0x1C4D18",
+    "max_name_bytes": 8,
+    "jp": "イシュタム",
+    "en": "Ixtab"
+  },
+  {
+    "id": 270,
+    "name_offset": "0x1C4E18",
+    "max_name_bytes": 8,
+    "jp": "ユニコーン",
+    "en": "Unicorn"
+  },
+  {
+    "id": 271,
+    "name_offset": "0x1C4F18",
+    "max_name_bytes": 8,
+    "jp": "ナガスネヒコ",
+    "en": "Nagasune"
+  },
+  {
+    "id": 272,
+    "name_offset": "0x1C5018",
+    "max_name_bytes": 8,
+    "jp": "ハイピクシー",
+    "en": "Hi-Pixie"
+  },
+  {
+    "id": 273,
+    "name_offset": "0x1C5118",
+    "max_name_bytes": 8,
+    "jp": "ゲーデ",
+    "en": "Ghede"
+  },
+  {
+    "id": 274,
+    "name_offset": "0x1C5218",
+    "max_name_bytes": 8,
+    "jp": "ウィンペ",
+    "en": "Wimpe"
+  },
+  {
+    "id": 275,
+    "name_offset": "0x1C5318",
+    "max_name_bytes": 8,
+    "jp": "マニトゥ",
+    "en": "Manitou"
+  },
+  {
+    "id": 276,
+    "name_offset": "0x1C5418",
+    "max_name_bytes": 8,
+    "jp": "クイックシルバー",
+    "en": "Quicksil"
+  },
+  {
+    "id": 277,
+    "name_offset": "0x1C5518",
+    "max_name_bytes": 8,
+    "jp": "オルゴンゴースト",
+    "en": "OrgonGh"
+  },
+  {
+    "id": 278,
+    "name_offset": "0x1C5618",
+    "max_name_bytes": 8,
+    "jp": "アメノフトタマ",
+    "en": "Futotama"
+  },
+  {
+    "id": 279,
+    "name_offset": "0x1C5718",
+    "max_name_bytes": 8,
+    "jp": "カイチ",
+    "en": "Xiezhi"
+  },
+  {
+    "id": 280,
+    "name_offset": "0x1C5818",
+    "max_name_bytes": 8,
+    "jp": "アラハバキ",
+    "en": "Arahabak"
+  },
+  {
+    "id": 281,
+    "name_offset": "0x1C5918",
+    "max_name_bytes": 8,
+    "jp": "ショクイン",
+    "en": "Shokuin"
+  },
+  {
+    "id": 282,
+    "name_offset": "0x1C5A18",
+    "max_name_bytes": 8,
+    "jp": "ディオニュソス",
+    "en": "Dionysus"
+  },
+  {
+    "id": 283,
+    "name_offset": "0x1C5B18",
+    "max_name_bytes": 8,
+    "jp": "ミシャグジさま",
+    "en": "Mishaguj"
+  },
+  {
+    "id": 284,
+    "name_offset": "0x1C5C18",
+    "max_name_bytes": 8,
+    "jp": "ガブリエル",
+    "en": "Gabriel"
+  },
+  {
+    "id": 285,
+    "name_offset": "0x1C5D18",
+    "max_name_bytes": 8,
+    "jp": "ヘイムダル",
+    "en": "Heimdall"
+  },
+  {
+    "id": 286,
+    "name_offset": "0x1C5E18",
+    "max_name_bytes": 8,
+    "jp": "イシュタル",
+    "en": "Ishtar"
+  },
+  {
+    "id": 287,
+    "name_offset": "0x1C5F18",
+    "max_name_bytes": 8,
+    "jp": "アエロファンテ",
+    "en": "Aerophnt"
+  },
+  {
+    "id": 288,
+    "name_offset": "0x1C6018",
+    "max_name_bytes": 8,
+    "jp": "ケルベロス",
+    "en": "Cerberus"
+  },
+  {
+    "id": 289,
+    "name_offset": "0x1C6118",
+    "max_name_bytes": 8,
+    "jp": "ミキヤ",
+    "en": "Mikiya"
+  },
+  {
+    "id": 290,
+    "name_offset": "0x1C6218",
+    "max_name_bytes": 8,
+    "jp": "アスタロト",
+    "en": "Astaroth"
+  },
+  {
+    "id": 291,
+    "name_offset": "0x1C6318",
+    "max_name_bytes": 8,
+    "jp": "マルスム",
+    "en": "Marsm"
+  },
+  {
+    "id": 292,
+    "name_offset": "0x1C6418",
+    "max_name_bytes": 8,
+    "jp": "Pガルガンチュア",
+    "en": "PGargant"
+  },
+  {
+    "id": 293,
+    "name_offset": "0x1C6518",
+    "max_name_bytes": 8,
+    "jp": "ぶたいへい",
+    "en": "Soldier"
+  },
+  {
+    "id": 294,
+    "name_offset": "0x1C6618",
+    "max_name_bytes": 8,
+    "jp": "オセロット",
+    "en": "Ocelot"
+  },
+  {
+    "id": 295,
+    "name_offset": "0x1C6718",
+    "max_name_bytes": 8,
+    "jp": "スルト",
+    "en": "Surt"
+  },
+  {
+    "id": 296,
+    "name_offset": "0x1C6818",
+    "max_name_bytes": 8,
+    "jp": "テナガ",
+    "en": "Tenaga"
+  },
+  {
+    "id": 297,
+    "name_offset": "0x1C6918",
+    "max_name_bytes": 8,
+    "jp": "ノッカー",
+    "en": "Knocker"
+  },
+  {
+    "id": 298,
+    "name_offset": "0x1C6A18",
+    "max_name_bytes": 8,
+    "jp": "ヤマワロ",
+    "en": "Yamawaro"
+  },
+  {
+    "id": 299,
+    "name_offset": "0x1C6B18",
+    "max_name_bytes": 8,
+    "jp": "ワックスワーク",
+    "en": "Waxwork"
+  },
+  {
+    "id": 300,
+    "name_offset": "0x1C6C18",
+    "max_name_bytes": 8,
+    "jp": "ヨシツネ",
+    "en": "Yoshitsn"
+  },
+  {
+    "id": 301,
+    "name_offset": "0x1C6D18",
+    "max_name_bytes": 8,
+    "jp": "ズェラロンズ",
+    "en": "Zelalonz"
+  },
+  {
+    "id": 302,
+    "name_offset": "0x1C6E18",
+    "max_name_bytes": 8,
+    "jp": "プッツ",
+    "en": "Putz"
+  },
+  {
+    "id": 303,
+    "name_offset": "0x1C6F18",
+    "max_name_bytes": 8,
+    "jp": "マーラ",
+    "en": "Mara"
+  },
+  {
+    "id": 304,
+    "name_offset": "0x1C7018",
+    "max_name_bytes": 8,
+    "jp": "ビフロンス",
+    "en": "Bifrons"
+  },
+  {
+    "id": 305,
+    "name_offset": "0x1C7118",
+    "max_name_bytes": 8,
+    "jp": "ミルメコレオ",
+    "en": "Myrmecol"
+  },
+  {
+    "id": 306,
+    "name_offset": "0x1C7218",
+    "max_name_bytes": 8,
+    "jp": "モト",
+    "en": "Mot"
+  },
+  {
+    "id": 307,
+    "name_offset": "0x1C7318",
+    "max_name_bytes": 8,
+    "jp": "スナッピー",
+    "en": "Snappy"
+  },
+  {
+    "id": 308,
+    "name_offset": "0x1C7418",
+    "max_name_bytes": 8,
+    "jp": "ネルガル",
+    "en": "Nergal"
+  },
+  {
+    "id": 309,
+    "name_offset": "0x1C7518",
+    "max_name_bytes": 8,
+    "jp": "ドリルハンニャ",
+    "en": "D.Hannya"
+  },
+  {
+    "id": 310,
+    "name_offset": "0x1C7618",
+    "max_name_bytes": 8,
+    "jp": "ポルターガイスト",
+    "en": "Poltergt"
+  },
+  {
+    "id": 311,
+    "name_offset": "0x1C7718",
+    "max_name_bytes": 8,
+    "jp": "ラームジェルグ",
+    "en": "RahmJerg"
+  },
+  {
+    "id": 312,
+    "name_offset": "0x1C7818",
+    "max_name_bytes": 8,
+    "jp": "ターボばあちゃん",
+    "en": "TurboGr"
+  },
+  {
+    "id": 313,
+    "name_offset": "0x1C7918",
+    "max_name_bytes": 8,
+    "jp": "チュレル",
+    "en": "Churel"
+  },
+  {
+    "id": 314,
+    "name_offset": "0x1C7A18",
+    "max_name_bytes": 8,
+    "jp": "ナイトストーカー",
+    "en": "NightStk"
+  },
+  {
+    "id": 315,
+    "name_offset": "0x1C7B18",
+    "max_name_bytes": 8,
+    "jp": "スピードデーモン",
+    "en": "SpeedDmn"
+  },
+  {
+    "id": 316,
+    "name_offset": "0x1C7C18",
+    "max_name_bytes": 8,
+    "jp": "チン",
+    "en": "Zhen"
+  },
+  {
+    "id": 317,
+    "name_offset": "0x1C7D18",
+    "max_name_bytes": 8,
+    "jp": "カマソッソ",
+    "en": "Camazotz"
+  },
+  {
+    "id": 318,
+    "name_offset": "0x1C7E18",
+    "max_name_bytes": 8,
+    "jp": "スクーグスロー",
+    "en": "Skogsra"
+  },
+  {
+    "id": 319,
+    "name_offset": "0x1C7F18",
+    "max_name_bytes": 8,
+    "jp": "ラクシャーサ",
+    "en": "Rakshasa"
+  },
+  {
+    "id": 320,
+    "name_offset": "0x1C8018",
+    "max_name_bytes": 8,
+    "jp": "ルキフグス",
+    "en": "Lucifuge"
+  },
+  {
+    "id": 321,
+    "name_offset": "0x1C8118",
+    "max_name_bytes": 8,
+    "jp": "ミトラス",
+    "en": "Mithras"
+  },
+  {
+    "id": 322,
+    "name_offset": "0x1C8218",
+    "max_name_bytes": 8,
+    "jp": "ナーガ",
+    "en": "Naga"
+  },
+  {
+    "id": 323,
+    "name_offset": "0x1C8318",
+    "max_name_bytes": 8,
+    "jp": "メルコム",
+    "en": "Melchom"
+  },
+  {
+    "id": 324,
+    "name_offset": "0x1C8418",
+    "max_name_bytes": 8,
+    "jp": "カンフュール",
+    "en": "Camphre"
+  },
+  {
+    "id": 325,
+    "name_offset": "0x1C8518",
+    "max_name_bytes": 8,
+    "jp": "クダ",
+    "en": "Kuda"
+  },
+  {
+    "id": 326,
+    "name_offset": "0x1C8618",
+    "max_name_bytes": 8,
+    "jp": "ラ・リョローナ",
+    "en": "LaLlorna"
+  },
+  {
+    "id": 327,
+    "name_offset": "0x1C8718",
+    "max_name_bytes": 8,
+    "jp": "スプリガン",
+    "en": "Spriggan"
+  },
+  {
+    "id": 328,
+    "name_offset": "0x1C8818",
+    "max_name_bytes": 8,
+    "jp": "キジムナー",
+    "en": "Kijimuna"
+  },
+  {
+    "id": 329,
+    "name_offset": "0x1C8918",
+    "max_name_bytes": 8,
+    "jp": "カブソ",
+    "en": "Kabuso"
+  },
+  {
+    "id": 330,
+    "name_offset": "0x1C8A18",
+    "max_name_bytes": 8,
+    "jp": "コロポックル",
+    "en": "Koropok"
+  },
+  {
+    "id": 331,
+    "name_offset": "0x1C8B18",
+    "max_name_bytes": 8,
+    "jp": "ニスロク",
+    "en": "Nisroch"
+  },
+  {
+    "id": 332,
+    "name_offset": "0x1C8C18",
+    "max_name_bytes": 8,
+    "jp": "ベルゼブブ",
+    "en": "Beelzebb"
+  },
+  {
+    "id": 333,
+    "name_offset": "0x1C8D18",
+    "max_name_bytes": 8,
+    "jp": "ルシファー",
+    "en": "Lucifer"
+  },
+  {
+    "id": 334,
+    "name_offset": "0x1C8E18",
+    "max_name_bytes": 8,
+    "jp": "パズス",
+    "en": "Pazuzu"
+  },
+  {
+    "id": 335,
+    "name_offset": "0x1C8F18",
+    "max_name_bytes": 8,
+    "jp": "オトゴドウジ",
+    "en": "Otogo"
+  },
+  {
+    "id": 336,
+    "name_offset": "0x1C9018",
+    "max_name_bytes": 8,
+    "jp": "アガシオン",
+    "en": "Agathion"
+  },
+  {
+    "id": 337,
+    "name_offset": "0x1C9118",
+    "max_name_bytes": 8,
+    "jp": "ベス",
+    "en": "Bes"
+  },
+  {
+    "id": 338,
+    "name_offset": "0x1C9218",
+    "max_name_bytes": 8,
+    "jp": "アピス",
+    "en": "Apis"
+  },
+  {
+    "id": 339,
+    "name_offset": "0x1C9318",
+    "max_name_bytes": 8,
+    "jp": "オリバーくん",
+    "en": "Oliver"
+  },
+  {
+    "id": 340,
+    "name_offset": "0x1C9418",
+    "max_name_bytes": 8,
+    "jp": "ヴォルカヌス",
+    "en": "Vulcanus"
+  },
+  {
+    "id": 341,
+    "name_offset": "0x1C9518",
+    "max_name_bytes": 8,
+    "jp": "マウイ",
+    "en": "Maui"
+  },
+  {
+    "id": 342,
+    "name_offset": "0x1C9618",
+    "max_name_bytes": 8,
+    "jp": "アプサラス",
+    "en": "Apsaras"
+  },
+  {
+    "id": 343,
+    "name_offset": "0x1C9718",
+    "max_name_bytes": 8,
+    "jp": "フロストずきん",
+    "en": "FrostHd"
+  },
+  {
+    "id": 344,
+    "name_offset": "0x1C9818",
+    "max_name_bytes": 8,
+    "jp": "ガン 5P",
+    "en": "Gun 5P"
+  },
+  {
+    "id": 345,
+    "name_offset": "0x1C9918",
+    "max_name_bytes": 8,
+    "jp": "マシンガン 4P",
+    "en": "MGun 4P"
+  },
+  {
+    "id": 346,
+    "name_offset": "0x1C9A18",
+    "max_name_bytes": 8,
+    "jp": "ネコパンチバズ",
+    "en": "NekoBaz"
+  },
+  {
+    "id": 347,
+    "name_offset": "0x1C9B18",
+    "max_name_bytes": 8,
+    "jp": "かすみのつぼ",
+    "en": "MistJar"
+  },
+  {
+    "id": 348,
+    "name_offset": "0x1C9C18",
+    "max_name_bytes": 8,
+    "jp": "スケープドール",
+    "en": "Scapegoa"
+  },
+  {
+    "id": 349,
+    "name_offset": "0x1C9D18",
+    "max_name_bytes": 8,
+    "jp": "どうのかがみ",
+    "en": "BronzMir"
+  },
+  {
+    "id": 350,
+    "name_offset": "0x1C9E18",
+    "max_name_bytes": 8,
+    "jp": "ヤタのかがみ",
+    "en": "YataMirr"
+  },
+  {
+    "id": 351,
+    "name_offset": "0x1C9F18",
+    "max_name_bytes": 8,
+    "jp": "ギャッラルホルン",
+    "en": "Gjallarh"
+  },
+  {
+    "id": 352,
+    "name_offset": "0x1CA018",
+    "max_name_bytes": 8,
+    "jp": "しのルーレット",
+    "en": "DeathRol"
+  },
+  {
+    "id": 353,
+    "name_offset": "0x1CA118",
+    "max_name_bytes": 8,
+    "jp": "けんじゃのいし",
+    "en": "PhiloStn"
+  },
+  {
+    "id": 354,
+    "name_offset": "0x1CA218",
+    "max_name_bytes": 8,
+    "jp": "しえんこう",
+    "en": "Shienko"
+  },
+  {
+    "id": 355,
+    "name_offset": "0x1CA318",
+    "max_name_bytes": 8,
+    "jp": "グレイプニル",
+    "en": "Gleipnir"
+  },
+  {
+    "id": 356,
+    "name_offset": "0x1CA418",
+    "max_name_bytes": 8,
+    "jp": "かんろ",
+    "en": "Ambrosia"
+  },
+  {
+    "id": 357,
+    "name_offset": "0x1CA518",
+    "max_name_bytes": 8,
+    "jp": "せいめいいんふ",
+    "en": "LifeTali"
+  },
+  {
+    "id": 358,
+    "name_offset": "0x1CA618",
+    "max_name_bytes": 8,
+    "jp": "COMPウィルス",
+    "en": "COMPVir"
+  },
+  {
+    "id": 359,
+    "name_offset": "0x1CA718",
+    "max_name_bytes": 8,
+    "jp": "ヒノカグツチ",
+    "en": "Kagutsuc"
+  },
+  {
+    "id": 360,
+    "name_offset": "0x1CA818",
+    "max_name_bytes": 8,
+    "jp": "デスサイズ",
+    "en": "DthScyth"
+  },
+  {
+    "id": 361,
+    "name_offset": "0x1CA918",
+    "max_name_bytes": 8,
+    "jp": "ギャリーベガー",
+    "en": "GarryBeg"
+  },
+  {
+    "id": 362,
+    "name_offset": "0x1CAA18",
+    "max_name_bytes": 8,
+    "jp": "ルゲイエ",
+    "en": "Lugei"
+  },
+  {
+    "id": 363,
+    "name_offset": "0x1CAB18",
+    "max_name_bytes": 8,
+    "jp": "ホラワカ",
+    "en": "Horawaka"
+  },
+  {
+    "id": 364,
+    "name_offset": "0x1CAC18",
+    "max_name_bytes": 8,
+    "jp": "マッハ",
+    "en": "Macha"
+  },
+  {
+    "id": 365,
+    "name_offset": "0x1CAD18",
+    "max_name_bytes": 8,
+    "jp": "ロイチェクタ",
+    "en": "Roychek"
+  },
+  {
+    "id": 366,
+    "name_offset": "0x1CAE18",
+    "max_name_bytes": 8,
+    "jp": "シャックス",
+    "en": "Shax"
+  },
+  {
+    "id": 367,
+    "name_offset": "0x1CAF18",
+    "max_name_bytes": 8,
+    "jp": "カイメイジュウ",
+    "en": "Kaimei"
+  },
+  {
+    "id": 368,
+    "name_offset": "0x1CB018",
+    "max_name_bytes": 8,
+    "jp": "セイギュウカイ",
+    "en": "Seigyuka"
+  },
+  {
+    "id": 369,
+    "name_offset": "0x1CB118",
+    "max_name_bytes": 8,
+    "jp": "ヒノエンマ",
+    "en": "Hinoenma"
+  },
+  {
+    "id": 370,
+    "name_offset": "0x1CB218",
+    "max_name_bytes": 8,
+    "jp": "ガルガンチュア0",
+    "en": "Gargant0"
+  },
+  {
+    "id": 371,
+    "name_offset": "0x1CB318",
+    "max_name_bytes": 8,
+    "jp": "サンダルフォン",
+    "en": "Sandlphn"
+  },
+  {
+    "id": 372,
+    "name_offset": "0x1CB418",
+    "max_name_bytes": 8,
+    "jp": "クー・フーリン",
+    "en": "CuChulnn"
+  },
+  {
+    "id": 373,
+    "name_offset": "0x1CB518",
+    "max_name_bytes": 8,
+    "jp": "ソロネ",
+    "en": "Throne"
+  },
+  {
+    "id": 374,
+    "name_offset": "0x1CB618",
+    "max_name_bytes": 8,
+    "jp": "リリス",
+    "en": "Lilith"
+  },
+  {
+    "id": 375,
+    "name_offset": "0x1CB718",
+    "max_name_bytes": 8,
+    "jp": "キングフロスト",
+    "en": "K.Frost"
+  },
+  {
+    "id": 376,
+    "name_offset": "0x1CB818",
+    "max_name_bytes": 8,
+    "jp": "ナントセイクン",
+    "en": "NantoSei"
+  },
+  {
+    "id": 377,
+    "name_offset": "0x1CB918",
+    "max_name_bytes": 8,
+    "jp": "アブラクサス",
+    "en": "Abraxas"
+  },
+  {
+    "id": 378,
+    "name_offset": "0x1CBA18",
+    "max_name_bytes": 8,
+    "jp": "ヴィクター",
+    "en": "Victor"
+  },
+  {
+    "id": 379,
+    "name_offset": "0x1CBB18",
+    "max_name_bytes": 8,
+    "jp": "ガルーダ",
+    "en": "Garuda"
+  },
+  {
+    "id": 380,
+    "name_offset": "0x1CBC18",
+    "max_name_bytes": 8,
+    "jp": "カンテイセイクン",
+    "en": "Kantei"
+  },
+  {
+    "id": 381,
+    "name_offset": "0x1CBD18",
+    "max_name_bytes": 8,
+    "jp": "カーリー",
+    "en": "Kali"
+  },
+  {
+    "id": 382,
+    "name_offset": "0x1CBE18",
+    "max_name_bytes": 8,
+    "jp": "テング",
+    "en": "Tengu"
+  },
+  {
+    "id": 383,
+    "name_offset": "0x1CBF18",
+    "max_name_bytes": 8,
+    "jp": "ヴィーヴル",
+    "en": "Vouivre"
+  },
+  {
+    "id": 384,
+    "name_offset": "0x1CC018",
+    "max_name_bytes": 8,
+    "jp": "プルシキ",
+    "en": "Prushki"
+  },
+  {
+    "id": 385,
+    "name_offset": "0x1CC118",
+    "max_name_bytes": 8,
+    "jp": "アンズー",
+    "en": "Anzu"
+  },
+  {
+    "id": 386,
+    "name_offset": "0x1CC218",
+    "max_name_bytes": 8,
+    "jp": "エス",
+    "en": "Es"
+  },
+  {
+    "id": 387,
+    "name_offset": "0x1CC318",
+    "max_name_bytes": 8,
+    "jp": "グレンデル",
+    "en": "Grendel"
+  },
+  {
+    "id": 388,
+    "name_offset": "0x1CC418",
+    "max_name_bytes": 8,
+    "jp": "ヴェータラ",
+    "en": "Vetala"
+  },
+  {
+    "id": 389,
+    "name_offset": "0x1CC518",
+    "max_name_bytes": 8,
+    "jp": "グール",
+    "en": "Ghoul"
+  },
+  {
+    "id": 390,
+    "name_offset": "0x1CC618",
+    "max_name_bytes": 8,
+    "jp": "バアル",
+    "en": "Baal"
+  },
+  {
+    "id": 391,
+    "name_offset": "0x1CC718",
+    "max_name_bytes": 8,
+    "jp": "ノルン",
+    "en": "Norn"
+  },
+  {
+    "id": 392,
+    "name_offset": "0x1CC818",
+    "max_name_bytes": 8,
+    "jp": "イスラフィール",
+    "en": "Israfel"
+  },
+  {
+    "id": 393,
+    "name_offset": "0x1CC918",
+    "max_name_bytes": 8,
+    "jp": "スザク",
+    "en": "Suzaku"
+  },
+  {
+    "id": 394,
+    "name_offset": "0x1CCA18",
+    "max_name_bytes": 8,
+    "jp": "クルースニク",
+    "en": "Kresnik"
+  },
+  {
+    "id": 395,
+    "name_offset": "0x1CCB18",
+    "max_name_bytes": 8,
+    "jp": "ハチダイオウ",
+    "en": "Hachidai"
+  },
+  {
+    "id": 396,
+    "name_offset": "0x1CCC18",
+    "max_name_bytes": 8,
+    "jp": "セイオウボ",
+    "en": "Seioubo"
+  },
+  {
+    "id": 397,
+    "name_offset": "0x1CCD18",
+    "max_name_bytes": 8,
+    "jp": "マリシテン",
+    "en": "Marici"
+  },
+  {
+    "id": 398,
+    "name_offset": "0x1CCE18",
+    "max_name_bytes": 8,
+    "jp": "ハゲネ",
+    "en": "Hagene"
+  },
+  {
+    "id": 399,
+    "name_offset": "0x1CCF18",
+    "max_name_bytes": 8,
+    "jp": "アナンタ",
+    "en": "Ananta"
+  },
+  {
+    "id": 400,
+    "name_offset": "0x1CD018",
+    "max_name_bytes": 8,
+    "jp": "DBバスターズ",
+    "en": "DBBuster"
+  },
+  {
+    "id": 401,
+    "name_offset": "0x1CD118",
+    "max_name_bytes": 8,
+    "jp": "ペリ",
+    "en": "Peri"
+  },
+  {
+    "id": 402,
+    "name_offset": "0x1CD218",
+    "max_name_bytes": 8,
+    "jp": "ウロボロス",
+    "en": "Ourobors"
+  },
+  {
+    "id": 403,
+    "name_offset": "0x1CD318",
+    "max_name_bytes": 8,
+    "jp": "ラーマ",
+    "en": "Rama"
+  },
+  {
+    "id": 404,
+    "name_offset": "0x1CD418",
+    "max_name_bytes": 8,
+    "jp": "ラリョウオウ",
+    "en": "Raryouoh"
+  },
+  {
+    "id": 405,
+    "name_offset": "0x1CD518",
+    "max_name_bytes": 8,
+    "jp": "ヒト2ガタ",
+    "en": "Human-2"
+  },
+  {
+    "id": 406,
+    "name_offset": "0x1CD618",
+    "max_name_bytes": 8,
+    "jp": "パイモン",
+    "en": "Paimon"
+  },
+  {
+    "id": 407,
+    "name_offset": "0x1CD718",
+    "max_name_bytes": 8,
+    "jp": "セエレ",
+    "en": "Seere"
+  },
+  {
+    "id": 408,
+    "name_offset": "0x1CD818",
+    "max_name_bytes": 8,
+    "jp": "カドクラ",
+    "en": "Kadokura"
+  },
+  {
+    "id": 409,
+    "name_offset": "0x1CD918",
+    "max_name_bytes": 8,
+    "jp": "ヨモツイクサ",
+    "en": "Ikusa"
+  },
+  {
+    "id": 410,
+    "name_offset": "0x1CDA18",
+    "max_name_bytes": 8,
+    "jp": "シェムハザ",
+    "en": "Shemhaza"
+  },
+  {
+    "id": 411,
+    "name_offset": "0x1CDB18",
+    "max_name_bytes": 8,
+    "jp": "シャドウ",
+    "en": "Shadow"
+  },
+  {
+    "id": 412,
+    "name_offset": "0x1CDC18",
+    "max_name_bytes": 8,
+    "jp": "アズラエル",
+    "en": "Azrael"
+  },
+  {
+    "id": 413,
+    "name_offset": "0x1CDD18",
+    "max_name_bytes": 8,
+    "jp": "ジャンヴァバン",
+    "en": "JeanValj"
+  },
+  {
+    "id": 414,
+    "name_offset": "0x1CDE18",
+    "max_name_bytes": 8,
+    "jp": "イクティニケ",
+    "en": "Ictinike"
+  },
+  {
+    "id": 415,
+    "name_offset": "0x1CDF18",
+    "max_name_bytes": 8,
+    "jp": "ネコショウグン",
+    "en": "NekoShog"
+  },
+  {
+    "id": 416,
+    "name_offset": "0x1CE018",
+    "max_name_bytes": 8,
+    "jp": "ファリードゥーン",
+    "en": "Fereydun"
+  },
+  {
+    "id": 417,
+    "name_offset": "0x1CE118",
+    "max_name_bytes": 8,
+    "jp": "ヤソマガツヒ",
+    "en": "Yasomagt"
+  },
+  {
+    "id": 418,
+    "name_offset": "0x1CE218",
+    "max_name_bytes": 8,
+    "jp": "ガルガンチュア8",
+    "en": "Gargant8"
+  },
+  {
+    "id": 419,
+    "name_offset": "0x1CE318",
+    "max_name_bytes": 8,
+    "jp": "ガルガンチュア",
+    "en": "Gargant"
+  },
+  {
+    "id": 420,
+    "name_offset": "0x1CE418",
+    "max_name_bytes": 8,
+    "jp": "ホクトセイクン",
+    "en": "Hokuto"
+  },
+  {
+    "id": 421,
+    "name_offset": "0x1CE518",
+    "max_name_bytes": 8,
+    "jp": "ハリティー",
+    "en": "Hariti"
+  },
+  {
+    "id": 422,
+    "name_offset": "0x1CE618",
+    "max_name_bytes": 8,
+    "jp": "セクメト",
+    "en": "Sekhmet"
+  },
+  {
+    "id": 423,
+    "name_offset": "0x1CE718",
+    "max_name_bytes": 8,
+    "jp": "ボティス",
+    "en": "Botis"
+  },
+  {
+    "id": 424,
+    "name_offset": "0x1CE818",
+    "max_name_bytes": 8,
+    "jp": "ダーキニー",
+    "en": "Dakini"
+  },
+  {
+    "id": 425,
+    "name_offset": "0x1CE918",
+    "max_name_bytes": 8,
+    "jp": "タナトス",
+    "en": "Thanatos"
+  },
+  {
+    "id": 426,
+    "name_offset": "0x1CEA18",
+    "max_name_bytes": 8,
+    "jp": "ガシャドクロ",
+    "en": "Gashadok"
+  },
+  {
+    "id": 427,
+    "name_offset": "0x1CEB18",
+    "max_name_bytes": 8,
+    "jp": "シキオウジ",
+    "en": "ShikiOuj"
+  },
+  {
+    "id": 428,
+    "name_offset": "0x1CEC18",
+    "max_name_bytes": 8,
+    "jp": "デミウルゴス",
+    "en": "Demiurge"
+  },
+  {
+    "id": 429,
+    "name_offset": "0x1CED18",
+    "max_name_bytes": 8,
+    "jp": "ヴィローシャナ",
+    "en": "Virochan"
+  },
+  {
+    "id": 430,
+    "name_offset": "0x1CEE18",
+    "max_name_bytes": 8,
+    "jp": "ムールムール",
+    "en": "Murmur"
+  },
+  {
+    "id": 431,
+    "name_offset": "0x1CEF18",
+    "max_name_bytes": 8,
+    "jp": "ヘルメス",
+    "en": "Hermes"
+  },
+  {
+    "id": 432,
+    "name_offset": "0x1CF018",
+    "max_name_bytes": 8,
+    "jp": "インドラ",
+    "en": "Indra"
+  },
+  {
+    "id": 433,
+    "name_offset": "0x1CF118",
+    "max_name_bytes": 8,
+    "jp": "アリアンロッド",
+    "en": "Arianrhd"
+  },
+  {
+    "id": 434,
+    "name_offset": "0x1CF218",
+    "max_name_bytes": 8,
+    "jp": "ザフキエル",
+    "en": "Zafkiel"
+  },
+  {
+    "id": 435,
+    "name_offset": "0x1CF318",
+    "max_name_bytes": 8,
+    "jp": "ドゥルガー",
+    "en": "Durga"
+  },
+  {
+    "id": 436,
+    "name_offset": "0x1CF418",
+    "max_name_bytes": 8,
+    "jp": "タケミナカタ",
+    "en": "Minakata"
+  },
+  {
+    "id": 437,
+    "name_offset": "0x1CF518",
+    "max_name_bytes": 8,
+    "jp": "ヘカトンケイル",
+    "en": "Hecatonc"
+  },
+  {
+    "id": 438,
+    "name_offset": "0x1CF618",
+    "max_name_bytes": 8,
+    "jp": "バルバトス",
+    "en": "Barbatos"
+  },
+  {
+    "id": 439,
+    "name_offset": "0x1CF718",
+    "max_name_bytes": 8,
+    "jp": "アティス",
+    "en": "Attis"
+  },
+  {
+    "id": 440,
+    "name_offset": "0x1CF818",
+    "max_name_bytes": 8,
+    "jp": "アラミサキ",
+    "en": "Aramisk"
+  },
+  {
+    "id": 441,
+    "name_offset": "0x1CF918",
+    "max_name_bytes": 8,
+    "jp": "トウビョウ",
+    "en": "Toubyou"
+  },
+  {
+    "id": 442,
+    "name_offset": "0x1CFA18",
+    "max_name_bytes": 8,
+    "jp": "ウカノミタマ",
+    "en": "UkanoMit"
+  },
+  {
+    "id": 443,
+    "name_offset": "0x1CFB18",
+    "max_name_bytes": 8,
+    "jp": "トリグラフ",
+    "en": "Triglav"
+  },
+  {
+    "id": 444,
+    "name_offset": "0x1CFC18",
+    "max_name_bytes": 8,
+    "jp": "オーディン",
+    "en": "Odin"
+  },
+  {
+    "id": 445,
+    "name_offset": "0x1CFD18",
+    "max_name_bytes": 8,
+    "jp": "セドナ",
+    "en": "Sedna"
+  },
+  {
+    "id": 446,
+    "name_offset": "0x1CFE18",
+    "max_name_bytes": 8,
+    "jp": "ストリゲス",
+    "en": "Striges"
+  },
+  {
+    "id": 447,
+    "name_offset": "0x1CFF18",
+    "max_name_bytes": 8,
+    "jp": "ミルきんフロスト",
+    "en": "MilkFrst"
+  },
+  {
+    "id": 448,
+    "name_offset": "0x1D0018",
+    "max_name_bytes": 8,
+    "jp": "いちごフロスト",
+    "en": "BerryFr"
+  },
+  {
+    "id": 449,
+    "name_offset": "0x1D0118",
+    "max_name_bytes": 8,
+    "jp": "レモンフロスト",
+    "en": "LemonFr"
+  },
+  {
+    "id": 450,
+    "name_offset": "0x1D0218",
+    "max_name_bytes": 8,
+    "jp": "メロンフロスト",
+    "en": "MelonFr"
+  },
+  {
+    "id": 451,
+    "name_offset": "0x1D0318",
+    "max_name_bytes": 8,
+    "jp": "Bハワイフロスト",
+    "en": "B.Hawaii"
+  },
+  {
+    "id": 452,
+    "name_offset": "0x1D0418",
+    "max_name_bytes": 8,
+    "jp": "ほうぎょく",
+    "en": "Bead"
+  },
+  {
+    "id": 453,
+    "name_offset": "0x1D0518",
+    "max_name_bytes": 8,
+    "jp": "はまや",
+    "en": "Hamaya"
+  },
+  {
+    "id": 454,
+    "name_offset": "0x1D0618",
+    "max_name_bytes": 8,
+    "jp": "しきがみふ",
+    "en": "Shikigmi"
+  },
+  {
+    "id": 455,
+    "name_offset": "0x1D0718",
+    "max_name_bytes": 8,
+    "jp": "ちんかいふ",
+    "en": "Chinkai"
+  },
+  {
+    "id": 456,
+    "name_offset": "0x1D0818",
+    "max_name_bytes": 8,
+    "jp": "きんじゅふ",
+    "en": "KinjuTal"
+  },
+  {
+    "id": 457,
+    "name_offset": "0x1D0918",
+    "max_name_bytes": 8,
+    "jp": "クチナワのけん",
+    "en": "Kuchinaw"
+  },
+  {
+    "id": 458,
+    "name_offset": "0x1D0A18",
+    "max_name_bytes": 8,
+    "jp": "やつかのけん",
+    "en": "Yatsuka"
+  },
+  {
+    "id": 459,
+    "name_offset": "0x1D0B18",
+    "max_name_bytes": 8,
+    "jp": "あまのみつるぎ",
+    "en": "Murakumo"
+  },
+  {
+    "id": 460,
+    "name_offset": "0x1D0C18",
+    "max_name_bytes": 8,
+    "jp": "ピクシーナイフ",
+    "en": "PixieKnf"
+  },
+  {
+    "id": 461,
+    "name_offset": "0x1D0D18",
+    "max_name_bytes": 8,
+    "jp": "どくやく",
+    "en": "Poison"
+  },
+  {
+    "id": 462,
+    "name_offset": "0x1D0E18",
+    "max_name_bytes": 8,
+    "jp": "ヤクシャのかめん",
+    "en": "YakshaMk"
+  },
+  {
+    "id": 463,
+    "name_offset": "0x1D0F18",
+    "max_name_bytes": 8,
+    "jp": "エイボンのしょ",
+    "en": "EibonBk"
+  },
+  {
+    "id": 464,
+    "name_offset": "0x1D1018",
+    "max_name_bytes": 8,
+    "jp": "コペルニクス",
+    "en": "Copernic"
+  },
+  {
+    "id": 465,
+    "name_offset": "0x1D1118",
+    "max_name_bytes": 8,
+    "jp": "サファイア",
+    "en": "Sapphire"
+  },
+  {
+    "id": 466,
+    "name_offset": "0x1D1218",
+    "max_name_bytes": 8,
+    "jp": "エメラルド",
+    "en": "Emerald"
+  },
+  {
+    "id": 467,
+    "name_offset": "0x1D1318",
+    "max_name_bytes": 8,
+    "jp": "ほしのすなどけい",
+    "en": "StarSand"
+  },
+  {
+    "id": 468,
+    "name_offset": "0x1D1418",
+    "max_name_bytes": 8,
+    "jp": "あくまのいえ",
+    "en": "DemonHse"
+  },
+  {
+    "id": 469,
+    "name_offset": "0x1D1518",
+    "max_name_bytes": 8,
+    "jp": "くろやぎのあたま",
+    "en": "BlkGoat"
+  },
+  {
+    "id": 470,
+    "name_offset": "0x1D1618",
+    "max_name_bytes": 8,
+    "jp": "こうてつのたて",
+    "en": "IronShld"
+  },
+  {
+    "id": 471,
+    "name_offset": "0x1D1718",
+    "max_name_bytes": 8,
+    "jp": "ししのたて",
+    "en": "LionShld"
+  },
+  {
+    "id": 472,
+    "name_offset": "0x1D1818",
+    "max_name_bytes": 8,
+    "jp": "ロザリオ",
+    "en": "Rosary"
+  },
+  {
+    "id": 473,
+    "name_offset": "0x1D1918",
+    "max_name_bytes": 8,
+    "jp": "マーダーマスク",
+    "en": "MurdrMsk"
+  },
+  {
+    "id": 474,
+    "name_offset": "0x1D1A18",
+    "max_name_bytes": 8,
+    "jp": "ジリオニウムガン",
+    "en": "ZirionGn"
+  },
+  {
+    "id": 475,
+    "name_offset": "0x1D1B18",
+    "max_name_bytes": 8,
+    "jp": "ネクロノミコン",
+    "en": "Necronom"
+  },
+  {
+    "id": 476,
+    "name_offset": "0x1D1C18",
+    "max_name_bytes": 8,
+    "jp": "ルルイエいほん",
+    "en": "R'lyeh"
+  },
+  {
+    "id": 477,
+    "name_offset": "0x1D1D18",
+    "max_name_bytes": 8,
+    "jp": "ウェイワードボム",
+    "en": "WaywrdBm"
+  },
+  {
+    "id": 478,
+    "name_offset": "0x1D1E18",
+    "max_name_bytes": 8,
+    "jp": "さだめのばくだん",
+    "en": "FateBomb"
+  },
+  {
+    "id": 479,
+    "name_offset": "0x1D1F18",
+    "max_name_bytes": 8,
+    "jp": "メデューサのくび",
+    "en": "MedusaHd"
+  },
+  {
+    "id": 480,
+    "name_offset": "0x1D2018",
+    "max_name_bytes": 8,
+    "jp": "くりからのこだち",
+    "en": "Kurikara"
+  },
+  {
+    "id": 481,
+    "name_offset": "0x1D2118",
+    "max_name_bytes": 8,
+    "jp": "ざんかんけん",
+    "en": "Zankan"
+  },
+  {
+    "id": 482,
+    "name_offset": "0x1D2218",
+    "max_name_bytes": 8,
+    "jp": "ドリーカドモン",
+    "en": "DolyKadm"
+  },
+  {
+    "id": 484,
+    "name_offset": "0x1D2418",
+    "max_name_bytes": 8,
+    "jp": "ドラオ",
+    "en": "Draoh"
+  },
+  {
+    "id": 485,
+    "name_offset": "0x1D2518",
+    "max_name_bytes": 8,
+    "jp": "ミドリ",
+    "en": "Midori"
+  },
+  {
+    "id": 486,
+    "name_offset": "0x1D2618",
+    "max_name_bytes": 8,
+    "jp": "タイゾー",
+    "en": "Taizo"
+  },
+  {
+    "id": 487,
+    "name_offset": "0x1D2718",
+    "max_name_bytes": 8,
+    "jp": "パソコン",
+    "en": "PC"
+  },
+  {
+    "id": 488,
+    "name_offset": "0x1D2818",
+    "max_name_bytes": 8,
+    "jp": "オダ",
+    "en": "Oda"
+  },
+  {
+    "id": 489,
+    "name_offset": "0x1D2918",
+    "max_name_bytes": 8,
+    "jp": "ツトム",
+    "en": "Tsutomu"
+  },
+  {
+    "id": 490,
+    "name_offset": "0x1D2A18",
+    "max_name_bytes": 8,
+    "jp": "ユキヒコ",
+    "en": "Yukihiko"
+  },
+  {
+    "id": 491,
+    "name_offset": "0x1D2B18",
+    "max_name_bytes": 8,
+    "jp": "タケシ",
+    "en": "Takeshi"
+  },
+  {
+    "id": 492,
+    "name_offset": "0x1D2C18",
+    "max_name_bytes": 8,
+    "jp": "アキ",
+    "en": "Aki"
+  },
+  {
+    "id": 493,
+    "name_offset": "0x1D2D18",
+    "max_name_bytes": 8,
+    "jp": "レイカ",
+    "en": "Reika"
+  },
+  {
+    "id": 494,
+    "name_offset": "0x1D2E18",
+    "max_name_bytes": 8,
+    "jp": "タクヤ",
+    "en": "Takuya"
+  },
+  {
+    "id": 495,
+    "name_offset": "0x1D2F18",
+    "max_name_bytes": 8,
+    "jp": "サクラ",
+    "en": "Sakura"
+  },
+  {
+    "id": 496,
+    "name_offset": "0x1D3018",
+    "max_name_bytes": 8,
+    "jp": "スペクター",
+    "en": "Specter"
+  },
+  {
+    "id": 497,
+    "name_offset": "0x1D3118",
+    "max_name_bytes": 8,
+    "jp": "マキ",
+    "en": "Maki"
+  },
+  {
+    "id": 498,
+    "name_offset": "0x1D3218",
+    "max_name_bytes": 8,
+    "jp": "キャレコ",
+    "en": "Carleco"
+  },
+  {
+    "id": 499,
+    "name_offset": "0x1D3318",
+    "max_name_bytes": 8,
+    "jp": "コージィ",
+    "en": "Kojii"
+  },
+  {
+    "id": 500,
+    "name_offset": "0x1D3418",
+    "max_name_bytes": 8,
+    "jp": "ハマムー",
+    "en": "Hamamuu"
+  },
+  {
+    "id": 501,
+    "name_offset": "0x1D3518",
+    "max_name_bytes": 8,
+    "jp": "ヒロ",
+    "en": "Hiro"
+  },
+  {
+    "id": 502,
+    "name_offset": "0x1D3618",
+    "max_name_bytes": 8,
+    "jp": "ジョージ",
+    "en": "George"
+  },
+  {
+    "id": 503,
+    "name_offset": "0x1D3718",
+    "max_name_bytes": 8,
+    "jp": "イガラシ",
+    "en": "Igarashi"
+  },
+  {
+    "id": 504,
+    "name_offset": "0x1D3818",
+    "max_name_bytes": 8,
+    "jp": "マイケル",
+    "en": "Michael"
+  },
+  {
+    "id": 505,
+    "name_offset": "0x1D3918",
+    "max_name_bytes": 8,
+    "jp": "マユミ",
+    "en": "Mayumi"
+  },
+  {
+    "id": 506,
+    "name_offset": "0x1D3A18",
+    "max_name_bytes": 8,
+    "jp": "サトシ",
+    "en": "Satoshi"
+  },
+  {
+    "id": 507,
+    "name_offset": "0x1D3B18",
+    "max_name_bytes": 8,
+    "jp": "サカモト",
+    "en": "Sakamoto"
+  },
+  {
+    "id": 508,
+    "name_offset": "0x1D3C18",
+    "max_name_bytes": 8,
+    "jp": "シズカ",
+    "en": "Shizuka"
+  },
+  {
+    "id": 509,
+    "name_offset": "0x1D3D18",
+    "max_name_bytes": 8,
+    "jp": "ミホ",
+    "en": "Miho"
+  },
+  {
+    "id": 510,
+    "name_offset": "0x1D3E18",
+    "max_name_bytes": 8,
+    "jp": "クロサワ",
+    "en": "Kurosawa"
+  },
+  {
+    "id": 511,
+    "name_offset": "0x1D3F18",
+    "max_name_bytes": 8,
+    "jp": "リカ",
+    "en": "Rika"
+  },
+  {
+    "id": 514,
+    "name_offset": "0x1D4218",
+    "max_name_bytes": 8,
+    "jp": "ヒクゾー",
+    "en": "Hikuzo"
+  },
+  {
+    "id": 515,
+    "name_offset": "0x1D4318",
+    "max_name_bytes": 8,
+    "jp": "セバス",
+    "en": "Sebas"
+  },
+  {
+    "id": 516,
+    "name_offset": "0x1D4418",
+    "max_name_bytes": 8,
+    "jp": "MSX",
+    "en": "MSX"
+  },
+  {
+    "id": 517,
+    "name_offset": "0x1D4518",
+    "max_name_bytes": 8,
+    "jp": "Z80",
+    "en": "Z80"
+  },
+  {
+    "id": 518,
+    "name_offset": "0x1D4618",
+    "max_name_bytes": 8,
+    "jp": "X68",
+    "en": "X68"
+  },
+  {
+    "id": 519,
+    "name_offset": "0x1D4718",
+    "max_name_bytes": 8,
+    "jp": "Mドレイク",
+    "en": "M.Drake"
+  },
+  {
+    "id": 520,
+    "name_offset": "0x1D4818",
+    "max_name_bytes": 8,
+    "jp": "レイコ",
+    "en": "Reiko"
+  },
+  {
+    "id": 521,
+    "name_offset": "0x1D4918",
+    "max_name_bytes": 8,
+    "jp": "Jフロスト",
+    "en": "J.Frost"
+  },
+  {
+    "id": 522,
+    "name_offset": "0x1D4A18",
+    "max_name_bytes": 8,
+    "jp": "ネコマタ",
+    "en": "Nekomata"
+  },
+  {
+    "id": 523,
+    "name_offset": "0x1D4B18",
+    "max_name_bytes": 8,
+    "jp": "アルラウネ",
+    "en": "Alraune"
+  },
+  {
+    "id": 524,
+    "name_offset": "0x1D4C18",
+    "max_name_bytes": 8,
+    "jp": "ヘケト",
+    "en": "Heket"
+  },
+  {
+    "id": 525,
+    "name_offset": "0x1D4D18",
+    "max_name_bytes": 8,
+    "jp": "Pヴァティ",
+    "en": "Parvati"
+  },
+  {
+    "id": 526,
+    "name_offset": "0x1D4E18",
+    "max_name_bytes": 8,
+    "jp": "ザントマン",
+    "en": "Sandman"
+  },
+  {
+    "id": 527,
+    "name_offset": "0x1D4F18",
+    "max_name_bytes": 8,
+    "jp": "アヌビス",
+    "en": "Anubis"
+  },
+  {
+    "id": 528,
+    "name_offset": "0x1D5018",
+    "max_name_bytes": 8,
+    "jp": "ニスロク",
+    "en": "Nisroch"
+  },
+  {
+    "id": 529,
+    "name_offset": "0x1D5118",
+    "max_name_bytes": 8,
+    "jp": "Jランタン",
+    "en": "PyroJack"
+  },
+  {
+    "id": 530,
+    "name_offset": "0x1D5218",
+    "max_name_bytes": 8,
+    "jp": "スナッピー",
+    "en": "Snappy"
+  },
+  {
+    "id": 531,
+    "name_offset": "0x1D5318",
+    "max_name_bytes": 8,
+    "jp": "ケルベロス",
+    "en": "Cerberus"
+  },
+  {
+    "id": 532,
+    "name_offset": "0x1D5418",
+    "max_name_bytes": 8,
+    "jp": "アカマント",
+    "en": "Acamanto"
+  },
+  {
+    "id": 533,
+    "name_offset": "0x1D5518",
+    "max_name_bytes": 8,
+    "jp": "ベルセルク",
+    "en": "Berserk"
+  },
+  {
+    "id": 534,
+    "name_offset": "0x1D5618",
+    "max_name_bytes": 8,
+    "jp": "ヤタガラス",
+    "en": "Yatagara"
+  },
+  {
+    "id": 535,
+    "name_offset": "0x1D5718",
+    "max_name_bytes": 8,
+    "jp": "Kフロスト",
+    "en": "K.Frost"
+  },
+  {
+    "id": 536,
+    "name_offset": "0x1D5818",
+    "max_name_bytes": 8,
+    "jp": "Dハンニャ",
+    "en": "D.Hannya"
+  },
+  {
+    "id": 537,
+    "name_offset": "0x1D5918",
+    "max_name_bytes": 8,
+    "jp": "ドッペルG",
+    "en": "Doppelg"
+  },
+  {
+    "id": 538,
+    "name_offset": "0x1D5A18",
+    "max_name_bytes": 8,
+    "jp": "アーマーン",
+    "en": "Ahriman"
+  },
+  {
+    "id": 539,
+    "name_offset": "0x1D5B18",
+    "max_name_bytes": 8,
+    "jp": "ハナコさん",
+    "en": "Hanako"
+  },
+  {
+    "id": 540,
+    "name_offset": "0x1D5C18",
+    "max_name_bytes": 8,
+    "jp": "Pアテナ",
+    "en": "P.Athena"
+  },
+  {
+    "id": 541,
+    "name_offset": "0x1D5D18",
+    "max_name_bytes": 8,
+    "jp": "パズス",
+    "en": "Pazuzu"
+  },
+  {
+    "id": 542,
+    "name_offset": "0x1D5E18",
+    "max_name_bytes": 8,
+    "jp": "セイテンT",
+    "en": "SeitenTs"
+  },
+  {
+    "id": 543,
+    "name_offset": "0x1D5F18",
+    "max_name_bytes": 8,
+    "jp": "ジャグラー",
+    "en": "Juggler"
+  }
+]

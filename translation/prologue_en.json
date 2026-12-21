@@ -1,0 +1,32 @@
+[
+  {
+    "offset": "0x014630",
+    "max_bytes": 111,
+    "en": "  Year 20XX A.D.\n\n  A massive\n  Card Battle boom\n  hit Japan...\n\n\n  Everyone raced\n  to start\n  Card Battling."
+  },
+  {
+    "offset": "0x0146A2",
+    "max_bytes": 61,
+    "en": "\n\n\n\n\n\n  <P> was also\n\n  one youth\n\n  drawn to\n\n  Card Battles."
+  },
+  {
+    "offset": "0x0146E2",
+    "max_bytes": 91,
+    "en": "\n\n\n  The most popular\n\n  and deepest game:\n\n  \"Shin Megami\n\n   Tensei TCG\""
+  },
+  {
+    "offset": "0x014741",
+    "max_bytes": 55,
+    "en": "\n\n\n\n  The school\n\n  that teaches it:\n\n  Card Academy..."
+  },
+  {
+    "offset": "0x01477C",
+    "max_bytes": 73,
+    "en": "\n\n\n  A prestigious\n\n  school every\n\n  Card Battler\n\n  dreams to join."
+  },
+  {
+    "offset": "0x0147C9",
+    "max_bytes": 91,
+    "en": "\n\n  \"My friend Midori\n\n  should be at\n\n  the Academy...\"\n\n\n  <P> went\n\n  to visit Midori."
+  }
+]
