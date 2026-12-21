@@ -93,7 +93,7 @@
     "offset": "0x0F368D",
     "max_bytes": 7,
     "jp": "2ダメージデフ",
-    "en": "2 dmg!"
+    "en": "2 hurt!"
   },
   {
     "offset": "0x0F3697",
@@ -831,7 +831,7 @@
     "offset": "0x0F3E14",
     "max_bytes": 8,
     "jp": "つぎのターンには",
-    "en": "next trn"
+    "en": "next go,"
   },
   {
     "offset": "0x0F3E2E",

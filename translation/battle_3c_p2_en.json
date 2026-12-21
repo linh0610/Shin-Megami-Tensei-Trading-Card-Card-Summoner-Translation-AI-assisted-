@@ -147,7 +147,7 @@
     "offset": "0x0F2457",
     "max_bytes": 5,
     "jp": "これるのよ",
-    "en": "Atk!"
+    "en": "hit!"
   },
   {
     "offset": "0x0F2462",
@@ -291,7 +291,7 @@
     "offset": "0x0F25BC",
     "max_bytes": 4,
     "jp": "つけてね",
-    "en": "Atk!"
+    "en": "hit!"
   },
   {
     "offset": "0x0F25D3",
@@ -339,7 +339,7 @@
     "offset": "0x0F263C",
     "max_bytes": 5,
     "jp": "つけるのよ",
-    "en": "Atk!"
+    "en": "hit!"
   },
   {
     "offset": "0x0F2654",
@@ -891,7 +891,7 @@
     "offset": "0x0F2C71",
     "max_bytes": 9,
     "jp": "なんか おそわった",
-    "en": "I kinda"
+    "en": "I sort of"
   },
   {
     "offset": "0x0F2C7C",

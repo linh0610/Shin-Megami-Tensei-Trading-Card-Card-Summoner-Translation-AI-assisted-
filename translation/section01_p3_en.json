@@ -237,7 +237,7 @@
     "offset": "0x0B8ACB",
     "max_bytes": 8,
     "jp": "プレイすることだ",
-    "en": "u play."
+    "en": "to play."
   },
   {
     "offset": "0x0B8AD6",
@@ -669,7 +669,7 @@
     "offset": "0x0B8F2F",
     "max_bytes": 10,
     "jp": "しょうりに かえるか",
-    "en": "how u flip"
+    "en": "turning a"
   },
   {
     "offset": "0x0B8F3B",

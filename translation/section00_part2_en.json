@@ -69,13 +69,13 @@
     "offset": "0x0B4E6E",
     "max_bytes": 6,
     "jp": "となりですよ",
-    "en": "is nxt"
+    "en": "next"
   },
   {
     "offset": "0x0B4E76",
     "max_bytes": 8,
     "jp": "まちがわないでね",
-    "en": "door ok?"
+    "en": "door!"
   },
   {
     "offset": "0x0B4EAE",
@@ -135,7 +135,7 @@
     "offset": "0x0B4F2F",
     "max_bytes": 11,
     "jp": "ほんきで いってるの?",
-    "en": "are u real?"
+    "en": "really now?"
   },
   {
     "offset": "0x0B4F40",
@@ -165,7 +165,7 @@
     "offset": "0x0B4F79",
     "max_bytes": 3,
     "jp": "いいの",
-    "en": "u!"
+    "en": "you"
   },
   {
     "offset": "0x0B4F82",
@@ -201,7 +201,7 @@
     "offset": "0x0B4FF0",
     "max_bytes": 9,
     "jp": "ね いや でしょう",
-    "en": "No,right?"
+    "en": "No, no!"
   },
   {
     "offset": "0x0B4FFB",
@@ -327,7 +327,7 @@
     "offset": "0x0B5544",
     "max_bytes": 8,
     "jp": "あら こんにちは",
-    "en": "Oh,hello"
+    "en": "Hi there"
   },
   {
     "offset": "0x0B554E",
@@ -393,7 +393,7 @@
     "offset": "0x0B55CB",
     "max_bytes": 10,
     "jp": "さがして いましたよ",
-    "en": "seeking u."
+    "en": "for you."
   },
   {
     "offset": "0x0B55D8",
@@ -417,13 +417,13 @@
     "offset": "0x0B5607",
     "max_bytes": 4,
     "jp": "<PLAYER>くんは",
-    "en": "U're"
+    "en": "You"
   },
   {
     "offset": "0x0B560D",
     "max_bytes": 11,
     "jp": "にんきが あるんですね",
-    "en": "so popular!"
+    "en": "are popular"
   },
   {
     "offset": "0x0B5626",

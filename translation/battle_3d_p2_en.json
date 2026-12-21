@@ -45,7 +45,7 @@
     "offset": "0x0F4B53",
     "max_bytes": 13,
     "jp": "あたえる ことができるのよ",
-    "en": "dmg to a foe."
+    "en": "harm to foes"
   },
   {
     "offset": "0x0F4B66",
@@ -687,7 +687,7 @@
     "offset": "0x0F534C",
     "max_bytes": 8,
     "jp": "アタックしないで",
-    "en": "No atk!"
+    "en": "No hit!"
   },
   {
     "offset": "0x0F5356",

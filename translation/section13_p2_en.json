@@ -357,13 +357,13 @@
     "offset": "0x0CE703",
     "max_bytes": 13,
     "jp": "バトルに つかうかどうかは",
-    "en": "Using it is"
+    "en": "Up to you if"
   },
   {
     "offset": "0x0CE712",
     "max_bytes": 8,
     "jp": "キミの じゆうだ",
-    "en": "up to u."
+    "en": "you use."
   },
   {
     "offset": "0x0CE73B",
@@ -411,7 +411,7 @@
     "offset": "0x0CE86D",
     "max_bytes": 10,
     "jp": "ここに かくれてるの",
-    "en": "U found me"
+    "en": "Found me"
   },
   {
     "offset": "0x0CE879",
@@ -567,7 +567,7 @@
     "offset": "0x0CEAED",
     "max_bytes": 6,
     "jp": "を あげるよ",
-    "en": "for u!"
+    "en": "yours!"
   },
   {
     "offset": "0x0CEB10",

@@ -177,13 +177,13 @@
     "offset": "0x0DCEF5",
     "max_bytes": 7,
     "jp": "がんばってね[F2]",
-    "en": "Go 4 it"
+    "en": "Do best"
   },
   {
     "offset": "0x0DD331",
     "max_bytes": 7,
     "jp": "がんばってね[F2]",
-    "en": "Go 4 it"
+    "en": "Do best"
   },
   {
     "offset": "0x0DD5D7",
@@ -213,7 +213,7 @@
     "offset": "0x0DDC68",
     "max_bytes": 4,
     "jp": "スキよ[F2]",
-    "en": "LuvU"
+    "en": "Love"
   },
   {
     "offset": "0x0DDCAA",
@@ -273,7 +273,7 @@
     "offset": "0x0DEED5",
     "max_bytes": 6,
     "jp": "もらったぜ[F0]",
-    "en": "Got U!"
+    "en": "Gotcha"
   },
   {
     "offset": "0x0DEEDE",
@@ -393,25 +393,25 @@
     "offset": "0x0E29C2",
     "max_bytes": 7,
     "jp": "がんばってね[F0]",
-    "en": "Go 4 it"
+    "en": "Do best"
   },
   {
     "offset": "0x0E2AEA",
     "max_bytes": 7,
     "jp": "がんばってね[F0]",
-    "en": "Go 4 it"
+    "en": "Do best"
   },
   {
     "offset": "0x0E2BEA",
     "max_bytes": 7,
     "jp": "がんばってね[F0]",
-    "en": "Go 4 it"
+    "en": "Do best"
   },
   {
     "offset": "0x0E312D",
     "max_bytes": 10,
     "jp": "あるの しってるぅ[F0]",
-    "en": "U know it?"
+    "en": "You know?"
   },
   {
     "offset": "0x0E3187",
@@ -441,7 +441,7 @@
     "offset": "0x0E5D12",
     "max_bytes": 7,
     "jp": "ほへ[F0] あなた",
-    "en": "Huh, u?"
+    "en": "Oh,you?"
   },
   {
     "offset": "0x0E5D28",
@@ -453,7 +453,7 @@
     "offset": "0x0E5D6A",
     "max_bytes": 7,
     "jp": "ほへ[F0] あなた",
-    "en": "Huh, u?"
+    "en": "Oh,you?"
   },
   {
     "offset": "0x0E5D80",
@@ -471,12 +471,12 @@
     "offset": "0x0E5EF2",
     "max_bytes": 9,
     "jp": "なにやってるの[F0]?",
-    "en": "U doing?"
+    "en": "What now?"
   },
   {
     "offset": "0x0E5FA1",
     "max_bytes": 9,
     "jp": "ほへ[F0]なにあれ[F0]?",
-    "en": "Huh?That?"
+    "en": "Huh?What?"
   }
 ]

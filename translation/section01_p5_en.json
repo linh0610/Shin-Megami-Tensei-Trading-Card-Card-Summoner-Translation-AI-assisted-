@@ -357,7 +357,7 @@
     "offset": "0x0B99E3",
     "max_bytes": 9,
     "jp": "にげると おもうよ",
-    "en": "u can't!"
+    "en": "you can't"
   },
   {
     "offset": "0x0B99F4",
@@ -519,7 +519,7 @@
     "offset": "0x0B9B7D",
     "max_bytes": 12,
     "jp": "いま ジャックフロストと",
-    "en": "J.Frost and"
+    "en": "J. Frost &"
   },
   {
     "offset": "0x0B9B8B",

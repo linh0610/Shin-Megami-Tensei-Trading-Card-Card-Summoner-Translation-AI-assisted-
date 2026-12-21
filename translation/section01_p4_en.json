@@ -57,7 +57,7 @@
     "offset": "0x0B902E",
     "max_bytes": 9,
     "jp": "どうだ おまえには",
-    "en": "So, do u"
+    "en": "Do you"
   },
   {
     "offset": "0x0B9039",
@@ -69,7 +69,7 @@
     "offset": "0x0B904B",
     "max_bytes": 8,
     "jp": "ところで かつと",
-    "en": "Win & u"
+    "en": "Win and"
   },
   {
     "offset": "0x0B9055",
@@ -201,7 +201,7 @@
     "offset": "0x0B917F",
     "max_bytes": 8,
     "jp": "ユー オンリーデ",
-    "en": "U alone"
+    "en": "Alone,"
   },
   {
     "offset": "0x0B9189",
@@ -219,7 +219,7 @@
     "offset": "0x0B91A0",
     "max_bytes": 3,
     "jp": "ユーハ",
-    "en": "U r"
+    "en": "You"
   },
   {
     "offset": "0x0B91A5",
@@ -279,7 +279,7 @@
     "offset": "0x0B9222",
     "max_bytes": 4,
     "jp": "いいのよ",
-    "en": "ok?"
+    "en": "OK?"
   },
   {
     "offset": "0x0B923E",
@@ -663,7 +663,7 @@
     "offset": "0x0B95F4",
     "max_bytes": 10,
     "jp": "てきとーな ヒトだよ",
-    "en": "kinda lax!"
+    "en": "laid back!"
   },
   {
     "offset": "0x0B9601",

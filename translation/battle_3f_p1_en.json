@@ -111,7 +111,7 @@
     "offset": "0x0FC2B2",
     "max_bytes": 6,
     "jp": "まけちゃうね",
-    "en": "u lose"
+    "en": "lose!"
   },
   {
     "offset": "0x0FC2E4",
@@ -369,7 +369,7 @@
     "offset": "0x0FC619",
     "max_bytes": 13,
     "jp": "さあ どうすればいいかな?",
-    "en": "What do u do?"
+    "en": "What to do?"
   },
   {
     "offset": "0x0FC628",
@@ -603,7 +603,7 @@
     "offset": "0x0FC956",
     "max_bytes": 13,
     "jp": "さあ どうすればいいかな?",
-    "en": "What do u do?"
+    "en": "What to do?"
   },
   {
     "offset": "0x0FC965",

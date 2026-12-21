@@ -291,7 +291,7 @@
     "offset": "0x0F4307",
     "max_bytes": 10,
     "jp": "ひけひけひけーデフ!",
-    "en": "Draw,draw!"
+    "en": "Draw, draw"
   },
   {
     "offset": "0x0F431F",
@@ -579,7 +579,7 @@
     "offset": "0x0F455B",
     "max_bytes": 10,
     "jp": "バジリスクでブロック",
-    "en": "blk:Basil."
+    "en": "w/Basilisk"
   },
   {
     "offset": "0x0F4568",
@@ -597,7 +597,7 @@
     "offset": "0x0F4578",
     "max_bytes": 4,
     "jp": "ブロック",
-    "en": "Blk!"
+    "en": "go!"
   },
   {
     "offset": "0x0F457F",
@@ -615,7 +615,7 @@
     "offset": "0x0F4592",
     "max_bytes": 4,
     "jp": "ブロック",
-    "en": "Blk!"
+    "en": "go!"
   },
   {
     "offset": "0x0F4598",
@@ -723,7 +723,7 @@
     "offset": "0x0F473B",
     "max_bytes": 11,
     "jp": "バジリスクでブロックよ",
-    "en": "blk w/Basil"
+    "en": "w/Basilisk"
   },
   {
     "offset": "0x0F47C9",
@@ -753,7 +753,7 @@
     "offset": "0x0F4810",
     "max_bytes": 11,
     "jp": "それいがいの ナカマを",
-    "en": "should blk"
+    "en": "blocks the"
   },
   {
     "offset": "0x0F481D",
@@ -849,7 +849,7 @@
     "offset": "0x0F4A84",
     "max_bytes": 6,
     "jp": "こないデフか",
-    "en": "atk?"
+    "en": "hit?"
   },
   {
     "offset": "0x0F4A90",
@@ -879,7 +879,7 @@
     "offset": "0x0F4AC7",
     "max_bytes": 8,
     "jp": "アタックしないで",
-    "en": "No atk,"
+    "en": "No hit,"
   },
   {
     "offset": "0x0F4AD1",

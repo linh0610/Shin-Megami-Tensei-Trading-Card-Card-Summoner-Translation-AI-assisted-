@@ -111,7 +111,7 @@
     "offset": "0x0B7FA9",
     "max_bytes": 7,
     "jp": "つかれたでしょ",
-    "en": "tire u?"
+    "en": "tire ya"
   },
   {
     "offset": "0x0B7FB3",
@@ -309,7 +309,7 @@
     "offset": "0x0B83D4",
     "max_bytes": 12,
     "jp": "てがらは おまえのものだ",
-    "en": "Credit to u."
+    "en": "All yours."
   },
   {
     "offset": "0x0B83E2",
@@ -393,7 +393,7 @@
     "offset": "0x0B848F",
     "max_bytes": 5,
     "jp": "おまえには",
-    "en": "Do u"
+    "en": "Got"
   },
   {
     "offset": "0x0B8496",
@@ -435,7 +435,7 @@
     "offset": "0x0B84E6",
     "max_bytes": 9,
     "jp": "がんばっているか?",
-    "en": "doing ok?"
+    "en": "doing OK?"
   },
   {
     "offset": "0x0B84F2",
@@ -549,7 +549,7 @@
     "offset": "0x0B85F9",
     "max_bytes": 9,
     "jp": "おまえは ゆいいつ",
-    "en": "U are the"
+    "en": "You're"
   },
   {
     "offset": "0x0B8604",
@@ -657,7 +657,7 @@
     "offset": "0x0B8734",
     "max_bytes": 11,
     "jp": "ほんとうに いいんだな",
-    "en": "Are u sure?"
+    "en": "You sure?"
   },
   {
     "offset": "0x0B8741",
@@ -675,7 +675,7 @@
     "offset": "0x0B8751",
     "max_bytes": 12,
     "jp": "オレは おまえにもらった",
-    "en": "What u gave,"
+    "en": "Your gift,"
   },
   {
     "offset": "0x0B876E",

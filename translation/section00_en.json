@@ -1,76 +1,446 @@
 [
-  {"offset": "0x0B4211", "max_bytes": 7, "jp": "・・・でデフね", "en": "..Right"},
-  {"offset": "0x0B421A", "max_bytes": 10, "jp": "と・・・こうなんデフ", "en": "So..it's.."},
-  {"offset": "0x0B422A", "max_bytes": 11, "jp": "ふふふ タイゾーくんは", "en": "Hehe, Taizo"},
-  {"offset": "0x0B4237", "max_bytes": 8, "jp": "へんなヒトですね", "en": "is funny"},
-  {"offset": "0x0B4245", "max_bytes": 7, "jp": "タイゾーくん!", "en": "Taizo!"},
-  {"offset": "0x0B424E", "max_bytes": 8, "jp": "なにやってるの!", "en": "Hey you!"},
-  {"offset": "0x0B4261", "max_bytes": 6, "jp": "あ ミドさん", "en": "Ah,Mid"},
-  {"offset": "0x0B4269", "max_bytes": 6, "jp": "なんデフか?", "en": "What?"},
-  {"offset": "0x0B4284", "max_bytes": 9, "jp": "カードを おぼえて", "en": "Learn the"},
-  {"offset": "0x0B428F", "max_bytes": 7, "jp": "おきなさいって", "en": "cards,"},
-  {"offset": "0x0B4298", "max_bytes": 12, "jp": "あれほど いったじゃない", "en": "didn't I?!"},
-  {"offset": "0x0B42AA", "max_bytes": 11, "jp": "そんな カリカリすると", "en": "Getting mad"},
-  {"offset": "0x0B42B7", "max_bytes": 12, "jp": "びよーに よくないデフよ", "en": "isn't good!"},
-  {"offset": "0x0B42CA", "max_bytes": 10, "jp": "ところで みかけない", "en": "By the way"},
-  {"offset": "0x0B42D6", "max_bytes": 9, "jp": "ヒトが いるデフね", "en": "a new kid"},
-  {"offset": "0x0B42E1", "max_bytes": 7, "jp": "ダレ デフか?", "en": "Who is?"},
-  {"offset": "0x0B430B", "max_bytes": 9, "jp": "しょうかい するわ", "en": "Meet him,"},
-  {"offset": "0x0B4316", "max_bytes": 5, "jp": "<PLAYER> くんよ", "en": "<PLAYER>!"},
-  {"offset": "0x0B431E", "max_bytes": 4, "jp": "これから", "en": "Now"},
-  {"offset": "0x0B4324", "max_bytes": 7, "jp": "カードバトルを", "en": "I'll"},
-  {"offset": "0x0B432D", "max_bytes": 9, "jp": "おしえて あげるの", "en": "teach him"},
-  {"offset": "0x0B433C", "max_bytes": 5, "jp": "そうデフか", "en": "Oh,ok"},
-  {"offset": "0x0B4343", "max_bytes": 11, "jp": "ボクは タイゾーくんと", "en": "I am Taizo,"},
-  {"offset": "0x0B4350", "max_bytes": 4, "jp": "いうデフ", "en": "hi!"},
-  {"offset": "0x0B4356", "max_bytes": 6, "jp": "よろしくデフ", "en": "Hiya!"},
-  {"offset": "0x0B436B", "max_bytes": 8, "jp": "さあ いきましょ", "en": "Let's go"},
-  {"offset": "0x0B4382", "max_bytes": 4, "jp": "これから", "en": "Hope"},
-  {"offset": "0x0B4388", "max_bytes": 10, "jp": "よろしく たのむデフ", "en": "we get on!"},
-  {"offset": "0x0B4394", "max_bytes": 8, "jp": "では いくデフよ", "en": "See ya!"},
-  {"offset": "0x0B4444", "max_bytes": 11, "jp": "(まだ カードバトルを", "en": "(I haven't"},
-  {"offset": "0x0B4451", "max_bytes": 12, "jp": " おぼえてないぞ・・・)", "en": "learned yet)"},
-  {"offset": "0x0B44ED", "max_bytes": 8, "jp": "ここがトイレデフ", "en": "Restroom"},
-  {"offset": "0x0B44F7", "max_bytes": 4, "jp": "ではでは", "en": "Bye!"},
-  {"offset": "0x0B45B8", "max_bytes": 12, "jp": "いま ひみつのとっくんを", "en": "We're doing"},
-  {"offset": "0x0B45C6", "max_bytes": 7, "jp": "やっているんだ", "en": "secret"},
-  {"offset": "0x0B45CF", "max_bytes": 13, "jp": "よそものを いれるわけには", "en": "training! No"},
-  {"offset": "0x0B45DE", "max_bytes": 5, "jp": "いかないぜ", "en": "entry"},
-  {"offset": "0x0B4694", "max_bytes": 11, "jp": "キミは タイゾーくんを", "en": "Do you know"},
-  {"offset": "0x0B46A1", "max_bytes": 7, "jp": "しってるかい?", "en": "Taizo?"},
-  {"offset": "0x0B46AA", "max_bytes": 8, "jp": "いま ショップで", "en": "He's at"},
-  {"offset": "0x0B46B4", "max_bytes": 10, "jp": "ツトムと もめてるぜ", "en": "the shop!"},
-  {"offset": "0x0B46C1", "max_bytes": 9, "jp": "おもしろそうだぜ!", "en": "Looks fun"},
-  {"offset": "0x0B46CC", "max_bytes": 9, "jp": "みにいってみよう!", "en": "Go check!"},
-  {"offset": "0x0B475C", "max_bytes": 11, "jp": "(だんし はいるな!!", "en": "(No Boys!!"},
-  {"offset": "0x0B4769", "max_bytes": 12, "jp": " と かいてある・・・)", "en": " says sign.)"},
-  {"offset": "0x0B477B", "max_bytes": 4, "jp": " はいる", "en": " Yes"},
-  {"offset": "0x0B4781", "max_bytes": 6, "jp": " はいらない", "en": " No"},
-  {"offset": "0x0B48C7", "max_bytes": 9, "jp": "ダメです みんなが", "en": "No! We're"},
-  {"offset": "0x0B48D2", "max_bytes": 13, "jp": "<D3>ビギナーバトル<D4>にむけて", "en": "training for"},
-  {"offset": "0x0B48E1", "max_bytes": 8, "jp": "とっくんしてます", "en": "Beginner"},
-  {"offset": "0x0B48EB", "max_bytes": 11, "jp": "じゃまは させませんよ", "en": "Battle!"},
-  {"offset": "0x0B490B", "max_bytes": 6, "jp": "また あとで", "en": "Come"},
-  {"offset": "0x0B4913", "max_bytes": 6, "jp": "きてください", "en": "later!"},
-  {"offset": "0x0B4BAB", "max_bytes": 7, "jp": "よっと・・・・", "en": "Whoa.."},
-  {"offset": "0x0B4BC1", "max_bytes": 4, "jp": "タクヤに", "en": "Taku"},
-  {"offset": "0x0B4BC7", "max_bytes": 6, "jp": "<PLAYER>か・・・・", "en": "<PLAYER>.."},
-  {"offset": "0x0B4BD0", "max_bytes": 6, "jp": "たんきかんで", "en": "Fast!"},
-  {"offset": "0x0B4BD8", "max_bytes": 4, "jp": "あんなに", "en": "both"},
-  {"offset": "0x0B4BDE", "max_bytes": 9, "jp": "つよくなるとはなぁ", "en": "grew so"},
-  {"offset": "0x0B4BE9", "max_bytes": 9, "jp": "びっくりだぜ・・・", "en": "strong..."},
-  {"offset": "0x0B4BF5", "max_bytes": 4, "jp": "さあって", "en": "Well"},
-  {"offset": "0x0B4BFB", "max_bytes": 7, "jp": "もう すこしで", "en": "soon a"},
-  {"offset": "0x0B4C04", "max_bytes": 11, "jp": "せいきの だいバトルが", "en": "grand match"},
-  {"offset": "0x0B4C11", "max_bytes": 9, "jp": "はじまるぜ・・・・", "en": "begins..."},
-  {"offset": "0x0B4C3B", "max_bytes": 3, "jp": "あら?", "en": "Oh?"},
-  {"offset": "0x0B4C40", "max_bytes": 5, "jp": "オダコーチ", "en": "Oda?"},
-  {"offset": "0x0B4C47", "max_bytes": 12, "jp": "どこか おでかけですか?", "en": "Going out?"},
-  {"offset": "0x0B4C5E", "max_bytes": 8, "jp": "まあ ちょっとね", "en": "For abit"},
-  {"offset": "0x0B4CB5", "max_bytes": 11, "jp": "(まだ カードバトルを", "en": "(I haven't"},
-  {"offset": "0x0B4CC2", "max_bytes": 7, "jp": " きわめたとは", "en": "learnd"},
-  {"offset": "0x0B4CCB", "max_bytes": 10, "jp": " いえないぞ・・・)", "en": "cards yet)"},
-  {"offset": "0x0B4D3F", "max_bytes": 11, "jp": "(だんし はいるな!!", "en": "(No Boys!!"},
-  {"offset": "0x0B4D4C", "max_bytes": 12, "jp": " と かいてある・・・)", "en": " says sign.)"},
-  {"offset": "0x0B4D5E", "max_bytes": 4, "jp": " はいる", "en": " Yes"}
+  {
+    "offset": "0x0B4211",
+    "max_bytes": 7,
+    "jp": "・・・でデフね",
+    "en": "..Right"
+  },
+  {
+    "offset": "0x0B421A",
+    "max_bytes": 10,
+    "jp": "と・・・こうなんデフ",
+    "en": "So, it's.."
+  },
+  {
+    "offset": "0x0B422A",
+    "max_bytes": 11,
+    "jp": "ふふふ タイゾーくんは",
+    "en": "Hehe, Taizo"
+  },
+  {
+    "offset": "0x0B4237",
+    "max_bytes": 8,
+    "jp": "へんなヒトですね",
+    "en": "is funny"
+  },
+  {
+    "offset": "0x0B4245",
+    "max_bytes": 7,
+    "jp": "タイゾーくん!",
+    "en": "Taizo!"
+  },
+  {
+    "offset": "0x0B424E",
+    "max_bytes": 8,
+    "jp": "なにやってるの!",
+    "en": "Hey you!"
+  },
+  {
+    "offset": "0x0B4261",
+    "max_bytes": 6,
+    "jp": "あ ミドさん",
+    "en": "Mido!"
+  },
+  {
+    "offset": "0x0B4269",
+    "max_bytes": 6,
+    "jp": "なんデフか?",
+    "en": "What?"
+  },
+  {
+    "offset": "0x0B4284",
+    "max_bytes": 9,
+    "jp": "カードを おぼえて",
+    "en": "Learn the"
+  },
+  {
+    "offset": "0x0B428F",
+    "max_bytes": 7,
+    "jp": "おきなさいって",
+    "en": "cards,"
+  },
+  {
+    "offset": "0x0B4298",
+    "max_bytes": 12,
+    "jp": "あれほど いったじゃない",
+    "en": "didn't I?!"
+  },
+  {
+    "offset": "0x0B42AA",
+    "max_bytes": 11,
+    "jp": "そんな カリカリすると",
+    "en": "Getting mad"
+  },
+  {
+    "offset": "0x0B42B7",
+    "max_bytes": 12,
+    "jp": "びよーに よくないデフよ",
+    "en": "isn't good!"
+  },
+  {
+    "offset": "0x0B42CA",
+    "max_bytes": 10,
+    "jp": "ところで みかけない",
+    "en": "By the way"
+  },
+  {
+    "offset": "0x0B42D6",
+    "max_bytes": 9,
+    "jp": "ヒトが いるデフね",
+    "en": "a new kid"
+  },
+  {
+    "offset": "0x0B42E1",
+    "max_bytes": 7,
+    "jp": "ダレ デフか?",
+    "en": "Who is?"
+  },
+  {
+    "offset": "0x0B430B",
+    "max_bytes": 9,
+    "jp": "しょうかい するわ",
+    "en": "Meet him,"
+  },
+  {
+    "offset": "0x0B4316",
+    "max_bytes": 5,
+    "jp": "<PLAYER> くんよ",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B431E",
+    "max_bytes": 4,
+    "jp": "これから",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0B4324",
+    "max_bytes": 7,
+    "jp": "カードバトルを",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0B432D",
+    "max_bytes": 9,
+    "jp": "おしえて あげるの",
+    "en": "teach him"
+  },
+  {
+    "offset": "0x0B433C",
+    "max_bytes": 5,
+    "jp": "そうデフか",
+    "en": "I see"
+  },
+  {
+    "offset": "0x0B4343",
+    "max_bytes": 11,
+    "jp": "ボクは タイゾーくんと",
+    "en": "I am Taizo,"
+  },
+  {
+    "offset": "0x0B4350",
+    "max_bytes": 4,
+    "jp": "いうデフ",
+    "en": "hi!"
+  },
+  {
+    "offset": "0x0B4356",
+    "max_bytes": 6,
+    "jp": "よろしくデフ",
+    "en": "Hiya!"
+  },
+  {
+    "offset": "0x0B436B",
+    "max_bytes": 8,
+    "jp": "さあ いきましょ",
+    "en": "Let's go"
+  },
+  {
+    "offset": "0x0B4382",
+    "max_bytes": 4,
+    "jp": "これから",
+    "en": "Hope"
+  },
+  {
+    "offset": "0x0B4388",
+    "max_bytes": 10,
+    "jp": "よろしく たのむデフ",
+    "en": "we get on!"
+  },
+  {
+    "offset": "0x0B4394",
+    "max_bytes": 8,
+    "jp": "では いくデフよ",
+    "en": "See ya!"
+  },
+  {
+    "offset": "0x0B4444",
+    "max_bytes": 11,
+    "jp": "(まだ カードバトルを",
+    "en": "(I haven't"
+  },
+  {
+    "offset": "0x0B4451",
+    "max_bytes": 12,
+    "jp": " おぼえてないぞ・・・)",
+    "en": "learned yet)"
+  },
+  {
+    "offset": "0x0B44ED",
+    "max_bytes": 8,
+    "jp": "ここがトイレデフ",
+    "en": "Restroom"
+  },
+  {
+    "offset": "0x0B44F7",
+    "max_bytes": 4,
+    "jp": "ではでは",
+    "en": "Bye!"
+  },
+  {
+    "offset": "0x0B45B8",
+    "max_bytes": 12,
+    "jp": "いま ひみつのとっくんを",
+    "en": "We're doing"
+  },
+  {
+    "offset": "0x0B45C6",
+    "max_bytes": 7,
+    "jp": "やっているんだ",
+    "en": "secret"
+  },
+  {
+    "offset": "0x0B45CF",
+    "max_bytes": 13,
+    "jp": "よそものを いれるわけには",
+    "en": "training! No"
+  },
+  {
+    "offset": "0x0B45DE",
+    "max_bytes": 5,
+    "jp": "いかないぜ",
+    "en": "entry"
+  },
+  {
+    "offset": "0x0B4694",
+    "max_bytes": 11,
+    "jp": "キミは タイゾーくんを",
+    "en": "Do you know"
+  },
+  {
+    "offset": "0x0B46A1",
+    "max_bytes": 7,
+    "jp": "しってるかい?",
+    "en": "Taizo?"
+  },
+  {
+    "offset": "0x0B46AA",
+    "max_bytes": 8,
+    "jp": "いま ショップで",
+    "en": "He's at"
+  },
+  {
+    "offset": "0x0B46B4",
+    "max_bytes": 10,
+    "jp": "ツトムと もめてるぜ",
+    "en": "the shop!"
+  },
+  {
+    "offset": "0x0B46C1",
+    "max_bytes": 9,
+    "jp": "おもしろそうだぜ!",
+    "en": "Looks fun"
+  },
+  {
+    "offset": "0x0B46CC",
+    "max_bytes": 9,
+    "jp": "みにいってみよう!",
+    "en": "Go check!"
+  },
+  {
+    "offset": "0x0B475C",
+    "max_bytes": 11,
+    "jp": "(だんし はいるな!!",
+    "en": "(No Boys!!"
+  },
+  {
+    "offset": "0x0B4769",
+    "max_bytes": 12,
+    "jp": " と かいてある・・・)",
+    "en": " says sign.)"
+  },
+  {
+    "offset": "0x0B477B",
+    "max_bytes": 4,
+    "jp": " はいる",
+    "en": " Yes"
+  },
+  {
+    "offset": "0x0B4781",
+    "max_bytes": 6,
+    "jp": " はいらない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0B48C7",
+    "max_bytes": 9,
+    "jp": "ダメです みんなが",
+    "en": "No! We're"
+  },
+  {
+    "offset": "0x0B48D2",
+    "max_bytes": 13,
+    "jp": "<D3>ビギナーバトル<D4>にむけて",
+    "en": "training for"
+  },
+  {
+    "offset": "0x0B48E1",
+    "max_bytes": 8,
+    "jp": "とっくんしてます",
+    "en": "Beginner"
+  },
+  {
+    "offset": "0x0B48EB",
+    "max_bytes": 11,
+    "jp": "じゃまは させませんよ",
+    "en": "Battle!"
+  },
+  {
+    "offset": "0x0B490B",
+    "max_bytes": 6,
+    "jp": "また あとで",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0B4913",
+    "max_bytes": 6,
+    "jp": "きてください",
+    "en": "later!"
+  },
+  {
+    "offset": "0x0B4BAB",
+    "max_bytes": 7,
+    "jp": "よっと・・・・",
+    "en": "Whoa.."
+  },
+  {
+    "offset": "0x0B4BC1",
+    "max_bytes": 4,
+    "jp": "タクヤに",
+    "en": "Taku"
+  },
+  {
+    "offset": "0x0B4BC7",
+    "max_bytes": 6,
+    "jp": "<PLAYER>か・・・・",
+    "en": "<PLAYER>.."
+  },
+  {
+    "offset": "0x0B4BD0",
+    "max_bytes": 6,
+    "jp": "たんきかんで",
+    "en": "Fast!"
+  },
+  {
+    "offset": "0x0B4BD8",
+    "max_bytes": 4,
+    "jp": "あんなに",
+    "en": "both"
+  },
+  {
+    "offset": "0x0B4BDE",
+    "max_bytes": 9,
+    "jp": "つよくなるとはなぁ",
+    "en": "grew so"
+  },
+  {
+    "offset": "0x0B4BE9",
+    "max_bytes": 9,
+    "jp": "びっくりだぜ・・・",
+    "en": "strong..."
+  },
+  {
+    "offset": "0x0B4BF5",
+    "max_bytes": 4,
+    "jp": "さあって",
+    "en": "Well"
+  },
+  {
+    "offset": "0x0B4BFB",
+    "max_bytes": 7,
+    "jp": "もう すこしで",
+    "en": "soon a"
+  },
+  {
+    "offset": "0x0B4C04",
+    "max_bytes": 11,
+    "jp": "せいきの だいバトルが",
+    "en": "grand match"
+  },
+  {
+    "offset": "0x0B4C11",
+    "max_bytes": 9,
+    "jp": "はじまるぜ・・・・",
+    "en": "begins..."
+  },
+  {
+    "offset": "0x0B4C3B",
+    "max_bytes": 3,
+    "jp": "あら?",
+    "en": "Oh?"
+  },
+  {
+    "offset": "0x0B4C40",
+    "max_bytes": 5,
+    "jp": "オダコーチ",
+    "en": "Oda?"
+  },
+  {
+    "offset": "0x0B4C47",
+    "max_bytes": 12,
+    "jp": "どこか おでかけですか?",
+    "en": "Going out?"
+  },
+  {
+    "offset": "0x0B4C5E",
+    "max_bytes": 8,
+    "jp": "まあ ちょっとね",
+    "en": "A bit..."
+  },
+  {
+    "offset": "0x0B4CB5",
+    "max_bytes": 11,
+    "jp": "(まだ カードバトルを",
+    "en": "(I haven't"
+  },
+  {
+    "offset": "0x0B4CC2",
+    "max_bytes": 7,
+    "jp": " きわめたとは",
+    "en": "learned"
+  },
+  {
+    "offset": "0x0B4CCB",
+    "max_bytes": 10,
+    "jp": " いえないぞ・・・)",
+    "en": "cards yet)"
+  },
+  {
+    "offset": "0x0B4D3F",
+    "max_bytes": 11,
+    "jp": "(だんし はいるな!!",
+    "en": "(No Boys!!"
+  },
+  {
+    "offset": "0x0B4D4C",
+    "max_bytes": 12,
+    "jp": " と かいてある・・・)",
+    "en": " says sign.)"
+  },
+  {
+    "offset": "0x0B4D5E",
+    "max_bytes": 4,
+    "jp": " はいる",
+    "en": " Yes"
+  }
 ]

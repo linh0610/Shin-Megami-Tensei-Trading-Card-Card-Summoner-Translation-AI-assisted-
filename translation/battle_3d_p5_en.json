@@ -39,7 +39,7 @@
     "offset": "0x0F6A4B",
     "max_bytes": 9,
     "jp": "また わすれたのね",
-    "en": "U forgot!"
+    "en": "Forgot?!"
   },
   {
     "offset": "0x0F6A56",
@@ -69,13 +69,13 @@
     "offset": "0x0F6A8F",
     "max_bytes": 5,
     "jp": "ブロック?",
-    "en": "Blk?"
+    "en": "Huh?"
   },
   {
     "offset": "0x0F6A96",
     "max_bytes": 11,
     "jp": "ブロックってなんデフ?",
-    "en": "What's blk?"
+    "en": "Block? How?"
   },
   {
     "offset": "0x0F6AA7",
@@ -201,7 +201,7 @@
     "offset": "0x0F6BDE",
     "max_bytes": 5,
     "jp": "こうげきは",
-    "en": "Atk's"
+    "en": "Hit's"
   },
   {
     "offset": "0x0F6BE5",
@@ -375,7 +375,7 @@
     "offset": "0x0F6D74",
     "max_bytes": 8,
     "jp": "きがしてきたデフ",
-    "en": "this B4!"
+    "en": "before!"
   },
   {
     "offset": "0x0F6D7F",
@@ -387,7 +387,7 @@
     "offset": "0x0F6D8D",
     "max_bytes": 9,
     "jp": "あいての<D3>HP<D4>へ",
-    "en": "deals dmg"
+    "en": "hits hard"
   },
   {
     "offset": "0x0F6D98",
@@ -609,7 +609,7 @@
     "offset": "0x0F6F8B",
     "max_bytes": 9,
     "jp": "ここは アタックに",
-    "en": "Don't atk"
+    "en": "Don't go"
   },
   {
     "offset": "0x0F6F96",

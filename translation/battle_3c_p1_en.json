@@ -3,7 +3,7 @@
     "offset": "0x0F192F",
     "max_bytes": 11,
     "jp": "サマナーに2ダメージよ",
-    "en": "takes 2 dmg"
+    "en": "takes 2 hit"
   },
   {
     "offset": "0x0F1949",
@@ -705,7 +705,7 @@
     "offset": "0x0F20D6",
     "max_bytes": 7,
     "jp": "2ダメージデフ",
-    "en": "2 dmg!"
+    "en": "2 hurt!"
   },
   {
     "offset": "0x0F20E0",
@@ -789,7 +789,7 @@
     "offset": "0x0F216B",
     "max_bytes": 8,
     "jp": "2ダメージデフよ",
-    "en": "2 dmg!"
+    "en": "2 damage"
   },
   {
     "offset": "0x0F2181",

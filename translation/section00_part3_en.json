@@ -27,7 +27,7 @@
     "offset": "0x0B58AF",
     "max_bytes": 10,
     "jp": "サマナーランク・・・",
-    "en": "Girls' WC."
+    "en": "Girls' rm."
   },
   {
     "offset": "0x0B58BB",
@@ -201,7 +201,7 @@
     "offset": "0x0B5A49",
     "max_bytes": 9,
     "jp": "たりないみたいです",
-    "en": "enough M."
+    "en": "enough Mc"
   },
   {
     "offset": "0x0B5A55",
@@ -231,25 +231,25 @@
     "offset": "0x0B5A97",
     "max_bytes": 5,
     "jp": " Aのくじ",
-    "en": " LotA"
+    "en": "Lot A"
   },
   {
     "offset": "0x0B5A9E",
     "max_bytes": 5,
     "jp": " Bのくじ",
-    "en": " LotB"
+    "en": "Lot B"
   },
   {
     "offset": "0x0B5AA5",
     "max_bytes": 5,
     "jp": " Cのくじ",
-    "en": " LotC"
+    "en": "Lot C"
   },
   {
     "offset": "0x0B5AAC",
     "max_bytes": 5,
     "jp": " Dのくじ",
-    "en": " LotD"
+    "en": "Lot D"
   },
   {
     "offset": "0x0B5B4D",
@@ -309,7 +309,7 @@
     "offset": "0x0B5C4A",
     "max_bytes": 10,
     "jp": "てに はいらないのよ",
-    "en": "get it hr!"
+    "en": "get here!"
   },
   {
     "offset": "0x0B5C6B",
@@ -501,7 +501,7 @@
     "offset": "0x0B69AF",
     "max_bytes": 8,
     "jp": "オレと バトルを",
-    "en": "Wanna"
+    "en": "Want to"
   },
   {
     "offset": "0x0B69B9",
@@ -531,7 +531,7 @@
     "offset": "0x0B69E0",
     "max_bytes": 7,
     "jp": "カードバトルを",
-    "en": "gotta"
+    "en": "must"
   },
   {
     "offset": "0x0B69E9",
@@ -573,7 +573,7 @@
     "offset": "0x0B6B08",
     "max_bytes": 8,
     "jp": "デュエルルームは",
-    "en": "Duel Rm"
+    "en": "DuelRoom"
   },
   {
     "offset": "0x0B6B12",
@@ -627,7 +627,7 @@
     "offset": "0x0B6C28",
     "max_bytes": 5,
     "jp": "めざすデフ",
-    "en": "qual!"
+    "en": "top!"
   },
   {
     "offset": "0x0B6D42",
@@ -663,7 +663,7 @@
     "offset": "0x0B6D69",
     "max_bytes": 10,
     "jp": "きたほうが いいわよ",
-    "en": "cards ok?"
+    "en": "cards, OK?"
   },
   {
     "offset": "0x0B6E2E",
@@ -687,7 +687,7 @@
     "offset": "0x0B6E4B",
     "max_bytes": 11,
     "jp": "たたかえると いいわね",
-    "en": "meet in fin"
+    "en": "in finals!"
   },
   {
     "offset": "0x0B6FEE",

@@ -813,7 +813,7 @@
     "offset": "0x1D0E20",
     "max_bytes": 148,
     "jp": "[8BFB][8BFA]されたばかりの　　　　カ★ドじょうたいのナカマ　１】をーアンタップする。　ｉ[89B9]‖における[8B85][89BB]、である　ヤクシャを[897A]γのごとく　　あらわしたργｊ",
-    "en": "Untap 1 newly\nsummoned card\nDemon.\n(Mask of guardian\nYaksha.)"
+    "en": "Untap 1 newly\nsummoned card-state\nDemon.\n(Mask of guardian\nYaksha.)"
   },
   {
     "id": 463,
@@ -925,7 +925,7 @@
     "offset": "0x1D1C20",
     "max_bytes": 130,
     "jp": "[898B]ての[8967]ナカマにー３Ｐの　ダメ★ジをあたえる。　　　ただしーサマナ★も５Ｐの　ダメ★ジをうける。　　　　ｉ／々[8970]で↓かれた：＠↓ｊ",
-    "en": "3P dmg to all foes.\nYou take 5P dmg.\n(Foreign-tongue\ngrimoire.)"
+    "en": "3P dmg to all foe\nDemons. Take 5P.\n(Foreign-tongue\ngrimoire.)"
   },
   {
     "id": 477,
@@ -941,7 +941,7 @@
     "offset": "0x1D1E20",
     "max_bytes": 180,
     "jp": "[898B]ての[8967]ナカマに　　　　　３Ｐー４Ｐー５Ｐどれかの　ダメ★ジをあたえる。　　　ただしー５Ｐのダメ★ジを　あたえるとーサマナ★は　　１０Ｐのダメ★ジをうける。ｉ♯しだいの　ばくだんｊ",
-    "en": "3P, 4P, or 5P dmg to\nall foes. If 5P, you\ntake 10P dmg.\n(Bomb of fate.)"
+    "en": "3P, 4P, or 5P dmg to\nall foe Demons. If\n5P, you take 10P\ndmg.\n(Bomb of fate.)"
   },
   {
     "id": 479,
@@ -957,6 +957,6 @@
     "offset": "0x1D2020",
     "max_bytes": 142,
     "jp": "м[8958]ナカマ１】のＨＰ£　　サマナ★のＨＰを[8BF1][8BF3]する。ただしーそのм[8958]ナカマは　[8AFB]からいなくなる。　　　　ｉくりからとはー∧[8BC9]β＾の　[8972]をさすｊ",
-    "en": "Heal Summoner HP by\n1 ally's HP, sac\nthat ally.\n(Kurikara's\nblade.)"
+    "en": "Heal Summoner HP by\n1 ally's HP, KO\nthat ally.\n(Kurikara's\nblade.)"
   }
 ]

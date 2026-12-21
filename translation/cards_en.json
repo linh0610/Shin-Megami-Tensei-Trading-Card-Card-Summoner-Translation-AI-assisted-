@@ -39,7 +39,7 @@
     "name_offset": "0x1B4618",
     "max_name_bytes": 8,
     "jp": "ベルセルク",
-    "en": "Berserk"
+    "en": "Berserkr"
   },
   {
     "id": 7,
@@ -137,7 +137,7 @@
     "name_offset": "0x1B5418",
     "max_name_bytes": 8,
     "jp": "アーマーン",
-    "en": "Ahriman"
+    "en": "Ammut"
   },
   {
     "id": 21,
@@ -200,7 +200,7 @@
     "name_offset": "0x1B5D18",
     "max_name_bytes": 8,
     "jp": "ドゥン",
-    "en": "Dullahan"
+    "en": "Dawon"
   },
   {
     "id": 30,
@@ -711,7 +711,7 @@
     "name_offset": "0x1BA618",
     "max_name_bytes": 8,
     "jp": "ムーウィス",
-    "en": "MuuShuwu"
+    "en": "Moowis"
   },
   {
     "id": 103,
@@ -725,7 +725,7 @@
     "name_offset": "0x1BA818",
     "max_name_bytes": 8,
     "jp": "ギリメカラ",
-    "en": "Girimehk"
+    "en": "Girimekh"
   },
   {
     "id": 105,
@@ -760,7 +760,7 @@
     "name_offset": "0x1BAD18",
     "max_name_bytes": 8,
     "jp": "タイホウ",
-    "en": "Taihou"
+    "en": "Da Peng"
   },
   {
     "id": 110,
@@ -914,7 +914,7 @@
     "name_offset": "0x1BC318",
     "max_name_bytes": 8,
     "jp": "ケモシ",
-    "en": "Cemosi"
+    "en": "Chemosh"
   },
   {
     "id": 132,
@@ -1187,7 +1187,7 @@
     "name_offset": "0x1BEA18",
     "max_name_bytes": 8,
     "jp": "ケルプ",
-    "en": "Kelpie"
+    "en": "Cherub"
   },
   {
     "id": 171,
@@ -1355,7 +1355,7 @@
     "name_offset": "0x1C0218",
     "max_name_bytes": 8,
     "jp": "くびなしライダー",
-    "en": "Dullahan"
+    "en": "Headless"
   },
   {
     "id": 195,
@@ -1439,7 +1439,7 @@
     "name_offset": "0x1C0E18",
     "max_name_bytes": 8,
     "jp": "ショウキ",
-    "en": "Shouki"
+    "en": "ZhongKui"
   },
   {
     "id": 207,
@@ -1740,7 +1740,7 @@
     "name_offset": "0x1C3918",
     "max_name_bytes": 8,
     "jp": "ボルボ",
-    "en": "Borbo"
+    "en": "Bombo"
   },
   {
     "id": 250,
@@ -1768,7 +1768,7 @@
     "name_offset": "0x1C3D18",
     "max_name_bytes": 8,
     "jp": "シュウ",
-    "en": "Shuu"
+    "en": "Chi You"
   },
   {
     "id": 254,
@@ -2034,7 +2034,7 @@
     "name_offset": "0x1C6318",
     "max_name_bytes": 8,
     "jp": "マルスム",
-    "en": "Marsm"
+    "en": "Malsum"
   },
   {
     "id": 292,
@@ -2104,14 +2104,14 @@
     "name_offset": "0x1C6D18",
     "max_name_bytes": 8,
     "jp": "ズェラロンズ",
-    "en": "Zelalonz"
+    "en": "Dzelarhn"
   },
   {
     "id": 302,
     "name_offset": "0x1C6E18",
     "max_name_bytes": 8,
     "jp": "プッツ",
-    "en": "Putz"
+    "en": "Puts"
   },
   {
     "id": 303,
@@ -2174,7 +2174,7 @@
     "name_offset": "0x1C7718",
     "max_name_bytes": 8,
     "jp": "ラームジェルグ",
-    "en": "RahmJerg"
+    "en": "LhamDerg"
   },
   {
     "id": 312,
@@ -2433,7 +2433,7 @@
     "name_offset": "0x1C9C18",
     "max_name_bytes": 8,
     "jp": "スケープドール",
-    "en": "Scapegoa"
+    "en": "ScapDoll"
   },
   {
     "id": 349,
@@ -2489,7 +2489,7 @@
     "name_offset": "0x1CA418",
     "max_name_bytes": 8,
     "jp": "かんろ",
-    "en": "Ambrosia"
+    "en": "Nectar"
   },
   {
     "id": 357,
@@ -2531,7 +2531,7 @@
     "name_offset": "0x1CAA18",
     "max_name_bytes": 8,
     "jp": "ルゲイエ",
-    "en": "Lugei"
+    "en": "Lukoje"
   },
   {
     "id": 363,
@@ -2657,7 +2657,7 @@
     "name_offset": "0x1CBC18",
     "max_name_bytes": 8,
     "jp": "カンテイセイクン",
-    "en": "Kantei"
+    "en": "Guan Yu"
   },
   {
     "id": 381,
@@ -2685,7 +2685,7 @@
     "name_offset": "0x1CC018",
     "max_name_bytes": 8,
     "jp": "プルシキ",
-    "en": "Prushki"
+    "en": "Pulukish"
   },
   {
     "id": 385,
@@ -2888,7 +2888,7 @@
     "name_offset": "0x1CDD18",
     "max_name_bytes": 8,
     "jp": "ジャンヴァバン",
-    "en": "JeanValj"
+    "en": "Jambavan"
   },
   {
     "id": 414,
@@ -3077,7 +3077,7 @@
     "name_offset": "0x1CF818",
     "max_name_bytes": 8,
     "jp": "アラミサキ",
-    "en": "Aramisk"
+    "en": "Aramisak"
   },
   {
     "id": 441,
@@ -3119,7 +3119,7 @@
     "name_offset": "0x1CFE18",
     "max_name_bytes": 8,
     "jp": "ストリゲス",
-    "en": "Striges"
+    "en": "Strix"
   },
   {
     "id": 447,
@@ -3210,7 +3210,7 @@
     "name_offset": "0x1D0B18",
     "max_name_bytes": 8,
     "jp": "あまのみつるぎ",
-    "en": "Murakumo"
+    "en": "Mitsurug"
   },
   {
     "id": 460,
@@ -3315,7 +3315,7 @@
     "name_offset": "0x1D1A18",
     "max_name_bytes": 8,
     "jp": "ジリオニウムガン",
-    "en": "ZirionGn"
+    "en": "ZilnGun"
   },
   {
     "id": 475,
@@ -3700,7 +3700,7 @@
     "name_offset": "0x1D5418",
     "max_name_bytes": 8,
     "jp": "アカマント",
-    "en": "Acamanto"
+    "en": "AkaManto"
   },
   {
     "id": 533,
@@ -3742,7 +3742,7 @@
     "name_offset": "0x1D5A18",
     "max_name_bytes": 8,
     "jp": "アーマーン",
-    "en": "Ahriman"
+    "en": "Ammut"
   },
   {
     "id": 539,

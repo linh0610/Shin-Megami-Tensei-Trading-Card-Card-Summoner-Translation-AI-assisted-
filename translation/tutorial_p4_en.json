@@ -543,7 +543,7 @@
     "offset": "0x0F17A1",
     "max_bytes": 9,
     "jp": "<D3>ブロック<D4>したら",
-    "en": "If I blk,"
+    "en": "If block,"
   },
   {
     "offset": "0x0F17AC",

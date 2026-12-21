@@ -123,7 +123,7 @@
     "offset": "0x0F62DB",
     "max_bytes": 13,
     "jp": "ナカマは つぎのターンから",
-    "en": "demon nxt trn"
+    "en": "next turn is"
   },
   {
     "offset": "0x0F62FA",
@@ -873,7 +873,7 @@
     "offset": "0x0F69C1",
     "max_bytes": 6,
     "jp": "わかったけど",
-    "en": "u got,"
+    "en": "is OK,"
   },
   {
     "offset": "0x0F69C9",

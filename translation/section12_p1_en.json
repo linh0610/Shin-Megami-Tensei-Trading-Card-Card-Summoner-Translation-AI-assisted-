@@ -21,7 +21,7 @@
     "offset": "0x0CA4D0",
     "max_bytes": 8,
     "jp": "まず おまえから",
-    "en": "First u"
+    "en": "You're"
   },
   {
     "offset": "0x0CA4DA",
@@ -135,7 +135,7 @@
     "offset": "0x0CA651",
     "max_bytes": 6,
     "jp": "なにをデフ!",
-    "en": "Why u!"
+    "en": "Why?!"
   },
   {
     "offset": "0x0CA6D1",
@@ -159,7 +159,7 @@
     "offset": "0x0CA6FE",
     "max_bytes": 6,
     "jp": "もってるとは",
-    "en": "u had"
+    "en": "you've"
   },
   {
     "offset": "0x0CA706",
@@ -195,7 +195,7 @@
     "offset": "0x0CA737",
     "max_bytes": 7,
     "jp": "くれてやるぜ!",
-    "en": "is urs!"
+    "en": "yours!"
   },
   {
     "offset": "0x0CA749",
@@ -231,7 +231,7 @@
     "offset": "0x0CA788",
     "max_bytes": 10,
     "jp": "キミ ひこうナカマを",
-    "en": "but u have"
+    "en": "you have"
   },
   {
     "offset": "0x0CA794",
@@ -369,7 +369,7 @@
     "offset": "0x0CA8D3",
     "max_bytes": 9,
     "jp": "くんで あげるデフ",
-    "en": "built 4 u"
+    "en": "for you!"
   },
   {
     "offset": "0x0CA977",
@@ -405,7 +405,7 @@
     "offset": "0x0CA9D9",
     "max_bytes": 11,
     "jp": "ザマミロってかんじだぜ",
-    "en": "In ur face!"
+    "en": "Take that!"
   },
   {
     "offset": "0x0CA9E6",
@@ -447,7 +447,7 @@
     "offset": "0x0CAA20",
     "max_bytes": 8,
     "jp": "つぎは かつデフ",
-    "en": "u'll win"
+    "en": "win now!"
   },
   {
     "offset": "0x0CAA3F",
@@ -471,7 +471,7 @@
     "offset": "0x0CAA69",
     "max_bytes": 8,
     "jp": "つぎは かつデフ",
-    "en": "u'll win"
+    "en": "win now!"
   },
   {
     "offset": "0x0CAAAD",
@@ -639,7 +639,7 @@
     "offset": "0x0CAC61",
     "max_bytes": 11,
     "jp": "そのときは ぜったいに",
-    "en": "Then u've"
+    "en": "Then you've"
   },
   {
     "offset": "0x0CAC6E",
@@ -831,7 +831,7 @@
     "offset": "0x0CB574",
     "max_bytes": 11,
     "jp": "しってると おもうけど",
-    "en": "U know, we"
+    "en": "You know,"
   },
   {
     "offset": "0x0CB581",
@@ -885,7 +885,7 @@
     "offset": "0x0CB5FF",
     "max_bytes": 7,
     "jp": "かっていってね",
-    "en": "u like!"
+    "en": "today!"
   },
   {
     "offset": "0x0CB609",

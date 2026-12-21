@@ -3,7 +3,7 @@
     "offset": "0x0F724E",
     "max_bytes": 9,
     "jp": "でもブロック・・・",
-    "en": "But blk.."
+    "en": "Block?!"
   },
   {
     "offset": "0x0F7267",
@@ -39,7 +39,7 @@
     "offset": "0x0F72A1",
     "max_bytes": 9,
     "jp": "たたかえないのかよ",
-    "en": "w/o Mido,"
+    "en": "no Mido,"
   },
   {
     "offset": "0x0F72B0",
@@ -69,13 +69,13 @@
     "offset": "0x0F72E3",
     "max_bytes": 10,
     "jp": "ち・・・バジリスクで",
-    "en": "Tch.Bet on"
+    "en": "Tch. Bet"
   },
   {
     "offset": "0x0F72EF",
     "max_bytes": 4,
     "jp": "くるかと",
-    "en": "your"
+    "en": "on"
   },
   {
     "offset": "0x0F72F5",
@@ -321,7 +321,7 @@
     "offset": "0x0F7737",
     "max_bytes": 7,
     "jp": "ああ ツトムの",
-    "en": "Ah,Tsut"
+    "en": "Tsutomu"
   },
   {
     "offset": "0x0F7752",
@@ -333,7 +333,7 @@
     "offset": "0x0F7760",
     "max_bytes": 12,
     "jp": "いても サマナーのHPが",
-    "en": "or not, Smnr"
+    "en": "or not, your"
   },
   {
     "offset": "0x0F776E",
@@ -579,7 +579,7 @@
     "offset": "0x0F7B84",
     "max_bytes": 12,
     "jp": "<D3>NC<D4>だから・・・・・",
-    "en": "is \"NC\",so.."
+    "en": "is \"NC\", so"
   },
   {
     "offset": "0x0F7BB3",
@@ -705,7 +705,7 @@
     "offset": "0x0F7D1C",
     "max_bytes": 12,
     "jp": "<D3>NC<D4>だから・・・・・",
-    "en": "is \"NC\",so.."
+    "en": "is \"NC\", so"
   },
   {
     "offset": "0x0F7D2E",

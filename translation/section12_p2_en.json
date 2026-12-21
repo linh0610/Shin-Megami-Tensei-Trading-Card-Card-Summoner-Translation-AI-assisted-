@@ -711,13 +711,13 @@
     "offset": "0x0CBEBF",
     "max_bytes": 13,
     "jp": " ふていき はんばい!<D4>と",
-    "en": " Card: Odd"
+    "en": " Cards: Timed"
   },
   {
     "offset": "0x0CBECE",
     "max_bytes": 10,
     "jp": " かいてある・・・)",
-    "en": "Sales!\"..)"
+    "en": "Sale!\"..)"
   },
   {
     "offset": "0x0CBEEC",
@@ -777,7 +777,7 @@
     "offset": "0x0CBF51",
     "max_bytes": 4,
     "jp": "ねだん?",
-    "en": "$$$?"
+    "en": "Cost"
   },
   {
     "offset": "0x0CBF57",

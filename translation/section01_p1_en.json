@@ -9,7 +9,7 @@
     "offset": "0x0B70AB",
     "max_bytes": 8,
     "jp": "オレと バトルを",
-    "en": "Wanna"
+    "en": "Want to"
   },
   {
     "offset": "0x0B70B5",
@@ -39,7 +39,7 @@
     "offset": "0x0B70D6",
     "max_bytes": 7,
     "jp": "あいてではない",
-    "en": "for u!"
+    "en": "for you"
   },
   {
     "offset": "0x0B71D5",
@@ -129,7 +129,7 @@
     "offset": "0x0B7390",
     "max_bytes": 7,
     "jp": "オレのつよさを",
-    "en": "show u!"
+    "en": "show ya"
   },
   {
     "offset": "0x0B73E2",
@@ -195,7 +195,7 @@
     "offset": "0x0B748D",
     "max_bytes": 8,
     "jp": "でも やくそくは",
-    "en": "Gotta"
+    "en": "Must"
   },
   {
     "offset": "0x0B7497",
@@ -327,7 +327,7 @@
     "offset": "0x0B7682",
     "max_bytes": 9,
     "jp": "ゆうしょうだってな",
-    "en": "u won it?"
+    "en": "you won?"
   },
   {
     "offset": "0x0B768D",
@@ -375,7 +375,7 @@
     "offset": "0x0B76E7",
     "max_bytes": 9,
     "jp": "じゃあ キミたちは",
-    "en": "U're not"
+    "en": "Not out"
   },
   {
     "offset": "0x0B76F2",
@@ -519,7 +519,7 @@
     "offset": "0x0B79FB",
     "max_bytes": 7,
     "jp": "きが すむまで",
-    "en": "while u"
+    "en": "as you"
   },
   {
     "offset": "0x0B7A04",
@@ -579,7 +579,7 @@
     "offset": "0x0B7AE0",
     "max_bytes": 7,
     "jp": "きが すむまで",
-    "en": "while u"
+    "en": "as you"
   },
   {
     "offset": "0x0B7AE9",
@@ -615,7 +615,7 @@
     "offset": "0x0B7B3A",
     "max_bytes": 6,
     "jp": "いうからには",
-    "en": "u say,"
+    "en": "so,"
   },
   {
     "offset": "0x0B7B42",
@@ -639,7 +639,7 @@
     "offset": "0x0B7B79",
     "max_bytes": 7,
     "jp": "きが すむまで",
-    "en": "while u"
+    "en": "as you"
   },
   {
     "offset": "0x0B7B82",
@@ -681,7 +681,7 @@
     "offset": "0x0B7C03",
     "max_bytes": 8,
     "jp": "キミのせんこうで",
-    "en": "U go 1st"
+    "en": "Go first"
   },
   {
     "offset": "0x0B7C0D",
