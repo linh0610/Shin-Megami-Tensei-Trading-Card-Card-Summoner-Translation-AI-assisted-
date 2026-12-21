@@ -1,0 +1,590 @@
+[
+  {
+    "offset": "0x0B9659",
+    "max_bytes": 11,
+    "jp": "あったこと ないんだよ",
+    "en": "haven't met"
+  },
+  {
+    "offset": "0x0B9680",
+    "max_bytes": 8,
+    "jp": "バトルアリーナが",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x0B968A",
+    "max_bytes": 12,
+    "jp": "つかえるように なるには",
+    "en": "Arena needs"
+  },
+  {
+    "offset": "0x0B9698",
+    "max_bytes": 9,
+    "jp": "まだまだ じかんが",
+    "en": "more time"
+  },
+  {
+    "offset": "0x0B96A3",
+    "max_bytes": 4,
+    "jp": "かかるよ",
+    "en": "yet."
+  },
+  {
+    "offset": "0x0B96B5",
+    "max_bytes": 8,
+    "jp": "バトルアリーナは",
+    "en": "Arena's"
+  },
+  {
+    "offset": "0x0B96BF",
+    "max_bytes": 6,
+    "jp": "ドラオくんが",
+    "en": "being"
+  },
+  {
+    "offset": "0x0B96C7",
+    "max_bytes": 9,
+    "jp": "つくりなおしている",
+    "en": "redone by"
+  },
+  {
+    "offset": "0x0B96D2",
+    "max_bytes": 5,
+    "jp": "みたいだな",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0B9700",
+    "max_bytes": 7,
+    "jp": "ドラオマッチの",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0B9709",
+    "max_bytes": 6,
+    "jp": "しょうきんは",
+    "en": "Match:"
+  },
+  {
+    "offset": "0x0B9711",
+    "max_bytes": 12,
+    "jp": "2000マッカ なんだよ",
+    "en": "2000 Macca!"
+  },
+  {
+    "offset": "0x0B971F",
+    "max_bytes": 4,
+    "jp": "すごいね",
+    "en": "Wow!"
+  },
+  {
+    "offset": "0x0B9731",
+    "max_bytes": 7,
+    "jp": "ドラオマッチは",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0B973A",
+    "max_bytes": 9,
+    "jp": "3かい バトルした",
+    "en": "Match is"
+  },
+  {
+    "offset": "0x0B9745",
+    "max_bytes": 10,
+    "jp": "けっかで きまるんだ",
+    "en": "3 battles."
+  },
+  {
+    "offset": "0x0B9752",
+    "max_bytes": 10,
+    "jp": "3しょう0はい でも",
+    "en": "Even 3-0,"
+  },
+  {
+    "offset": "0x0B975E",
+    "max_bytes": 8,
+    "jp": "ほかのサマナーが",
+    "en": "if a foe"
+  },
+  {
+    "offset": "0x0B9768",
+    "max_bytes": 10,
+    "jp": "おなじ せいせきなら",
+    "en": "ties you,"
+  },
+  {
+    "offset": "0x0B9774",
+    "max_bytes": 13,
+    "jp": "けっしょうせんが あるんだ",
+    "en": "finals await!"
+  },
+  {
+    "offset": "0x0B9798",
+    "max_bytes": 7,
+    "jp": "ドラオマッチは",
+    "en": "Tsutomu"
+  },
+  {
+    "offset": "0x0B97A1",
+    "max_bytes": 6,
+    "jp": "ツトムくんが",
+    "en": "won"
+  },
+  {
+    "offset": "0x0B97A9",
+    "max_bytes": 7,
+    "jp": "かったんだよな",
+    "en": "D.Match"
+  },
+  {
+    "offset": "0x0B97BE",
+    "max_bytes": 11,
+    "jp": "2000マッカ かけて",
+    "en": "Bet 2000M"
+  },
+  {
+    "offset": "0x0B97CB",
+    "max_bytes": 9,
+    "jp": "バトルするのかい?",
+    "en": "to duel?"
+  },
+  {
+    "offset": "0x0B97D6",
+    "max_bytes": 12,
+    "jp": "それは おもしろそうだな",
+    "en": "Sounds fun!"
+  },
+  {
+    "offset": "0x0B9801",
+    "max_bytes": 6,
+    "jp": "タクヤくんと",
+    "en": "A duel"
+  },
+  {
+    "offset": "0x0B9809",
+    "max_bytes": 10,
+    "jp": "はたしあいか・・・・",
+    "en": "w/Takuya.."
+  },
+  {
+    "offset": "0x0B9815",
+    "max_bytes": 12,
+    "jp": "ライバルが いるってのは",
+    "en": "A rival is"
+  },
+  {
+    "offset": "0x0B9823",
+    "max_bytes": 6,
+    "jp": "いいものだね",
+    "en": "great."
+  },
+  {
+    "offset": "0x0B9838",
+    "max_bytes": 11,
+    "jp": "デッキへんしゅうしつは",
+    "en": "Using Deck"
+  },
+  {
+    "offset": "0x0B9845",
+    "max_bytes": 6,
+    "jp": "つかってる?",
+    "en": "Edit?"
+  },
+  {
+    "offset": "0x0B984E",
+    "max_bytes": 13,
+    "jp": "もってる カードがかわると",
+    "en": "New cards"
+  },
+  {
+    "offset": "0x0B985D",
+    "max_bytes": 10,
+    "jp": "できあがる デッキも",
+    "en": "make a new"
+  },
+  {
+    "offset": "0x0B9869",
+    "max_bytes": 4,
+    "jp": "ちがうぞ",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0B9870",
+    "max_bytes": 10,
+    "jp": "どんどん りようして",
+    "en": "Use it"
+  },
+  {
+    "offset": "0x0B987C",
+    "max_bytes": 7,
+    "jp": "つよいデッキを",
+    "en": "for top"
+  },
+  {
+    "offset": "0x0B9885",
+    "max_bytes": 5,
+    "jp": "みつけなよ",
+    "en": "decks"
+  },
+  {
+    "offset": "0x0B98AF",
+    "max_bytes": 7,
+    "jp": "ミタマカード?",
+    "en": "Mitama?"
+  },
+  {
+    "offset": "0x0B98B8",
+    "max_bytes": 8,
+    "jp": "あれは けっこう",
+    "en": "Pretty"
+  },
+  {
+    "offset": "0x0B98C2",
+    "max_bytes": 8,
+    "jp": "つよいカードだね",
+    "en": "strong!"
+  },
+  {
+    "offset": "0x0B98DA",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "Got all"
+  },
+  {
+    "offset": "0x0B98E3",
+    "max_bytes": 7,
+    "jp": "あつめた なら",
+    "en": "Mitama?"
+  },
+  {
+    "offset": "0x0B98EC",
+    "max_bytes": 8,
+    "jp": "バトルアリーナに",
+    "en": "Try the"
+  },
+  {
+    "offset": "0x0B98F6",
+    "max_bytes": 5,
+    "jp": "いってみな",
+    "en": "Arena"
+  },
+  {
+    "offset": "0x0B990B",
+    "max_bytes": 6,
+    "jp": "へえ ぜんぶ",
+    "en": "Whoa,"
+  },
+  {
+    "offset": "0x0B9913",
+    "max_bytes": 11,
+    "jp": "あつめ おわったのかい",
+    "en": "got'em all?"
+  },
+  {
+    "offset": "0x0B9920",
+    "max_bytes": 7,
+    "jp": "やるじゃないか",
+    "en": "Not bad"
+  },
+  {
+    "offset": "0x0B992F",
+    "max_bytes": 6,
+    "jp": "タクヤくんは",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0B9937",
+    "max_bytes": 12,
+    "jp": "あつめおわったかな・・・",
+    "en": "finished...?"
+  },
+  {
+    "offset": "0x0B9960",
+    "max_bytes": 13,
+    "jp": "ミタマカードを あつめる?",
+    "en": "Mitama cards?"
+  },
+  {
+    "offset": "0x0B996F",
+    "max_bytes": 13,
+    "jp": "それなら バトルアリーナに",
+    "en": "Go to Battle"
+  },
+  {
+    "offset": "0x0B997E",
+    "max_bytes": 10,
+    "jp": "いってみると いいよ",
+    "en": "Arena!"
+  },
+  {
+    "offset": "0x0B999E",
+    "max_bytes": 6,
+    "jp": "ものすごーく",
+    "en": "That"
+  },
+  {
+    "offset": "0x0B99A6",
+    "max_bytes": 10,
+    "jp": "はやかったなあ・・・",
+    "en": "was fast.."
+  },
+  {
+    "offset": "0x0B99B3",
+    "max_bytes": 9,
+    "jp": "え? どこいった?",
+    "en": "Where to?"
+  },
+  {
+    "offset": "0x0B99BE",
+    "max_bytes": 10,
+    "jp": "それは わかんないよ",
+    "en": "No idea!"
+  },
+  {
+    "offset": "0x0B99CB",
+    "max_bytes": 7,
+    "jp": "でも <PLAYER>くんが",
+    "en": "But <PLAYER>,"
+  },
+  {
+    "offset": "0x0B99D4",
+    "max_bytes": 13,
+    "jp": "いけないと おもうところに",
+    "en": "it fled where"
+  },
+  {
+    "offset": "0x0B99E3",
+    "max_bytes": 9,
+    "jp": "にげると おもうよ",
+    "en": "u can't!"
+  },
+  {
+    "offset": "0x0B99F4",
+    "max_bytes": 4,
+    "jp": "なかなか",
+    "en": "When"
+  },
+  {
+    "offset": "0x0B99FA",
+    "max_bytes": 7,
+    "jp": "かてないときは",
+    "en": "stuck,"
+  },
+  {
+    "offset": "0x0B9A04",
+    "max_bytes": 9,
+    "jp": "あいての デッキに",
+    "en": "build a"
+  },
+  {
+    "offset": "0x0B9A0F",
+    "max_bytes": 4,
+    "jp": "あわせた",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0B9A15",
+    "max_bytes": 8,
+    "jp": "こうりゃくようの",
+    "en": "made for"
+  },
+  {
+    "offset": "0x0B9A1F",
+    "max_bytes": 10,
+    "jp": "デッキを つくるんだ",
+    "en": "that foe!"
+  },
+  {
+    "offset": "0x0B9A48",
+    "max_bytes": 11,
+    "jp": "なんか くらくなったな",
+    "en": "Got dark..."
+  },
+  {
+    "offset": "0x0B9A55",
+    "max_bytes": 9,
+    "jp": "アクマが でたって",
+    "en": "A demon's"
+  },
+  {
+    "offset": "0x0B9A60",
+    "max_bytes": 6,
+    "jp": "ほんとうか?",
+    "en": "loose?"
+  },
+  {
+    "offset": "0x0B9A7D",
+    "max_bytes": 10,
+    "jp": "みえない けっかいが",
+    "en": "An unseen"
+  },
+  {
+    "offset": "0x0B9A89",
+    "max_bytes": 8,
+    "jp": "ある みたいだな",
+    "en": "barrier!"
+  },
+  {
+    "offset": "0x0B9A94",
+    "max_bytes": 11,
+    "jp": "デュエルルーム までは",
+    "en": "Duel Room"
+  },
+  {
+    "offset": "0x0B9AA1",
+    "max_bytes": 8,
+    "jp": "すすめる ように",
+    "en": "is open,"
+  },
+  {
+    "offset": "0x0B9AAB",
+    "max_bytes": 4,
+    "jp": "なったが",
+    "en": "but"
+  },
+  {
+    "offset": "0x0B9AB1",
+    "max_bytes": 13,
+    "jp": "かいだんまでは いけないな",
+    "en": "no stairs."
+  },
+  {
+    "offset": "0x0B9AD5",
+    "max_bytes": 11,
+    "jp": "ザントマンに まけた?",
+    "en": "Sandman KO?"
+  },
+  {
+    "offset": "0x0B9AE2",
+    "max_bytes": 11,
+    "jp": "あの ミカヅキの・・・",
+    "en": "Crescent..."
+  },
+  {
+    "offset": "0x0B9AF0",
+    "max_bytes": 10,
+    "jp": "バトルは きあいだ!",
+    "en": "Guts win!"
+  },
+  {
+    "offset": "0x0B9AFC",
+    "max_bytes": 8,
+    "jp": "まずは きもちで",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0B9B06",
+    "max_bytes": 7,
+    "jp": "まけないことだ",
+    "en": "flinch!"
+  },
+  {
+    "offset": "0x0B9B24",
+    "max_bytes": 9,
+    "jp": "ジャックランタンに",
+    "en": "PyroJack"
+  },
+  {
+    "offset": "0x0B9B2F",
+    "max_bytes": 4,
+    "jp": "まけた?",
+    "en": "won?"
+  },
+  {
+    "offset": "0x0B9B35",
+    "max_bytes": 11,
+    "jp": "あの カボチャの・・・",
+    "en": "Pumpkin..."
+  },
+  {
+    "offset": "0x0B9B43",
+    "max_bytes": 10,
+    "jp": "バトルは きあいだ!",
+    "en": "Guts win!"
+  },
+  {
+    "offset": "0x0B9B4F",
+    "max_bytes": 8,
+    "jp": "まずは きもちで",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0B9B59",
+    "max_bytes": 7,
+    "jp": "まけないことだ",
+    "en": "flinch!"
+  },
+  {
+    "offset": "0x0B9B7D",
+    "max_bytes": 12,
+    "jp": "いま ジャックフロストと",
+    "en": "J.Frost and"
+  },
+  {
+    "offset": "0x0B9B8B",
+    "max_bytes": 9,
+    "jp": "ジャックランタンが",
+    "en": "PyroJack"
+  },
+  {
+    "offset": "0x0B9B96",
+    "max_bytes": 7,
+    "jp": "エレベーターへ",
+    "en": "went to"
+  },
+  {
+    "offset": "0x0B9B9F",
+    "max_bytes": 8,
+    "jp": "むかっていったな",
+    "en": "the lift"
+  },
+  {
+    "offset": "0x0B9BAA",
+    "max_bytes": 8,
+    "jp": "タクヤとか いう",
+    "en": "That kid"
+  },
+  {
+    "offset": "0x0B9BB4",
+    "max_bytes": 10,
+    "jp": "こぞうも そのあとを",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0B9BC0",
+    "max_bytes": 7,
+    "jp": "おっていったぞ",
+    "en": "chased!"
+  },
+  {
+    "offset": "0x0B9BEA",
+    "max_bytes": 4,
+    "jp": "アクマが",
+    "en": "Weak"
+  },
+  {
+    "offset": "0x0B9BF0",
+    "max_bytes": 8,
+    "jp": "よわいサマナーを",
+    "en": "prey for"
+  },
+  {
+    "offset": "0x0B9BFA",
+    "max_bytes": 7,
+    "jp": "ねらっている?",
+    "en": "demons?"
+  },
+  {
+    "offset": "0x0B9C04",
+    "max_bytes": 4,
+    "jp": "オレには",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0B9C0A",
+    "max_bytes": 11,
+    "jp": "エンのない はなしだな",
+    "en": "my problem."
+  }
+]

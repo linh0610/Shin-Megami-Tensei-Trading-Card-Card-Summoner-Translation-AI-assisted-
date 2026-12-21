@@ -1,0 +1,722 @@
+[
+  {
+    "offset": "0x0F126C",
+    "max_bytes": 8,
+    "jp": "ブロックするのよ",
+    "en": "block!"
+  },
+  {
+    "offset": "0x0F12A0",
+    "max_bytes": 9,
+    "jp": "<D3>アタック<D4>にきた",
+    "en": "Attacking"
+  },
+  {
+    "offset": "0x0F12AB",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>を",
+    "en": "Tangata:"
+  },
+  {
+    "offset": "0x0F12B7",
+    "max_bytes": 10,
+    "jp": "えらんで Aボタンを",
+    "en": "pick it &"
+  },
+  {
+    "offset": "0x0F12C3",
+    "max_bytes": 6,
+    "jp": "おしてみてね",
+    "en": "hit A!"
+  },
+  {
+    "offset": "0x0F12DC",
+    "max_bytes": 4,
+    "jp": "このまま",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0F12E2",
+    "max_bytes": 7,
+    "jp": "<D3>ブロック<D4>を",
+    "en": "choose"
+  },
+  {
+    "offset": "0x0F12EB",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "Block"
+  },
+  {
+    "offset": "0x0F12FE",
+    "max_bytes": 12,
+    "jp": "Aボタンで このナカマを",
+    "en": "A moves the"
+  },
+  {
+    "offset": "0x0F130C",
+    "max_bytes": 9,
+    "jp": "<D3>ブロック<D4>できる",
+    "en": "cursor to"
+  },
+  {
+    "offset": "0x0F1317",
+    "max_bytes": 4,
+    "jp": "ナカマに",
+    "en": "any"
+  },
+  {
+    "offset": "0x0F131D",
+    "max_bytes": 9,
+    "jp": "カーソルが あうわ",
+    "en": "blocker."
+  },
+  {
+    "offset": "0x0F1329",
+    "max_bytes": 9,
+    "jp": "さらに Aボタンで",
+    "en": "Hit A to"
+  },
+  {
+    "offset": "0x0F1334",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "have"
+  },
+  {
+    "offset": "0x0F133A",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>を",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1346",
+    "max_bytes": 10,
+    "jp": "<D3>ブロック<D4>させるの",
+    "en": "block it."
+  },
+  {
+    "offset": "0x0F1353",
+    "max_bytes": 6,
+    "jp": "やってみて!",
+    "en": "Try it"
+  },
+  {
+    "offset": "0x0F139B",
+    "max_bytes": 10,
+    "jp": "<D3>ブロックエンド<D4>を",
+    "en": "Block End"
+  },
+  {
+    "offset": "0x0F13A7",
+    "max_bytes": 4,
+    "jp": "えらんで",
+    "en": "now"
+  },
+  {
+    "offset": "0x0F13AD",
+    "max_bytes": 7,
+    "jp": "<D3>ブロック<D4>を",
+    "en": "to end"
+  },
+  {
+    "offset": "0x0F13B6",
+    "max_bytes": 9,
+    "jp": "しゅうりょうしてね",
+    "en": "blocking!"
+  },
+  {
+    "offset": "0x0F13D1",
+    "max_bytes": 8,
+    "jp": "もう ブロックは",
+    "en": "Block is"
+  },
+  {
+    "offset": "0x0F13DB",
+    "max_bytes": 5,
+    "jp": "できてるよ",
+    "en": "set!"
+  },
+  {
+    "offset": "0x0F13E2",
+    "max_bytes": 10,
+    "jp": "<D3>ブロックエンド<D4>を",
+    "en": "Block End"
+  },
+  {
+    "offset": "0x0F13EE",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F1405",
+    "max_bytes": 4,
+    "jp": "このまま",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0F140B",
+    "max_bytes": 10,
+    "jp": "<D3>ブロックエンド<D4>を",
+    "en": "Block End"
+  },
+  {
+    "offset": "0x0F1417",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F1449",
+    "max_bytes": 7,
+    "jp": "<D3>ブロック<D4>を",
+    "en": "Picking"
+  },
+  {
+    "offset": "0x0F1452",
+    "max_bytes": 12,
+    "jp": "えらぶと <D3>アタック<D4>に",
+    "en": "Block points"
+  },
+  {
+    "offset": "0x0F1460",
+    "max_bytes": 8,
+    "jp": "きているナカマに",
+    "en": "to the"
+  },
+  {
+    "offset": "0x0F146A",
+    "max_bytes": 12,
+    "jp": "カーソルが あうわ・・・",
+    "en": "attacker..."
+  },
+  {
+    "offset": "0x0F1484",
+    "max_bytes": 13,
+    "jp": "まだ ブロックをしてないわ",
+    "en": "No block yet!"
+  },
+  {
+    "offset": "0x0F1493",
+    "max_bytes": 7,
+    "jp": "<D3>ブロック<D4>を",
+    "en": "Choose"
+  },
+  {
+    "offset": "0x0F149C",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "Block"
+  },
+  {
+    "offset": "0x0F14BE",
+    "max_bytes": 8,
+    "jp": "もう ブロックは",
+    "en": "Block is"
+  },
+  {
+    "offset": "0x0F14C8",
+    "max_bytes": 8,
+    "jp": "えらばれているよ",
+    "en": "chosen!"
+  },
+  {
+    "offset": "0x0F14D2",
+    "max_bytes": 10,
+    "jp": "<D3>ブロックエンド<D4>を",
+    "en": "Block End"
+  },
+  {
+    "offset": "0x0F14DE",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "next!"
+  },
+  {
+    "offset": "0x0F1508",
+    "max_bytes": 5,
+    "jp": "4ターンめ",
+    "en": "Turn4"
+  },
+  {
+    "offset": "0x0F150F",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん の",
+    "en": "Your"
+  },
+  {
+    "offset": "0x0F1516",
+    "max_bytes": 4,
+    "jp": "ターンよ",
+    "en": "turn"
+  },
+  {
+    "offset": "0x0F152A",
+    "max_bytes": 9,
+    "jp": "もう わかったよね",
+    "en": "you know."
+  },
+  {
+    "offset": "0x0F1539",
+    "max_bytes": 10,
+    "jp": "ん? おかしいデフ?",
+    "en": "Huh? Odd?"
+  },
+  {
+    "offset": "0x0F1545",
+    "max_bytes": 3,
+    "jp": "ボクの",
+    "en": "My"
+  },
+  {
+    "offset": "0x0F154A",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>が",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1556",
+    "max_bytes": 12,
+    "jp": "はいいろに なってるデフ",
+    "en": "turned gray!"
+  },
+  {
+    "offset": "0x0F1568",
+    "max_bytes": 10,
+    "jp": "これが<D3>タップ<D4>なの",
+    "en": "That's Tap"
+  },
+  {
+    "offset": "0x0F1574",
+    "max_bytes": 9,
+    "jp": "<D3>タップ<D4>している",
+    "en": "Tapped?"
+  },
+  {
+    "offset": "0x0F157F",
+    "max_bytes": 13,
+    "jp": "ナカマは なにもできないの",
+    "en": "It can't act!"
+  },
+  {
+    "offset": "0x0F1592",
+    "max_bytes": 10,
+    "jp": "<D3>アタック<D4>にいくと",
+    "en": "Attacking"
+  },
+  {
+    "offset": "0x0F159E",
+    "max_bytes": 8,
+    "jp": "<D3>タップ<D4>・・・",
+    "en": "Taps..."
+  },
+  {
+    "offset": "0x0F15A8",
+    "max_bytes": 12,
+    "jp": "おそわった きがするデフ",
+    "en": "I recall..."
+  },
+  {
+    "offset": "0x0F15B7",
+    "max_bytes": 6,
+    "jp": "いつ もとに",
+    "en": "When's"
+  },
+  {
+    "offset": "0x0F15BF",
+    "max_bytes": 7,
+    "jp": "もどるデフか?",
+    "en": "it end?"
+  },
+  {
+    "offset": "0x0F15CC",
+    "max_bytes": 11,
+    "jp": "つぎの タイゾーくんの",
+    "en": "Tap lasts"
+  },
+  {
+    "offset": "0x0F15D9",
+    "max_bytes": 11,
+    "jp": "ターンまで<D3>タップ<D4>は",
+    "en": "until your"
+  },
+  {
+    "offset": "0x0F15E6",
+    "max_bytes": 5,
+    "jp": "つづくわよ",
+    "en": "turn."
+  },
+  {
+    "offset": "0x0F15F1",
+    "max_bytes": 8,
+    "jp": "ふーん・・・デフ",
+    "en": "Hmm..."
+  },
+  {
+    "offset": "0x0F15FB",
+    "max_bytes": 8,
+    "jp": "ボクのターンじゃ",
+    "en": "Not my"
+  },
+  {
+    "offset": "0x0F1605",
+    "max_bytes": 6,
+    "jp": "ないデフから",
+    "en": "turn,"
+  },
+  {
+    "offset": "0x0F160D",
+    "max_bytes": 8,
+    "jp": "どうでもいいデフ",
+    "en": "oh well!"
+  },
+  {
+    "offset": "0x0F162E",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F1633",
+    "max_bytes": 9,
+    "jp": "<D3>タップ<D4>について",
+    "en": "got Tap"
+  },
+  {
+    "offset": "0x0F163E",
+    "max_bytes": 6,
+    "jp": "わかったかな",
+    "en": "now?"
+  },
+  {
+    "offset": "0x0F164A",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0F1654",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " Got!"
+  },
+  {
+    "offset": "0x0F166A",
+    "max_bytes": 10,
+    "jp": "いま タイゾーくんの",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F1676",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>が",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1682",
+    "max_bytes": 12,
+    "jp": "はいいろに なったでしょ",
+    "en": "turned gray"
+  },
+  {
+    "offset": "0x0F1691",
+    "max_bytes": 8,
+    "jp": "これが<D3>タップ<D4>",
+    "en": "It's Tap"
+  },
+  {
+    "offset": "0x0F169B",
+    "max_bytes": 10,
+    "jp": "<D3>タップ<D4>のナカマは",
+    "en": "Tap stops"
+  },
+  {
+    "offset": "0x0F16A7",
+    "max_bytes": 8,
+    "jp": "なにもできないの",
+    "en": "demons!"
+  },
+  {
+    "offset": "0x0F16B2",
+    "max_bytes": 12,
+    "jp": "<D3>アタック<D4>したナカマは",
+    "en": "Attackers"
+  },
+  {
+    "offset": "0x0F16C0",
+    "max_bytes": 11,
+    "jp": "<D3>タップ<D4>してしまうの",
+    "en": "get Tapped!"
+  },
+  {
+    "offset": "0x0F16D9",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "You"
+  },
+  {
+    "offset": "0x0F16E0",
+    "max_bytes": 11,
+    "jp": "のみこみが はやいね!",
+    "en": "learn fast!"
+  },
+  {
+    "offset": "0x0F16ED",
+    "max_bytes": 7,
+    "jp": "だれかさんとは",
+    "en": "Unlike"
+  },
+  {
+    "offset": "0x0F16F6",
+    "max_bytes": 5,
+    "jp": "おおちがい",
+    "en": "some!"
+  },
+  {
+    "offset": "0x0F1701",
+    "max_bytes": 8,
+    "jp": "ホントにそうデフ",
+    "en": "So true!"
+  },
+  {
+    "offset": "0x0F170B",
+    "max_bytes": 10,
+    "jp": "でも だれかさんって",
+    "en": "Wait, who"
+  },
+  {
+    "offset": "0x0F1717",
+    "max_bytes": 8,
+    "jp": "だれのことデフ?",
+    "en": "is that?"
+  },
+  {
+    "offset": "0x0F173B",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F1740",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>を",
+    "en": "summon"
+  },
+  {
+    "offset": "0x0F174A",
+    "max_bytes": 11,
+    "jp": "しょうかん してみてね",
+    "en": "Purson now!"
+  },
+  {
+    "offset": "0x0F1763",
+    "max_bytes": 12,
+    "jp": "こんどは タイゾーくんの",
+    "en": "Now Taizo"
+  },
+  {
+    "offset": "0x0F1771",
+    "max_bytes": 7,
+    "jp": "<D3>ブロック<D4>よ",
+    "en": "blocks!"
+  },
+  {
+    "offset": "0x0F177E",
+    "max_bytes": 7,
+    "jp": "えっと・・・・",
+    "en": "Um..."
+  },
+  {
+    "offset": "0x0F1787",
+    "max_bytes": 12,
+    "jp": "<D3>プールソン<D4>のHPって",
+    "en": "Purson's HP"
+  },
+  {
+    "offset": "0x0F1795",
+    "max_bytes": 9,
+    "jp": "<D3>2<D4>しかないデフ",
+    "en": "is only 2"
+  },
+  {
+    "offset": "0x0F17A1",
+    "max_bytes": 9,
+    "jp": "<D3>ブロック<D4>したら",
+    "en": "If I blk,"
+  },
+  {
+    "offset": "0x0F17AC",
+    "max_bytes": 9,
+    "jp": "まけてしまう デフ",
+    "en": "it loses!"
+  },
+  {
+    "offset": "0x0F17B8",
+    "max_bytes": 13,
+    "jp": "だから<D3>タンガタ・マヌ<D4>で",
+    "en": "So Tangata"
+  },
+  {
+    "offset": "0x0F17C7",
+    "max_bytes": 8,
+    "jp": "ブロックするのが",
+    "en": "blocking"
+  },
+  {
+    "offset": "0x0F17D1",
+    "max_bytes": 8,
+    "jp": "せいかい デフね",
+    "en": "is best!"
+  },
+  {
+    "offset": "0x0F17DC",
+    "max_bytes": 9,
+    "jp": "すごいデフ さすが",
+    "en": "Awesome!"
+  },
+  {
+    "offset": "0x0F17E7",
+    "max_bytes": 6,
+    "jp": "タイゾーくん",
+    "en": "Taizo"
+  },
+  {
+    "offset": "0x0F17EF",
+    "max_bytes": 9,
+    "jp": "さえてるデフ!!!",
+    "en": "is sharp!"
+  },
+  {
+    "offset": "0x0F1806",
+    "max_bytes": 12,
+    "jp": "ところが タイゾーくんの",
+    "en": "But Taizo's"
+  },
+  {
+    "offset": "0x0F1814",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1820",
+    "max_bytes": 10,
+    "jp": "<D3>タップ<D4>してるから",
+    "en": "is Tapped,"
+  },
+  {
+    "offset": "0x0F182C",
+    "max_bytes": 12,
+    "jp": "<D3>ブロック<D4>できないのよ",
+    "en": "can't block!"
+  },
+  {
+    "offset": "0x0F183E",
+    "max_bytes": 8,
+    "jp": "やっぱり ボクは",
+    "en": "Yep, I'm"
+  },
+  {
+    "offset": "0x0F1854",
+    "max_bytes": 6,
+    "jp": "・・・・え?",
+    "en": "..huh?"
+  },
+  {
+    "offset": "0x0F185F",
+    "max_bytes": 6,
+    "jp": "なんデフと?",
+    "en": "What?"
+  },
+  {
+    "offset": "0x0F186B",
+    "max_bytes": 6,
+    "jp": "だ・か・ら!",
+    "en": "I said"
+  },
+  {
+    "offset": "0x0F1873",
+    "max_bytes": 10,
+    "jp": "<D3>タップ<D4>のナカマは",
+    "en": "Tapped"
+  },
+  {
+    "offset": "0x0F187F",
+    "max_bytes": 10,
+    "jp": "なにも できないって",
+    "en": "ones can't"
+  },
+  {
+    "offset": "0x0F188B",
+    "max_bytes": 10,
+    "jp": "おしえてあげたでしょ",
+    "en": "do a thing"
+  },
+  {
+    "offset": "0x0F189B",
+    "max_bytes": 8,
+    "jp": "ほ,ほんとうデフ",
+    "en": "R-really"
+  },
+  {
+    "offset": "0x0F18A5",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F18B1",
+    "max_bytes": 12,
+    "jp": "<D3>ブロック<D4>できないデフ",
+    "en": "can't block?"
+  },
+  {
+    "offset": "0x0F18C3",
+    "max_bytes": 10,
+    "jp": "お,おしえてくれれば",
+    "en": "If you'd"
+  },
+  {
+    "offset": "0x0F18CF",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "said, no"
+  },
+  {
+    "offset": "0x0F18DB",
+    "max_bytes": 7,
+    "jp": "<D3>アタック<D4>に",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F18E4",
+    "max_bytes": 9,
+    "jp": "いかなかったデフ!",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0F18F3",
+    "max_bytes": 4,
+    "jp": "このまえ",
+    "en": "I"
+  },
+  {
+    "offset": "0x0F18F9",
+    "max_bytes": 12,
+    "jp": "おしえて あげたじゃない",
+    "en": "told you so!"
+  },
+  {
+    "offset": "0x0F191A",
+    "max_bytes": 7,
+    "jp": "どうしようか?",
+    "en": "So now?"
+  },
+  {
+    "offset": "0x0F1923",
+    "max_bytes": 10,
+    "jp": "<D3>ブロック<D4>しないと",
+    "en": "No Block,"
+  }
+]

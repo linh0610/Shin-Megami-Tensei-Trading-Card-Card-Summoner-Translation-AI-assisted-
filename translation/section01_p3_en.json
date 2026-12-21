@@ -1,0 +1,722 @@
+[
+  {
+    "offset": "0x0B8811",
+    "max_bytes": 11,
+    "jp": "つまり まけるが かち",
+    "en": "Lose to win"
+  },
+  {
+    "offset": "0x0B881E",
+    "max_bytes": 10,
+    "jp": "そう オレのかちだ!",
+    "en": "So I win!"
+  },
+  {
+    "offset": "0x0B882B",
+    "max_bytes": 4,
+    "jp": "これこそ",
+    "en": "My"
+  },
+  {
+    "offset": "0x0B8831",
+    "max_bytes": 10,
+    "jp": "オレのきゅうきょくの",
+    "en": "ultimate"
+  },
+  {
+    "offset": "0x0B883D",
+    "max_bytes": 8,
+    "jp": "バトルスタイルだ",
+    "en": "style!"
+  },
+  {
+    "offset": "0x0B8856",
+    "max_bytes": 6,
+    "jp": "いっただろう",
+    "en": "I said"
+  },
+  {
+    "offset": "0x0B885E",
+    "max_bytes": 9,
+    "jp": "ほんきで やるとな",
+    "en": "for real!"
+  },
+  {
+    "offset": "0x0B8879",
+    "max_bytes": 7,
+    "jp": "なんどやっても",
+    "en": "Always"
+  },
+  {
+    "offset": "0x0B8882",
+    "max_bytes": 8,
+    "jp": "おなじだ・・・・",
+    "en": "the same"
+  },
+  {
+    "offset": "0x0B888C",
+    "max_bytes": 10,
+    "jp": "おまえは このオレに",
+    "en": "Can't even"
+  },
+  {
+    "offset": "0x0B8898",
+    "max_bytes": 12,
+    "jp": "まけることすら できん!",
+    "en": "lose to me!"
+  },
+  {
+    "offset": "0x0B88B2",
+    "max_bytes": 4,
+    "jp": "どうした",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0B88B8",
+    "max_bytes": 8,
+    "jp": "オレにまけたのは",
+    "en": "Lost to"
+  },
+  {
+    "offset": "0x0B88C2",
+    "max_bytes": 11,
+    "jp": "やはり うんだったのか",
+    "en": "me by luck?"
+  },
+  {
+    "offset": "0x0B88E3",
+    "max_bytes": 5,
+    "jp": "このバトル",
+    "en": "You"
+  },
+  {
+    "offset": "0x0B88EA",
+    "max_bytes": 10,
+    "jp": "おまえのまけ・・・・",
+    "en": "lose..."
+  },
+  {
+    "offset": "0x0B88F6",
+    "max_bytes": 11,
+    "jp": "つまり まけるが かち",
+    "en": "Lose to win"
+  },
+  {
+    "offset": "0x0B8903",
+    "max_bytes": 11,
+    "jp": "そう おまえのかちだ!",
+    "en": "So you win!"
+  },
+  {
+    "offset": "0x0B8911",
+    "max_bytes": 3,
+    "jp": "これが",
+    "en": "My"
+  },
+  {
+    "offset": "0x0B8916",
+    "max_bytes": 10,
+    "jp": "オレのきゅうきょくの",
+    "en": "ultimate"
+  },
+  {
+    "offset": "0x0B8922",
+    "max_bytes": 8,
+    "jp": "バトルスタイルだ",
+    "en": "style!"
+  },
+  {
+    "offset": "0x0B892D",
+    "max_bytes": 13,
+    "jp": "いきなり オレにまけるとは",
+    "en": "Losing to me"
+  },
+  {
+    "offset": "0x0B893C",
+    "max_bytes": 11,
+    "jp": "おそろしいやつ・・・・",
+    "en": "How scary.."
+  },
+  {
+    "offset": "0x0B8949",
+    "max_bytes": 9,
+    "jp": "しんじられん・・・",
+    "en": "Unreal..."
+  },
+  {
+    "offset": "0x0B897E",
+    "max_bytes": 8,
+    "jp": "むむむ! やるな",
+    "en": "Hm! Good"
+  },
+  {
+    "offset": "0x0B8988",
+    "max_bytes": 9,
+    "jp": "オレのかちだ・・・",
+    "en": "I win..."
+  },
+  {
+    "offset": "0x0B8993",
+    "max_bytes": 9,
+    "jp": "オレに きんぼしを",
+    "en": "Gave me"
+  },
+  {
+    "offset": "0x0B899E",
+    "max_bytes": 6,
+    "jp": "つけるとはな",
+    "en": "a win!"
+  },
+  {
+    "offset": "0x0B89D1",
+    "max_bytes": 4,
+    "jp": "おまえに",
+    "en": "Take"
+  },
+  {
+    "offset": "0x0B89D7",
+    "max_bytes": 10,
+    "jp": "<D3>いちごフロスト<D4>を",
+    "en": "\"BerryFr\""
+  },
+  {
+    "offset": "0x0B89E3",
+    "max_bytes": 3,
+    "jp": "やろう",
+    "en": "now"
+  },
+  {
+    "offset": "0x0B89EC",
+    "max_bytes": 8,
+    "jp": "きかいが あれば",
+    "en": "If able,"
+  },
+  {
+    "offset": "0x0B89F6",
+    "max_bytes": 10,
+    "jp": "ハイランダーバトルを",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0B8A02",
+    "max_bytes": 8,
+    "jp": "たたかってやろう",
+    "en": "Battle!"
+  },
+  {
+    "offset": "0x0B8A9E",
+    "max_bytes": 7,
+    "jp": "カードバトルを",
+    "en": "To get"
+  },
+  {
+    "offset": "0x0B8AA7",
+    "max_bytes": 7,
+    "jp": "うまくなるには",
+    "en": "better,"
+  },
+  {
+    "offset": "0x0B8AB1",
+    "max_bytes": 4,
+    "jp": "じぶんが",
+    "en": "know"
+  },
+  {
+    "offset": "0x0B8AB7",
+    "max_bytes": 9,
+    "jp": "なにを したいのか",
+    "en": "what you"
+  },
+  {
+    "offset": "0x0B8AC2",
+    "max_bytes": 7,
+    "jp": "かんがえながら",
+    "en": "want as"
+  },
+  {
+    "offset": "0x0B8ACB",
+    "max_bytes": 8,
+    "jp": "プレイすることだ",
+    "en": "u play."
+  },
+  {
+    "offset": "0x0B8AD6",
+    "max_bytes": 3,
+    "jp": "はやく",
+    "en": "Go"
+  },
+  {
+    "offset": "0x0B8ADB",
+    "max_bytes": 13,
+    "jp": "じぶんの バトルスタイルを",
+    "en": "find your own"
+  },
+  {
+    "offset": "0x0B8AEA",
+    "max_bytes": 8,
+    "jp": "みつけることだな",
+    "en": "style!"
+  },
+  {
+    "offset": "0x0B8B06",
+    "max_bytes": 10,
+    "jp": "ひとつの しょうりに",
+    "en": "Don't rest"
+  },
+  {
+    "offset": "0x0B8B12",
+    "max_bytes": 13,
+    "jp": "うかれている ひまなどない",
+    "en": "on just 1 win"
+  },
+  {
+    "offset": "0x0B8B22",
+    "max_bytes": 5,
+    "jp": "オトコなら",
+    "en": "A man"
+  },
+  {
+    "offset": "0x0B8B29",
+    "max_bytes": 8,
+    "jp": "つぎのたたかいを",
+    "en": "seeks a"
+  },
+  {
+    "offset": "0x0B8B33",
+    "max_bytes": 11,
+    "jp": "もとめて さまようのだ",
+    "en": "new battle!"
+  },
+  {
+    "offset": "0x0B8B52",
+    "max_bytes": 9,
+    "jp": "ひよくな とちほど",
+    "en": "Rich soil"
+  },
+  {
+    "offset": "0x0B8B5D",
+    "max_bytes": 8,
+    "jp": "ざっそうがはえる",
+    "en": "is weedy"
+  },
+  {
+    "offset": "0x0B8B68",
+    "max_bytes": 7,
+    "jp": "つよくなるほど",
+    "en": "Strong"
+  },
+  {
+    "offset": "0x0B8B71",
+    "max_bytes": 11,
+    "jp": "わるく いわれるように",
+    "en": "folks get"
+  },
+  {
+    "offset": "0x0B8B7E",
+    "max_bytes": 5,
+    "jp": "なるものだ",
+    "en": "flak."
+  },
+  {
+    "offset": "0x0B8B9D",
+    "max_bytes": 8,
+    "jp": "おくびょうものは",
+    "en": "Cowards"
+  },
+  {
+    "offset": "0x0B8BA7",
+    "max_bytes": 11,
+    "jp": "いつも わるいことしか",
+    "en": "only expect"
+  },
+  {
+    "offset": "0x0B8BB4",
+    "max_bytes": 8,
+    "jp": "かんがえられない",
+    "en": "trouble."
+  },
+  {
+    "offset": "0x0B8BBF",
+    "max_bytes": 12,
+    "jp": "ほんとうに つよいものは",
+    "en": "The strong"
+  },
+  {
+    "offset": "0x0B8BCD",
+    "max_bytes": 11,
+    "jp": "けっかなど おそれずに",
+    "en": "play with"
+  },
+  {
+    "offset": "0x0B8BDA",
+    "max_bytes": 8,
+    "jp": "プレイするものだ",
+    "en": "no fear!"
+  },
+  {
+    "offset": "0x0B8BF8",
+    "max_bytes": 12,
+    "jp": "じぶんの みじゅくゆえの",
+    "en": "It hurts to"
+  },
+  {
+    "offset": "0x0B8C06",
+    "max_bytes": 5,
+    "jp": "あやまちは",
+    "en": "admit"
+  },
+  {
+    "offset": "0x0B8C0D",
+    "max_bytes": 11,
+    "jp": "みとめたく ないものだ",
+    "en": "mistakes."
+  },
+  {
+    "offset": "0x0B8C1B",
+    "max_bytes": 9,
+    "jp": "ひとつや ふたつの",
+    "en": "Forget a"
+  },
+  {
+    "offset": "0x0B8C26",
+    "max_bytes": 6,
+    "jp": "まけなんかに",
+    "en": "loss"
+  },
+  {
+    "offset": "0x0B8C2E",
+    "max_bytes": 5,
+    "jp": "こだわるな",
+    "en": "or 2!"
+  },
+  {
+    "offset": "0x0B8C36",
+    "max_bytes": 13,
+    "jp": "オトコは もっと おおきく",
+    "en": "A man lives"
+  },
+  {
+    "offset": "0x0B8C45",
+    "max_bytes": 6,
+    "jp": "いきるものだ",
+    "en": "boldly"
+  },
+  {
+    "offset": "0x0B8C5F",
+    "max_bytes": 11,
+    "jp": "オトコなら どうしても",
+    "en": "Some fights"
+  },
+  {
+    "offset": "0x0B8C6C",
+    "max_bytes": 10,
+    "jp": "まけられない ときが",
+    "en": "a man must"
+  },
+  {
+    "offset": "0x0B8C78",
+    "max_bytes": 5,
+    "jp": "あるものだ",
+    "en": "win."
+  },
+  {
+    "offset": "0x0B8C8B",
+    "max_bytes": 7,
+    "jp": "オトコにとって",
+    "en": "Strong"
+  },
+  {
+    "offset": "0x0B8C94",
+    "max_bytes": 8,
+    "jp": "つよいものだけが",
+    "en": "men make"
+  },
+  {
+    "offset": "0x0B8C9E",
+    "max_bytes": 10,
+    "jp": "しんの とも となる",
+    "en": "true pals"
+  },
+  {
+    "offset": "0x0B8CAB",
+    "max_bytes": 5,
+    "jp": "おまえには",
+    "en": "Got"
+  },
+  {
+    "offset": "0x0B8CB2",
+    "max_bytes": 11,
+    "jp": "ほんとうの ともだちが",
+    "en": "a true"
+  },
+  {
+    "offset": "0x0B8CBF",
+    "max_bytes": 4,
+    "jp": "いるか?",
+    "en": "pal?"
+  },
+  {
+    "offset": "0x0B8CD9",
+    "max_bytes": 11,
+    "jp": "いみのない バトルなど",
+    "en": "No duel is"
+  },
+  {
+    "offset": "0x0B8CE6",
+    "max_bytes": 5,
+    "jp": "ありえない",
+    "en": "vain."
+  },
+  {
+    "offset": "0x0B8CEE",
+    "max_bytes": 10,
+    "jp": "いみのない ものなど",
+    "en": "Just as"
+  },
+  {
+    "offset": "0x0B8CFA",
+    "max_bytes": 10,
+    "jp": "そんざい しないのと",
+    "en": "nothing"
+  },
+  {
+    "offset": "0x0B8D06",
+    "max_bytes": 7,
+    "jp": "おなじようにな",
+    "en": "is vain"
+  },
+  {
+    "offset": "0x0B8D27",
+    "max_bytes": 7,
+    "jp": "オトコにとって",
+    "en": "Strong"
+  },
+  {
+    "offset": "0x0B8D30",
+    "max_bytes": 8,
+    "jp": "つよいものだけが",
+    "en": "men make"
+  },
+  {
+    "offset": "0x0B8D3A",
+    "max_bytes": 9,
+    "jp": "しんの ともとなる",
+    "en": "true pals"
+  },
+  {
+    "offset": "0x0B8D46",
+    "max_bytes": 5,
+    "jp": "おまえには",
+    "en": "Got"
+  },
+  {
+    "offset": "0x0B8D4D",
+    "max_bytes": 11,
+    "jp": "ほんとうの ともだちが",
+    "en": "a true"
+  },
+  {
+    "offset": "0x0B8D5A",
+    "max_bytes": 4,
+    "jp": "いるか?",
+    "en": "pal?"
+  },
+  {
+    "offset": "0x0B8D7A",
+    "max_bytes": 9,
+    "jp": "いま メガネのコが",
+    "en": "That kid"
+  },
+  {
+    "offset": "0x0B8D85",
+    "max_bytes": 9,
+    "jp": "すごい スピードで",
+    "en": "in specs"
+  },
+  {
+    "offset": "0x0B8D90",
+    "max_bytes": 8,
+    "jp": "はしっていったな",
+    "en": "zoomed!"
+  },
+  {
+    "offset": "0x0B8D9B",
+    "max_bytes": 9,
+    "jp": "あの スピードなら",
+    "en": "So fast,"
+  },
+  {
+    "offset": "0x0B8DA6",
+    "max_bytes": 12,
+    "jp": "せかいを ねらえるかもな",
+    "en": "world-class!"
+  },
+  {
+    "offset": "0x0B8DC9",
+    "max_bytes": 8,
+    "jp": "さっきのことか?",
+    "en": "Earlier?"
+  },
+  {
+    "offset": "0x0B8DD3",
+    "max_bytes": 9,
+    "jp": "きに するな・・・",
+    "en": "Forget it"
+  },
+  {
+    "offset": "0x0B8DDE",
+    "max_bytes": 9,
+    "jp": "・・・・・・・・・",
+    "en": "........."
+  },
+  {
+    "offset": "0x0B8DEA",
+    "max_bytes": 13,
+    "jp": "アリーナにいる ヤツラには",
+    "en": "Arena folks"
+  },
+  {
+    "offset": "0x0B8DF9",
+    "max_bytes": 12,
+    "jp": "アクマが でていたときに",
+    "en": "never once"
+  },
+  {
+    "offset": "0x0B8E07",
+    "max_bytes": 11,
+    "jp": "いちども あっていない",
+    "en": "met a demon"
+  },
+  {
+    "offset": "0x0B8E14",
+    "max_bytes": 13,
+    "jp": "そう おもっただけだ・・・",
+    "en": "I thought..."
+  },
+  {
+    "offset": "0x0B8E8B",
+    "max_bytes": 3,
+    "jp": "そうか",
+    "en": "Oh,"
+  },
+  {
+    "offset": "0x0B8E90",
+    "max_bytes": 12,
+    "jp": "やっぱり アクマだったか",
+    "en": "a demon, huh"
+  },
+  {
+    "offset": "0x0B8E9E",
+    "max_bytes": 12,
+    "jp": "オレの にらんだとおりだ",
+    "en": "As I thought"
+  },
+  {
+    "offset": "0x0B8EAD",
+    "max_bytes": 12,
+    "jp": "てがらは おまえのものだ",
+    "en": "Your glory."
+  },
+  {
+    "offset": "0x0B8EBB",
+    "max_bytes": 6,
+    "jp": "よくやったな",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0B8ECF",
+    "max_bytes": 8,
+    "jp": "めいよの みちは",
+    "en": "Honor"
+  },
+  {
+    "offset": "0x0B8ED9",
+    "max_bytes": 9,
+    "jp": "ひじょうに せまい",
+    "en": "is narrow"
+  },
+  {
+    "offset": "0x0B8EE5",
+    "max_bytes": 9,
+    "jp": "ふたりで ならんで",
+    "en": "No room"
+  },
+  {
+    "offset": "0x0B8EF0",
+    "max_bytes": 12,
+    "jp": "とおれる よゆうなどない",
+    "en": "for two here"
+  },
+  {
+    "offset": "0x0B8EFE",
+    "max_bytes": 12,
+    "jp": "それを わすれないことだ",
+    "en": "Never forget"
+  },
+  {
+    "offset": "0x0B8F18",
+    "max_bytes": 8,
+    "jp": "サマナーのかちは",
+    "en": "Summoner"
+  },
+  {
+    "offset": "0x0B8F22",
+    "max_bytes": 11,
+    "jp": "はいぼくを どのように",
+    "en": "worth is"
+  },
+  {
+    "offset": "0x0B8F2F",
+    "max_bytes": 10,
+    "jp": "しょうりに かえるか",
+    "en": "how u flip"
+  },
+  {
+    "offset": "0x0B8F3B",
+    "max_bytes": 12,
+    "jp": "そのすがたに あるものだ",
+    "en": "loss to win."
+  },
+  {
+    "offset": "0x0B8F4D",
+    "max_bytes": 4,
+    "jp": "ところで",
+    "en": "Say,"
+  },
+  {
+    "offset": "0x0B8F53",
+    "max_bytes": 7,
+    "jp": "サマナーたちと",
+    "en": "beat a"
+  },
+  {
+    "offset": "0x0B8F5C",
+    "max_bytes": 13,
+    "jp": "たたかってかつと カードが",
+    "en": "Summoner to"
+  },
+  {
+    "offset": "0x0B8F6B",
+    "max_bytes": 9,
+    "jp": "もらえることがある",
+    "en": "win cards"
+  },
+  {
+    "offset": "0x0B8F77",
+    "max_bytes": 10,
+    "jp": "そのサマナーからしか",
+    "en": "Some cards"
+  },
+  {
+    "offset": "0x0B8F83",
+    "max_bytes": 9,
+    "jp": "もらえないカードも",
+    "en": "only they"
+  },
+  {
+    "offset": "0x0B8F8E",
+    "max_bytes": 9,
+    "jp": "あるらしい・・・・",
+    "en": "can give."
+  }
+]

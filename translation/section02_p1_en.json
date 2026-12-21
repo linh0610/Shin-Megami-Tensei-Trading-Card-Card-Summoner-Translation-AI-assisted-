@@ -1,0 +1,314 @@
+[
+  {
+    "offset": "0x0B9DEA",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くん!",
+    "en": "Wait"
+  },
+  {
+    "offset": "0x0B9DF0",
+    "max_bytes": 3,
+    "jp": "まって",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B9DF6",
+    "max_bytes": 3,
+    "jp": "そとで",
+    "en": "The"
+  },
+  {
+    "offset": "0x0B9DFB",
+    "max_bytes": 9,
+    "jp": "タイゾーくんたちが",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0B9E06",
+    "max_bytes": 12,
+    "jp": "アクマに つかまってるの",
+    "en": "got Taizo&co"
+  },
+  {
+    "offset": "0x0B9E15",
+    "max_bytes": 4,
+    "jp": "おねがい",
+    "en": "Go"
+  },
+  {
+    "offset": "0x0B9E1B",
+    "max_bytes": 12,
+    "jp": "はやく たすけてあげて!",
+    "en": "out & help!"
+  },
+  {
+    "offset": "0x0B9E54",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>.."
+  },
+  {
+    "offset": "0x0B9E5A",
+    "max_bytes": 7,
+    "jp": "つかれたでしょ",
+    "en": "Tired?"
+  },
+  {
+    "offset": "0x0B9E63",
+    "max_bytes": 8,
+    "jp": "すこし ロビーで",
+    "en": "Rest in"
+  },
+  {
+    "offset": "0x0B9E6D",
+    "max_bytes": 8,
+    "jp": "やすみましょうよ",
+    "en": "lobby?"
+  },
+  {
+    "offset": "0x0B9ECF",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くん!",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B9EF0",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "You"
+  },
+  {
+    "offset": "0x0B9EF6",
+    "max_bytes": 8,
+    "jp": "もう じゅうぶん",
+    "en": "fought"
+  },
+  {
+    "offset": "0x0B9F00",
+    "max_bytes": 6,
+    "jp": "たたかったわ",
+    "en": "enough"
+  },
+  {
+    "offset": "0x0B9F09",
+    "max_bytes": 8,
+    "jp": "すこし ロビーで",
+    "en": "Rest in"
+  },
+  {
+    "offset": "0x0B9F13",
+    "max_bytes": 8,
+    "jp": "やすみましょうよ",
+    "en": "lobby?"
+  },
+  {
+    "offset": "0x0B9F9C",
+    "max_bytes": 8,
+    "jp": "わたしのニセモノ",
+    "en": "My fake"
+  },
+  {
+    "offset": "0x0B9FA6",
+    "max_bytes": 8,
+    "jp": "ここに はいって",
+    "en": "went in"
+  },
+  {
+    "offset": "0x0B9FB0",
+    "max_bytes": 8,
+    "jp": "いったわ・・・・",
+    "en": "here..."
+  },
+  {
+    "offset": "0x0B9FBB",
+    "max_bytes": 8,
+    "jp": "なかに はいるの",
+    "en": "Going in"
+  },
+  {
+    "offset": "0x0B9FC5",
+    "max_bytes": 4,
+    "jp": "ちょっと",
+    "en": "is a"
+  },
+  {
+    "offset": "0x0B9FCB",
+    "max_bytes": 12,
+    "jp": "キミが わるいわ・・・・",
+    "en": "bit eerie..."
+  },
+  {
+    "offset": "0x0BA009",
+    "max_bytes": 4,
+    "jp": "ゴメンね",
+    "en": "Sry,"
+  },
+  {
+    "offset": "0x0BA00F",
+    "max_bytes": 7,
+    "jp": "わたし 1Fで",
+    "en": "waiting"
+  },
+  {
+    "offset": "0x0BA018",
+    "max_bytes": 4,
+    "jp": "まってる",
+    "en": "on1F"
+  },
+  {
+    "offset": "0x0BA01E",
+    "max_bytes": 7,
+    "jp": "きを つけてね",
+    "en": "Be safe"
+  },
+  {
+    "offset": "0x0BA03C",
+    "max_bytes": 7,
+    "jp": "ムリしないでね",
+    "en": "Go easy"
+  },
+  {
+    "offset": "0x0BA167",
+    "max_bytes": 3,
+    "jp": "そとで",
+    "en": "The"
+  },
+  {
+    "offset": "0x0BA16C",
+    "max_bytes": 9,
+    "jp": "タイゾーくんたちが",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0BA177",
+    "max_bytes": 12,
+    "jp": "アクマに つかまってるの",
+    "en": "got Taizo&co"
+  },
+  {
+    "offset": "0x0BA186",
+    "max_bytes": 4,
+    "jp": "おねがい",
+    "en": "Go"
+  },
+  {
+    "offset": "0x0BA18C",
+    "max_bytes": 12,
+    "jp": "はやく たすけてあげて!",
+    "en": "out & help!"
+  },
+  {
+    "offset": "0x0BA19B",
+    "max_bytes": 9,
+    "jp": "きっと ひどいめに",
+    "en": "They must"
+  },
+  {
+    "offset": "0x0BA1A6",
+    "max_bytes": 5,
+    "jp": "あってるに",
+    "en": "be in"
+  },
+  {
+    "offset": "0x0BA1AD",
+    "max_bytes": 7,
+    "jp": "ちがいないの!",
+    "en": "danger!"
+  },
+  {
+    "offset": "0x0BA1D3",
+    "max_bytes": 4,
+    "jp": "おまえは",
+    "en": "Did"
+  },
+  {
+    "offset": "0x0BA1D9",
+    "max_bytes": 6,
+    "jp": "なかに いる",
+    "en": "u talk"
+  },
+  {
+    "offset": "0x0BA1E1",
+    "max_bytes": 6,
+    "jp": "れんちゅうと",
+    "en": "inside"
+  },
+  {
+    "offset": "0x0BA1E9",
+    "max_bytes": 6,
+    "jp": "はなしたか?",
+    "en": "yet?"
+  },
+  {
+    "offset": "0x0BA1F2",
+    "max_bytes": 4,
+    "jp": "はなしに",
+    "en": "Best"
+  },
+  {
+    "offset": "0x0BA1F8",
+    "max_bytes": 8,
+    "jp": "いってみることだ",
+    "en": "go talk!"
+  },
+  {
+    "offset": "0x0BA20E",
+    "max_bytes": 6,
+    "jp": "おい おまえ",
+    "en": "Hey u,"
+  },
+  {
+    "offset": "0x0BA216",
+    "max_bytes": 10,
+    "jp": "ほんとうに アクマが",
+    "en": "are demons"
+  },
+  {
+    "offset": "0x0BA222",
+    "max_bytes": 7,
+    "jp": "いなくなったと",
+    "en": "really"
+  },
+  {
+    "offset": "0x0BA22B",
+    "max_bytes": 9,
+    "jp": "おもっているのか?",
+    "en": "all gone?"
+  },
+  {
+    "offset": "0x0BA237",
+    "max_bytes": 10,
+    "jp": "オレのカンでは・・・",
+    "en": "My gut..."
+  },
+  {
+    "offset": "0x0BA243",
+    "max_bytes": 10,
+    "jp": "あの めつき・・・・",
+    "en": "That look."
+  },
+  {
+    "offset": "0x0BA250",
+    "max_bytes": 10,
+    "jp": "いや なんでもないぜ",
+    "en": "Nevermind."
+  },
+  {
+    "offset": "0x0BA25C",
+    "max_bytes": 12,
+    "jp": "アクマが いなくなったと",
+    "en": "Think demons"
+  },
+  {
+    "offset": "0x0BA26A",
+    "max_bytes": 7,
+    "jp": "おもってるなら",
+    "en": "left?"
+  },
+  {
+    "offset": "0x0BA273",
+    "max_bytes": 12,
+    "jp": "それは それでいいかもな",
+    "en": "That's fine."
+  }
+]
