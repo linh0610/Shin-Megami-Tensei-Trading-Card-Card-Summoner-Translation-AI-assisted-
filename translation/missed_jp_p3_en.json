@@ -1,0 +1,482 @@
+[
+  {
+    "offset": "0x0E604A",
+    "max_bytes": 9,
+    "jp": "ゆずらないもんね[F0]",
+    "en": "No way!"
+  },
+  {
+    "offset": "0x0E60B4",
+    "max_bytes": 9,
+    "jp": "ゆずらないもんね[F0]",
+    "en": "No way!"
+  },
+  {
+    "offset": "0x0E65AF",
+    "max_bytes": 7,
+    "jp": "かったるいな[F0]",
+    "en": "A drag."
+  },
+  {
+    "offset": "0x0E66DC",
+    "max_bytes": 5,
+    "jp": "やるのか[F0]",
+    "en": "Duel?"
+  },
+  {
+    "offset": "0x0E66E3",
+    "max_bytes": 7,
+    "jp": "かったり[F0]な[F0]",
+    "en": "Drag..."
+  },
+  {
+    "offset": "0x0E6723",
+    "max_bytes": 6,
+    "jp": "だるかった[F0]",
+    "en": "Dull."
+  },
+  {
+    "offset": "0x0E6754",
+    "max_bytes": 8,
+    "jp": "かったるかった[F0]",
+    "en": "So dull."
+  },
+  {
+    "offset": "0x0E67E1",
+    "max_bytes": 8,
+    "jp": "かったるかった[F0]",
+    "en": "So dull."
+  },
+  {
+    "offset": "0x0E6809",
+    "max_bytes": 11,
+    "jp": "てかげん したんだぜ[F0]",
+    "en": "I went easy"
+  },
+  {
+    "offset": "0x0E6886",
+    "max_bytes": 7,
+    "jp": "かったるいな[F0]",
+    "en": "A drag."
+  },
+  {
+    "offset": "0x0E6E3C",
+    "max_bytes": 5,
+    "jp": "よわいわ[F0]",
+    "en": "Weak!"
+  },
+  {
+    "offset": "0x0E76B2",
+    "max_bytes": 7,
+    "jp": "つよいんだな[F0]",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0E7785",
+    "max_bytes": 7,
+    "jp": "しょうぶだぞ[F0]",
+    "en": "A duel!"
+  },
+  {
+    "offset": "0x0E77F3",
+    "max_bytes": 3,
+    "jp": "ほへ[F0]",
+    "en": "Huh"
+  },
+  {
+    "offset": "0x0E78B6",
+    "max_bytes": 5,
+    "jp": "つよいぞ[F0]",
+    "en": "Tough"
+  },
+  {
+    "offset": "0x0E7BC7",
+    "max_bytes": 3,
+    "jp": "ふぅ[F0]",
+    "en": "Hah"
+  },
+  {
+    "offset": "0x0E7D02",
+    "max_bytes": 9,
+    "jp": "  [F0]だい5かん[F0]",
+    "en": "  Vol. 5"
+  },
+  {
+    "offset": "0x0E7E6B",
+    "max_bytes": 5,
+    "jp": "なんだよ[F0]",
+    "en": "What?"
+  },
+  {
+    "offset": "0x0E7F41",
+    "max_bytes": 8,
+    "jp": "かったるいなあ[F0]",
+    "en": "A drag.."
+  },
+  {
+    "offset": "0x0E8050",
+    "max_bytes": 8,
+    "jp": "かったるかった[F0]",
+    "en": "So dull."
+  },
+  {
+    "offset": "0x0E8078",
+    "max_bytes": 11,
+    "jp": "てかげん したんだぜ[F0]",
+    "en": "I went easy"
+  },
+  {
+    "offset": "0x0E80A7",
+    "max_bytes": 7,
+    "jp": "かったるいな[F0]",
+    "en": "A drag."
+  },
+  {
+    "offset": "0x0E8149",
+    "max_bytes": 3,
+    "jp": "ほへ[F0]",
+    "en": "Huh"
+  },
+  {
+    "offset": "0x0E818E",
+    "max_bytes": 8,
+    "jp": "ちょーだいねー[F2]",
+    "en": "Gimme!"
+  },
+  {
+    "offset": "0x0E81D2",
+    "max_bytes": 3,
+    "jp": "ふ[F0]ん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0E82D4",
+    "max_bytes": 3,
+    "jp": "ほへ[F0]",
+    "en": "Huh"
+  },
+  {
+    "offset": "0x0E8353",
+    "max_bytes": 13,
+    "jp": "とっくん してるんですな[F0]",
+    "en": "Training, eh?"
+  },
+  {
+    "offset": "0x0E83DE",
+    "max_bytes": 11,
+    "jp": "いってみるん ですな[F0]",
+    "en": "Going, huh?"
+  },
+  {
+    "offset": "0x0E84B0",
+    "max_bytes": 8,
+    "jp": "たのしみですな[F0]",
+    "en": "Fun, eh?"
+  },
+  {
+    "offset": "0x0E856D",
+    "max_bytes": 8,
+    "jp": "たのしみですな[F0]",
+    "en": "Fun, eh?"
+  },
+  {
+    "offset": "0x0E87C5",
+    "max_bytes": 6,
+    "jp": "まいったな[F0]",
+    "en": "Oh no."
+  },
+  {
+    "offset": "0x0E8A08",
+    "max_bytes": 3,
+    "jp": "ふぅ[F0]",
+    "en": "Hah"
+  },
+  {
+    "offset": "0x0E8A6E",
+    "max_bytes": 8,
+    "jp": "かてないんだろ[F0]",
+    "en": "Losing?"
+  },
+  {
+    "offset": "0x0E8AAE",
+    "max_bytes": 12,
+    "jp": "なにか おなやみですな[F0]",
+    "en": "Got trouble?"
+  },
+  {
+    "offset": "0x0E8B2F",
+    "max_bytes": 6,
+    "jp": "なんですな[F0]",
+    "en": "I see."
+  },
+  {
+    "offset": "0x0E8B88",
+    "max_bytes": 8,
+    "jp": "まけてるですな[F0]",
+    "en": "Losing?"
+  },
+  {
+    "offset": "0x0E95FB",
+    "max_bytes": 5,
+    "jp": "んっん[F0]?",
+    "en": "Ahem?"
+  },
+  {
+    "offset": "0x0E9602",
+    "max_bytes": 6,
+    "jp": "きこえんぞ[F0]",
+    "en": "Louder"
+  },
+  {
+    "offset": "0x0E960A",
+    "max_bytes": 11,
+    "jp": "へんじが きこえんぞ[F0]",
+    "en": "Speak up!"
+  },
+  {
+    "offset": "0x0E9651",
+    "max_bytes": 9,
+    "jp": "ん[F0]なんだって[F0]?",
+    "en": "Say what?"
+  },
+  {
+    "offset": "0x0E966E",
+    "max_bytes": 7,
+    "jp": "ん[F0] よろしい",
+    "en": "Mm, ok."
+  },
+  {
+    "offset": "0x0E9880",
+    "max_bytes": 5,
+    "jp": "なんだよ[F0]",
+    "en": "What?"
+  },
+  {
+    "offset": "0x0E9A50",
+    "max_bytes": 10,
+    "jp": "オラを よんだのか[F0]",
+    "en": "Called me?"
+  },
+  {
+    "offset": "0x0E9A9E",
+    "max_bytes": 6,
+    "jp": "よわいぞぉ[F0]",
+    "en": "Weak.."
+  },
+  {
+    "offset": "0x0E9AA7",
+    "max_bytes": 4,
+    "jp": "どうだ[F0]",
+    "en": "See?"
+  },
+  {
+    "offset": "0x0E9C23",
+    "max_bytes": 7,
+    "jp": "つよいんだな[F0]",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0E9F1A",
+    "max_bytes": 8,
+    "jp": "いわないからな[F0]",
+    "en": "I won't."
+  },
+  {
+    "offset": "0x0E9F32",
+    "max_bytes": 12,
+    "jp": "なんとか なったんだぞ[F0]",
+    "en": "It worked!"
+  },
+  {
+    "offset": "0x0EC4CB",
+    "max_bytes": 8,
+    "jp": "へえ[F0] やっぱり",
+    "en": "I knew!"
+  },
+  {
+    "offset": "0x0EC959",
+    "max_bytes": 8,
+    "jp": "いっちゃったよ[F0]",
+    "en": "Gone..."
+  },
+  {
+    "offset": "0x0ECB1C",
+    "max_bytes": 5,
+    "jp": "すごぉ[F0]い",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0ECB4E",
+    "max_bytes": 4,
+    "jp": "な[F0]んだ",
+    "en": "Huh."
+  },
+  {
+    "offset": "0x0ECB54",
+    "max_bytes": 9,
+    "jp": "ぜんぜん よわ[F0]い",
+    "en": "Too weak!"
+  },
+  {
+    "offset": "0x0ECBB0",
+    "max_bytes": 5,
+    "jp": "すごぉ[F0]い",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0ED005",
+    "max_bytes": 7,
+    "jp": "にいちゃんよ[F0]",
+    "en": "Hey bro"
+  },
+  {
+    "offset": "0x0ED01B",
+    "max_bytes": 4,
+    "jp": "くれよ[F0]",
+    "en": "Give"
+  },
+  {
+    "offset": "0x0EDD6D",
+    "max_bytes": 5,
+    "jp": "がんばろ[F0]",
+    "en": "Try!"
+  },
+  {
+    "offset": "0x0EDDDE",
+    "max_bytes": 8,
+    "jp": "まけちゃったぁ[F0]",
+    "en": "I lost.."
+  },
+  {
+    "offset": "0x0EE65F",
+    "max_bytes": 8,
+    "jp": "つよかったのね[F0]",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0EEDB3",
+    "max_bytes": 9,
+    "jp": "でもぉ ぜんぜん[F0]",
+    "en": "But, no!"
+  },
+  {
+    "offset": "0x0EEE01",
+    "max_bytes": 11,
+    "jp": "することになったのぉ[F0]",
+    "en": "I have to!"
+  },
+  {
+    "offset": "0x0EEE46",
+    "max_bytes": 7,
+    "jp": "つよいのよぉ[F0]",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0EEE78",
+    "max_bytes": 9,
+    "jp": "もうつかれたよぉ[F0]",
+    "en": "So tired!"
+  },
+  {
+    "offset": "0x0EEF3F",
+    "max_bytes": 6,
+    "jp": "よわいから[F0]",
+    "en": "Weak.."
+  },
+  {
+    "offset": "0x0EEF7F",
+    "max_bytes": 8,
+    "jp": "いっちゃったよ[F0]",
+    "en": "Gone..."
+  },
+  {
+    "offset": "0x0EF020",
+    "max_bytes": 5,
+    "jp": "すごぉ[F0]い",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0EF298",
+    "max_bytes": 9,
+    "jp": "  [F0]だい4かん[F0]",
+    "en": "  Vol. 4"
+  },
+  {
+    "offset": "0x0F0762",
+    "max_bytes": 11,
+    "jp": "3[F9]M[F9]1 とあるよね",
+    "en": "See 3 M 1?"
+  },
+  {
+    "offset": "0x0F1087",
+    "max_bytes": 7,
+    "jp": "それだけかな[F0]",
+    "en": "All?"
+  },
+  {
+    "offset": "0x0F3F88",
+    "max_bytes": 12,
+    "jp": "よ[F0]く かんがえてみてね",
+    "en": "Think hard!"
+  },
+  {
+    "offset": "0x0F5C18",
+    "max_bytes": 10,
+    "jp": "2[DB]3で ごうけいが",
+    "en": "2+3 totals"
+  },
+  {
+    "offset": "0x0F5D1C",
+    "max_bytes": 4,
+    "jp": "で・も[F2]",
+    "en": "But!"
+  },
+  {
+    "offset": "0x0F6108",
+    "max_bytes": 12,
+    "jp": "1[F9]M[F9]2 とあるでしょ",
+    "en": "See 1 M 2?"
+  },
+  {
+    "offset": "0x0F68B4",
+    "max_bytes": 10,
+    "jp": "みぎの [D3]1[D4]はHP",
+    "en": "[1] is HP"
+  },
+  {
+    "offset": "0x0F709C",
+    "max_bytes": 5,
+    "jp": "ぶぁ[F0]っか",
+    "en": "Fool!"
+  },
+  {
+    "offset": "0x0F74E0",
+    "max_bytes": 13,
+    "jp": "がんばって だしてみろよ[F0]",
+    "en": "Summon it!"
+  },
+  {
+    "offset": "0x0F7727",
+    "max_bytes": 10,
+    "jp": "し,しまったぁ[F0]!!",
+    "en": "Oh, shoot!"
+  },
+  {
+    "offset": "0x0FA4B7",
+    "max_bytes": 8,
+    "jp": "たよりないぜぇ[F0]",
+    "en": "No help!"
+  },
+  {
+    "offset": "0x0FA68F",
+    "max_bytes": 5,
+    "jp": "うっひょ[F0]",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0FA8CC",
+    "max_bytes": 8,
+    "jp": "よかったかもな[F0]",
+    "en": "Not bad."
+  }
+]

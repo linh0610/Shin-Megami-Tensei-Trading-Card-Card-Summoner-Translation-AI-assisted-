@@ -28,5 +28,10 @@
     "offset": "0x0147C9",
     "max_bytes": 91,
     "en": "\n\n  \"My friend Midori\n\n  should be at\n\n  the Academy...\"\n\n\n  <P> went\n\n  to visit Midori."
+  },
+  {
+    "offset": "0x00C22E",
+    "max_bytes": 10,
+    "en": "No losing!"
   }
 ]

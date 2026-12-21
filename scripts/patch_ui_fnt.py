@@ -22,13 +22,16 @@ FONT_5X7: dict[str, list[str]] = {
     "N": ["#...#", "##..#", "#.#.#", "#..##", "#...#", "#...#", "#...#"],
     "O": [".###.", "#...#", "#...#", "#...#", "#...#", "#...#", ".###."],
     "P": ["####.", "#...#", "#...#", "####.", "#....", "#....", "#...."],
+    "Q": [".###.", "#...#", "#...#", "#...#", "#.#.#", "#..#.", ".##.#"],
     "R": ["####.", "#...#", "#...#", "####.", "#.#..", "#..#.", "#...#"],
     "S": [".####", "#....", "#....", ".###.", "....#", "....#", "####."],
     "T": ["#####", "..#..", "..#..", "..#..", "..#..", "..#..", "..#.."],
     "U": ["#...#", "#...#", "#...#", "#...#", "#...#", "#...#", ".###."],
     "V": ["#...#", "#...#", "#...#", "#...#", ".#.#.", ".#.#.", "..#.."],
     "W": ["#...#", "#...#", "#...#", "#...#", "#.#.#", "##.##", "#...#"],
+    "X": ["#...#", "#...#", ".#.#.", "..#..", ".#.#.", "#...#", "#...#"],
     "Y": ["#...#", "#...#", ".#.#.", "..#..", "..#..", "..#..", "..#.."],
+    "Z": ["#####", "....#", "...#.", "..#..", ".#...", "#....", "#####"],
     "1": [".#.", "##.", ".#.", ".#.", ".#.", ".#.", "###"],
     "2": [".###.", "#...#", "....#", "..##.", ".#...", "#....", "#####"],
     "!": ["#", "#", "#", "#", "#", ".", "#"],
@@ -211,6 +214,10 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
     draw_text(canvas, "WIN!", 59, 169, fg=1, outline=None, spacing=1, scale_x=1, scale_y=2)
     clear_rect(canvas, 88, 168, 32, 16, bg=3)
     draw_text(canvas, "LOSE", 92, 169, fg=2, outline=None, spacing=1, scale_x=1, scale_y=2)
+    clear_rect(canvas, 16, 168, 40, 8, bg=3)
+    draw_text(canvas, "QUOTE", 21, 168, fg=0, outline=None, spacing=1)
+    clear_rect(canvas, 16, 176, 16, 8, bg=0)
+    draw_text(canvas, "DK", 18, 176, fg=3, outline=None, spacing=1)
     _commit_ns(rom_bytes, hdr, "name.fnt", canvas_to_bytes(canvas, len(raw) // 16))
     count += 1
 
@@ -250,12 +257,20 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
     _commit_ns(rom_bytes, hdr, "deckbank.fnt", canvas_to_bytes(canvas, len(raw) // 16))
     count += 1
 
-    # 7. shop.fnt @ 0x068F8E (SHOP header only; preserve 0123456789 price digits on row 8!)
+    # 7. shop.fnt @ 0x068F8E (SHOP / SINGLE / ATTR PACK / BOOSTER / EXIT; preserve price digits on row 8!)
     hdr = 0x068F8E
     raw = decompress_ns(bytes(rom_bytes), hdr)
     canvas = bytes_to_canvas(raw, cols=16)
     clear_rect(canvas, 0, 8, 56, 8, bg=2)
     draw_text(canvas, "SHOP", 15, 8, fg=3, outline=None, spacing=1)
+    clear_rect(canvas, 0, 80, 64, 8, bg=0)
+    draw_text(canvas, "SINGLE", 14, 80, fg=3, outline=None, spacing=1)
+    clear_rect(canvas, 0, 88, 88, 8, bg=0)
+    draw_text(canvas, "ATTR PACK", 16, 88, fg=3, outline=None, spacing=1)
+    clear_rect(canvas, 0, 120, 64, 8, bg=0)
+    draw_text(canvas, "BOOSTER", 11, 120, fg=3, outline=None, spacing=1)
+    clear_rect(canvas, 68, 120, 44, 8, bg=0)
+    draw_text(canvas, "EXIT", 78, 120, fg=3, outline=None, spacing=1)
     _commit_ns(rom_bytes, hdr, "shop.fnt", canvas_to_bytes(canvas, len(raw) // 16))
     count += 1
 
