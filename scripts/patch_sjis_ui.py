@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Patch standard Shift-JIS (CP932) battle choice & UI menu strings in Banks 0x01, 0x02, and 0x04."""
+
+# Full-width CP932 equivalents map directly through Bank 0x00's 0x108E decoder
+# to the exact English 9x9 glyphs injected at JIS 0x23xx / 0x21xx in Bank 0x78.
+_FW_PUNCT = {
+    " ": "\u3000",
+    "!": "！",
+    "?": "？",
+    ".": "．",
+    ",": "，",
+    ":": "：",
+    "(": "（",
+    ")": "）",
+    "-": "－",
+    "+": "＋",
+    "%": "％",
+    "&": "＆",
+    "/": "／",
+}
+
+
+def encode_fullwidth_sjis(text: str, width_chars: int) -> bytes:
+    """Encode ASCII text into exact-length full-width CP932 bytes padded with full-width spaces."""
+    if len(text) > width_chars:
+        raise ValueError(f"Full-width SJIS text too long: {len(text)} > {width_chars} ({text!r})")
+    padded = text.ljust(width_chars, " ")
+    out = bytearray()
+    for ch in padded:
+        if "A" <= ch <= "Z" or "a" <= ch <= "z" or "0" <= ch <= "9":
+            fw = chr(ord(ch) + 0xFEE0)
+        elif ch in _FW_PUNCT:
+            fw = _FW_PUNCT[ch]
+        else:
+            raise ValueError(f"Unsupported char {ch!r} in full-width SJIS string {text!r}")
+        out.extend(fw.encode("cp932"))
+    return bytes(out)
+
+
+# (rom_offset, exact_byte_len, english_text)
+# Every entry is verified against the clean ROM's 0x00 terminator at rom_offset + exact_byte_len.
+SJIS_UI_PATCHES: list[tuple[int, int, str]] = [
+    # Bank 0x01: In-battle action & menu choice strings (each slot = 8 full-width chars = 16 bytes)
+    (0x007A35, 32, "Hand    EndTurn "),
+    (0x007A56, 32, "Block   EndBlock"),
+    (0x007A77, 16, "Attack  "),
+    (0x007A88, 32, "Cancel  No      "),
+    (0x007AA9, 16, "Cancel  "),
+    (0x007ABA, 32, "ContinueGive Up "),
+    # Bank 0x02: Menu selection prompt
+    (0x00819B, 26, "Select an"),
+    (0x0081B6, 26, "option:"),
+    # Bank 0x04: Confirmation dialog
+    (0x01030B, 14, "OK now?"),
+    (0x01031A, 6, "Yes"),
+    (0x010321, 8, "No"),
+]
+
+
+def patch_sjis_ui(rom_bytes: bytearray) -> int:
+    """Apply in-place full-width CP932 English patches to battle/UI menu tables."""
+    count = 0
+    for off, byte_len, en_text in SJIS_UI_PATCHES:
+        if byte_len % 2 != 0:
+            raise ValueError(f"Odd byte length {byte_len} at 0x{off:06X}")
+        if rom_bytes[off + byte_len] != 0x00:
+            raise ValueError(
+                f"Expected 0x00 terminator at 0x{off + byte_len:06X}, got 0x{rom_bytes[off + byte_len]:02X}"
+            )
+        encoded = encode_fullwidth_sjis(en_text, byte_len // 2)
+        rom_bytes[off : off + byte_len] = encoded
+        count += 1
+    return count

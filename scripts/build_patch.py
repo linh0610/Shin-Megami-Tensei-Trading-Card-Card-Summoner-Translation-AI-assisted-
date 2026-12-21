@@ -11,6 +11,7 @@ from build_font import inject_english_font
 from build_kanji_en_font import build_2byte_encoder, inject_kanji_english_font
 from inspect_rom import compute_global_checksum, compute_header_checksum
 from patch_screens import patch_ns_screens
+from patch_sjis_ui import patch_sjis_ui
 from patch_ui_fnt import patch_ui_fnts
 
 
@@ -244,9 +245,10 @@ def main() -> int:
             patched[off + max_bytes] = 0x00
             skills_applied += 1
 
-    # 2e. Patch LZSS .scr screens (monocro.scr, datadead.scr) & UI .fnt banners (phase.fnt, turn.fnt)
+    # 2e. Patch LZSS .scr screens, UI .fnt banners, and Shift-JIS battle choice menus
     scr_applied = patch_ns_screens(patched, enc)
     ui_applied = patch_ui_fnts(patched)
+    sjis_applied = patch_sjis_ui(patched)
 
     # 3. Recalculate GBC header & global checksums
     patched[0x014D] = compute_header_checksum(bytes(patched))
@@ -258,7 +260,7 @@ def main() -> int:
     ips_data = create_ips_patch(orig, bytes(patched))
     args.out_ips.write_bytes(ips_data)
 
-    print(f"Applied {applied} script lines + {fixed_applied} fixed-width names + {raw_applied} raw blocks + {skills_applied} 2-byte skills + {scr_applied} LZ screens + {ui_applied} UI .fnts + English fonts.")
+    print(f"Applied {applied} script lines + {fixed_applied} fixed-width names + {raw_applied} raw blocks + {skills_applied} 2-byte skills + {scr_applied} LZ screens + {ui_applied} UI .fnts + {sjis_applied} SJIS UI menus + English fonts.")
     print(f"Patched ROM : {args.out_rom} ({len(patched):,} bytes)")
     print(f"IPS Patch   : {args.out_ips} ({len(ips_data):,} bytes)")
     return 0
