@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0EE017",
+    "max_bytes": 7,
+    "jp": "ドラオマッチは",
+    "en": "You'll"
+  },
+  {
+    "offset": "0x0EE020",
+    "max_bytes": 8,
+    "jp": "とうぜん キミが",
+    "en": "win the"
+  },
+  {
+    "offset": "0x0EE02A",
+    "max_bytes": 13,
+    "jp": "ゆうしょう するんだろうな",
+    "en": "Draoh Match."
+  },
+  {
+    "offset": "0x0EE03A",
+    "max_bytes": 4,
+    "jp": "がっかり",
+    "en": "Do"
+  },
+  {
+    "offset": "0x0EE040",
+    "max_bytes": 8,
+    "jp": "させてくれるなよ",
+    "en": "not fail"
+  },
+  {
+    "offset": "0x0EE070",
+    "max_bytes": 8,
+    "jp": "つぎの あいては",
+    "en": "Next is"
+  },
+  {
+    "offset": "0x0EE07A",
+    "max_bytes": 8,
+    "jp": "マイケルだってな",
+    "en": "Michael."
+  },
+  {
+    "offset": "0x0EE084",
+    "max_bytes": 4,
+    "jp": "こんどは",
+    "en": "Will"
+  },
+  {
+    "offset": "0x0EE08A",
+    "max_bytes": 10,
+    "jp": "だいじょうぶだろうな",
+    "en": "you be OK?"
+  },
+  {
+    "offset": "0x0EE0A2",
+    "max_bytes": 9,
+    "jp": "オレは とっくんを",
+    "en": "I train"
+  },
+  {
+    "offset": "0x0EE0AD",
+    "max_bytes": 5,
+    "jp": "つづけるぜ",
+    "en": "on!"
+  },
+  {
+    "offset": "0x0EE0B4",
+    "max_bytes": 5,
+    "jp": "2せんめも",
+    "en": "Win"
+  },
+  {
+    "offset": "0x0EE0BB",
+    "max_bytes": 6,
+    "jp": "かってこいよ",
+    "en": "Rd 2!"
+  },
+  {
+    "offset": "0x0EE0EF",
+    "max_bytes": 7,
+    "jp": "キミが あんな",
+    "en": "How'd"
+  },
+  {
+    "offset": "0x0EE0F8",
+    "max_bytes": 10,
+    "jp": "ヤツに まけるなんて",
+    "en": "you lose"
+  },
+  {
+    "offset": "0x0EE104",
+    "max_bytes": 8,
+    "jp": "しんじられないよ",
+    "en": "to THAT?"
+  },
+  {
+    "offset": "0x0EE10F",
+    "max_bytes": 13,
+    "jp": "・・・・・・・・・・・・・",
+    "en": "............."
+  },
+  {
+    "offset": "0x0EE11E",
+    "max_bytes": 13,
+    "jp": "・・・・・・・・・・・・・",
+    "en": "............."
+  },
+  {
+    "offset": "0x0EE12D",
+    "max_bytes": 11,
+    "jp": "・・・・しつぼうしたよ",
+    "en": "..Letdown."
+  },
+  {
+    "offset": "0x0EE14C",
+    "max_bytes": 3,
+    "jp": "<PLAYER>にも",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0EE151",
+    "max_bytes": 6,
+    "jp": "ゆうしょうの",
+    "en": "still"
+  },
+  {
+    "offset": "0x0EE159",
+    "max_bytes": 10,
+    "jp": "かのうせいは あるぜ",
+    "en": "can win!"
+  },
+  {
+    "offset": "0x0EE166",
+    "max_bytes": 8,
+    "jp": "つぎの あいては",
+    "en": "Next foe"
+  },
+  {
+    "offset": "0x0EE170",
+    "max_bytes": 10,
+    "jp": "たいしたこと ないが",
+    "en": "is weak,"
+  },
+  {
+    "offset": "0x0EE17C",
+    "max_bytes": 10,
+    "jp": "ぜんりょくで やれよ",
+    "en": "go all out"
+  },
+  {
+    "offset": "0x0EE198",
+    "max_bytes": 7,
+    "jp": "こうでなくちゃ",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0EE1A1",
+    "max_bytes": 11,
+    "jp": "オレの たおしがいって",
+    "en": "Else a win"
+  },
+  {
+    "offset": "0x0EE1AE",
+    "max_bytes": 8,
+    "jp": "ものがなくなるぜ",
+    "en": "is dull!"
+  },
+  {
+    "offset": "0x0EE1CB",
+    "max_bytes": 4,
+    "jp": "そうそう",
+    "en": "Oh,"
+  },
+  {
+    "offset": "0x0EE1D1",
+    "max_bytes": 7,
+    "jp": "コンピュータと",
+    "en": "I tried"
+  },
+  {
+    "offset": "0x0EE1DA",
+    "max_bytes": 9,
+    "jp": "レンゾク バトルを",
+    "en": "ChainDuel"
+  },
+  {
+    "offset": "0x0EE1E5",
+    "max_bytes": 6,
+    "jp": "やってみたよ",
+    "en": "vs PC."
+  },
+  {
+    "offset": "0x0EE1EE",
+    "max_bytes": 4,
+    "jp": "あんまり",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0EE1F4",
+    "max_bytes": 10,
+    "jp": "たいした キロクじゃ",
+    "en": "much of a"
+  },
+  {
+    "offset": "0x0EE200",
+    "max_bytes": 5,
+    "jp": "ないけどね",
+    "en": "score"
+  },
+  {
+    "offset": "0x0EE22B",
+    "max_bytes": 7,
+    "jp": "あんたが <PLAYER>?",
+    "en": "You <PLAYER>?"
+  },
+  {
+    "offset": "0x0EE234",
+    "max_bytes": 6,
+    "jp": "タクヤくんに",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0EE23C",
+    "max_bytes": 9,
+    "jp": "かったり するから",
+    "en": "lost, so"
+  },
+  {
+    "offset": "0x0EE248",
+    "max_bytes": 10,
+    "jp": "おかげで とっくんに",
+    "en": "I'm stuck"
+  },
+  {
+    "offset": "0x0EE254",
+    "max_bytes": 7,
+    "jp": "つきあわされて",
+    "en": "in his"
+  },
+  {
+    "offset": "0x0EE25D",
+    "max_bytes": 7,
+    "jp": "たいへんなのよ",
+    "en": "drills!"
+  },
+  {
+    "offset": "0x0EE27B",
+    "max_bytes": 9,
+    "jp": "あんたの おかげで",
+    "en": "You made"
+  },
+  {
+    "offset": "0x0EE286",
+    "max_bytes": 9,
+    "jp": "ずっと とっくんに",
+    "en": "me train"
+  },
+  {
+    "offset": "0x0EE291",
+    "max_bytes": 9,
+    "jp": "つきあわされたのよ",
+    "en": "nonstop!"
+  },
+  {
+    "offset": "0x0EE29D",
+    "max_bytes": 9,
+    "jp": "あんた ほんっとに",
+    "en": "Are you"
+  },
+  {
+    "offset": "0x0EE2A8",
+    "max_bytes": 5,
+    "jp": "つよいの?",
+    "en": "good?"
+  },
+  {
+    "offset": "0x0EE2AF",
+    "max_bytes": 4,
+    "jp": "ちょっと",
+    "en": "Want"
+  },
+  {
+    "offset": "0x0EE2B5",
+    "max_bytes": 8,
+    "jp": "ためしてみない?",
+    "en": "a test?"
+  },
+  {
+    "offset": "0x0EE2D4",
+    "max_bytes": 7,
+    "jp": "ドラオマッチに",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0EE2DD",
+    "max_bytes": 6,
+    "jp": "でるんでしょ",
+    "en": "Match?"
+  },
+  {
+    "offset": "0x0EE2E5",
+    "max_bytes": 10,
+    "jp": "はやくいってきたら?",
+    "en": "Hurry up!"
+  },
+  {
+    "offset": "0x0EE318",
+    "max_bytes": 11,
+    "jp": "ドラオマッチ 1せんめ",
+    "en": "Draoh Rd 1"
+  },
+  {
+    "offset": "0x0EE32D",
+    "max_bytes": 10,
+    "jp": "まけちゃったんだって",
+    "en": "you lost?"
+  },
+  {
+    "offset": "0x0EE33A",
+    "max_bytes": 8,
+    "jp": "やっぱり あんた",
+    "en": "So you"
+  },
+  {
+    "offset": "0x0EE344",
+    "max_bytes": 6,
+    "jp": "たいしたこと",
+    "en": "aren't"
+  },
+  {
+    "offset": "0x0EE34C",
+    "max_bytes": 9,
+    "jp": "ないんじゃないの?",
+    "en": "so tough?"
+  },
+  {
+    "offset": "0x0EE357",
+    "max_bytes": 10,
+    "jp": "たしかめて あげるわ",
+    "en": "Let's see!"
+  },
+  {
+    "offset": "0x0EE36C",
+    "max_bytes": 7,
+    "jp": "かったんだって",
+    "en": "you won"
+  },
+  {
+    "offset": "0x0EE376",
+    "max_bytes": 11,
+    "jp": "やっぱり タクヤくんに",
+    "en": "Is beating"
+  },
+  {
+    "offset": "0x0EE383",
+    "max_bytes": 5,
+    "jp": "かったのは",
+    "en": "Taku"
+  },
+  {
+    "offset": "0x0EE38A",
+    "max_bytes": 5,
+    "jp": "ほんとう?",
+    "en": "true?"
+  },
+  {
+    "offset": "0x0EE391",
+    "max_bytes": 10,
+    "jp": "たしかめて あげるわ",
+    "en": "Let's see!"
+  },
+  {
+    "offset": "0x0EE3B2",
+    "max_bytes": 9,
+    "jp": "2せんめの けっか",
+    "en": "I await"
+  },
+  {
+    "offset": "0x0EE3BD",
+    "max_bytes": 11,
+    "jp": "たのしみに してるわよ",
+    "en": "Rd 2 news!"
+  },
+  {
+    "offset": "0x0EE3E7",
+    "max_bytes": 5,
+    "jp": "きゃははは",
+    "en": "Haha!"
+  },
+  {
+    "offset": "0x0EE3F3",
+    "max_bytes": 12,
+    "jp": "れんぱい したんだって?",
+    "en": "Lost twice?"
+  },
+  {
+    "offset": "0x0EE402",
+    "max_bytes": 8,
+    "jp": "あー おもしろい",
+    "en": "So funny"
+  },
+  {
+    "offset": "0x0EE40C",
+    "max_bytes": 11,
+    "jp": "ねえ バトルやろうか?",
+    "en": "Wanna duel?"
+  },
+  {
+    "offset": "0x0EE42B",
+    "max_bytes": 6,
+    "jp": "まだ <PLAYER>にも",
+    "en": "<PLAYER> can"
+  },
+  {
+    "offset": "0x0EE433",
+    "max_bytes": 6,
+    "jp": "ゆうしょうの",
+    "en": "still"
+  },
+  {
+    "offset": "0x0EE43B",
+    "max_bytes": 11,
+    "jp": "かのうせいは あるわね",
+    "en": "win it all!"
+  },
+  {
+    "offset": "0x0EE449",
+    "max_bytes": 4,
+    "jp": "バトル?",
+    "en": "VS?"
+  },
+  {
+    "offset": "0x0EE44F",
+    "max_bytes": 4,
+    "jp": "いいわよ",
+    "en": "Sure"
+  },
+  {
+    "offset": "0x0EE461",
+    "max_bytes": 7,
+    "jp": "ふーん <PLAYER>って",
+    "en": "Hm, <PLAYER>"
+  },
+  {
+    "offset": "0x0EE46A",
+    "max_bytes": 10,
+    "jp": "やっぱり つよいのね",
+    "en": "is strong."
+  },
+  {
+    "offset": "0x0EE477",
+    "max_bytes": 8,
+    "jp": "その じつりょく",
+    "en": "Let me"
+  },
+  {
+    "offset": "0x0EE481",
+    "max_bytes": 5,
+    "jp": "もういちど",
+    "en": "test"
+  },
+  {
+    "offset": "0x0EE488",
+    "max_bytes": 8,
+    "jp": "たしかめてみるわ",
+    "en": "it again"
+  },
+  {
+    "offset": "0x0EE492",
+    "max_bytes": 9,
+    "jp": "どう バトルする?",
+    "en": "So, duel?"
+  },
+  {
+    "offset": "0x0EE4BA",
+    "max_bytes": 7,
+    "jp": "もう あんたの",
+    "en": "You"
+  },
+  {
+    "offset": "0x0EE4C3",
+    "max_bytes": 11,
+    "jp": "ゆうしょうは ないけど",
+    "en": "can't win,"
+  },
+  {
+    "offset": "0x0EE4D0",
+    "max_bytes": 10,
+    "jp": "さいごまで やるのが",
+    "en": "it's your"
+  },
+  {
+    "offset": "0x0EE4DC",
+    "max_bytes": 4,
+    "jp": "ぎむ よ",
+    "en": "duty"
+  },
+  {
+    "offset": "0x0EE4FA",
+    "max_bytes": 7,
+    "jp": "2000マッカ",
+    "en": "2000M"
+  },
+  {
+    "offset": "0x0EE503",
+    "max_bytes": 12,
+    "jp": "はいったら おごってよー",
+    "en": "in, treat me"
+  },
+  {
+    "offset": "0x0EE547",
+    "max_bytes": 6,
+    "jp": "タクヤくん?",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0EE54F",
+    "max_bytes": 11,
+    "jp": "ミタマカードをあつめに",
+    "en": "went to get"
+  },
+  {
+    "offset": "0x0EE55C",
+    "max_bytes": 6,
+    "jp": "いってるわよ",
+    "en": "Mitama"
+  },
+  {
+    "offset": "0x0EE569",
+    "max_bytes": 9,
+    "jp": "ミタマカードのこと",
+    "en": "Never"
+  },
+  {
+    "offset": "0x0EE574",
+    "max_bytes": 6,
+    "jp": "しらないの?",
+    "en": "heard?"
+  },
+  {
+    "offset": "0x0EE57D",
+    "max_bytes": 8,
+    "jp": "バトルアリーナに",
+    "en": "Try the"
+  },
+  {
+    "offset": "0x0EE587",
+    "max_bytes": 9,
+    "jp": "いけば わかるわよ",
+    "en": "Arena!"
+  },
+  {
+    "offset": "0x0EE5A0",
+    "max_bytes": 6,
+    "jp": "タクヤくん?",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0EE5A8",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "is out"
+  },
+  {
+    "offset": "0x0EE5B1",
+    "max_bytes": 11,
+    "jp": "あつめに いってるわよ",
+    "en": "for Mitama!"
+  },
+  {
+    "offset": "0x0EE5D3",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "Why no"
+  },
+  {
+    "offset": "0x0EE5DC",
+    "max_bytes": 10,
+    "jp": "あつめないのかって?",
+    "en": "Mitama?"
+  },
+  {
+    "offset": "0x0EE5E9",
+    "max_bytes": 9,
+    "jp": "わたしは あんたが",
+    "en": "I fought"
+  },
+  {
+    "offset": "0x0EE5F4",
+    "max_bytes": 8,
+    "jp": "ここにくるまえに",
+    "en": "Coaches"
+  },
+  {
+    "offset": "0x0EE5FE",
+    "max_bytes": 12,
+    "jp": "コーチたちと バトルして",
+    "en": "before you"
+  },
+  {
+    "offset": "0x0EE60C",
+    "max_bytes": 6,
+    "jp": "もらったわよ",
+    "en": "& won!"
+  },
+  {
+    "offset": "0x0EE615",
+    "max_bytes": 9,
+    "jp": "バトルしたいんなら",
+    "en": "To duel,"
+  },
+  {
+    "offset": "0x0EE620",
+    "max_bytes": 6,
+    "jp": "むかいがわに",
+    "en": "sit"
+  },
+  {
+    "offset": "0x0EE628",
+    "max_bytes": 7,
+    "jp": "すわりなさいよ",
+    "en": "across!"
+  },
+  {
+    "offset": "0x0EE652",
+    "max_bytes": 5,
+    "jp": "あんたって",
+    "en": "You.."
+  },
+  {
+    "offset": "0x0EE659",
+    "max_bytes": 4,
+    "jp": "やっぱり",
+    "en": "are!"
+  },
+  {
+    "offset": "0x0EE67E",
+    "max_bytes": 7,
+    "jp": "レイカコーチは",
+    "en": "Reika"
+  },
+  {
+    "offset": "0x0EE687",
+    "max_bytes": 11,
+    "jp": "アカデミーの どこかに",
+    "en": "said demons"
+  },
+  {
+    "offset": "0x0EE695",
+    "max_bytes": 4,
+    "jp": "かくれた",
+    "en": "hide"
+  },
+  {
+    "offset": "0x0EE69B",
+    "max_bytes": 8,
+    "jp": "アクマがいるって",
+    "en": "in the"
+  },
+  {
+    "offset": "0x0EE6A5",
+    "max_bytes": 9,
+    "jp": "いってたけど・・・",
+    "en": "Academy.."
+  },
+  {
+    "offset": "0x0EE6C5",
+    "max_bytes": 6,
+    "jp": "8まいだけで",
+    "en": "Only 8"
+  },
+  {
+    "offset": "0x0EE6CD",
+    "max_bytes": 10,
+    "jp": "デッキ つくるのって",
+    "en": "cards in a"
+  },
+  {
+    "offset": "0x0EE6D9",
+    "max_bytes": 12,
+    "jp": "すっごく むずかしいわよ",
+    "en": "deck's hard!"
+  },
+  {
+    "offset": "0x0EE6E8",
+    "max_bytes": 7,
+    "jp": "え? なにって",
+    "en": "What?"
+  },
+  {
+    "offset": "0x0EE6F1",
+    "max_bytes": 12,
+    "jp": "<D3>ハイランダー<D4>ルールの",
+    "en": "\"Highlander\""
+  },
+  {
+    "offset": "0x0EE6FF",
+    "max_bytes": 4,
+    "jp": "はなしよ",
+    "en": "rule"
+  },
+  {
+    "offset": "0x0EE71A",
+    "max_bytes": 12,
+    "jp": "3Fの あかずのとびらが",
+    "en": "3F's door"
+  },
+  {
+    "offset": "0x0EE728",
+    "max_bytes": 7,
+    "jp": "ひらいたみたい",
+    "en": "opened!"
+  },
+  {
+    "offset": "0x0EE731",
+    "max_bytes": 10,
+    "jp": "あんた いってみた?",
+    "en": "Been in?"
+  },
+  {
+    "offset": "0x0EE752",
+    "max_bytes": 10,
+    "jp": "わたし もうすこしで",
+    "en": "I'm almost"
+  },
+  {
+    "offset": "0x0EE75E",
+    "max_bytes": 11,
+    "jp": "コンプリートできそうよ",
+    "en": "complete!"
+  },
+  {
+    "offset": "0x0EE76B",
+    "max_bytes": 7,
+    "jp": "あんたはどう?",
+    "en": "You?"
+  },
+  {
+    "offset": "0x0EE79B",
+    "max_bytes": 6,
+    "jp": "タクヤくんは",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0EE7A3",
+    "max_bytes": 4,
+    "jp": "あなたに",
+    "en": "lost"
+  },
+  {
+    "offset": "0x0EE7A9",
+    "max_bytes": 9,
+    "jp": "まけてから ずっと",
+    "en": "& drills"
+  },
+  {
+    "offset": "0x0EE7B4",
+    "max_bytes": 8,
+    "jp": "とっくんしてるわ",
+    "en": "nonstop."
+  },
+  {
+    "offset": "0x0EE7BF",
+    "max_bytes": 6,
+    "jp": "タクヤくんに",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0EE7C7",
+    "max_bytes": 8,
+    "jp": "まけない ように",
+    "en": "lose to"
+  },
+  {
+    "offset": "0x0EE7D1",
+    "max_bytes": 7,
+    "jp": "がんばりなさい",
+    "en": "Takuya!"
+  },
+  {
+    "offset": "0x0EE7F3",
+    "max_bytes": 4,
+    "jp": "わたしと",
+    "en": "Want"
+  },
+  {
+    "offset": "0x0EE7F9",
+    "max_bytes": 8,
+    "jp": "バトルしたいの?",
+    "en": "to duel?"
+  },
+  {
+    "offset": "0x0EE807",
+    "max_bytes": 7,
+    "jp": " バトルしたい",
+    "en": " Battle"
+  },
+  {
+    "offset": "0x0EE810",
+    "max_bytes": 9,
+    "jp": " バトルしたくない",
+    "en": " Not now"
+  },
+  {
+    "offset": "0x0EE82A",
+    "max_bytes": 8,
+    "jp": "いつか あなたが",
+    "en": "If you"
+  },
+  {
+    "offset": "0x0EE834",
+    "max_bytes": 7,
+    "jp": "つよくなったら",
+    "en": "improve"
+  },
+  {
+    "offset": "0x0EE83D",
+    "max_bytes": 9,
+    "jp": "バトルしてあげるわ",
+    "en": "I'll duel"
+  },
+  {
+    "offset": "0x0EE85A",
+    "max_bytes": 9,
+    "jp": "にげてばかり では",
+    "en": "Running"
+  },
+  {
+    "offset": "0x0EE865",
+    "max_bytes": 10,
+    "jp": "つよく なれないわよ",
+    "en": "won't help"
+  },
+  {
+    "offset": "0x0EE88C",
+    "max_bytes": 3,
+    "jp": "あら?",
+    "en": "Oh?"
+  },
+  {
+    "offset": "0x0EE891",
+    "max_bytes": 12,
+    "jp": "あなたは ミタマカードを",
+    "en": "Not getting"
+  },
+  {
+    "offset": "0x0EE89F",
+    "max_bytes": 10,
+    "jp": "あつめて いないの?",
+    "en": "Mitama?"
+  },
+  {
+    "offset": "0x0EE8B4",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん も",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0EE8BB",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "getting"
+  },
+  {
+    "offset": "0x0EE8C4",
+    "max_bytes": 9,
+    "jp": "あつめて いるのね",
+    "en": "Mitama!"
+  },
+  {
+    "offset": "0x0EE8D0",
+    "max_bytes": 9,
+    "jp": "シズカに かてたら",
+    "en": "Shizuka:"
+  },
+  {
+    "offset": "0x0EE8DB",
+    "max_bytes": 9,
+    "jp": "サキミタマカードを",
+    "en": "win, get"
+  },
+  {
+    "offset": "0x0EE8E6",
+    "max_bytes": 4,
+    "jp": "あげるわ",
+    "en": "Saki"
+  },
+  {
+    "offset": "0x0EE8EC",
+    "max_bytes": 7,
+    "jp": "がんばりなさい",
+    "en": "Go win!"
+  },
+  {
+    "offset": "0x0EE910",
+    "max_bytes": 6,
+    "jp": "タクヤくんも",
+    "en": "Takuya"
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0FC10C",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ11<D4>",
+    "en": "Quiz 11"
+  },
+  {
+    "offset": "0x0FC115",
+    "max_bytes": 4,
+    "jp": "なんとか",
+    "en": "Try"
+  },
+  {
+    "offset": "0x0FC11B",
+    "max_bytes": 7,
+    "jp": "つぎのターンに",
+    "en": "not to"
+  },
+  {
+    "offset": "0x0FC124",
+    "max_bytes": 11,
+    "jp": "まけないように してね",
+    "en": "lose next!"
+  },
+  {
+    "offset": "0x0FC210",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FC218",
+    "max_bytes": 7,
+    "jp": "ビリケンのSP",
+    "en": "Biliken"
+  },
+  {
+    "offset": "0x0FC221",
+    "max_bytes": 8,
+    "jp": "<D3>おてつだい<D4>は",
+    "en": "\"Assist\""
+  },
+  {
+    "offset": "0x0FC22B",
+    "max_bytes": 8,
+    "jp": "ドローできるんだ",
+    "en": "draws 1."
+  },
+  {
+    "offset": "0x0FC236",
+    "max_bytes": 8,
+    "jp": "ここぞってときに",
+    "en": "Use it"
+  },
+  {
+    "offset": "0x0FC240",
+    "max_bytes": 7,
+    "jp": "つかわないとね",
+    "en": "wisely!"
+  },
+  {
+    "offset": "0x0FC24A",
+    "max_bytes": 7,
+    "jp": "レギオンのSP",
+    "en": "Legion"
+  },
+  {
+    "offset": "0x0FC253",
+    "max_bytes": 8,
+    "jp": "<D3>きょうえん<D4>は",
+    "en": "\"Feast\""
+  },
+  {
+    "offset": "0x0FC25D",
+    "max_bytes": 12,
+    "jp": "ブロックできないっていう",
+    "en": "can't block"
+  },
+  {
+    "offset": "0x0FC273",
+    "max_bytes": 9,
+    "jp": "ブロックのときには",
+    "en": "No use on"
+  },
+  {
+    "offset": "0x0FC27E",
+    "max_bytes": 9,
+    "jp": "やくにたたないから",
+    "en": "defense,"
+  },
+  {
+    "offset": "0x0FC289",
+    "max_bytes": 9,
+    "jp": "アタックするんだよ",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0FC29E",
+    "max_bytes": 5,
+    "jp": "これじゃあ",
+    "en": "Now,"
+  },
+  {
+    "offset": "0x0FC2A5",
+    "max_bytes": 11,
+    "jp": "バーに アタックされて",
+    "en": "Ba attacks,"
+  },
+  {
+    "offset": "0x0FC2B2",
+    "max_bytes": 6,
+    "jp": "まけちゃうね",
+    "en": "u lose"
+  },
+  {
+    "offset": "0x0FC2E4",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ12<D4>",
+    "en": "Quiz 12"
+  },
+  {
+    "offset": "0x0FC2ED",
+    "max_bytes": 9,
+    "jp": "このじょうたいから",
+    "en": "From here"
+  },
+  {
+    "offset": "0x0FC2F8",
+    "max_bytes": 7,
+    "jp": "かつ ためには",
+    "en": "to win,"
+  },
+  {
+    "offset": "0x0FC302",
+    "max_bytes": 11,
+    "jp": "どのナカマで ブロック",
+    "en": "who should"
+  },
+  {
+    "offset": "0x0FC30F",
+    "max_bytes": 7,
+    "jp": "するのがいい?",
+    "en": "block?"
+  },
+  {
+    "offset": "0x0FC319",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FC327",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FC335",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FC33B",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FC373",
+    "max_bytes": 5,
+    "jp": "すごい!!",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0FC37A",
+    "max_bytes": 7,
+    "jp": "よくわかったね",
+    "en": "Got it!"
+  },
+  {
+    "offset": "0x0FC384",
+    "max_bytes": 12,
+    "jp": "このターンはバジリスクで",
+    "en": "Basilisk"
+  },
+  {
+    "offset": "0x0FC392",
+    "max_bytes": 6,
+    "jp": "ブロックして",
+    "en": "blocks"
+  },
+  {
+    "offset": "0x0FC39A",
+    "max_bytes": 12,
+    "jp": "つぎのターンはピクシーの",
+    "en": "next, Pixie"
+  },
+  {
+    "offset": "0x0FC3A8",
+    "max_bytes": 12,
+    "jp": "SP<D3>ディア<D4>でかいふく",
+    "en": "\"Dia\" heals!"
+  },
+  {
+    "offset": "0x0FC3B7",
+    "max_bytes": 9,
+    "jp": "そのつぎのターンは",
+    "en": "Next turn"
+  },
+  {
+    "offset": "0x0FC3C2",
+    "max_bytes": 12,
+    "jp": "ピクシーでブロックすれば",
+    "en": "Pixie blocks"
+  },
+  {
+    "offset": "0x0FC3D0",
+    "max_bytes": 10,
+    "jp": "ヴァーチャーで3かい",
+    "en": "Virtue can"
+  },
+  {
+    "offset": "0x0FC3DC",
+    "max_bytes": 10,
+    "jp": "アタックできるからね",
+    "en": "atk 3x!"
+  },
+  {
+    "offset": "0x0FC406",
+    "max_bytes": 7,
+    "jp": "ピクシーのSP",
+    "en": "Pixie's"
+  },
+  {
+    "offset": "0x0FC40F",
+    "max_bytes": 13,
+    "jp": "<D3>ディア<D4>はHPをかいふく",
+    "en": "SP \"Dia\" can"
+  },
+  {
+    "offset": "0x0FC41E",
+    "max_bytes": 6,
+    "jp": "できるんだよ",
+    "en": "heal!"
+  },
+  {
+    "offset": "0x0FC432",
+    "max_bytes": 7,
+    "jp": "ヴァーチャーは",
+    "en": "Virtue"
+  },
+  {
+    "offset": "0x0FC43B",
+    "max_bytes": 8,
+    "jp": "ひこうナカマだよ",
+    "en": "can Fly!"
+  },
+  {
+    "offset": "0x0FC446",
+    "max_bytes": 10,
+    "jp": "つぎターンにブロック",
+    "en": "It attacks"
+  },
+  {
+    "offset": "0x0FC452",
+    "max_bytes": 5,
+    "jp": "されないで",
+    "en": "next"
+  },
+  {
+    "offset": "0x0FC459",
+    "max_bytes": 11,
+    "jp": "アタックできるじゃない",
+    "en": "unblocked!"
+  },
+  {
+    "offset": "0x0FC46A",
+    "max_bytes": 7,
+    "jp": "ほかのナカマで",
+    "en": "Another"
+  },
+  {
+    "offset": "0x0FC473",
+    "max_bytes": 9,
+    "jp": "ブロックしたほうが",
+    "en": "should've"
+  },
+  {
+    "offset": "0x0FC47E",
+    "max_bytes": 8,
+    "jp": "よかったはずだよ",
+    "en": "blocked!"
+  },
+  {
+    "offset": "0x0FC52C",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ12<D4>",
+    "en": "Quiz 12"
+  },
+  {
+    "offset": "0x0FC535",
+    "max_bytes": 11,
+    "jp": "どのナカマで ブロック",
+    "en": "who should"
+  },
+  {
+    "offset": "0x0FC542",
+    "max_bytes": 7,
+    "jp": "するのがいい?",
+    "en": "block?"
+  },
+  {
+    "offset": "0x0FC588",
+    "max_bytes": 10,
+    "jp": "ブロックしないなんて",
+    "en": "No block?!"
+  },
+  {
+    "offset": "0x0FC594",
+    "max_bytes": 9,
+    "jp": "しんじられない!!",
+    "en": "No way!!"
+  },
+  {
+    "offset": "0x0FC59F",
+    "max_bytes": 8,
+    "jp": "あなたの まけね",
+    "en": "You lose"
+  },
+  {
+    "offset": "0x0FC5CD",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ13<D4>",
+    "en": "Quiz 13"
+  },
+  {
+    "offset": "0x0FC5E2",
+    "max_bytes": 9,
+    "jp": "さあ このターンが",
+    "en": "This turn"
+  },
+  {
+    "offset": "0x0FC5ED",
+    "max_bytes": 6,
+    "jp": "ポイントだよ",
+    "en": "is key"
+  },
+  {
+    "offset": "0x0FC5F6",
+    "max_bytes": 7,
+    "jp": "ヴァーチャーが",
+    "en": "Virtue"
+  },
+  {
+    "offset": "0x0FC5FF",
+    "max_bytes": 12,
+    "jp": "つぎターンに アタックに",
+    "en": "atks next,"
+  },
+  {
+    "offset": "0x0FC60D",
+    "max_bytes": 9,
+    "jp": "きたらまけちゃうよ",
+    "en": "you lose!"
+  },
+  {
+    "offset": "0x0FC619",
+    "max_bytes": 13,
+    "jp": "さあ どうすればいいかな?",
+    "en": "What do u do?"
+  },
+  {
+    "offset": "0x0FC628",
+    "max_bytes": 9,
+    "jp": "よーくかんがえてね",
+    "en": "Think!"
+  },
+  {
+    "offset": "0x0FC634",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FC642",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FC650",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FC656",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FC6C6",
+    "max_bytes": 5,
+    "jp": "すごい!!",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0FC6CD",
+    "max_bytes": 8,
+    "jp": "せいかいだよ!!",
+    "en": "Correct!"
+  },
+  {
+    "offset": "0x0FC6D8",
+    "max_bytes": 10,
+    "jp": "ヴァーチャーのHPを",
+    "en": "Virtue HP"
+  },
+  {
+    "offset": "0x0FC6E4",
+    "max_bytes": 9,
+    "jp": "<D3>サイ<D4>で3にして",
+    "en": "Psi to 3,"
+  },
+  {
+    "offset": "0x0FC6EF",
+    "max_bytes": 12,
+    "jp": "トケビを<D3>たいあたり<D4>で",
+    "en": "Use \"Tackle\""
+  },
+  {
+    "offset": "0x0FC70B",
+    "max_bytes": 9,
+    "jp": "トケビのアタックで",
+    "en": "Dokkaebi"
+  },
+  {
+    "offset": "0x0FC716",
+    "max_bytes": 7,
+    "jp": "ヴァーチャーを",
+    "en": "beats"
+  },
+  {
+    "offset": "0x0FC71F",
+    "max_bytes": 7,
+    "jp": "たおせるでしょ",
+    "en": "Virtue!"
+  },
+  {
+    "offset": "0x0FC74C",
+    "max_bytes": 4,
+    "jp": "<D3>サイ<D4>",
+    "en": "Psi?"
+  },
+  {
+    "offset": "0x0FC752",
+    "max_bytes": 10,
+    "jp": "つかってないでしょ?",
+    "en": "Not used?"
+  },
+  {
+    "offset": "0x0FC75E",
+    "max_bytes": 13,
+    "jp": "ヴァーチャーが アタックに",
+    "en": "If Virtue"
+  },
+  {
+    "offset": "0x0FC76D",
+    "max_bytes": 10,
+    "jp": "きたら まけなんだよ",
+    "en": "atks, lose"
+  },
+  {
+    "offset": "0x0FC785",
+    "max_bytes": 8,
+    "jp": "あいてサマナーを",
+    "en": "Even if"
+  },
+  {
+    "offset": "0x0FC78F",
+    "max_bytes": 13,
+    "jp": "<D3>サイ<D4>で こうげきしても",
+    "en": "Psi hits foe,"
+  },
+  {
+    "offset": "0x0FC79E",
+    "max_bytes": 13,
+    "jp": "ヴァーチャーが アタックに",
+    "en": "if Virtue"
+  },
+  {
+    "offset": "0x0FC7AD",
+    "max_bytes": 10,
+    "jp": "きたら まけなんだよ",
+    "en": "atks, lose"
+  },
+  {
+    "offset": "0x0FC7CA",
+    "max_bytes": 7,
+    "jp": "<D3>たいあたり<D4>",
+    "en": "Tackle?"
+  },
+  {
+    "offset": "0x0FC7D3",
+    "max_bytes": 10,
+    "jp": "つかってないでしょ?",
+    "en": "Not used?"
+  },
+  {
+    "offset": "0x0FC7DF",
+    "max_bytes": 13,
+    "jp": "ヴァーチャーが アタックに",
+    "en": "If Virtue"
+  },
+  {
+    "offset": "0x0FC7EE",
+    "max_bytes": 10,
+    "jp": "きたら まけなんだよ",
+    "en": "atks, lose"
+  },
+  {
+    "offset": "0x0FC809",
+    "max_bytes": 5,
+    "jp": "トドメキは",
+    "en": "Todmk"
+  },
+  {
+    "offset": "0x0FC810",
+    "max_bytes": 9,
+    "jp": "アタックにいっても",
+    "en": "can't win"
+  },
+  {
+    "offset": "0x0FC81B",
+    "max_bytes": 13,
+    "jp": "ヴァーチャーに かてないし",
+    "en": "vs Virtue or"
+  },
+  {
+    "offset": "0x0FC82A",
+    "max_bytes": 12,
+    "jp": "サマナーも たおせないよ",
+    "en": "KO Summoner!"
+  },
+  {
+    "offset": "0x0FC84D",
+    "max_bytes": 6,
+    "jp": "トケビのSP",
+    "en": "Dokkbi"
+  },
+  {
+    "offset": "0x0FC855",
+    "max_bytes": 8,
+    "jp": "<D3>たいあたり<D4>と",
+    "en": "\"Tackle\""
+  },
+  {
+    "offset": "0x0FC85F",
+    "max_bytes": 12,
+    "jp": "トドメキのSP<D3>サイ<D4>を",
+    "en": "&Tdmki \"Psi\""
+  },
+  {
+    "offset": "0x0FC86D",
+    "max_bytes": 13,
+    "jp": "つかえば よかったのに・・",
+    "en": "was the key.."
+  },
+  {
+    "offset": "0x0FC890",
+    "max_bytes": 6,
+    "jp": "ざんねんだね",
+    "en": "Sorry!"
+  },
+  {
+    "offset": "0x0FC898",
+    "max_bytes": 7,
+    "jp": "ヴァーチャーを",
+    "en": "Virtue"
+  },
+  {
+    "offset": "0x0FC8A1",
+    "max_bytes": 12,
+    "jp": "このターンでたおさないと",
+    "en": "must be KO'd"
+  },
+  {
+    "offset": "0x0FC8AF",
+    "max_bytes": 5,
+    "jp": "ダメなんだ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0FC94D",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ13<D4>",
+    "en": "Quiz 13"
+  },
+  {
+    "offset": "0x0FC956",
+    "max_bytes": 13,
+    "jp": "さあ どうすればいいかな?",
+    "en": "What do u do?"
+  },
+  {
+    "offset": "0x0FC965",
+    "max_bytes": 9,
+    "jp": "よーくかんがえてね",
+    "en": "Think!"
+  },
+  {
+    "offset": "0x0FCA2B",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ14<D4>",
+    "en": "Quiz 14"
+  },
+  {
+    "offset": "0x0FCA34",
+    "max_bytes": 11,
+    "jp": "さあ HPもすくないし",
+    "en": "HP is low,"
+  },
+  {
+    "offset": "0x0FCA41",
+    "max_bytes": 13,
+    "jp": "ナカマも いっぱいでてるよ",
+    "en": "field is full"
+  },
+  {
+    "offset": "0x0FCA51",
+    "max_bytes": 4,
+    "jp": "てふだの",
+    "en": "Use"
+  },
+  {
+    "offset": "0x0FCA57",
+    "max_bytes": 8,
+    "jp": "アイテムカードを",
+    "en": "Items in"
+  },
+  {
+    "offset": "0x0FCA61",
+    "max_bytes": 13,
+    "jp": "つかって なんとかしてみて",
+    "en": "hand to win!"
+  },
+  {
+    "offset": "0x0FCA71",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FCA7F",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FCA8D",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FCA93",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FCAD8",
+    "max_bytes": 7,
+    "jp": "せいかいだよ!",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FCAE1",
+    "max_bytes": 11,
+    "jp": "すごいね びっくりだよ",
+    "en": "Whoa, nice!"
+  },
+  {
+    "offset": "0x0FCAEF",
+    "max_bytes": 6,
+    "jp": "プールソンを",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0FCAF7",
+    "max_bytes": 11,
+    "jp": "ひこうにして アタック",
+    "en": "flew to atk"
+  },
+  {
+    "offset": "0x0FCB04",
+    "max_bytes": 10,
+    "jp": "したから ヒッポウは",
+    "en": "so Hippou"
+  },
+  {
+    "offset": "0x0FCB10",
+    "max_bytes": 11,
+    "jp": "ブロックしてきたんだよ",
+    "en": "blocked it!"
+  },
+  {
+    "offset": "0x0FCB1E",
+    "max_bytes": 4,
+    "jp": "オーガは",
+    "en": "Ogre"
+  },
+  {
+    "offset": "0x0FCB24",
+    "max_bytes": 11,
+    "jp": "<D3>コーズニフェクト<D4>を",
+    "en": "CauseEffect"
+  },
+  {
+    "offset": "0x0FCB31",
+    "max_bytes": 6,
+    "jp": "つかったから",
+    "en": "used,"
+  },
+  {
+    "offset": "0x0FCB3A",
+    "max_bytes": 7,
+    "jp": "パドロックでも",
+    "en": "Padlock"
+  },
+  {
+    "offset": "0x0FCB43",
+    "max_bytes": 11,
+    "jp": "たおせる APになって",
+    "en": "KO AP, and"
+  },
+  {
+    "offset": "0x0FCB50",
+    "max_bytes": 13,
+    "jp": "しかもブレイクを つかった",
+    "en": "with Break,"
+  },
+  {
+    "offset": "0x0FCB5F",
+    "max_bytes": 13,
+    "jp": "から あいうちはなくなった",
+    "en": "no mutual KO!"
+  },
+  {
+    "offset": "0x0FCB6F",
+    "max_bytes": 8,
+    "jp": "サラスヴァティは",
+    "en": "Sarasvat"
+  },
+  {
+    "offset": "0x0FCB79",
+    "max_bytes": 10,
+    "jp": "アタックできないから",
+    "en": "can't atk,"
+  },
+  {
+    "offset": "0x0FCB85",
+    "max_bytes": 11,
+    "jp": "アイテムを つかっても",
+    "en": "Items were"
+  },
+  {
+    "offset": "0x0FCB92",
+    "max_bytes": 9,
+    "jp": "いみが なかったね",
+    "en": "pointless"
+  },
+  {
+    "offset": "0x0FCBA3",
+    "max_bytes": 5,
+    "jp": "はずれだよ",
+    "en": "Nope!"
+  },
+  {
+    "offset": "0x0FCBAA",
+    "max_bytes": 7,
+    "jp": "つぎのターンに",
+    "en": "Next:"
+  },
+  {
+    "offset": "0x0FCBB3",
+    "max_bytes": 12,
+    "jp": "HPが2いかの ナカマが",
+    "en": "2HP or less"
+  },
+  {
+    "offset": "0x0FCBC1",
+    "max_bytes": 13,
+    "jp": "アチェリに やられちゃうよ",
+    "en": "die to Acheri"
+  },
+  {
+    "offset": "0x0FCBD1",
+    "max_bytes": 8,
+    "jp": "サラスヴァティは",
+    "en": "Sarasvat"
+  },
+  {
+    "offset": "0x0FCBDB",
+    "max_bytes": 11,
+    "jp": "アタックできないんだよ",
+    "en": "can't atk!"
+  },
+  {
+    "offset": "0x0FCBE8",
+    "max_bytes": 11,
+    "jp": "そこを よくかんがえて",
+    "en": "Think that"
+  },
+  {
+    "offset": "0x0FCBF5",
+    "max_bytes": 6,
+    "jp": "ほしかったな",
+    "en": "over!"
+  },
+  {
+    "offset": "0x0FCBFE",
+    "max_bytes": 4,
+    "jp": "せっかく",
+    "en": "You"
+  },
+  {
+    "offset": "0x0FCC04",
+    "max_bytes": 9,
+    "jp": "かてそうだったのに",
+    "en": "almost"
+  },
+  {
+    "offset": "0x0FCC0F",
+    "max_bytes": 11,
+    "jp": "かてなくなっちゃったね",
+    "en": "had the win"
+  },
+  {
+    "offset": "0x0FCFC8",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ14<D4>",
+    "en": "Quiz 14"
+  },
+  {
+    "offset": "0x0FCFD1",
+    "max_bytes": 4,
+    "jp": "てふだの",
+    "en": "Use"
+  },
+  {
+    "offset": "0x0FCFD7",
+    "max_bytes": 8,
+    "jp": "アイテムカードを",
+    "en": "Items in"
+  },
+  {
+    "offset": "0x0FCFE1",
+    "max_bytes": 13,
+    "jp": "つかって なんとかしてみて",
+    "en": "hand to win!"
+  },
+  {
+    "offset": "0x0FD12C",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ15<D4>",
+    "en": "Quiz 15"
+  },
+  {
+    "offset": "0x0FD135",
+    "max_bytes": 7,
+    "jp": "みかたナカマは",
+    "en": "Lots of"
+  },
+  {
+    "offset": "0x0FD13E",
+    "max_bytes": 10,
+    "jp": "たくさん でてるけど",
+    "en": "allies out"
+  },
+  {
+    "offset": "0x0FD14A",
+    "max_bytes": 9,
+    "jp": "HPが4しかないよ",
+    "en": "but 4 HP!"
+  },
+  {
+    "offset": "0x0FD160",
+    "max_bytes": 6,
+    "jp": "きを つけて",
+    "en": "Watch!"
+  },
+  {
+    "offset": "0x0FD168",
+    "max_bytes": 12,
+    "jp": "いちばんいい こうどうを",
+    "en": "best move!"
+  }
+]

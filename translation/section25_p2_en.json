@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0E4021",
+    "max_bytes": 4,
+    "jp": " タケシ",
+    "en": " Tak"
+  },
+  {
+    "offset": "0x0E403C",
+    "max_bytes": 4,
+    "jp": " サトシ",
+    "en": " Sat"
+  },
+  {
+    "offset": "0x0E4057",
+    "max_bytes": 4,
+    "jp": " ミドリ",
+    "en": " Mid"
+  },
+  {
+    "offset": "0x0E4072",
+    "max_bytes": 5,
+    "jp": " ユキヒコ",
+    "en": " Yuki"
+  },
+  {
+    "offset": "0x0E408E",
+    "max_bytes": 4,
+    "jp": " シズカ",
+    "en": " Shz"
+  },
+  {
+    "offset": "0x0E40BC",
+    "max_bytes": 4,
+    "jp": " タクヤ",
+    "en": " Tku"
+  },
+  {
+    "offset": "0x0E40D7",
+    "max_bytes": 4,
+    "jp": " マユミ",
+    "en": " May"
+  },
+  {
+    "offset": "0x0E40F2",
+    "max_bytes": 3,
+    "jp": " オダ",
+    "en": " Od"
+  },
+  {
+    "offset": "0x0E410C",
+    "max_bytes": 5,
+    "jp": " サカモト",
+    "en": " Saka"
+  },
+  {
+    "offset": "0x0E4128",
+    "max_bytes": 5,
+    "jp": " クロサワ",
+    "en": " Kuro"
+  },
+  {
+    "offset": "0x0E4144",
+    "max_bytes": 4,
+    "jp": " レイカ",
+    "en": " Rei"
+  },
+  {
+    "offset": "0x0E415F",
+    "max_bytes": 4,
+    "jp": " サクラ",
+    "en": " Sak"
+  },
+  {
+    "offset": "0x0E417A",
+    "max_bytes": 5,
+    "jp": " イガラシ",
+    "en": " Igar"
+  },
+  {
+    "offset": "0x0E4188",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0E419A",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0E4301",
+    "max_bytes": 6,
+    "jp": "また こいよ",
+    "en": "See ya"
+  },
+  {
+    "offset": "0x0E4328",
+    "max_bytes": 6,
+    "jp": "また こいよ",
+    "en": "See ya"
+  },
+  {
+    "offset": "0x0E4339",
+    "max_bytes": 5,
+    "jp": "テーブルに",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0E4340",
+    "max_bytes": 3,
+    "jp": "いこう",
+    "en": "sit"
+  },
+  {
+    "offset": "0x0E4361",
+    "max_bytes": 11,
+    "jp": " ハイランダーのルール",
+    "en": " HL Rules"
+  },
+  {
+    "offset": "0x0E436E",
+    "max_bytes": 10,
+    "jp": " ハイランダーのコツ",
+    "en": " HL Tips"
+  },
+  {
+    "offset": "0x0E4389",
+    "max_bytes": 7,
+    "jp": "ハイランダーは",
+    "en": "HL is a"
+  },
+  {
+    "offset": "0x0E4392",
+    "max_bytes": 11,
+    "jp": "8まいの カードだけを",
+    "en": "battle with"
+  },
+  {
+    "offset": "0x0E439F",
+    "max_bytes": 13,
+    "jp": "つかった カードバトルです",
+    "en": "only 8 cards."
+  },
+  {
+    "offset": "0x0E43B8",
+    "max_bytes": 9,
+    "jp": "やまふだが0まいに",
+    "en": "Deck at 0"
+  },
+  {
+    "offset": "0x0E43C3",
+    "max_bytes": 11,
+    "jp": "なっても ひきわけには",
+    "en": "is not a"
+  },
+  {
+    "offset": "0x0E43D0",
+    "max_bytes": 5,
+    "jp": "なりません",
+    "en": "draw."
+  },
+  {
+    "offset": "0x0E43D8",
+    "max_bytes": 8,
+    "jp": "16ターンまでに",
+    "en": "By T16,"
+  },
+  {
+    "offset": "0x0E43E2",
+    "max_bytes": 12,
+    "jp": "あいてのHPを0にするか",
+    "en": "KO foe, or"
+  },
+  {
+    "offset": "0x0E43F0",
+    "max_bytes": 9,
+    "jp": "HPが おおければ",
+    "en": "win with"
+  },
+  {
+    "offset": "0x0E43FB",
+    "max_bytes": 8,
+    "jp": "かちと なります",
+    "en": "more HP!"
+  },
+  {
+    "offset": "0x0E4406",
+    "max_bytes": 10,
+    "jp": "カードアカデミーでの",
+    "en": "Card Acad."
+  },
+  {
+    "offset": "0x0E4412",
+    "max_bytes": 11,
+    "jp": "ハイランダーバトルには",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0E441F",
+    "max_bytes": 11,
+    "jp": "きんしカードがあります",
+    "en": "has bans:"
+  },
+  {
+    "offset": "0x0E442D",
+    "max_bytes": 10,
+    "jp": "<D3>ほしのすなどけい<D4>",
+    "en": "StarSand,"
+  },
+  {
+    "offset": "0x0E4439",
+    "max_bytes": 9,
+    "jp": "<D3>ピクシーナイフ<D4>",
+    "en": "PixieKnf,"
+  },
+  {
+    "offset": "0x0E4444",
+    "max_bytes": 11,
+    "jp": "<D3>ヤクシャのかめん<D4>は",
+    "en": "& YakshaMk"
+  },
+  {
+    "offset": "0x0E4451",
+    "max_bytes": 8,
+    "jp": "きんしカードです",
+    "en": "banned."
+  },
+  {
+    "offset": "0x0E445C",
+    "max_bytes": 5,
+    "jp": "つかったら",
+    "en": "Using"
+  },
+  {
+    "offset": "0x0E4463",
+    "max_bytes": 11,
+    "jp": "バトルは ちゅうしです",
+    "en": "halts duel."
+  },
+  {
+    "offset": "0x0E4471",
+    "max_bytes": 5,
+    "jp": "ともだちと",
+    "en": "Link"
+  },
+  {
+    "offset": "0x0E4478",
+    "max_bytes": 10,
+    "jp": "<D3>つうしんたいせん<D4>",
+    "en": "Duels with"
+  },
+  {
+    "offset": "0x0E4484",
+    "max_bytes": 13,
+    "jp": "するときは きんしカードは",
+    "en": "friends allow"
+  },
+  {
+    "offset": "0x0E4493",
+    "max_bytes": 5,
+    "jp": "ありません",
+    "en": "all!"
+  },
+  {
+    "offset": "0x0E449B",
+    "max_bytes": 12,
+    "jp": "<D3>つうしんたいせん<D4>する",
+    "en": "Decide with"
+  },
+  {
+    "offset": "0x0E44A9",
+    "max_bytes": 5,
+    "jp": "ともだちと",
+    "en": "Link"
+  },
+  {
+    "offset": "0x0E44B0",
+    "max_bytes": 7,
+    "jp": "きめてください",
+    "en": "friend."
+  },
+  {
+    "offset": "0x0E44C5",
+    "max_bytes": 11,
+    "jp": "デッキを つくるコツは",
+    "en": "Deck tip:"
+  },
+  {
+    "offset": "0x0E44DD",
+    "max_bytes": 9,
+    "jp": "カードを たくさん",
+    "en": "use many"
+  },
+  {
+    "offset": "0x0E44E8",
+    "max_bytes": 7,
+    "jp": "つかうことです",
+    "en": "cards!"
+  },
+  {
+    "offset": "0x0E44F2",
+    "max_bytes": 7,
+    "jp": "ハイランダーで",
+    "en": "Check"
+  },
+  {
+    "offset": "0x0E44FB",
+    "max_bytes": 9,
+    "jp": "つかいみちが ある",
+    "en": "for cards"
+  },
+  {
+    "offset": "0x0E4506",
+    "max_bytes": 8,
+    "jp": "カードが ないか",
+    "en": "useful"
+  },
+  {
+    "offset": "0x0E4510",
+    "max_bytes": 9,
+    "jp": "しらべてみましょう",
+    "en": "in HL!"
+  },
+  {
+    "offset": "0x0E451C",
+    "max_bytes": 9,
+    "jp": "また くみあわせて",
+    "en": "Also look"
+  },
+  {
+    "offset": "0x0E4527",
+    "max_bytes": 8,
+    "jp": "つかえるカードを",
+    "en": "for card"
+  },
+  {
+    "offset": "0x0E4531",
+    "max_bytes": 9,
+    "jp": "さがしてみましょう",
+    "en": "combos!"
+  },
+  {
+    "offset": "0x0E456C",
+    "max_bytes": 6,
+    "jp": "やあ <PLAYER>くん",
+    "en": "Hi <PLAYER>!"
+  },
+  {
+    "offset": "0x0E457B",
+    "max_bytes": 11,
+    "jp": "このヘヤを つくるのに",
+    "en": "Busy w/ the"
+  },
+  {
+    "offset": "0x0E4588",
+    "max_bytes": 7,
+    "jp": "いそがしくてね",
+    "en": "room!"
+  },
+  {
+    "offset": "0x0E4591",
+    "max_bytes": 12,
+    "jp": "いやー まいったまいった",
+    "en": "Man, oh man!"
+  },
+  {
+    "offset": "0x0E45A0",
+    "max_bytes": 10,
+    "jp": "アクマが でた・・・",
+    "en": "Demons..."
+  },
+  {
+    "offset": "0x0E45B1",
+    "max_bytes": 10,
+    "jp": "そんなことあったんだ",
+    "en": "Oh really?"
+  },
+  {
+    "offset": "0x0E45BD",
+    "max_bytes": 10,
+    "jp": "まあ かんけいないや",
+    "en": "No matter."
+  },
+  {
+    "offset": "0x0E45CA",
+    "max_bytes": 3,
+    "jp": "ここは",
+    "en": "It"
+  },
+  {
+    "offset": "0x0E45CF",
+    "max_bytes": 9,
+    "jp": "ハイランダールール",
+    "en": "is our HL"
+  },
+  {
+    "offset": "0x0E45DA",
+    "max_bytes": 11,
+    "jp": "せんようの へやなんだ",
+    "en": "rule room!"
+  },
+  {
+    "offset": "0x0E45E8",
+    "max_bytes": 5,
+    "jp": "よかったら",
+    "en": "Stay"
+  },
+  {
+    "offset": "0x0E45EF",
+    "max_bytes": 6,
+    "jp": "やっていけよ",
+    "en": "& play"
+  },
+  {
+    "offset": "0x0E45F7",
+    "max_bytes": 9,
+    "jp": "パソコンでルールが",
+    "en": "See rules"
+  },
+  {
+    "offset": "0x0E4602",
+    "max_bytes": 7,
+    "jp": "しらべられるよ",
+    "en": "on PC!"
+  },
+  {
+    "offset": "0x0E461B",
+    "max_bytes": 6,
+    "jp": "・・・・・・",
+    "en": "......"
+  },
+  {
+    "offset": "0x0E4623",
+    "max_bytes": 10,
+    "jp": "キドウチュウ・・・・",
+    "en": "Booting..."
+  },
+  {
+    "offset": "0x0E4651",
+    "max_bytes": 5,
+    "jp": "ヒクゾーも",
+    "en": "Even"
+  },
+  {
+    "offset": "0x0E4658",
+    "max_bytes": 10,
+    "jp": "ハイランダーバトルに",
+    "en": "Hikuzo is"
+  },
+  {
+    "offset": "0x0E4664",
+    "max_bytes": 12,
+    "jp": "さんかするっていってたぜ",
+    "en": "joining HL!"
+  },
+  {
+    "offset": "0x0E4673",
+    "max_bytes": 8,
+    "jp": "あいつのバトルは",
+    "en": "His duel"
+  },
+  {
+    "offset": "0x0E467D",
+    "max_bytes": 9,
+    "jp": "とくべつだからなあ",
+    "en": "is spcl."
+  },
+  {
+    "offset": "0x0E4688",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E468D",
+    "max_bytes": 9,
+    "jp": "よくまけられたよね",
+    "en": "lost ok?"
+  },
+  {
+    "offset": "0x0E46A0",
+    "max_bytes": 4,
+    "jp": "どうだい",
+    "en": "Care"
+  },
+  {
+    "offset": "0x0E46A6",
+    "max_bytes": 9,
+    "jp": "ハイランダーバトル",
+    "en": "to try a"
+  },
+  {
+    "offset": "0x0E46B1",
+    "max_bytes": 8,
+    "jp": "やってみるかい?",
+    "en": "HL duel?"
+  },
+  {
+    "offset": "0x0E46BC",
+    "max_bytes": 11,
+    "jp": "だれと たいせんする?",
+    "en": "Battle who?"
+  },
+  {
+    "offset": "0x0E46DD",
+    "max_bytes": 5,
+    "jp": " ヒクゾー",
+    "en": " Hiku"
+  },
+  {
+    "offset": "0x0E46E4",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0E46F9",
+    "max_bytes": 5,
+    "jp": "テーブルに",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0E4700",
+    "max_bytes": 3,
+    "jp": "いこう",
+    "en": "sit"
+  },
+  {
+    "offset": "0x0E472B",
+    "max_bytes": 6,
+    "jp": "また こいよ",
+    "en": "See ya"
+  },
+  {
+    "offset": "0x0E4752",
+    "max_bytes": 5,
+    "jp": " タイゾー",
+    "en": " Taiz"
+  },
+  {
+    "offset": "0x0E476E",
+    "max_bytes": 4,
+    "jp": " ツトム",
+    "en": " Tsu"
+  },
+  {
+    "offset": "0x0E4789",
+    "max_bytes": 3,
+    "jp": " アキ",
+    "en": " Ak"
+  },
+  {
+    "offset": "0x0E47A3",
+    "max_bytes": 3,
+    "jp": " リカ",
+    "en": " Ri"
+  },
+  {
+    "offset": "0x0E47BD",
+    "max_bytes": 5,
+    "jp": " マイケル",
+    "en": " Mike"
+  },
+  {
+    "offset": "0x0E47D9",
+    "max_bytes": 4,
+    "jp": " ドラオ",
+    "en": " Dra"
+  },
+  {
+    "offset": "0x0E47FF",
+    "max_bytes": 3,
+    "jp": " ミホ",
+    "en": " Mh"
+  },
+  {
+    "offset": "0x0E4819",
+    "max_bytes": 4,
+    "jp": " タケシ",
+    "en": " Tak"
+  },
+  {
+    "offset": "0x0E4834",
+    "max_bytes": 4,
+    "jp": " サトシ",
+    "en": " Sat"
+  },
+  {
+    "offset": "0x0E484F",
+    "max_bytes": 4,
+    "jp": " ミドリ",
+    "en": " Mid"
+  },
+  {
+    "offset": "0x0E486A",
+    "max_bytes": 5,
+    "jp": " ユキヒコ",
+    "en": " Yuki"
+  },
+  {
+    "offset": "0x0E4886",
+    "max_bytes": 4,
+    "jp": " シズカ",
+    "en": " Shz"
+  },
+  {
+    "offset": "0x0E48B4",
+    "max_bytes": 4,
+    "jp": " タクヤ",
+    "en": " Tku"
+  },
+  {
+    "offset": "0x0E48CF",
+    "max_bytes": 4,
+    "jp": " マユミ",
+    "en": " May"
+  },
+  {
+    "offset": "0x0E48EA",
+    "max_bytes": 3,
+    "jp": " オダ",
+    "en": " Od"
+  },
+  {
+    "offset": "0x0E4904",
+    "max_bytes": 5,
+    "jp": " サカモト",
+    "en": " Saka"
+  },
+  {
+    "offset": "0x0E4920",
+    "max_bytes": 5,
+    "jp": " クロサワ",
+    "en": " Kuro"
+  },
+  {
+    "offset": "0x0E493C",
+    "max_bytes": 4,
+    "jp": " レイカ",
+    "en": " Rei"
+  },
+  {
+    "offset": "0x0E4957",
+    "max_bytes": 4,
+    "jp": " サクラ",
+    "en": " Sak"
+  },
+  {
+    "offset": "0x0E4972",
+    "max_bytes": 5,
+    "jp": " イガラシ",
+    "en": " Igar"
+  },
+  {
+    "offset": "0x0E4980",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0E4992",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0E4AF9",
+    "max_bytes": 6,
+    "jp": "また こいよ",
+    "en": "See ya"
+  },
+  {
+    "offset": "0x0E4B20",
+    "max_bytes": 6,
+    "jp": "また こいよ",
+    "en": "See ya"
+  },
+  {
+    "offset": "0x0E4B31",
+    "max_bytes": 5,
+    "jp": "テーブルに",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0E4B38",
+    "max_bytes": 3,
+    "jp": "いこう",
+    "en": "sit"
+  },
+  {
+    "offset": "0x0E4B59",
+    "max_bytes": 11,
+    "jp": " ハイランダーのルール",
+    "en": " HL Rules"
+  },
+  {
+    "offset": "0x0E4B66",
+    "max_bytes": 10,
+    "jp": " ハイランダーのコツ",
+    "en": " HL Tips"
+  },
+  {
+    "offset": "0x0E4B81",
+    "max_bytes": 7,
+    "jp": "ハイランダーは",
+    "en": "HL is a"
+  },
+  {
+    "offset": "0x0E4B8A",
+    "max_bytes": 11,
+    "jp": "8まいの カードだけを",
+    "en": "battle with"
+  },
+  {
+    "offset": "0x0E4B97",
+    "max_bytes": 13,
+    "jp": "つかった カードバトルです",
+    "en": "only 8 cards."
+  },
+  {
+    "offset": "0x0E4BB0",
+    "max_bytes": 9,
+    "jp": "やまふだが0まいに",
+    "en": "Deck at 0"
+  },
+  {
+    "offset": "0x0E4BBB",
+    "max_bytes": 11,
+    "jp": "なっても ひきわけには",
+    "en": "is not a"
+  },
+  {
+    "offset": "0x0E4BC8",
+    "max_bytes": 5,
+    "jp": "なりません",
+    "en": "draw."
+  },
+  {
+    "offset": "0x0E4BD0",
+    "max_bytes": 8,
+    "jp": "16ターンまでに",
+    "en": "By T16,"
+  },
+  {
+    "offset": "0x0E4BDA",
+    "max_bytes": 12,
+    "jp": "あいてのHPを0にするか",
+    "en": "KO foe, or"
+  },
+  {
+    "offset": "0x0E4BE8",
+    "max_bytes": 9,
+    "jp": "HPが おおければ",
+    "en": "win with"
+  },
+  {
+    "offset": "0x0E4BF3",
+    "max_bytes": 8,
+    "jp": "かちと なります",
+    "en": "more HP!"
+  },
+  {
+    "offset": "0x0E4BFE",
+    "max_bytes": 10,
+    "jp": "カードアカデミーでの",
+    "en": "Card Acad."
+  },
+  {
+    "offset": "0x0E4C0A",
+    "max_bytes": 11,
+    "jp": "ハイランダーバトルには",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0E4C17",
+    "max_bytes": 11,
+    "jp": "きんしカードがあります",
+    "en": "has bans:"
+  },
+  {
+    "offset": "0x0E4C25",
+    "max_bytes": 10,
+    "jp": "<D3>ほしのすなどけい<D4>",
+    "en": "StarSand,"
+  },
+  {
+    "offset": "0x0E4C31",
+    "max_bytes": 9,
+    "jp": "<D3>ピクシーナイフ<D4>",
+    "en": "PixieKnf,"
+  },
+  {
+    "offset": "0x0E4C3C",
+    "max_bytes": 11,
+    "jp": "<D3>ヤクシャのかめん<D4>は",
+    "en": "& YakshaMk"
+  },
+  {
+    "offset": "0x0E4C49",
+    "max_bytes": 8,
+    "jp": "きんしカードです",
+    "en": "banned."
+  },
+  {
+    "offset": "0x0E4C54",
+    "max_bytes": 5,
+    "jp": "つかったら",
+    "en": "Using"
+  },
+  {
+    "offset": "0x0E4C5B",
+    "max_bytes": 11,
+    "jp": "バトルは ちゅうしです",
+    "en": "halts duel."
+  },
+  {
+    "offset": "0x0E4C69",
+    "max_bytes": 5,
+    "jp": "ともだちと",
+    "en": "Link"
+  },
+  {
+    "offset": "0x0E4C70",
+    "max_bytes": 10,
+    "jp": "<D3>つうしんたいせん<D4>",
+    "en": "Duels with"
+  },
+  {
+    "offset": "0x0E4C7C",
+    "max_bytes": 13,
+    "jp": "するときは きんしカードは",
+    "en": "friends allow"
+  },
+  {
+    "offset": "0x0E4C8B",
+    "max_bytes": 5,
+    "jp": "ありません",
+    "en": "all!"
+  },
+  {
+    "offset": "0x0E4C93",
+    "max_bytes": 12,
+    "jp": "<D3>つうしんたいせん<D4>する",
+    "en": "Decide with"
+  },
+  {
+    "offset": "0x0E4CA1",
+    "max_bytes": 5,
+    "jp": "ともだちと",
+    "en": "Link"
+  },
+  {
+    "offset": "0x0E4CA8",
+    "max_bytes": 7,
+    "jp": "きめてください",
+    "en": "friend."
+  },
+  {
+    "offset": "0x0E4CBD",
+    "max_bytes": 11,
+    "jp": "デッキを つくるコツは",
+    "en": "Deck tip:"
+  },
+  {
+    "offset": "0x0E4CD5",
+    "max_bytes": 9,
+    "jp": "カードを たくさん",
+    "en": "use many"
+  },
+  {
+    "offset": "0x0E4CE0",
+    "max_bytes": 7,
+    "jp": "つかうことです",
+    "en": "cards!"
+  },
+  {
+    "offset": "0x0E4CEA",
+    "max_bytes": 7,
+    "jp": "ハイランダーで",
+    "en": "Check"
+  },
+  {
+    "offset": "0x0E4CF3",
+    "max_bytes": 9,
+    "jp": "つかいみちが ある",
+    "en": "for cards"
+  },
+  {
+    "offset": "0x0E4CFE",
+    "max_bytes": 8,
+    "jp": "カードが ないか",
+    "en": "useful"
+  },
+  {
+    "offset": "0x0E4D08",
+    "max_bytes": 9,
+    "jp": "しらべてみましょう",
+    "en": "in HL!"
+  }
+]

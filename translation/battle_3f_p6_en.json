@@ -1,0 +1,20 @@
+[
+  {
+    "offset": "0x0FFFA3",
+    "max_bytes": 12,
+    "jp": "ボクが リードしてるデフ",
+    "en": "I'm leading!"
+  },
+  {
+    "offset": "0x0FFFB9",
+    "max_bytes": 12,
+    "jp": "オレさまの リードだぜぇ",
+    "en": "My lead now!"
+  },
+  {
+    "offset": "0x0FFFCF",
+    "max_bytes": 9,
+    "jp": "オレが リードだな",
+    "en": "I'm ahead"
+  }
+]

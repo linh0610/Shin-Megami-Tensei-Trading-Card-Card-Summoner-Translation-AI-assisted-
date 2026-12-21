@@ -1,0 +1,254 @@
+[
+  {
+    "offset": "0x107A59",
+    "max_bytes": 11,
+    "jp": "まおうの おそろしさを",
+    "en": "Fear Demon"
+  },
+  {
+    "offset": "0x107A66",
+    "max_bytes": 10,
+    "jp": "おしえてやるヒーホー",
+    "en": "Lord, ho!"
+  },
+  {
+    "offset": "0x107A80",
+    "max_bytes": 8,
+    "jp": "DBバスターズは",
+    "en": "DB Bstrs"
+  },
+  {
+    "offset": "0x107A8A",
+    "max_bytes": 9,
+    "jp": "だてじゃ ないホー",
+    "en": "are real!"
+  },
+  {
+    "offset": "0x107AB8",
+    "max_bytes": 5,
+    "jp": "ホッホー!",
+    "en": "Hoho!"
+  },
+  {
+    "offset": "0x107ABF",
+    "max_bytes": 4,
+    "jp": "このまま",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x107AC5",
+    "max_bytes": 10,
+    "jp": "こおらせてやるホー!",
+    "en": "freeze ya!"
+  },
+  {
+    "offset": "0x107ADF",
+    "max_bytes": 5,
+    "jp": "ヒーホー!",
+    "en": "Hee!"
+  },
+  {
+    "offset": "0x107AE6",
+    "max_bytes": 10,
+    "jp": "こいつ よわいホー!",
+    "en": "Weak, ho!"
+  },
+  {
+    "offset": "0x107B37",
+    "max_bytes": 7,
+    "jp": "ま,まずいホー",
+    "en": "Uh-oh!"
+  },
+  {
+    "offset": "0x107B40",
+    "max_bytes": 9,
+    "jp": "あそびは ここまで",
+    "en": "Playtime"
+  },
+  {
+    "offset": "0x107B4B",
+    "max_bytes": 5,
+    "jp": "なんだホー",
+    "en": "ends!"
+  },
+  {
+    "offset": "0x107B60",
+    "max_bytes": 5,
+    "jp": "ムム・・・",
+    "en": "Hm..."
+  },
+  {
+    "offset": "0x107B67",
+    "max_bytes": 5,
+    "jp": "やばいホー",
+    "en": "Yikes"
+  },
+  {
+    "offset": "0x107BB6",
+    "max_bytes": 11,
+    "jp": "とどめを さしてやるホ",
+    "en": "Finish ya!"
+  },
+  {
+    "offset": "0x107BC3",
+    "max_bytes": 9,
+    "jp": "こうかいするホー!",
+    "en": "U'll pay!"
+  },
+  {
+    "offset": "0x107BE4",
+    "max_bytes": 12,
+    "jp": "いのちごいを するホー!",
+    "en": "Beg 4 mercy!"
+  },
+  {
+    "offset": "0x107C62",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x107C68",
+    "max_bytes": 6,
+    "jp": "このナカマで",
+    "en": "Demon"
+  },
+  {
+    "offset": "0x107C70",
+    "max_bytes": 5,
+    "jp": "きまりだホ",
+    "en": "wins!"
+  },
+  {
+    "offset": "0x107CAF",
+    "max_bytes": 6,
+    "jp": "このナカマで",
+    "en": "This 1"
+  },
+  {
+    "offset": "0x107D14",
+    "max_bytes": 6,
+    "jp": "おどろけホー",
+    "en": "Gasp!"
+  },
+  {
+    "offset": "0x107D1C",
+    "max_bytes": 9,
+    "jp": "つよいナカマだホ!",
+    "en": "Strong 1!"
+  },
+  {
+    "offset": "0x107D79",
+    "max_bytes": 5,
+    "jp": "いくホー!",
+    "en": "Go!"
+  },
+  {
+    "offset": "0x107D80",
+    "max_bytes": 11,
+    "jp": "アタックなんだホー!!",
+    "en": "Attack, ho!"
+  },
+  {
+    "offset": "0x107D9B",
+    "max_bytes": 5,
+    "jp": "いっけー!",
+    "en": "Go!!"
+  },
+  {
+    "offset": "0x107DA2",
+    "max_bytes": 11,
+    "jp": "アタック ゴーゴー!!",
+    "en": "Attack go!!"
+  },
+  {
+    "offset": "0x107DD9",
+    "max_bytes": 10,
+    "jp": "ヒーーーホーーー!!",
+    "en": "Heeee-ho!!"
+  },
+  {
+    "offset": "0x107DE5",
+    "max_bytes": 10,
+    "jp": "そんな バカなことが",
+    "en": "How could"
+  },
+  {
+    "offset": "0x107DF1",
+    "max_bytes": 8,
+    "jp": "あるのかホー!!",
+    "en": "this be!"
+  },
+  {
+    "offset": "0x107E03",
+    "max_bytes": 10,
+    "jp": "おまえ つよいホー!",
+    "en": "So strong!"
+  },
+  {
+    "offset": "0x107E0F",
+    "max_bytes": 11,
+    "jp": "オイラの まけだホー!",
+    "en": "I lost, ho!"
+  },
+  {
+    "offset": "0x107E24",
+    "max_bytes": 5,
+    "jp": "ヒーホー!",
+    "en": "Hee!"
+  },
+  {
+    "offset": "0x107E2B",
+    "max_bytes": 10,
+    "jp": "まけてしまったホー!",
+    "en": "I lost,ho!"
+  },
+  {
+    "offset": "0x107E37",
+    "max_bytes": 7,
+    "jp": "くやしいホー!",
+    "en": "Darn!"
+  },
+  {
+    "offset": "0x107E51",
+    "max_bytes": 8,
+    "jp": "これで せかいは",
+    "en": "World's"
+  },
+  {
+    "offset": "0x107E5B",
+    "max_bytes": 11,
+    "jp": "ゆきだらけになるホー!",
+    "en": "all snow!"
+  },
+  {
+    "offset": "0x107E70",
+    "max_bytes": 10,
+    "jp": "オイラに かつなんて",
+    "en": "Beat me?"
+  },
+  {
+    "offset": "0x107E7C",
+    "max_bytes": 12,
+    "jp": "100ねん はやいホー!",
+    "en": "In 100 yrs!"
+  },
+  {
+    "offset": "0x107E92",
+    "max_bytes": 10,
+    "jp": "オマエじゃ あいてに",
+    "en": "You're no"
+  },
+  {
+    "offset": "0x107E9E",
+    "max_bytes": 8,
+    "jp": "ならないんだホー",
+    "en": "match!"
+  },
+  {
+    "offset": "0x107EA8",
+    "max_bytes": 11,
+    "jp": "でなおして くるホー!",
+    "en": "Train more!"
+  }
+]

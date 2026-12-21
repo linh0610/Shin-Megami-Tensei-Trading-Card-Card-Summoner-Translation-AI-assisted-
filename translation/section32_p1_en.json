@@ -1,0 +1,530 @@
+[
+  {
+    "offset": "0x0EF497",
+    "max_bytes": 4,
+    "jp": "(ドアは",
+    "en": "(It"
+  },
+  {
+    "offset": "0x0EF49D",
+    "max_bytes": 10,
+    "jp": " ひらかない・・・)",
+    "en": " is shut.)"
+  },
+  {
+    "offset": "0x0EF4C3",
+    "max_bytes": 10,
+    "jp": "アクマは にげはせん",
+    "en": "The demons"
+  },
+  {
+    "offset": "0x0EF4CF",
+    "max_bytes": 10,
+    "jp": "まず タクヤとかいう",
+    "en": "won't run."
+  },
+  {
+    "offset": "0x0EF4DB",
+    "max_bytes": 11,
+    "jp": "こぞうと けっちゃくを",
+    "en": "Settle with"
+  },
+  {
+    "offset": "0x0EF4E8",
+    "max_bytes": 11,
+    "jp": "つけてくるが よかろう",
+    "en": "Takuya 1st!"
+  },
+  {
+    "offset": "0x0EF516",
+    "max_bytes": 8,
+    "jp": "(<D3>どのアクマと",
+    "en": "(A door"
+  },
+  {
+    "offset": "0x0EF520",
+    "max_bytes": 11,
+    "jp": " たたかう・・・・<D4>と",
+    "en": " whispers:"
+  },
+  {
+    "offset": "0x0EF52D",
+    "max_bytes": 13,
+    "jp": " ドアが ささやいている)",
+    "en": "\"Which foe?\")"
+  },
+  {
+    "offset": "0x0EF559",
+    "max_bytes": 9,
+    "jp": " ジャックフロスト",
+    "en": " J.Frost"
+  },
+  {
+    "offset": "0x0EF579",
+    "max_bytes": 6,
+    "jp": " ザントマン",
+    "en": " Sndmn"
+  },
+  {
+    "offset": "0x0EF596",
+    "max_bytes": 9,
+    "jp": " ジャックランタン",
+    "en": " PyroJack"
+  },
+  {
+    "offset": "0x0EF5B6",
+    "max_bytes": 5,
+    "jp": " ネコマタ",
+    "en": " Neko"
+  },
+  {
+    "offset": "0x0EF5D2",
+    "max_bytes": 8,
+    "jp": " キングフロスト",
+    "en": " K.Frost"
+  },
+  {
+    "offset": "0x0EF60F",
+    "max_bytes": 6,
+    "jp": " ヤタガラス",
+    "en": " Yatgr"
+  },
+  {
+    "offset": "0x0EF62C",
+    "max_bytes": 4,
+    "jp": " ヘケト",
+    "en": " Hek"
+  },
+  {
+    "offset": "0x0EF647",
+    "max_bytes": 6,
+    "jp": " ケルベロス",
+    "en": " Cerbr"
+  },
+  {
+    "offset": "0x0EF664",
+    "max_bytes": 7,
+    "jp": " パラスアテナ",
+    "en": " Athena"
+  },
+  {
+    "offset": "0x0EF682",
+    "max_bytes": 8,
+    "jp": " パールヴァティ",
+    "en": " Parvati"
+  },
+  {
+    "offset": "0x0EF6A1",
+    "max_bytes": 6,
+    "jp": " スナッピー",
+    "en": " Snapy"
+  },
+  {
+    "offset": "0x0EF6DC",
+    "max_bytes": 6,
+    "jp": " アーマーン",
+    "en": " Ahrmn"
+  },
+  {
+    "offset": "0x0EF6F9",
+    "max_bytes": 4,
+    "jp": " パズス",
+    "en": " Paz"
+  },
+  {
+    "offset": "0x0EF714",
+    "max_bytes": 9,
+    "jp": " セイテンタイセイ",
+    "en": " SeitenTs"
+  },
+  {
+    "offset": "0x0EF734",
+    "max_bytes": 5,
+    "jp": " ニスロク",
+    "en": " Nisr"
+  },
+  {
+    "offset": "0x0EF750",
+    "max_bytes": 5,
+    "jp": " アヌビス",
+    "en": " Anub"
+  },
+  {
+    "offset": "0x0EF76C",
+    "max_bytes": 6,
+    "jp": " ベルセルク",
+    "en": " Brsrk"
+  },
+  {
+    "offset": "0x0EF77B",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0EF8EA",
+    "max_bytes": 8,
+    "jp": "フォッフォッフォ",
+    "en": "Ho ho ho"
+  },
+  {
+    "offset": "0x0EF8F4",
+    "max_bytes": 4,
+    "jp": "ようこそ",
+    "en": "Hi,"
+  },
+  {
+    "offset": "0x0EF8FE",
+    "max_bytes": 4,
+    "jp": "ここでは",
+    "en": "Here"
+  },
+  {
+    "offset": "0x0EF904",
+    "max_bytes": 8,
+    "jp": "カードガッタイが",
+    "en": "you fuse"
+  },
+  {
+    "offset": "0x0EF90E",
+    "max_bytes": 5,
+    "jp": "できるのだ",
+    "en": "cards"
+  },
+  {
+    "offset": "0x0EF916",
+    "max_bytes": 9,
+    "jp": "カードガッタイとは",
+    "en": "CardFuse:"
+  },
+  {
+    "offset": "0x0EF921",
+    "max_bytes": 12,
+    "jp": "3まいの すきなカードを",
+    "en": "pick 3 cards"
+  },
+  {
+    "offset": "0x0EF92F",
+    "max_bytes": 12,
+    "jp": "えらび・・・・・・・・・",
+    "en": "you like..."
+  },
+  {
+    "offset": "0x0EF93E",
+    "max_bytes": 4,
+    "jp": "まったく",
+    "en": "make"
+  },
+  {
+    "offset": "0x0EF944",
+    "max_bytes": 10,
+    "jp": "あたらしい カードを",
+    "en": "a brand"
+  },
+  {
+    "offset": "0x0EF950",
+    "max_bytes": 10,
+    "jp": "うみだすこと なのだ",
+    "en": "new card!"
+  },
+  {
+    "offset": "0x0EF95D",
+    "max_bytes": 11,
+    "jp": "おまえの もっていない",
+    "en": "You may get"
+  },
+  {
+    "offset": "0x0EF96A",
+    "max_bytes": 10,
+    "jp": "あたらしい カードが",
+    "en": "a new card"
+  },
+  {
+    "offset": "0x0EF976",
+    "max_bytes": 11,
+    "jp": "てにはいるかも しれん",
+    "en": "you lack!"
+  },
+  {
+    "offset": "0x0EF993",
+    "max_bytes": 9,
+    "jp": "ここでは アクマと",
+    "en": "You can"
+  },
+  {
+    "offset": "0x0EF99E",
+    "max_bytes": 7,
+    "jp": "たたかうことも",
+    "en": "battle"
+  },
+  {
+    "offset": "0x0EF9A7",
+    "max_bytes": 6,
+    "jp": "できるのだぞ",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0EF9B0",
+    "max_bytes": 3,
+    "jp": "そこに",
+    "en": "See"
+  },
+  {
+    "offset": "0x0EF9B5",
+    "max_bytes": 9,
+    "jp": "ドアが あるだろう",
+    "en": "the door?"
+  },
+  {
+    "offset": "0x0EF9C1",
+    "max_bytes": 10,
+    "jp": "ドアに はなしかける",
+    "en": "Talk to it"
+  },
+  {
+    "offset": "0x0EF9CD",
+    "max_bytes": 12,
+    "jp": "すると・・・・・・・・・",
+    "en": "and then..."
+  },
+  {
+    "offset": "0x0EF9DB",
+    "max_bytes": 8,
+    "jp": "たたかうあいてを",
+    "en": "it picks"
+  },
+  {
+    "offset": "0x0EF9E5",
+    "max_bytes": 7,
+    "jp": "えらんでくれる",
+    "en": "a foe!"
+  },
+  {
+    "offset": "0x0EF9EF",
+    "max_bytes": 4,
+    "jp": "どうだ?",
+    "en": "Hm?"
+  },
+  {
+    "offset": "0x0EF9F5",
+    "max_bytes": 10,
+    "jp": "おもしろそう だろが",
+    "en": "Fun, huh?"
+  },
+  {
+    "offset": "0x0EFA01",
+    "max_bytes": 8,
+    "jp": "フォッフォッフォ",
+    "en": "Ho ho ho"
+  },
+  {
+    "offset": "0x0EFA0C",
+    "max_bytes": 9,
+    "jp": "いつでも かってに",
+    "en": "Feel free"
+  },
+  {
+    "offset": "0x0EFA17",
+    "max_bytes": 7,
+    "jp": "バトルを して",
+    "en": "to duel"
+  },
+  {
+    "offset": "0x0EFA20",
+    "max_bytes": 8,
+    "jp": "かまわんが・・・",
+    "en": "but..."
+  },
+  {
+    "offset": "0x0EFA33",
+    "max_bytes": 6,
+    "jp": "まず さきに",
+    "en": "First,"
+  },
+  {
+    "offset": "0x0EFA3B",
+    "max_bytes": 8,
+    "jp": "タクヤとか いう",
+    "en": "go fight"
+  },
+  {
+    "offset": "0x0EFA45",
+    "max_bytes": 13,
+    "jp": "こぞうと たたかってきたら",
+    "en": "that Takuya"
+  },
+  {
+    "offset": "0x0EFA54",
+    "max_bytes": 4,
+    "jp": "どうだ?",
+    "en": "kid?"
+  },
+  {
+    "offset": "0x0EFA5B",
+    "max_bytes": 8,
+    "jp": "おまえの ことを",
+    "en": "I sought"
+  },
+  {
+    "offset": "0x0EFA65",
+    "max_bytes": 8,
+    "jp": "さがしておったぞ",
+    "en": "you out!"
+  },
+  {
+    "offset": "0x0EFA70",
+    "max_bytes": 6,
+    "jp": "さて・・・・",
+    "en": "Now..."
+  },
+  {
+    "offset": "0x0EFA88",
+    "max_bytes": 3,
+    "jp": "どうだ",
+    "en": "So,"
+  },
+  {
+    "offset": "0x0EFA8D",
+    "max_bytes": 8,
+    "jp": "カードガッタイを",
+    "en": "try Card"
+  },
+  {
+    "offset": "0x0EFA97",
+    "max_bytes": 7,
+    "jp": "やってみるか?",
+    "en": "Fusion?"
+  },
+  {
+    "offset": "0x0EFAA4",
+    "max_bytes": 8,
+    "jp": " カードガッタイ",
+    "en": " Fusion"
+  },
+  {
+    "offset": "0x0EFAAE",
+    "max_bytes": 4,
+    "jp": " しない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0EFAC3",
+    "max_bytes": 10,
+    "jp": "では すきなカードを",
+    "en": "Then pick"
+  },
+  {
+    "offset": "0x0EFACF",
+    "max_bytes": 7,
+    "jp": "3まい えらべ",
+    "en": "3 cards"
+  },
+  {
+    "offset": "0x0EFAEC",
+    "max_bytes": 4,
+    "jp": "いつでも",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0EFAF2",
+    "max_bytes": 5,
+    "jp": "くるがよい",
+    "en": "again"
+  },
+  {
+    "offset": "0x0EFB02",
+    "max_bytes": 4,
+    "jp": "いつでも",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0EFB08",
+    "max_bytes": 5,
+    "jp": "くるがよい",
+    "en": "again"
+  },
+  {
+    "offset": "0x0EFB1B",
+    "max_bytes": 4,
+    "jp": "ところで",
+    "en": "Say,"
+  },
+  {
+    "offset": "0x0EFB21",
+    "max_bytes": 7,
+    "jp": "アカデミーには",
+    "en": "besides"
+  },
+  {
+    "offset": "0x0EFB2A",
+    "max_bytes": 11,
+    "jp": "このドアのむこうにいる",
+    "en": "this door's"
+  },
+  {
+    "offset": "0x0EFB37",
+    "max_bytes": 7,
+    "jp": "アクマいがいに",
+    "en": "foes,"
+  },
+  {
+    "offset": "0x0EFB41",
+    "max_bytes": 12,
+    "jp": "ハイランダーで たたかう",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0EFB4F",
+    "max_bytes": 9,
+    "jp": "アクマが いるのを",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0EFB5A",
+    "max_bytes": 7,
+    "jp": "しっておるか?",
+    "en": "exist?"
+  },
+  {
+    "offset": "0x0EFB64",
+    "max_bytes": 9,
+    "jp": "フォッフォッフォ!",
+    "en": "Ho ho ho!"
+  },
+  {
+    "offset": "0x0EFB6F",
+    "max_bytes": 11,
+    "jp": "さがしてみることじゃな",
+    "en": "Seek them!"
+  },
+  {
+    "offset": "0x0EFB9F",
+    "max_bytes": 11,
+    "jp": "(ピアノがある・・・)",
+    "en": "(A piano..)"
+  },
+  {
+    "offset": "0x0EFBAD",
+    "max_bytes": 6,
+    "jp": " ひいてみる",
+    "en": " Play"
+  },
+  {
+    "offset": "0x0EFBB5",
+    "max_bytes": 5,
+    "jp": " ひかない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0EFBD9",
+    "max_bytes": 11,
+    "jp": "(<D3>ヤングでんせつ<D4>を",
+    "en": "(Played Yng"
+  },
+  {
+    "offset": "0x0EFBE6",
+    "max_bytes": 10,
+    "jp": " ひいてみた・・・)",
+    "en": " Legend..)"
+  }
+]

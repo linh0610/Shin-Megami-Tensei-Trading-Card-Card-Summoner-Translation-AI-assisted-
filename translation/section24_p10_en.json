@@ -1,0 +1,590 @@
+[
+  {
+    "offset": "0x0E2B8E",
+    "max_bytes": 10,
+    "jp": "2しょうなのは・・・",
+    "en": "At 2 wins:"
+  },
+  {
+    "offset": "0x0E2B9B",
+    "max_bytes": 12,
+    "jp": "ツトム  2しょう0はい",
+    "en": "Tsutomu 2W0L"
+  },
+  {
+    "offset": "0x0E2BBE",
+    "max_bytes": 8,
+    "jp": "えっと <PLAYER>くんは",
+    "en": "Uh, <PLAYER>,"
+  },
+  {
+    "offset": "0x0E2BC8",
+    "max_bytes": 11,
+    "jp": "2しょう0はい なんだ",
+    "en": "you're 2W0L"
+  },
+  {
+    "offset": "0x0E2BD6",
+    "max_bytes": 6,
+    "jp": "ゆうしょうの",
+    "en": "Got a"
+  },
+  {
+    "offset": "0x0E2BDE",
+    "max_bytes": 10,
+    "jp": "かのうせいが あるよ",
+    "en": "title shot"
+  },
+  {
+    "offset": "0x0E2C16",
+    "max_bytes": 10,
+    "jp": "カードヲ ドロースル",
+    "en": "Card-draw"
+  },
+  {
+    "offset": "0x0E2C22",
+    "max_bytes": 10,
+    "jp": "SPハ ツヨイデース",
+    "en": "SP strong!"
+  },
+  {
+    "offset": "0x0E2C2E",
+    "max_bytes": 9,
+    "jp": "アイテノ カードヲ",
+    "en": "Foe-dump"
+  },
+  {
+    "offset": "0x0E2C39",
+    "max_bytes": 13,
+    "jp": "ステルSPモ ツヨイデース",
+    "en": "SP good, too!"
+  },
+  {
+    "offset": "0x0E2C5D",
+    "max_bytes": 3,
+    "jp": "ミーハ",
+    "en": "Me"
+  },
+  {
+    "offset": "0x0E2C62",
+    "max_bytes": 8,
+    "jp": "マイケル デース",
+    "en": "Michael!"
+  },
+  {
+    "offset": "0x0E2C6C",
+    "max_bytes": 12,
+    "jp": "アメリカカラ キマシター",
+    "en": "From U.S.A.!"
+  },
+  {
+    "offset": "0x0E2C7B",
+    "max_bytes": 8,
+    "jp": "ハヤク バトルヲ",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0E2C85",
+    "max_bytes": 5,
+    "jp": "シマショー",
+    "en": "duel!"
+  },
+  {
+    "offset": "0x0E2CC5",
+    "max_bytes": 8,
+    "jp": "いかの ナカマは",
+    "en": "or less"
+  },
+  {
+    "offset": "0x0E2CCF",
+    "max_bytes": 9,
+    "jp": "たくさん デッキに",
+    "en": "allies in"
+  },
+  {
+    "offset": "0x0E2CDA",
+    "max_bytes": 7,
+    "jp": "いれてるかい?",
+    "en": "deck?"
+  },
+  {
+    "offset": "0x0E2CEF",
+    "max_bytes": 10,
+    "jp": "これが きほんだよね",
+    "en": "The basics"
+  },
+  {
+    "offset": "0x0E2CFC",
+    "max_bytes": 3,
+    "jp": "ボクは",
+    "en": "I'm"
+  },
+  {
+    "offset": "0x0E2D01",
+    "max_bytes": 9,
+    "jp": "たいせん あいてを",
+    "en": "awaiting"
+  },
+  {
+    "offset": "0x0E2D0C",
+    "max_bytes": 7,
+    "jp": "まってるんだよ",
+    "en": "a foe."
+  },
+  {
+    "offset": "0x0E2D15",
+    "max_bytes": 11,
+    "jp": "おそいなあ こないなあ",
+    "en": "So slow..."
+  },
+  {
+    "offset": "0x0E2D3F",
+    "max_bytes": 8,
+    "jp": "こいつ たまーに",
+    "en": "This guy"
+  },
+  {
+    "offset": "0x0E2D49",
+    "max_bytes": 13,
+    "jp": "えいごで もんくいうんだよ",
+    "en": "rants in Eng."
+  },
+  {
+    "offset": "0x0E2D58",
+    "max_bytes": 12,
+    "jp": "それじゃ わかんないよな",
+    "en": "Can't follow"
+  },
+  {
+    "offset": "0x0E2D89",
+    "max_bytes": 7,
+    "jp": "ついてないなー",
+    "en": "Unlucky"
+  },
+  {
+    "offset": "0x0E2D92",
+    "max_bytes": 6,
+    "jp": "やすみなしで",
+    "en": "R2 w/"
+  },
+  {
+    "offset": "0x0E2D9A",
+    "max_bytes": 7,
+    "jp": "2せんめ だよ",
+    "en": "no rest"
+  },
+  {
+    "offset": "0x0E2DB8",
+    "max_bytes": 7,
+    "jp": "ついてないなー",
+    "en": "Unlucky"
+  },
+  {
+    "offset": "0x0E2DC1",
+    "max_bytes": 6,
+    "jp": "やすみなしで",
+    "en": "R2 w/"
+  },
+  {
+    "offset": "0x0E2DC9",
+    "max_bytes": 7,
+    "jp": "2せんめ だよ",
+    "en": "no rest"
+  },
+  {
+    "offset": "0x0E2DED",
+    "max_bytes": 9,
+    "jp": "やってらんないよー",
+    "en": "I'm done!"
+  },
+  {
+    "offset": "0x0E2DF8",
+    "max_bytes": 6,
+    "jp": "やすみなしで",
+    "en": "R3 w/"
+  },
+  {
+    "offset": "0x0E2E00",
+    "max_bytes": 7,
+    "jp": "3せんめ だよ",
+    "en": "no rest"
+  },
+  {
+    "offset": "0x0E2E2C",
+    "max_bytes": 10,
+    "jp": "リカと はなしたの?",
+    "en": "Saw Rika?"
+  },
+  {
+    "offset": "0x0E2E38",
+    "max_bytes": 3,
+    "jp": "あーあ",
+    "en": "Oh,"
+  },
+  {
+    "offset": "0x0E2E3D",
+    "max_bytes": 10,
+    "jp": "アームコンプのマッカ",
+    "en": "check your"
+  },
+  {
+    "offset": "0x0E2E49",
+    "max_bytes": 10,
+    "jp": "しらべたほうがいいよ",
+    "en": "COMP Macca"
+  },
+  {
+    "offset": "0x0E2E63",
+    "max_bytes": 6,
+    "jp": "ミタマカード",
+    "en": "Mitama"
+  },
+  {
+    "offset": "0x0E2E6B",
+    "max_bytes": 5,
+    "jp": "あつめるの",
+    "en": "cards"
+  },
+  {
+    "offset": "0x0E2E72",
+    "max_bytes": 11,
+    "jp": "けっこう たいへんだよ",
+    "en": "are tough."
+  },
+  {
+    "offset": "0x0E2E80",
+    "max_bytes": 5,
+    "jp": "いきぬきに",
+    "en": "Break"
+  },
+  {
+    "offset": "0x0E2E87",
+    "max_bytes": 7,
+    "jp": "バトルしようよ",
+    "en": "battle?"
+  },
+  {
+    "offset": "0x0E2EAD",
+    "max_bytes": 9,
+    "jp": "アクマが ぼくらに",
+    "en": "Demons"
+  },
+  {
+    "offset": "0x0E2EB8",
+    "max_bytes": 6,
+    "jp": "ばけてたの?",
+    "en": "as us?"
+  },
+  {
+    "offset": "0x0E2EC0",
+    "max_bytes": 9,
+    "jp": "しんじられないなあ",
+    "en": "No way..."
+  },
+  {
+    "offset": "0x0E2ECB",
+    "max_bytes": 8,
+    "jp": "ひかがくてきだよ",
+    "en": "No logic"
+  },
+  {
+    "offset": "0x0E2EFC",
+    "max_bytes": 7,
+    "jp": "ボクと バトル",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x0E2F05",
+    "max_bytes": 5,
+    "jp": "するかい?",
+    "en": "me?"
+  },
+  {
+    "offset": "0x0E2F10",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E2F18",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E2F30",
+    "max_bytes": 7,
+    "jp": "きみの かてる",
+    "en": "Your"
+  },
+  {
+    "offset": "0x0E2F39",
+    "max_bytes": 5,
+    "jp": "かくりつは",
+    "en": "odds"
+  },
+  {
+    "offset": "0x0E2F40",
+    "max_bytes": 10,
+    "jp": "30%と みたぜ!!",
+    "en": "are 30%!!"
+  },
+  {
+    "offset": "0x0E2FA2",
+    "max_bytes": 6,
+    "jp": "ヒマだったら",
+    "en": "Free?"
+  },
+  {
+    "offset": "0x0E2FAA",
+    "max_bytes": 7,
+    "jp": "こえ かけてね",
+    "en": "Say hi!"
+  },
+  {
+    "offset": "0x0E2FD1",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんに",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E2FD7",
+    "max_bytes": 7,
+    "jp": "まけないように",
+    "en": "I study"
+  },
+  {
+    "offset": "0x0E2FE0",
+    "max_bytes": 11,
+    "jp": "けんきゅう ちゅうです",
+    "en": "to beat ya!"
+  },
+  {
+    "offset": "0x0E3014",
+    "max_bytes": 7,
+    "jp": "<PLAYER>くんか・・・",
+    "en": "<PLAYER>..."
+  },
+  {
+    "offset": "0x0E301D",
+    "max_bytes": 7,
+    "jp": "ボクと バトル",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x0E3026",
+    "max_bytes": 6,
+    "jp": "しませんか?",
+    "en": "me?"
+  },
+  {
+    "offset": "0x0E3032",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E303A",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E3052",
+    "max_bytes": 7,
+    "jp": "つよいものにも",
+    "en": "You"
+  },
+  {
+    "offset": "0x0E305B",
+    "max_bytes": 12,
+    "jp": "おそれずに むかう・・・",
+    "en": "fear none..."
+  },
+  {
+    "offset": "0x0E3069",
+    "max_bytes": 8,
+    "jp": "キミのゆうきには",
+    "en": "True"
+  },
+  {
+    "offset": "0x0E3073",
+    "max_bytes": 8,
+    "jp": "だつぼうしますよ",
+    "en": "courage!"
+  },
+  {
+    "offset": "0x0E30D3",
+    "max_bytes": 9,
+    "jp": "かてないあいてとは",
+    "en": "No futile"
+  },
+  {
+    "offset": "0x0E30DE",
+    "max_bytes": 6,
+    "jp": "たたかわない",
+    "en": "duels."
+  },
+  {
+    "offset": "0x0E30E6",
+    "max_bytes": 6,
+    "jp": "そのしせいは",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0E30EE",
+    "max_bytes": 9,
+    "jp": "みならいたいですね",
+    "en": "take note"
+  },
+  {
+    "offset": "0x0E3117",
+    "max_bytes": 9,
+    "jp": "つかうと ナカマが",
+    "en": "Ally-KO"
+  },
+  {
+    "offset": "0x0E3122",
+    "max_bytes": 9,
+    "jp": "しんじゃう SPが",
+    "en": "SPs go to"
+  },
+  {
+    "offset": "0x0E313A",
+    "max_bytes": 12,
+    "jp": "ヨミ(カードのはかば)に",
+    "en": "Yomi (grave)"
+  },
+  {
+    "offset": "0x0E3148",
+    "max_bytes": 7,
+    "jp": "いっちゃうから",
+    "en": "that's"
+  },
+  {
+    "offset": "0x0E3151",
+    "max_bytes": 11,
+    "jp": "ヨミのSPって いうの",
+    "en": "a Yomi SP."
+  },
+  {
+    "offset": "0x0E3179",
+    "max_bytes": 12,
+    "jp": "つかっても タップしない",
+    "en": "Doesn't Tap"
+  },
+  {
+    "offset": "0x0E31B1",
+    "max_bytes": 10,
+    "jp": "みんな ミタマカード",
+    "en": "All hunt"
+  },
+  {
+    "offset": "0x0E31BD",
+    "max_bytes": 10,
+    "jp": "あつめてて ぜんぜん",
+    "en": "Mitama, no"
+  },
+  {
+    "offset": "0x0E31C9",
+    "max_bytes": 13,
+    "jp": "あいて してくれない・・・",
+    "en": "time for me.."
+  },
+  {
+    "offset": "0x0E31E6",
+    "max_bytes": 10,
+    "jp": "あなた おかねもちね",
+    "en": "Rich, huh?"
+  },
+  {
+    "offset": "0x0E31F2",
+    "max_bytes": 8,
+    "jp": "ねえ? あたしと",
+    "en": "Play"
+  },
+  {
+    "offset": "0x0E31FC",
+    "max_bytes": 6,
+    "jp": "あそぼーよ?",
+    "en": "w/ me?"
+  },
+  {
+    "offset": "0x0E3208",
+    "max_bytes": 4,
+    "jp": " あそぶ",
+    "en": " Yes"
+  },
+  {
+    "offset": "0x0E320E",
+    "max_bytes": 6,
+    "jp": " あそばない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E3225",
+    "max_bytes": 8,
+    "jp": "じゃあ ちょっと",
+    "en": "Now, ur"
+  },
+  {
+    "offset": "0x0E322F",
+    "max_bytes": 7,
+    "jp": "アームコンプを",
+    "en": "ArmCOMP"
+  },
+  {
+    "offset": "0x0E3238",
+    "max_bytes": 9,
+    "jp": "こうして・・・・・",
+    "en": "like so.."
+  },
+  {
+    "offset": "0x0E3243",
+    "max_bytes": 9,
+    "jp": "そんでもって・・・",
+    "en": "and so..."
+  },
+  {
+    "offset": "0x0E324F",
+    "max_bytes": 3,
+    "jp": "はい!",
+    "en": "Ok!"
+  },
+  {
+    "offset": "0x0E3254",
+    "max_bytes": 5,
+    "jp": "ありがとー",
+    "en": "Thx!"
+  },
+  {
+    "offset": "0x0E325B",
+    "max_bytes": 6,
+    "jp": "バイバイビー",
+    "en": "Byeee!"
+  },
+  {
+    "offset": "0x0E334E",
+    "max_bytes": 5,
+    "jp": "いいじゃん",
+    "en": "C'mon"
+  },
+  {
+    "offset": "0x0E3355",
+    "max_bytes": 6,
+    "jp": "あそぼーよー",
+    "en": "play!"
+  },
+  {
+    "offset": "0x0E3368",
+    "max_bytes": 11,
+    "jp": "あなた ビンボーそうね",
+    "en": "You're poor"
+  },
+  {
+    "offset": "0x0E3375",
+    "max_bytes": 10,
+    "jp": "つまんないな・・・・",
+    "en": "No fun...."
+  }
+]

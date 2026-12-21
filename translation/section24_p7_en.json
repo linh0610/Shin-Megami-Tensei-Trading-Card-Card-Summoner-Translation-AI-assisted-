@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0E0E6B",
+    "max_bytes": 8,
+    "jp": "ひこうナカマって",
+    "en": "what's"
+  },
+  {
+    "offset": "0x0E0E75",
+    "max_bytes": 13,
+    "jp": "なんだったデフかな・・・・",
+    "en": "Flying again?"
+  },
+  {
+    "offset": "0x0E0EBB",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0E0EC1",
+    "max_bytes": 6,
+    "jp": "このバトルで",
+    "en": "lost 3"
+  },
+  {
+    "offset": "0x0E0EC9",
+    "max_bytes": 12,
+    "jp": "3れんぱいデフか・・・・",
+    "en": "straight...?"
+  },
+  {
+    "offset": "0x0E0EE9",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "If <PLAYER>"
+  },
+  {
+    "offset": "0x0E0EEF",
+    "max_bytes": 12,
+    "jp": "かたないと ゆうしょうの",
+    "en": "doesn't win,"
+  },
+  {
+    "offset": "0x0E0EFD",
+    "max_bytes": 12,
+    "jp": "かのうせいは ないデフね",
+    "en": "no trophy!"
+  },
+  {
+    "offset": "0x0E0F17",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0E0F1D",
+    "max_bytes": 11,
+    "jp": "ここまで 2れんしょう",
+    "en": "won 2 in a"
+  },
+  {
+    "offset": "0x0E0F2A",
+    "max_bytes": 7,
+    "jp": "デフか・・・・",
+    "en": "row...?"
+  },
+  {
+    "offset": "0x0E0F34",
+    "max_bytes": 6,
+    "jp": "このバトルで",
+    "en": "Here,"
+  },
+  {
+    "offset": "0x0E0F3C",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E0F42",
+    "max_bytes": 10,
+    "jp": "しんの じつりょくが",
+    "en": "true skill"
+  },
+  {
+    "offset": "0x0E0F4E",
+    "max_bytes": 11,
+    "jp": "みんなに ばれるデフね",
+    "en": "is exposed!"
+  },
+  {
+    "offset": "0x0E0F5C",
+    "max_bytes": 7,
+    "jp": "おきのどくデフ",
+    "en": "Too bad"
+  },
+  {
+    "offset": "0x0E0F65",
+    "max_bytes": 10,
+    "jp": "でも タイゾーくんは",
+    "en": "But Taizo"
+  },
+  {
+    "offset": "0x0E0F71",
+    "max_bytes": 9,
+    "jp": "てかげんしないデフ",
+    "en": "won't go"
+  },
+  {
+    "offset": "0x0E0F7C",
+    "max_bytes": 11,
+    "jp": "うらまないで くれデフ",
+    "en": "easy on u!"
+  },
+  {
+    "offset": "0x0E0FA9",
+    "max_bytes": 9,
+    "jp": "1かいめ いきなり",
+    "en": "1st match"
+  },
+  {
+    "offset": "0x0E0FB4",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんと",
+    "en": "vs <PLAYER>"
+  },
+  {
+    "offset": "0x0E0FBA",
+    "max_bytes": 7,
+    "jp": "バトルなのよね",
+    "en": "already"
+  },
+  {
+    "offset": "0x0E0FC4",
+    "max_bytes": 7,
+    "jp": "つよい デッキ",
+    "en": "Strong"
+  },
+  {
+    "offset": "0x0E0FCD",
+    "max_bytes": 11,
+    "jp": "つくって まってるわよ",
+    "en": "deck waits!"
+  },
+  {
+    "offset": "0x0E0FFF",
+    "max_bytes": 8,
+    "jp": "そういえば・・・",
+    "en": "Oh yeah,"
+  },
+  {
+    "offset": "0x0E1009",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんと",
+    "en": "<PLAYER>&I"
+  },
+  {
+    "offset": "0x0E100F",
+    "max_bytes": 5,
+    "jp": "たたかうの",
+    "en": "never"
+  },
+  {
+    "offset": "0x0E1016",
+    "max_bytes": 8,
+    "jp": "はじめて だよね",
+    "en": "battled!"
+  },
+  {
+    "offset": "0x0E1036",
+    "max_bytes": 10,
+    "jp": "(ほんが ある・・・",
+    "en": "(A book..."
+  },
+  {
+    "offset": "0x0E1042",
+    "max_bytes": 10,
+    "jp": " <D3>バトルのススメ<D4>",
+    "en": " \"BtlTips\""
+  },
+  {
+    "offset": "0x0E1059",
+    "max_bytes": 11,
+    "jp": " よんでみよう・・・)",
+    "en": " Read it..)"
+  },
+  {
+    "offset": "0x0E1074",
+    "max_bytes": 6,
+    "jp": "ひきなおしは",
+    "en": "Before"
+  },
+  {
+    "offset": "0x0E107C",
+    "max_bytes": 10,
+    "jp": "センコウ コウコウに",
+    "en": "redraws,"
+  },
+  {
+    "offset": "0x0E1088",
+    "max_bytes": 12,
+    "jp": "ついても かんがえてから",
+    "en": "weigh going"
+  },
+  {
+    "offset": "0x0E1096",
+    "max_bytes": 8,
+    "jp": "きめたほうがいい",
+    "en": "1st/2nd."
+  },
+  {
+    "offset": "0x0E10AE",
+    "max_bytes": 11,
+    "jp": "センコウの1ターンめに",
+    "en": "Going 1st,"
+  },
+  {
+    "offset": "0x0E10BB",
+    "max_bytes": 11,
+    "jp": "3しんガッタイナカマを",
+    "en": "a turn-1"
+  },
+  {
+    "offset": "0x0E10C8",
+    "max_bytes": 9,
+    "jp": "しょうかんするのは",
+    "en": "3-Fuse is"
+  },
+  {
+    "offset": "0x0E10D3",
+    "max_bytes": 4,
+    "jp": "キケンだ",
+    "en": "rash"
+  },
+  {
+    "offset": "0x0E10DA",
+    "max_bytes": 9,
+    "jp": "あいてが ナカマを",
+    "en": "If a foe"
+  },
+  {
+    "offset": "0x0E10E5",
+    "max_bytes": 9,
+    "jp": "たおす アイテムを",
+    "en": "has a KO"
+  },
+  {
+    "offset": "0x0E10F0",
+    "max_bytes": 10,
+    "jp": "もっていたら すぐに",
+    "en": "Item, it's"
+  },
+  {
+    "offset": "0x0E10FC",
+    "max_bytes": 10,
+    "jp": "やられてしまうからだ",
+    "en": "gone fast!"
+  },
+  {
+    "offset": "0x0E1109",
+    "max_bytes": 9,
+    "jp": "はじめは ようすを",
+    "en": "Wait &"
+  },
+  {
+    "offset": "0x0E1114",
+    "max_bytes": 7,
+    "jp": "みたほうがいい",
+    "en": "see 1st"
+  },
+  {
+    "offset": "0x0E1137",
+    "max_bytes": 13,
+    "jp": "けっこう しょうかんできる",
+    "en": "summon well."
+  },
+  {
+    "offset": "0x0E1146",
+    "max_bytes": 11,
+    "jp": "4まいくらい デッキに",
+    "en": "About 4 in"
+  },
+  {
+    "offset": "0x0E1153",
+    "max_bytes": 13,
+    "jp": "いれても かまわないだろう",
+    "en": "deck is fine."
+  },
+  {
+    "offset": "0x0E116E",
+    "max_bytes": 10,
+    "jp": "(ほんが ある・・・",
+    "en": "(A book..."
+  },
+  {
+    "offset": "0x0E117A",
+    "max_bytes": 10,
+    "jp": " <D3>バトルのススメ<D4>",
+    "en": " \"BtlTips\""
+  },
+  {
+    "offset": "0x0E1191",
+    "max_bytes": 11,
+    "jp": " よんでみよう・・・)",
+    "en": " Read it..)"
+  },
+  {
+    "offset": "0x0E11AC",
+    "max_bytes": 10,
+    "jp": "てふだは 1まいでも",
+    "en": "Keep even"
+  },
+  {
+    "offset": "0x0E11B8",
+    "max_bytes": 10,
+    "jp": "もっているほうがいい",
+    "en": "1 in hand."
+  },
+  {
+    "offset": "0x0E11C5",
+    "max_bytes": 9,
+    "jp": "てふだが おおいと",
+    "en": "Big hand:"
+  },
+  {
+    "offset": "0x0E11D0",
+    "max_bytes": 10,
+    "jp": "あいては アイテムを",
+    "en": "foe fears"
+  },
+  {
+    "offset": "0x0E11DC",
+    "max_bytes": 8,
+    "jp": "けいかいしてくる",
+    "en": "Items!"
+  },
+  {
+    "offset": "0x0E11F4",
+    "max_bytes": 8,
+    "jp": "ペナルティのある",
+    "en": "Penalty"
+  },
+  {
+    "offset": "0x0E11FE",
+    "max_bytes": 9,
+    "jp": "SPや アイテムは",
+    "en": "SP/Items"
+  },
+  {
+    "offset": "0x0E1209",
+    "max_bytes": 7,
+    "jp": "つかいづらいが",
+    "en": "r tough"
+  },
+  {
+    "offset": "0x0E1212",
+    "max_bytes": 12,
+    "jp": "それなりの こうかがある",
+    "en": "but pay off."
+  },
+  {
+    "offset": "0x0E1221",
+    "max_bytes": 10,
+    "jp": "ペナルティは ほかの",
+    "en": "Cover w/"
+  },
+  {
+    "offset": "0x0E122D",
+    "max_bytes": 8,
+    "jp": "カードがおぎない",
+    "en": "others;"
+  },
+  {
+    "offset": "0x0E1237",
+    "max_bytes": 12,
+    "jp": "うまくデッキにまぜるのが",
+    "en": "deck mix is"
+  },
+  {
+    "offset": "0x0E1245",
+    "max_bytes": 3,
+    "jp": "コツだ",
+    "en": "key"
+  },
+  {
+    "offset": "0x0E1258",
+    "max_bytes": 4,
+    "jp": "バトルを",
+    "en": "To"
+  },
+  {
+    "offset": "0x0E125E",
+    "max_bytes": 10,
+    "jp": "ながびかせないコツは",
+    "en": "win fast,"
+  },
+  {
+    "offset": "0x0E126B",
+    "max_bytes": 11,
+    "jp": "あいてをたおす SPや",
+    "en": "carry many"
+  },
+  {
+    "offset": "0x0E1278",
+    "max_bytes": 9,
+    "jp": "アイテムを おおく",
+    "en": "KO SP and"
+  },
+  {
+    "offset": "0x0E1283",
+    "max_bytes": 8,
+    "jp": "もっていることだ",
+    "en": "Items!"
+  },
+  {
+    "offset": "0x0E1299",
+    "max_bytes": 10,
+    "jp": "(ほんが ある・・・",
+    "en": "(A book..."
+  },
+  {
+    "offset": "0x0E12A5",
+    "max_bytes": 10,
+    "jp": " <D3>バトルのススメ<D4>",
+    "en": " \"BtlTips\""
+  },
+  {
+    "offset": "0x0E12BC",
+    "max_bytes": 11,
+    "jp": " よんでみよう・・・)",
+    "en": " Read it..)"
+  },
+  {
+    "offset": "0x0E12D7",
+    "max_bytes": 9,
+    "jp": "じぶんのナカマしか",
+    "en": "Only your"
+  },
+  {
+    "offset": "0x0E12E2",
+    "max_bytes": 6,
+    "jp": "いないときは",
+    "en": "side?"
+  },
+  {
+    "offset": "0x0E12EA",
+    "max_bytes": 10,
+    "jp": "<D3>しのルーレット<D4>に",
+    "en": "\"DeathRol\""
+  },
+  {
+    "offset": "0x0E12F6",
+    "max_bytes": 10,
+    "jp": "きをつけたほうがいい",
+    "en": "is a risk!"
+  },
+  {
+    "offset": "0x0E1303",
+    "max_bytes": 10,
+    "jp": "とくにガッタイナカマ",
+    "en": "Be careful"
+  },
+  {
+    "offset": "0x0E130F",
+    "max_bytes": 6,
+    "jp": "だけのときは",
+    "en": "with"
+  },
+  {
+    "offset": "0x0E1317",
+    "max_bytes": 11,
+    "jp": "ちゅういが ひつようだ",
+    "en": "only Fused!"
+  },
+  {
+    "offset": "0x0E1332",
+    "max_bytes": 11,
+    "jp": "SP<D3>じくうふうさ<D4>は",
+    "en": "SP\"SumSeal\""
+  },
+  {
+    "offset": "0x0E133F",
+    "max_bytes": 8,
+    "jp": "ぼうぎょではなく",
+    "en": "is for"
+  },
+  {
+    "offset": "0x0E1349",
+    "max_bytes": 13,
+    "jp": "こうげきてきに つかうのが",
+    "en": "offense, not"
+  },
+  {
+    "offset": "0x0E1358",
+    "max_bytes": 5,
+    "jp": "いいだろう",
+    "en": "def!"
+  },
+  {
+    "offset": "0x0E1360",
+    "max_bytes": 8,
+    "jp": "あいてのナカマが",
+    "en": "Use when"
+  },
+  {
+    "offset": "0x0E136A",
+    "max_bytes": 7,
+    "jp": "すくないときに",
+    "en": "foe has"
+  },
+  {
+    "offset": "0x0E1373",
+    "max_bytes": 11,
+    "jp": "つかうと こうかてきだ",
+    "en": "few Demons!"
+  },
+  {
+    "offset": "0x0E138E",
+    "max_bytes": 10,
+    "jp": "もっとも おそろしい",
+    "en": "Scariest"
+  },
+  {
+    "offset": "0x0E13A3",
+    "max_bytes": 9,
+    "jp": "<D3>あくまそうかん<D4>",
+    "en": "\"Banish\""
+  },
+  {
+    "offset": "0x0E13B8",
+    "max_bytes": 13,
+    "jp": "たかいが どんなナカマでも",
+    "en": "high, but any"
+  },
+  {
+    "offset": "0x0E13C7",
+    "max_bytes": 8,
+    "jp": "かならず ばから",
+    "en": "Demon is"
+  },
+  {
+    "offset": "0x0E13D1",
+    "max_bytes": 7,
+    "jp": "いなくなるのだ",
+    "en": "removed"
+  },
+  {
+    "offset": "0x0E140F",
+    "max_bytes": 11,
+    "jp": "  ビギナールールから",
+    "en": " From Beg."
+  },
+  {
+    "offset": "0x0E141C",
+    "max_bytes": 11,
+    "jp": "  レギュラールールに",
+    "en": " to Regular"
+  },
+  {
+    "offset": "0x0E1429",
+    "max_bytes": 12,
+    "jp": "  なった みなさん!!",
+    "en": " Rules now!!"
+  },
+  {
+    "offset": "0x0E1438",
+    "max_bytes": 10,
+    "jp": " レギュラールールの",
+    "en": " A Regular"
+  },
+  {
+    "offset": "0x0E1444",
+    "max_bytes": 10,
+    "jp": "  バトルたいかいを",
+    "en": "  Tourney"
+  },
+  {
+    "offset": "0x0E1450",
+    "max_bytes": 9,
+    "jp": "   ドラオくんが",
+    "en": " by Draoh"
+  },
+  {
+    "offset": "0x0E145B",
+    "max_bytes": 10,
+    "jp": "   ひらくようです",
+    "en": " is ahead!"
+  },
+  {
+    "offset": "0x0E1468",
+    "max_bytes": 9,
+    "jp": "  ゆうしょうした",
+    "en": " To the"
+  },
+  {
+    "offset": "0x0E1473",
+    "max_bytes": 8,
+    "jp": "  サマナーには",
+    "en": "winner:"
+  },
+  {
+    "offset": "0x0E147D",
+    "max_bytes": 9,
+    "jp": " 2000マッカを",
+    "en": "2000Macca"
+  },
+  {
+    "offset": "0x0E1488",
+    "max_bytes": 12,
+    "jp": " プレゼント?!らしい!",
+    "en": "as a gift?!"
+  },
+  {
+    "offset": "0x0E14CD",
+    "max_bytes": 9,
+    "jp": " ドラオくんによる",
+    "en": " Draoh's"
+  },
+  {
+    "offset": "0x0E14D8",
+    "max_bytes": 10,
+    "jp": " レギュラールールの",
+    "en": " Regular"
+  },
+  {
+    "offset": "0x0E14E4",
+    "max_bytes": 13,
+    "jp": " バトルが はじまりました",
+    "en": "Match starts!"
+  },
+  {
+    "offset": "0x0E152B",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんも",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E1531",
+    "max_bytes": 5,
+    "jp": "こんかいの",
+    "en": "also"
+  },
+  {
+    "offset": "0x0E1538",
+    "max_bytes": 7,
+    "jp": "ドラオマッチに",
+    "en": "in this"
+  },
+  {
+    "offset": "0x0E1541",
+    "max_bytes": 11,
+    "jp": "エントリーされてるわよ",
+    "en": "Draoh Match"
+  },
+  {
+    "offset": "0x0E154F",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E1555",
+    "max_bytes": 4,
+    "jp": "1せんめ",
+    "en": "1st"
+  },
+  {
+    "offset": "0x0E155B",
+    "max_bytes": 12,
+    "jp": "ミドリさん とたいせんね",
+    "en": "foe: Midori!"
+  },
+  {
+    "offset": "0x0E156A",
+    "max_bytes": 5,
+    "jp": "1せんめの",
+    "en": "Still"
+  },
+  {
+    "offset": "0x0E1571",
+    "max_bytes": 9,
+    "jp": "バトル かいしまで",
+    "en": "time til"
+  },
+  {
+    "offset": "0x0E157C",
+    "max_bytes": 10,
+    "jp": "まだ じかんがあるわ",
+    "en": "1st match."
+  },
+  {
+    "offset": "0x0E1589",
+    "max_bytes": 8,
+    "jp": "だれかと 1かい",
+    "en": "Got time"
+  },
+  {
+    "offset": "0x0E1593",
+    "max_bytes": 10,
+    "jp": "バトルする くらいの",
+    "en": "for 1 fast"
+  },
+  {
+    "offset": "0x0E159F",
+    "max_bytes": 8,
+    "jp": "ひまは あるわよ",
+    "en": "battle!"
+  },
+  {
+    "offset": "0x0E15C1",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E15C7",
+    "max_bytes": 6,
+    "jp": "じゅんばんが",
+    "en": "turn"
+  },
+  {
+    "offset": "0x0E15CF",
+    "max_bytes": 4,
+    "jp": "きたわよ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0E15D6",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E15DC",
+    "max_bytes": 4,
+    "jp": "1せんめ",
+    "en": "1st"
+  },
+  {
+    "offset": "0x0E15E2",
+    "max_bytes": 12,
+    "jp": "ミドリさん とたいせんね",
+    "en": "foe: Midori!"
+  },
+  {
+    "offset": "0x0E15F1",
+    "max_bytes": 10,
+    "jp": "じゅんびが できたら",
+    "en": "Ready? Sit"
+  },
+  {
+    "offset": "0x0E15FD",
+    "max_bytes": 6,
+    "jp": "ミドリさんの",
+    "en": "facing"
+  },
+  {
+    "offset": "0x0E1605",
+    "max_bytes": 6,
+    "jp": "むかいがわに",
+    "en": "Midori"
+  },
+  {
+    "offset": "0x0E160D",
+    "max_bytes": 5,
+    "jp": "すわってね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0E1632",
+    "max_bytes": 7,
+    "jp": "がんばってる?",
+    "en": "U good?"
+  },
+  {
+    "offset": "0x0E163B",
+    "max_bytes": 9,
+    "jp": "つぎは 2せんめよ",
+    "en": "Next: Rd2"
+  },
+  {
+    "offset": "0x0E1647",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E164D",
+    "max_bytes": 4,
+    "jp": "2せんめ",
+    "en": "2nd"
+  },
+  {
+    "offset": "0x0E1653",
+    "max_bytes": 13,
+    "jp": "マイケルくんと たいせんね",
+    "en": "foe: Michael!"
+  },
+  {
+    "offset": "0x0E1663",
+    "max_bytes": 5,
+    "jp": "2せんめの",
+    "en": "Still"
+  },
+  {
+    "offset": "0x0E166A",
+    "max_bytes": 9,
+    "jp": "バトル かいしまで",
+    "en": "time til"
+  },
+  {
+    "offset": "0x0E1675",
+    "max_bytes": 10,
+    "jp": "まだ じかんがあるわ",
+    "en": "2nd match."
+  },
+  {
+    "offset": "0x0E1682",
+    "max_bytes": 8,
+    "jp": "だれかと 1かい",
+    "en": "Got time"
+  },
+  {
+    "offset": "0x0E168C",
+    "max_bytes": 10,
+    "jp": "バトルする くらいの",
+    "en": "for 1 fast"
+  },
+  {
+    "offset": "0x0E1698",
+    "max_bytes": 8,
+    "jp": "ひまは あるわよ",
+    "en": "battle!"
+  },
+  {
+    "offset": "0x0E16B2",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E16B8",
+    "max_bytes": 6,
+    "jp": "じゅんばんが",
+    "en": "turn"
+  },
+  {
+    "offset": "0x0E16C0",
+    "max_bytes": 4,
+    "jp": "きたわよ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0E16C7",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E16CD",
+    "max_bytes": 4,
+    "jp": "2せんめ",
+    "en": "2nd"
+  },
+  {
+    "offset": "0x0E16D3",
+    "max_bytes": 13,
+    "jp": "マイケルくんと たいせんね",
+    "en": "foe: Michael!"
+  },
+  {
+    "offset": "0x0E16E3",
+    "max_bytes": 10,
+    "jp": "じゅんびが できたら",
+    "en": "Ready? Sit"
+  },
+  {
+    "offset": "0x0E16EF",
+    "max_bytes": 7,
+    "jp": "マイケルくんの",
+    "en": "facing"
+  },
+  {
+    "offset": "0x0E16F8",
+    "max_bytes": 6,
+    "jp": "むかいがわに",
+    "en": "Mike"
+  },
+  {
+    "offset": "0x0E1700",
+    "max_bytes": 5,
+    "jp": "すわってね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0E171F",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  }
+]

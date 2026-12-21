@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0F2C8A",
+    "max_bytes": 11,
+    "jp": "それで すきなカードを",
+    "en": "Can I draw"
+  },
+  {
+    "offset": "0x0F2C97",
+    "max_bytes": 13,
+    "jp": "ドローして いいんデフか?",
+    "en": "any card?"
+  },
+  {
+    "offset": "0x0F2CAA",
+    "max_bytes": 7,
+    "jp": "それは だめ!",
+    "en": "No way!"
+  },
+  {
+    "offset": "0x0F2CB3",
+    "max_bytes": 7,
+    "jp": "シャッフルした",
+    "en": "Shuffle"
+  },
+  {
+    "offset": "0x0F2CBC",
+    "max_bytes": 10,
+    "jp": "やまふだの うえから",
+    "en": "deck, draw"
+  },
+  {
+    "offset": "0x0F2CC8",
+    "max_bytes": 11,
+    "jp": "じゅんばんに ひくのよ",
+    "en": "in order!"
+  },
+  {
+    "offset": "0x0F2CD6",
+    "max_bytes": 6,
+    "jp": "どう <PLAYER>くん",
+    "en": "So, <PLAYER>"
+  },
+  {
+    "offset": "0x0F2CDE",
+    "max_bytes": 7,
+    "jp": "わかったかな?",
+    "en": "got it?"
+  },
+  {
+    "offset": "0x0F2CEB",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0F2CF5",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " Got!"
+  },
+  {
+    "offset": "0x0F2D0B",
+    "max_bytes": 10,
+    "jp": "それなら もういちど",
+    "en": "Then let's"
+  },
+  {
+    "offset": "0x0F2D17",
+    "max_bytes": 8,
+    "jp": "せつめいしよっか",
+    "en": "review!"
+  },
+  {
+    "offset": "0x0F2D2D",
+    "max_bytes": 9,
+    "jp": "それなら バトルを",
+    "en": "Continue"
+  },
+  {
+    "offset": "0x0F2D38",
+    "max_bytes": 6,
+    "jp": "すすめようね",
+    "en": "fight!"
+  },
+  {
+    "offset": "0x0F2D4B",
+    "max_bytes": 6,
+    "jp": "さて <PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F2D53",
+    "max_bytes": 3,
+    "jp": "なにを",
+    "en": "who"
+  },
+  {
+    "offset": "0x0F2D58",
+    "max_bytes": 9,
+    "jp": "しょうかん する?",
+    "en": "to call?"
+  },
+  {
+    "offset": "0x0F2D64",
+    "max_bytes": 5,
+    "jp": "とりあえず",
+    "en": "First"
+  },
+  {
+    "offset": "0x0F2D6B",
+    "max_bytes": 8,
+    "jp": "しょうかんできる",
+    "en": "check"
+  },
+  {
+    "offset": "0x0F2D75",
+    "max_bytes": 12,
+    "jp": "カードを しらべるために",
+    "en": "summonable"
+  },
+  {
+    "offset": "0x0F2D84",
+    "max_bytes": 7,
+    "jp": "てふだのカード",
+    "en": "cards:"
+  },
+  {
+    "offset": "0x0F2D8D",
+    "max_bytes": 5,
+    "jp": "1まいずつ",
+    "en": "press"
+  },
+  {
+    "offset": "0x0F2D94",
+    "max_bytes": 11,
+    "jp": "Aボタン おしてみてね",
+    "en": "A on each!"
+  },
+  {
+    "offset": "0x0F2DB4",
+    "max_bytes": 9,
+    "jp": "カードじょうたいの",
+    "en": "Card-form"
+  },
+  {
+    "offset": "0x0F2DBF",
+    "max_bytes": 11,
+    "jp": "ナカマが あらわれたわ",
+    "en": "demon out!"
+  },
+  {
+    "offset": "0x0F2DCD",
+    "max_bytes": 12,
+    "jp": "これも もうおぼえたよね",
+    "en": "You know it?"
+  },
+  {
+    "offset": "0x0F2E03",
+    "max_bytes": 6,
+    "jp": "バジリスクの",
+    "en": "Basil."
+  },
+  {
+    "offset": "0x0F2E19",
+    "max_bytes": 5,
+    "jp": "せいかいよ",
+    "en": "Good!"
+  },
+  {
+    "offset": "0x0F2E21",
+    "max_bytes": 8,
+    "jp": "つぎの ナカマを",
+    "en": "Summon"
+  },
+  {
+    "offset": "0x0F2E2B",
+    "max_bytes": 11,
+    "jp": "しょうかん してみてね",
+    "en": "next demon!"
+  },
+  {
+    "offset": "0x0F2E4C",
+    "max_bytes": 6,
+    "jp": "キキーモラの",
+    "en": "Kikim."
+  },
+  {
+    "offset": "0x0F2E62",
+    "max_bytes": 5,
+    "jp": "せいかいよ",
+    "en": "Good!"
+  },
+  {
+    "offset": "0x0F2E6A",
+    "max_bytes": 5,
+    "jp": "あと1たい",
+    "en": "Call"
+  },
+  {
+    "offset": "0x0F2E71",
+    "max_bytes": 12,
+    "jp": "しょうかん できるかな?",
+    "en": "1 more?"
+  },
+  {
+    "offset": "0x0F2E93",
+    "max_bytes": 9,
+    "jp": "キョウツウ1ガタの",
+    "en": "Common-1"
+  },
+  {
+    "offset": "0x0F2EAC",
+    "max_bytes": 7,
+    "jp": "よくできたわね",
+    "en": "Great!"
+  },
+  {
+    "offset": "0x0F2EB9",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGが",
+    "en": "Some cost"
+  },
+  {
+    "offset": "0x0F2EC4",
+    "max_bytes": 8,
+    "jp": "<D3>0<D4>のナカマも",
+    "en": "\"0\" MAG"
+  },
+  {
+    "offset": "0x0F2ECE",
+    "max_bytes": 6,
+    "jp": "いるんデフね",
+    "en": "too!"
+  },
+  {
+    "offset": "0x0F2EDA",
+    "max_bytes": 9,
+    "jp": "そうよ そのかわり",
+    "en": "Yes, but"
+  },
+  {
+    "offset": "0x0F2EE5",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGが",
+    "en": "low-cost"
+  },
+  {
+    "offset": "0x0F2EF0",
+    "max_bytes": 9,
+    "jp": "すくない ナカマは",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0F2EFB",
+    "max_bytes": 11,
+    "jp": "あんまり つよくないの",
+    "en": "are weaker."
+  },
+  {
+    "offset": "0x0F2F09",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F2F0E",
+    "max_bytes": 9,
+    "jp": "<D3>ターンエンド<D4>を",
+    "en": "pick End"
+  },
+  {
+    "offset": "0x0F2F19",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "Turn!"
+  },
+  {
+    "offset": "0x0F2F2C",
+    "max_bytes": 6,
+    "jp": "バジリスクの",
+    "en": "Basil."
+  },
+  {
+    "offset": "0x0F2F34",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGは",
+    "en": "MAG cost"
+  },
+  {
+    "offset": "0x0F2F3F",
+    "max_bytes": 6,
+    "jp": "<D3>3<D4>だから",
+    "en": "is 3,"
+  },
+  {
+    "offset": "0x0F2F47",
+    "max_bytes": 10,
+    "jp": "しょうかん できるよ",
+    "en": "summon it!"
+  },
+  {
+    "offset": "0x0F2FB6",
+    "max_bytes": 3,
+    "jp": "ほかに",
+    "en": "One"
+  },
+  {
+    "offset": "0x0F2FBB",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGが",
+    "en": "demon"
+  },
+  {
+    "offset": "0x0F2FC6",
+    "max_bytes": 8,
+    "jp": "おおい ナカマが",
+    "en": "has more"
+  },
+  {
+    "offset": "0x0F2FD0",
+    "max_bytes": 9,
+    "jp": "いるわよ よくみて",
+    "en": "MAG! Look"
+  },
+  {
+    "offset": "0x0F2FE4",
+    "max_bytes": 6,
+    "jp": "キキーモラの",
+    "en": "Kikim."
+  },
+  {
+    "offset": "0x0F2FEC",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGは",
+    "en": "MAG cost"
+  },
+  {
+    "offset": "0x0F2FF7",
+    "max_bytes": 6,
+    "jp": "<D3>1<D4>だから",
+    "en": "is 1,"
+  },
+  {
+    "offset": "0x0F2FFF",
+    "max_bytes": 10,
+    "jp": "しょうかん できるよ",
+    "en": "summon it!"
+  },
+  {
+    "offset": "0x0F3068",
+    "max_bytes": 11,
+    "jp": "キョウツウ1ガタよりも",
+    "en": "Even more"
+  },
+  {
+    "offset": "0x0F3075",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGが",
+    "en": "MAG than"
+  },
+  {
+    "offset": "0x0F3080",
+    "max_bytes": 8,
+    "jp": "おおい ナカマが",
+    "en": "Common-1"
+  },
+  {
+    "offset": "0x0F308A",
+    "max_bytes": 4,
+    "jp": "いるわよ",
+    "en": "has!"
+  },
+  {
+    "offset": "0x0F3099",
+    "max_bytes": 9,
+    "jp": "キョウツウ1ガタの",
+    "en": "Common-1"
+  },
+  {
+    "offset": "0x0F30A4",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGは",
+    "en": "MAG cost"
+  },
+  {
+    "offset": "0x0F30AF",
+    "max_bytes": 6,
+    "jp": "<D3>0<D4>だから",
+    "en": "is 0,"
+  },
+  {
+    "offset": "0x0F30B7",
+    "max_bytes": 11,
+    "jp": "しょうかん できるわね",
+    "en": "summon it!"
+  },
+  {
+    "offset": "0x0F3119",
+    "max_bytes": 9,
+    "jp": "すべての てふだを",
+    "en": "Seen all"
+  },
+  {
+    "offset": "0x0F3124",
+    "max_bytes": 7,
+    "jp": "みれた かな?",
+    "en": "cards?"
+  },
+  {
+    "offset": "0x0F312D",
+    "max_bytes": 7,
+    "jp": "では こんどは",
+    "en": "Now try"
+  },
+  {
+    "offset": "0x0F3136",
+    "max_bytes": 10,
+    "jp": "しょうかん しようね",
+    "en": "to summon!"
+  },
+  {
+    "offset": "0x0F3143",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F314A",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGに",
+    "en": "remember"
+  },
+  {
+    "offset": "0x0F3155",
+    "max_bytes": 8,
+    "jp": "ついて ちゃんと",
+    "en": "summon"
+  },
+  {
+    "offset": "0x0F315F",
+    "max_bytes": 6,
+    "jp": "おぼえてる?",
+    "en": "MAG?"
+  },
+  {
+    "offset": "0x0F3168",
+    "max_bytes": 9,
+    "jp": "ん? そうね・・・",
+    "en": "Hm? Oh..."
+  },
+  {
+    "offset": "0x0F3173",
+    "max_bytes": 10,
+    "jp": "テストしてみようかな",
+    "en": "Let's test"
+  },
+  {
+    "offset": "0x0F3180",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGが",
+    "en": "Summon"
+  },
+  {
+    "offset": "0x0F318B",
+    "max_bytes": 9,
+    "jp": "おおい ナカマから",
+    "en": "highest"
+  },
+  {
+    "offset": "0x0F3196",
+    "max_bytes": 11,
+    "jp": "しょうかんして みてね",
+    "en": "MAG first!"
+  },
+  {
+    "offset": "0x0F31D6",
+    "max_bytes": 8,
+    "jp": "てふだのカードを",
+    "en": "Press"
+  },
+  {
+    "offset": "0x0F31E0",
+    "max_bytes": 5,
+    "jp": "1まいずつ",
+    "en": "A on"
+  },
+  {
+    "offset": "0x0F31E7",
+    "max_bytes": 11,
+    "jp": "Aボタン おしてみてね",
+    "en": "each card!"
+  },
+  {
+    "offset": "0x0F321D",
+    "max_bytes": 9,
+    "jp": "しょうかんMAGが",
+    "en": "Summon"
+  },
+  {
+    "offset": "0x0F3228",
+    "max_bytes": 9,
+    "jp": "おおい ナカマから",
+    "en": "highest"
+  },
+  {
+    "offset": "0x0F3233",
+    "max_bytes": 11,
+    "jp": "しょうかんして みてね",
+    "en": "MAG first!"
+  },
+  {
+    "offset": "0x0F3263",
+    "max_bytes": 7,
+    "jp": "ターンエンドを",
+    "en": "Hit End"
+  },
+  {
+    "offset": "0x0F326C",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "Turn!"
+  },
+  {
+    "offset": "0x0F3298",
+    "max_bytes": 8,
+    "jp": "てふだを ぜんぶ",
+    "en": "Haven't"
+  },
+  {
+    "offset": "0x0F32A2",
+    "max_bytes": 10,
+    "jp": "みていない みたいね",
+    "en": "seen all!"
+  },
+  {
+    "offset": "0x0F32AF",
+    "max_bytes": 6,
+    "jp": "<D3>てふだ<D4>を",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0F32B7",
+    "max_bytes": 9,
+    "jp": "えらんで てふだの",
+    "en": "Hand and"
+  },
+  {
+    "offset": "0x0F32C2",
+    "max_bytes": 7,
+    "jp": "カードぜんぶで",
+    "en": "press A"
+  },
+  {
+    "offset": "0x0F32CB",
+    "max_bytes": 10,
+    "jp": "Aボタンを おしてね",
+    "en": "on all!"
+  },
+  {
+    "offset": "0x0F32F6",
+    "max_bytes": 6,
+    "jp": "しょうかんは",
+    "en": "Always"
+  },
+  {
+    "offset": "0x0F32FE",
+    "max_bytes": 11,
+    "jp": "できるときに するのが",
+    "en": "summon when"
+  },
+  {
+    "offset": "0x0F330B",
+    "max_bytes": 6,
+    "jp": "きほんなのよ",
+    "en": "able!"
+  },
+  {
+    "offset": "0x0F3314",
+    "max_bytes": 3,
+    "jp": "ぜんぶ",
+    "en": "Go"
+  },
+  {
+    "offset": "0x0F3319",
+    "max_bytes": 12,
+    "jp": "しょうかん してみようね",
+    "en": "summon all!"
+  },
+  {
+    "offset": "0x0F334A",
+    "max_bytes": 9,
+    "jp": "さあ 3ターンめね",
+    "en": "Turn 3!"
+  },
+  {
+    "offset": "0x0F3355",
+    "max_bytes": 12,
+    "jp": "こんどは タイゾーくんも",
+    "en": "Now Taizo"
+  },
+  {
+    "offset": "0x0F3363",
+    "max_bytes": 9,
+    "jp": "ドロー できるわよ",
+    "en": "can draw!"
+  },
+  {
+    "offset": "0x0F3372",
+    "max_bytes": 10,
+    "jp": "いいカードをひけー!",
+    "en": "Good card!"
+  },
+  {
+    "offset": "0x0F337E",
+    "max_bytes": 11,
+    "jp": "デフ,デフ,デフー!!",
+    "en": "Def,Def!!"
+  },
+  {
+    "offset": "0x0F338F",
+    "max_bytes": 9,
+    "jp": "かけごえ かけても",
+    "en": "Shouting"
+  },
+  {
+    "offset": "0x0F339A",
+    "max_bytes": 13,
+    "jp": "いいカードは ひけないわよ",
+    "en": "won't help!"
+  },
+  {
+    "offset": "0x0F33AD",
+    "max_bytes": 10,
+    "jp": "いいんデフ きあいを",
+    "en": "Fine! I'm"
+  },
+  {
+    "offset": "0x0F33B9",
+    "max_bytes": 6,
+    "jp": "いれてるデフ",
+    "en": "pumped"
+  },
+  {
+    "offset": "0x0F33C1",
+    "max_bytes": 8,
+    "jp": "これは きあいの",
+    "en": "A battle"
+  },
+  {
+    "offset": "0x0F33CB",
+    "max_bytes": 6,
+    "jp": "おたけびデフ",
+    "en": "cry!"
+  },
+  {
+    "offset": "0x0F33E4",
+    "max_bytes": 11,
+    "jp": "きあいが たりなかった",
+    "en": "Not enough"
+  },
+  {
+    "offset": "0x0F33F1",
+    "max_bytes": 5,
+    "jp": "みたいデフ",
+    "en": "grit!"
+  },
+  {
+    "offset": "0x0F33F8",
+    "max_bytes": 13,
+    "jp": "おなじカードを ひいたデフ",
+    "en": "Drew a dupe!"
+  },
+  {
+    "offset": "0x0F3408",
+    "max_bytes": 6,
+    "jp": "プールソンを",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F3410",
+    "max_bytes": 9,
+    "jp": "しょうかんするデフ",
+    "en": "I summon!"
+  },
+  {
+    "offset": "0x0F3426",
+    "max_bytes": 10,
+    "jp": "さあ タイゾーくんは",
+    "en": "Will Taizo"
+  },
+  {
+    "offset": "0x0F3432",
+    "max_bytes": 11,
+    "jp": "アタック するのかな?",
+    "en": "attack now?"
+  },
+  {
+    "offset": "0x0F3443",
+    "max_bytes": 9,
+    "jp": "なやむデフ・・・・",
+    "en": "Hmm..."
+  },
+  {
+    "offset": "0x0F3451",
+    "max_bytes": 8,
+    "jp": "・・・・・・・・",
+    "en": "......"
+  },
+  {
+    "offset": "0x0F345E",
+    "max_bytes": 9,
+    "jp": "プールソン2たいで",
+    "en": "2 Pursons"
+  },
+  {
+    "offset": "0x0F3469",
+    "max_bytes": 7,
+    "jp": "アタックデフ!",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0F3473",
+    "max_bytes": 12,
+    "jp": "やれるときに やらないと",
+    "en": "Don't waste"
+  },
+  {
+    "offset": "0x0F3481",
+    "max_bytes": 9,
+    "jp": "もったいないデフ!",
+    "en": "chances!"
+  },
+  {
+    "offset": "0x0F34AC",
+    "max_bytes": 6,
+    "jp": "さて <PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F34B4",
+    "max_bytes": 5,
+    "jp": "ブロックよ",
+    "en": "block"
+  },
+  {
+    "offset": "0x0F34BC",
+    "max_bytes": 12,
+    "jp": "このままでは 4ダメージ",
+    "en": "You'll take"
+  },
+  {
+    "offset": "0x0F34CA",
+    "max_bytes": 10,
+    "jp": "うけるから ブロック",
+    "en": "4 dmg, so"
+  },
+  {
+    "offset": "0x0F34D6",
+    "max_bytes": 10,
+    "jp": "したほうが いいわね",
+    "en": "block it!"
+  },
+  {
+    "offset": "0x0F34E3",
+    "max_bytes": 9,
+    "jp": "プールソン1たいを",
+    "en": "Block 1"
+  },
+  {
+    "offset": "0x0F34EE",
+    "max_bytes": 6,
+    "jp": "バジリスクで",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F34F6",
+    "max_bytes": 10,
+    "jp": "ブロック して・・・",
+    "en": "w/Basil..."
+  },
+  {
+    "offset": "0x0F3503",
+    "max_bytes": 6,
+    "jp": "もう1たいは",
+    "en": "Let"
+  },
+  {
+    "offset": "0x0F350B",
+    "max_bytes": 8,
+    "jp": "ブロックしないで",
+    "en": "the 2nd"
+  },
+  {
+    "offset": "0x0F3515",
+    "max_bytes": 4,
+    "jp": "いいかな",
+    "en": "pass"
+  },
+  {
+    "offset": "0x0F351F",
+    "max_bytes": 6,
+    "jp": "いいんデフか",
+    "en": "Okay?"
+  },
+  {
+    "offset": "0x0F3527",
+    "max_bytes": 8,
+    "jp": "ブロックしないと",
+    "en": "If not,"
+  },
+  {
+    "offset": "0x0F3531",
+    "max_bytes": 11,
+    "jp": "HPが へっちゃうデフ",
+    "en": "HP drops!"
+  },
+  {
+    "offset": "0x0F3542",
+    "max_bytes": 7,
+    "jp": "ブロックしても",
+    "en": "If"
+  },
+  {
+    "offset": "0x0F354B",
+    "max_bytes": 9,
+    "jp": "キョウツウ1ガタと",
+    "en": "Common-1"
+  },
+  {
+    "offset": "0x0F3556",
+    "max_bytes": 6,
+    "jp": "キキーモラは",
+    "en": "& Kiki"
+  },
+  {
+    "offset": "0x0F355F",
+    "max_bytes": 11,
+    "jp": "プールソンを ブロック",
+    "en": "block one,"
+  },
+  {
+    "offset": "0x0F356C",
+    "max_bytes": 11,
+    "jp": "すると いっぽうてきに",
+    "en": "they'll get"
+  },
+  {
+    "offset": "0x0F3579",
+    "max_bytes": 7,
+    "jp": "やられちゃうわ",
+    "en": "wiped!"
+  },
+  {
+    "offset": "0x0F3583",
+    "max_bytes": 7,
+    "jp": "バジリスクだと",
+    "en": "Basil."
+  },
+  {
+    "offset": "0x0F358C",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "trades"
+  },
+  {
+    "offset": "0x0F3595",
+    "max_bytes": 12,
+    "jp": "プールソンと あいうちに",
+    "en": "with Taizo's"
+  },
+  {
+    "offset": "0x0F35A3",
+    "max_bytes": 12,
+    "jp": "なることが できるでしょ",
+    "en": "Purson, see?"
+  },
+  {
+    "offset": "0x0F35B2",
+    "max_bytes": 7,
+    "jp": "だから ここは",
+    "en": "So"
+  },
+  {
+    "offset": "0x0F35BB",
+    "max_bytes": 9,
+    "jp": "プールソン1たいを",
+    "en": "block 1"
+  },
+  {
+    "offset": "0x0F35C6",
+    "max_bytes": 12,
+    "jp": "バジリスクで ブロック!",
+    "en": "w/ Basilisk!"
+  },
+  {
+    "offset": "0x0F35D5",
+    "max_bytes": 3,
+    "jp": "じゃあ",
+    "en": "Now"
+  }
+]

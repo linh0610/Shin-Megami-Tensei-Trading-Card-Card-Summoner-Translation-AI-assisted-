@@ -1,0 +1,158 @@
+[
+  {
+    "offset": "0x0E59DB",
+    "max_bytes": 9,
+    "jp": "ごようでしょうか?",
+    "en": "Help you?"
+  },
+  {
+    "offset": "0x0E59EA",
+    "max_bytes": 10,
+    "jp": " おあいてねがいます",
+    "en": " Battle me"
+  },
+  {
+    "offset": "0x0E59F6",
+    "max_bytes": 8,
+    "jp": " ようはないです",
+    "en": " Nothing"
+  },
+  {
+    "offset": "0x0E5A0F",
+    "max_bytes": 6,
+    "jp": "バトルですね",
+    "en": "Match?"
+  },
+  {
+    "offset": "0x0E5A17",
+    "max_bytes": 6,
+    "jp": "わかりました",
+    "en": "Okay."
+  },
+  {
+    "offset": "0x0E5A1F",
+    "max_bytes": 10,
+    "jp": "おあいて いたします",
+    "en": "I accept."
+  },
+  {
+    "offset": "0x0E5A95",
+    "max_bytes": 10,
+    "jp": "かぜのうわさ ですが",
+    "en": "Rumor is,"
+  },
+  {
+    "offset": "0x0E5AA1",
+    "max_bytes": 10,
+    "jp": "いままで 450せん",
+    "en": "after 450"
+  },
+  {
+    "offset": "0x0E5AAD",
+    "max_bytes": 5,
+    "jp": "たたかって",
+    "en": "duels"
+  },
+  {
+    "offset": "0x0E5AB5",
+    "max_bytes": 10,
+    "jp": "1ども かてたことの",
+    "en": "someone"
+  },
+  {
+    "offset": "0x0E5AC1",
+    "max_bytes": 10,
+    "jp": "ない おかたがいると",
+    "en": "never won"
+  },
+  {
+    "offset": "0x0E5ACD",
+    "max_bytes": 6,
+    "jp": "ききましたわ",
+    "en": "once."
+  },
+  {
+    "offset": "0x0E5AD6",
+    "max_bytes": 11,
+    "jp": "そのくせ とてもとても",
+    "en": "Yet they're"
+  },
+  {
+    "offset": "0x0E5AE3",
+    "max_bytes": 8,
+    "jp": "おつよいそうです",
+    "en": "strong!"
+  },
+  {
+    "offset": "0x0E5AED",
+    "max_bytes": 11,
+    "jp": "わけが わかりませんね",
+    "en": "That's odd."
+  },
+  {
+    "offset": "0x0E5AFB",
+    "max_bytes": 3,
+    "jp": "きっと",
+    "en": "All"
+  },
+  {
+    "offset": "0x0E5B00",
+    "max_bytes": 10,
+    "jp": "ただの うわさですね",
+    "en": "just talk."
+  },
+  {
+    "offset": "0x0E5B23",
+    "max_bytes": 9,
+    "jp": "わしの ぼんさいは",
+    "en": "My bonsai"
+  },
+  {
+    "offset": "0x0E5B37",
+    "max_bytes": 10,
+    "jp": "ん なにかようかの?",
+    "en": "Hm? What?"
+  },
+  {
+    "offset": "0x0E5B47",
+    "max_bytes": 10,
+    "jp": " おあいてねがいます",
+    "en": " Battle me"
+  },
+  {
+    "offset": "0x0E5B53",
+    "max_bytes": 8,
+    "jp": " ようはないです",
+    "en": " Nothing"
+  },
+  {
+    "offset": "0x0E5B6C",
+    "max_bytes": 3,
+    "jp": "そうか",
+    "en": "Ah."
+  },
+  {
+    "offset": "0x0E5B71",
+    "max_bytes": 8,
+    "jp": "では まいられよ",
+    "en": "Face me!"
+  },
+  {
+    "offset": "0x0E5BD1",
+    "max_bytes": 4,
+    "jp": "いつでも",
+    "en": "Any"
+  },
+  {
+    "offset": "0x0E5BD7",
+    "max_bytes": 4,
+    "jp": "おあいて",
+    "en": "time"
+  },
+  {
+    "offset": "0x0E5BDD",
+    "max_bytes": 5,
+    "jp": "いたそうぞ",
+    "en": "then!"
+  }
+]

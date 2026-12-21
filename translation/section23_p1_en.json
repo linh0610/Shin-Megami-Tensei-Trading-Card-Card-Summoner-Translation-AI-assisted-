@@ -1,0 +1,194 @@
+[
+  {
+    "offset": "0x0DBA01",
+    "max_bytes": 10,
+    "jp": "おとおし できません",
+    "en": "No entry."
+  },
+  {
+    "offset": "0x0DBABE",
+    "max_bytes": 5,
+    "jp": "ショップの",
+    "en": "Shop"
+  },
+  {
+    "offset": "0x0DBAC5",
+    "max_bytes": 7,
+    "jp": "たてかんばんで",
+    "en": "sign"
+  },
+  {
+    "offset": "0x0DBACE",
+    "max_bytes": 12,
+    "jp": "レアカードを うってます",
+    "en": "sells rares,"
+  },
+  {
+    "offset": "0x0DBADC",
+    "max_bytes": 8,
+    "jp": "しってますかな?",
+    "en": "y'know?"
+  },
+  {
+    "offset": "0x0DBAE7",
+    "max_bytes": 11,
+    "jp": "ほしいカードがあったら",
+    "en": "If you want"
+  },
+  {
+    "offset": "0x0DBAF4",
+    "max_bytes": 8,
+    "jp": "すぐかったほうが",
+    "en": "one, buy"
+  },
+  {
+    "offset": "0x0DBAFE",
+    "max_bytes": 5,
+    "jp": "いいですな",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0DBB06",
+    "max_bytes": 9,
+    "jp": "ぐずぐずしていると",
+    "en": "Dally and"
+  },
+  {
+    "offset": "0x0DBB11",
+    "max_bytes": 11,
+    "jp": "うりきれてしまいますぞ",
+    "en": "it's gone!"
+  },
+  {
+    "offset": "0x0DBB1F",
+    "max_bytes": 5,
+    "jp": "あと・・・",
+    "en": "And.."
+  },
+  {
+    "offset": "0x0DBB26",
+    "max_bytes": 10,
+    "jp": "ショップのパソコンで",
+    "en": "shop PCs"
+  },
+  {
+    "offset": "0x0DBB32",
+    "max_bytes": 10,
+    "jp": "デッキをくずせるのを",
+    "en": "break up"
+  },
+  {
+    "offset": "0x0DBB3E",
+    "max_bytes": 7,
+    "jp": "しってますか?",
+    "en": "decks?"
+  },
+  {
+    "offset": "0x0DBB48",
+    "max_bytes": 10,
+    "jp": "デッキにはいっている",
+    "en": "Handy! You"
+  },
+  {
+    "offset": "0x0DBB54",
+    "max_bytes": 10,
+    "jp": "カードはうれないから",
+    "en": "can't sell"
+  },
+  {
+    "offset": "0x0DBB60",
+    "max_bytes": 11,
+    "jp": "うるときに べんりです",
+    "en": "deck cards."
+  },
+  {
+    "offset": "0x0DBB6E",
+    "max_bytes": 10,
+    "jp": "ただし マイデッキは",
+    "en": "No undoing"
+  },
+  {
+    "offset": "0x0DBB7A",
+    "max_bytes": 12,
+    "jp": "かいじょ できないですぞ",
+    "en": "My Deck!"
+  },
+  {
+    "offset": "0x0DBBAD",
+    "max_bytes": 3,
+    "jp": "これは",
+    "en": "It"
+  },
+  {
+    "offset": "0x0DBBB2",
+    "max_bytes": 11,
+    "jp": "ボクチンの つくえだよ",
+    "en": "is my desk!"
+  },
+  {
+    "offset": "0x0DBBE5",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0DBBEB",
+    "max_bytes": 4,
+    "jp": "おかげで",
+    "en": "help"
+  },
+  {
+    "offset": "0x0DBBF1",
+    "max_bytes": 8,
+    "jp": "バトルアリーナも",
+    "en": "got the"
+  },
+  {
+    "offset": "0x0DBBFB",
+    "max_bytes": 11,
+    "jp": "つかえるようになったよ",
+    "en": "Arena open!"
+  },
+  {
+    "offset": "0x0DBC09",
+    "max_bytes": 6,
+    "jp": "もうすこしで",
+    "en": "Wait!"
+  },
+  {
+    "offset": "0x0DBC11",
+    "max_bytes": 7,
+    "jp": "トーナメントを",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0DBC1A",
+    "max_bytes": 10,
+    "jp": "するから まっててね",
+    "en": "is soon!"
+  },
+  {
+    "offset": "0x0DBC41",
+    "max_bytes": 7,
+    "jp": "トーナメントを",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0DBC4A",
+    "max_bytes": 5,
+    "jp": "はじめたよ",
+    "en": "open!"
+  },
+  {
+    "offset": "0x0DBC51",
+    "max_bytes": 8,
+    "jp": "もう たたかって",
+    "en": "Did you"
+  },
+  {
+    "offset": "0x0DBC5B",
+    "max_bytes": 6,
+    "jp": "くれたかな?",
+    "en": "fight?"
+  }
+]

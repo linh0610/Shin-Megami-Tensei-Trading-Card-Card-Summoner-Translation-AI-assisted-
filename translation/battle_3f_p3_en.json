@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0FE071",
+    "max_bytes": 13,
+    "jp": "<D3>ブレイクを もっていない",
+    "en": "\"Hits before"
+  },
+  {
+    "offset": "0x0FE080",
+    "max_bytes": 10,
+    "jp": " ナカマより さきに",
+    "en": "demons w/o"
+  },
+  {
+    "offset": "0x0FE08C",
+    "max_bytes": 12,
+    "jp": " ダメージを あたえる<D4>",
+    "en": "Break\""
+  },
+  {
+    "offset": "0x0FE09A",
+    "max_bytes": 7,
+    "jp": "のうりょくなの",
+    "en": "skill."
+  },
+  {
+    "offset": "0x0FE0A7",
+    "max_bytes": 10,
+    "jp": "どういうこと デフか",
+    "en": "What's it"
+  },
+  {
+    "offset": "0x0FE0B3",
+    "max_bytes": 10,
+    "jp": "よく わからないデフ",
+    "en": "mean, huh?"
+  },
+  {
+    "offset": "0x0FE0D0",
+    "max_bytes": 9,
+    "jp": "おたがいの APで",
+    "en": "Both deal"
+  },
+  {
+    "offset": "0x0FE0DB",
+    "max_bytes": 13,
+    "jp": "ダメージを あたえるでしょ",
+    "en": "AP dmg, right"
+  },
+  {
+    "offset": "0x0FE0EE",
+    "max_bytes": 6,
+    "jp": "とうぜんデフ",
+    "en": "Yeah!"
+  },
+  {
+    "offset": "0x0FE0F6",
+    "max_bytes": 11,
+    "jp": "でも ブレイクナカマは",
+    "en": "Yet Break"
+  },
+  {
+    "offset": "0x0FE103",
+    "max_bytes": 5,
+    "jp": "ダメージを",
+    "en": "took"
+  },
+  {
+    "offset": "0x0FE10A",
+    "max_bytes": 8,
+    "jp": "うけなかったデフ",
+    "en": "no dmg!"
+  },
+  {
+    "offset": "0x0FE118",
+    "max_bytes": 5,
+    "jp": "ダメージを",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0FE11F",
+    "max_bytes": 12,
+    "jp": "うけないわけじゃ ないの",
+    "en": "immune, it"
+  },
+  {
+    "offset": "0x0FE12D",
+    "max_bytes": 13,
+    "jp": "さきに あいてにダメージを",
+    "en": "deals its dmg"
+  },
+  {
+    "offset": "0x0FE13C",
+    "max_bytes": 7,
+    "jp": "あたえているの",
+    "en": "first!"
+  },
+  {
+    "offset": "0x0FE177",
+    "max_bytes": 11,
+    "jp": "ダメージは おたがいに",
+    "en": "Both had"
+  },
+  {
+    "offset": "0x0FE184",
+    "max_bytes": 5,
+    "jp": "2Pだけど",
+    "en": "2 AP,"
+  },
+  {
+    "offset": "0x0FE18B",
+    "max_bytes": 11,
+    "jp": "ヤツフサは ブレイクの",
+    "en": "Yatsufus"
+  },
+  {
+    "offset": "0x0FE198",
+    "max_bytes": 6,
+    "jp": "のうりょくで",
+    "en": "used"
+  },
+  {
+    "offset": "0x0FE1A1",
+    "max_bytes": 10,
+    "jp": "あいてよりも さきに",
+    "en": "Break to"
+  },
+  {
+    "offset": "0x0FE1AD",
+    "max_bytes": 11,
+    "jp": "ダメージを あたえたの",
+    "en": "hit first."
+  },
+  {
+    "offset": "0x0FE1BA",
+    "max_bytes": 8,
+    "jp": "で プールソンは",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0FE1C4",
+    "max_bytes": 9,
+    "jp": "やられちゃったのね",
+    "en": "got KO'd,"
+  },
+  {
+    "offset": "0x0FE1D0",
+    "max_bytes": 7,
+    "jp": "やられちゃった",
+    "en": "A KO'd"
+  },
+  {
+    "offset": "0x0FE1D9",
+    "max_bytes": 6,
+    "jp": "プールソンは",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0FE1E1",
+    "max_bytes": 11,
+    "jp": "ヤツフサに ダメージを",
+    "en": "couldn't"
+  },
+  {
+    "offset": "0x0FE1EE",
+    "max_bytes": 10,
+    "jp": "あたえられなかったの",
+    "en": "hit back."
+  },
+  {
+    "offset": "0x0FE1FE",
+    "max_bytes": 8,
+    "jp": "タンガタ・マヌが",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0FE208",
+    "max_bytes": 8,
+    "jp": "まけなかったのは",
+    "en": "lived as"
+  },
+  {
+    "offset": "0x0FE21C",
+    "max_bytes": 6,
+    "jp": "からデフか?",
+    "en": "right?"
+  },
+  {
+    "offset": "0x0FE228",
+    "max_bytes": 3,
+    "jp": "そうよ",
+    "en": "Yes"
+  },
+  {
+    "offset": "0x0FE22D",
+    "max_bytes": 9,
+    "jp": "ブレイクは APが",
+    "en": "Break has"
+  },
+  {
+    "offset": "0x0FE238",
+    "max_bytes": 13,
+    "jp": "ふえるわけでも ダメージを",
+    "en": "no AP boost,"
+  },
+  {
+    "offset": "0x0FE247",
+    "max_bytes": 12,
+    "jp": "うけない わけでもないの",
+    "en": "no immunity."
+  },
+  {
+    "offset": "0x0FE256",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0FE25B",
+    "max_bytes": 12,
+    "jp": "ちょっと ながかったけど",
+    "en": "a bit long,"
+  },
+  {
+    "offset": "0x0FE269",
+    "max_bytes": 7,
+    "jp": "わかったかな?",
+    "en": "get it?"
+  },
+  {
+    "offset": "0x0FE27D",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0FE287",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " Got!"
+  },
+  {
+    "offset": "0x0FE29D",
+    "max_bytes": 3,
+    "jp": "よーく",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0FE2A2",
+    "max_bytes": 5,
+    "jp": "きいててね",
+    "en": "note:"
+  },
+  {
+    "offset": "0x0FE2AA",
+    "max_bytes": 11,
+    "jp": "ブレイクのSPってのは",
+    "en": "Break SP is"
+  },
+  {
+    "offset": "0x0FE2C3",
+    "max_bytes": 10,
+    "jp": "タイゾーくんもいい?",
+    "en": "Taizo, OK?"
+  },
+  {
+    "offset": "0x0FE2DD",
+    "max_bytes": 10,
+    "jp": "わかったきがするデフ",
+    "en": "I think so"
+  },
+  {
+    "offset": "0x0FE2ED",
+    "max_bytes": 7,
+    "jp": "だいじょうぶね",
+    "en": "Good."
+  },
+  {
+    "offset": "0x0FE2F6",
+    "max_bytes": 10,
+    "jp": "せつめい つづけるよ",
+    "en": "Moving on!"
+  },
+  {
+    "offset": "0x0FE310",
+    "max_bytes": 5,
+    "jp": "ミドさん?",
+    "en": "Mido?"
+  },
+  {
+    "offset": "0x0FE317",
+    "max_bytes": 12,
+    "jp": "タンガタ・マヌのばあいは",
+    "en": "With Tangata"
+  },
+  {
+    "offset": "0x0FE325",
+    "max_bytes": 9,
+    "jp": "ブレイクは いみが",
+    "en": "Break was"
+  },
+  {
+    "offset": "0x0FE330",
+    "max_bytes": 9,
+    "jp": "なかったんデフか?",
+    "en": "useless?"
+  },
+  {
+    "offset": "0x0FE33F",
+    "max_bytes": 8,
+    "jp": "ブレイクのSPは",
+    "en": "Break SP"
+  },
+  {
+    "offset": "0x0FE349",
+    "max_bytes": 7,
+    "jp": "あいうちになる",
+    "en": "matters"
+  },
+  {
+    "offset": "0x0FE35E",
+    "max_bytes": 8,
+    "jp": "こうかが あるの",
+    "en": "in ties."
+  },
+  {
+    "offset": "0x0FE369",
+    "max_bytes": 6,
+    "jp": "それいがいの",
+    "en": "Other"
+  },
+  {
+    "offset": "0x0FE371",
+    "max_bytes": 8,
+    "jp": "ばあいは やくに",
+    "en": "times it"
+  },
+  {
+    "offset": "0x0FE37B",
+    "max_bytes": 6,
+    "jp": "たたないわね",
+    "en": "fails."
+  },
+  {
+    "offset": "0x0FE391",
+    "max_bytes": 8,
+    "jp": "つよくないデフね",
+    "en": "Weak..."
+  },
+  {
+    "offset": "0x0FE39F",
+    "max_bytes": 3,
+    "jp": "あら?",
+    "en": "Oh?"
+  },
+  {
+    "offset": "0x0FE3A4",
+    "max_bytes": 10,
+    "jp": "ブレイクがなかったら",
+    "en": "W/o Break,"
+  },
+  {
+    "offset": "0x0FE3B0",
+    "max_bytes": 6,
+    "jp": "タクヤくんに",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0FE3B8",
+    "max_bytes": 11,
+    "jp": "かってたんじゃないの?",
+    "en": "would lose?"
+  },
+  {
+    "offset": "0x0FE3C9",
+    "max_bytes": 6,
+    "jp": "うっ・・・・",
+    "en": "Ugh..."
+  },
+  {
+    "offset": "0x0FE3ED",
+    "max_bytes": 2,
+    "jp": "では",
+    "en": "So"
+  },
+  {
+    "offset": "0x0FE3F1",
+    "max_bytes": 11,
+    "jp": "アタック ブロックとも",
+    "en": "let's try"
+  },
+  {
+    "offset": "0x0FE3FE",
+    "max_bytes": 10,
+    "jp": "ブレイクの ナカマの",
+    "en": "Break vs"
+  },
+  {
+    "offset": "0x0FE40A",
+    "max_bytes": 11,
+    "jp": "ばあいを みてみようね",
+    "en": "Break next!"
+  },
+  {
+    "offset": "0x0FE418",
+    "max_bytes": 5,
+    "jp": "ヤツフサを",
+    "en": "My"
+  },
+  {
+    "offset": "0x0FE41F",
+    "max_bytes": 10,
+    "jp": "アタック させるから",
+    "en": "Yatsufus"
+  },
+  {
+    "offset": "0x0FE42B",
+    "max_bytes": 13,
+    "jp": "タイゾーくんも ヤツフサで",
+    "en": "atks! Taizo,"
+  },
+  {
+    "offset": "0x0FE43A",
+    "max_bytes": 11,
+    "jp": "ブロックしてちょうだい",
+    "en": "blk w/Yats!"
+  },
+  {
+    "offset": "0x0FE45A",
+    "max_bytes": 9,
+    "jp": "ブロックするデフ!",
+    "en": "Blocking!"
+  },
+  {
+    "offset": "0x0FE465",
+    "max_bytes": 11,
+    "jp": "でも どうなるデフか?",
+    "en": "Now what?"
+  },
+  {
+    "offset": "0x0FE472",
+    "max_bytes": 9,
+    "jp": "どっちが かつのか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FE47D",
+    "max_bytes": 7,
+    "jp": "わからないデフ",
+    "en": "Dunno!"
+  },
+  {
+    "offset": "0x0FE498",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0FE49F",
+    "max_bytes": 5,
+    "jp": "どうデフ?",
+    "en": "do u"
+  },
+  {
+    "offset": "0x0FE4A6",
+    "max_bytes": 7,
+    "jp": "わかるデフか?",
+    "en": "know?"
+  },
+  {
+    "offset": "0x0FE4BA",
+    "max_bytes": 9,
+    "jp": " あいうちに なる",
+    "en": " A trade"
+  },
+  {
+    "offset": "0x0FE4C5",
+    "max_bytes": 8,
+    "jp": " ミドリの かち",
+    "en": " Midori"
+  },
+  {
+    "offset": "0x0FE4CF",
+    "max_bytes": 6,
+    "jp": " <PLAYER>の かち",
+    "en": " <PLAYER>"
+  },
+  {
+    "offset": "0x0FE4E5",
+    "max_bytes": 8,
+    "jp": "ボクは ちがうと",
+    "en": "I don't"
+  },
+  {
+    "offset": "0x0FE4EF",
+    "max_bytes": 5,
+    "jp": "おもうデフ",
+    "en": "agree"
+  },
+  {
+    "offset": "0x0FE514",
+    "max_bytes": 6,
+    "jp": "やってみれば",
+    "en": "Try it"
+  },
+  {
+    "offset": "0x0FE51C",
+    "max_bytes": 5,
+    "jp": "わかるわよ",
+    "en": "& see"
+  },
+  {
+    "offset": "0x0FE52F",
+    "max_bytes": 6,
+    "jp": "あいうちデフ",
+    "en": "A tie!"
+  },
+  {
+    "offset": "0x0FE537",
+    "max_bytes": 4,
+    "jp": "ふつうの",
+    "en": "Same"
+  },
+  {
+    "offset": "0x0FE549",
+    "max_bytes": 7,
+    "jp": "かわらないデフ",
+    "en": "as norm"
+  },
+  {
+    "offset": "0x0FE556",
+    "max_bytes": 5,
+    "jp": "ブレイクは",
+    "en": "Break"
+  },
+  {
+    "offset": "0x0FE55D",
+    "max_bytes": 13,
+    "jp": "<D3>ブレイクを もっていない",
+    "en": "\"Hits before"
+  },
+  {
+    "offset": "0x0FE56C",
+    "max_bytes": 10,
+    "jp": " ナカマより さきに",
+    "en": "demons w/o"
+  },
+  {
+    "offset": "0x0FE578",
+    "max_bytes": 12,
+    "jp": " ダメージを あたえる<D4>",
+    "en": "Break\""
+  },
+  {
+    "offset": "0x0FE587",
+    "max_bytes": 12,
+    "jp": "って せつめいしたでしょ",
+    "en": "as I said."
+  },
+  {
+    "offset": "0x0FE595",
+    "max_bytes": 9,
+    "jp": "だから おたがいに",
+    "en": "If both"
+  },
+  {
+    "offset": "0x0FE5A0",
+    "max_bytes": 11,
+    "jp": "ブレイクを もってると",
+    "en": "have Break,"
+  },
+  {
+    "offset": "0x0FE5AE",
+    "max_bytes": 9,
+    "jp": "ふつうの アタック",
+    "en": "normal"
+  },
+  {
+    "offset": "0x0FE5B9",
+    "max_bytes": 10,
+    "jp": "ふつうの ブロックと",
+    "en": "atk & blk"
+  },
+  {
+    "offset": "0x0FE5C5",
+    "max_bytes": 7,
+    "jp": "かわんないわね",
+    "en": "rules!"
+  },
+  {
+    "offset": "0x0FE5CF",
+    "max_bytes": 4,
+    "jp": "とにかく",
+    "en": "Just"
+  },
+  {
+    "offset": "0x0FE5D5",
+    "max_bytes": 9,
+    "jp": "あいうちの ときは",
+    "en": "beware"
+  },
+  {
+    "offset": "0x0FE5E0",
+    "max_bytes": 8,
+    "jp": "ブレイクナカマに",
+    "en": "Break in"
+  },
+  {
+    "offset": "0x0FE5EA",
+    "max_bytes": 9,
+    "jp": "きを つけることよ",
+    "en": "a trade!"
+  },
+  {
+    "offset": "0x0FE61B",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ17<D4>",
+    "en": "Quiz 17"
+  },
+  {
+    "offset": "0x0FE624",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FE62F",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FE63A",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FE647",
+    "max_bytes": 6,
+    "jp": "<PLAYER>のターンで",
+    "en": "<PLAYER> trn"
+  },
+  {
+    "offset": "0x0FE64F",
+    "max_bytes": 8,
+    "jp": "てふだは ないよ",
+    "en": "no hand!"
+  },
+  {
+    "offset": "0x0FE659",
+    "max_bytes": 5,
+    "jp": "わかったら",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0FE660",
+    "max_bytes": 10,
+    "jp": "こたえを えらんでね",
+    "en": "an answer!"
+  },
+  {
+    "offset": "0x0FE66D",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FE67B",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FE689",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FE68F",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FE6AC",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ17<D4>",
+    "en": "Quiz 17"
+  },
+  {
+    "offset": "0x0FE6B5",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FE6C0",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FE6CB",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FE6E3",
+    "max_bytes": 12,
+    "jp": "さあ かつのは どっち?",
+    "en": "So who wins?"
+  },
+  {
+    "offset": "0x0FE6F6",
+    "max_bytes": 6,
+    "jp": " ハナコさん",
+    "en": " Hanak"
+  },
+  {
+    "offset": "0x0FE6FE",
+    "max_bytes": 8,
+    "jp": " どちらでもない",
+    "en": " Neither"
+  },
+  {
+    "offset": "0x0FE725",
+    "max_bytes": 10,
+    "jp": "ざんねん はずれだよ",
+    "en": "Sorry, no!"
+  },
+  {
+    "offset": "0x0FE743",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FE74B",
+    "max_bytes": 12,
+    "jp": "トケビの<D3>たいあたり<D4>は",
+    "en": "Dokkaebi Ram"
+  },
+  {
+    "offset": "0x0FE759",
+    "max_bytes": 9,
+    "jp": "AP3になるからね",
+    "en": "is 3 AP!"
+  },
+  {
+    "offset": "0x0FE776",
+    "max_bytes": 8,
+    "jp": "よーくかんがえて",
+    "en": "Think it"
+  },
+  {
+    "offset": "0x0FE780",
+    "max_bytes": 4,
+    "jp": "きめてよ",
+    "en": "over"
+  },
+  {
+    "offset": "0x0FE7FC",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ18<D4>",
+    "en": "Quiz 18"
+  },
+  {
+    "offset": "0x0FE805",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FE810",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FE81B",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FE828",
+    "max_bytes": 6,
+    "jp": "<PLAYER>のターンで",
+    "en": "<PLAYER> trn,"
+  },
+  {
+    "offset": "0x0FE830",
+    "max_bytes": 9,
+    "jp": "<D3>サプライズA<D4>を",
+    "en": "SurprisA"
+  },
+  {
+    "offset": "0x0FE83B",
+    "max_bytes": 5,
+    "jp": "もってるよ",
+    "en": "held!"
+  },
+  {
+    "offset": "0x0FE843",
+    "max_bytes": 5,
+    "jp": "わかったら",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0FE84A",
+    "max_bytes": 10,
+    "jp": "こたえを えらんでね",
+    "en": "an answer!"
+  },
+  {
+    "offset": "0x0FE857",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FE865",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FE873",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FE879",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FE896",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ18<D4>",
+    "en": "Quiz 18"
+  },
+  {
+    "offset": "0x0FE89F",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FE8AA",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FE8B5",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FE8CD",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0FE8D3",
+    "max_bytes": 7,
+    "jp": "サプライズAを",
+    "en": "holds"
+  },
+  {
+    "offset": "0x0FE8DC",
+    "max_bytes": 6,
+    "jp": "もっているわ",
+    "en": "SurprA"
+  },
+  {
+    "offset": "0x0FE8E5",
+    "max_bytes": 12,
+    "jp": "さあ かつのは どっち?",
+    "en": "So who wins?"
+  },
+  {
+    "offset": "0x0FE8FB",
+    "max_bytes": 6,
+    "jp": " ハナコさん",
+    "en": " Hanak"
+  },
+  {
+    "offset": "0x0FE903",
+    "max_bytes": 8,
+    "jp": " どちらでもない",
+    "en": " Neither"
+  }
+]

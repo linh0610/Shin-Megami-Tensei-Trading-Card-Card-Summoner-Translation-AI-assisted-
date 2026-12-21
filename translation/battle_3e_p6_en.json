@@ -1,0 +1,362 @@
+[
+  {
+    "offset": "0x0FBB29",
+    "max_bytes": 11,
+    "jp": "なに いってるデフか?",
+    "en": "Say what?!"
+  },
+  {
+    "offset": "0x0FBB36",
+    "max_bytes": 9,
+    "jp": "ツトムが とうとう",
+    "en": "Tsutomu"
+  },
+  {
+    "offset": "0x0FBB41",
+    "max_bytes": 9,
+    "jp": "こわれちゃったデフ",
+    "en": "lost it!"
+  },
+  {
+    "offset": "0x0FBB4D",
+    "max_bytes": 4,
+    "jp": "こんなの",
+    "en": "Let"
+  },
+  {
+    "offset": "0x0FBB53",
+    "max_bytes": 12,
+    "jp": "パドロックとプールソンで",
+    "en": "Padlock &"
+  },
+  {
+    "offset": "0x0FBB61",
+    "max_bytes": 13,
+    "jp": "ブロックして おしまいデフ",
+    "en": "Purson block!"
+  },
+  {
+    "offset": "0x0FBB7C",
+    "max_bytes": 3,
+    "jp": "あれ?",
+    "en": "Eh?"
+  },
+  {
+    "offset": "0x0FBB81",
+    "max_bytes": 11,
+    "jp": "ブロックできないデフ!",
+    "en": "Can't block"
+  },
+  {
+    "offset": "0x0FBB8E",
+    "max_bytes": 6,
+    "jp": "へんデフ!!",
+    "en": "Weird!"
+  },
+  {
+    "offset": "0x0FBB96",
+    "max_bytes": 8,
+    "jp": "おかしいデフ!!",
+    "en": "How odd!"
+  },
+  {
+    "offset": "0x0FBBAC",
+    "max_bytes": 8,
+    "jp": "アタックにいった",
+    "en": "That"
+  },
+  {
+    "offset": "0x0FBBB6",
+    "max_bytes": 4,
+    "jp": "ナカマは",
+    "en": "atk"
+  },
+  {
+    "offset": "0x0FBBBC",
+    "max_bytes": 11,
+    "jp": "<D3>ひこうナカマ<D4> だよ",
+    "en": "is a Flyer!"
+  },
+  {
+    "offset": "0x0FBBCA",
+    "max_bytes": 7,
+    "jp": "きみのナカマは",
+    "en": "Only"
+  },
+  {
+    "offset": "0x0FBBD3",
+    "max_bytes": 8,
+    "jp": "<D3>ほこうナカマ<D4>",
+    "en": "Walkers,"
+  },
+  {
+    "offset": "0x0FBBDD",
+    "max_bytes": 5,
+    "jp": "だけだから",
+    "en": "so u"
+  },
+  {
+    "offset": "0x0FBBE4",
+    "max_bytes": 11,
+    "jp": "ブロック できないんだ",
+    "en": "can't block"
+  },
+  {
+    "offset": "0x0FBBF5",
+    "max_bytes": 8,
+    "jp": "・・?・・・!!",
+    "en": "..?...!!"
+  },
+  {
+    "offset": "0x0FBBFF",
+    "max_bytes": 10,
+    "jp": "そういえば ツトムの",
+    "en": "Oh! Tsut's"
+  },
+  {
+    "offset": "0x0FBC0B",
+    "max_bytes": 11,
+    "jp": "ナカマは ういてるデフ",
+    "en": "demon flies"
+  },
+  {
+    "offset": "0x0FBC2B",
+    "max_bytes": 9,
+    "jp": "ぐっはあ・・・!!",
+    "en": "Gwah...!!"
+  },
+  {
+    "offset": "0x0FBC5A",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ10<D4>",
+    "en": "Quiz 10"
+  },
+  {
+    "offset": "0x0FBC63",
+    "max_bytes": 10,
+    "jp": "ひこうナカマが3たい",
+    "en": "3 Flyers,"
+  },
+  {
+    "offset": "0x0FBC6F",
+    "max_bytes": 13,
+    "jp": "いるのに ほこうナカマしか",
+    "en": "yet all yours"
+  },
+  {
+    "offset": "0x0FBC7E",
+    "max_bytes": 4,
+    "jp": "いないよ",
+    "en": "Walk"
+  },
+  {
+    "offset": "0x0FBC85",
+    "max_bytes": 12,
+    "jp": "なんとか つぎのターンに",
+    "en": "Don't lose"
+  },
+  {
+    "offset": "0x0FBC93",
+    "max_bytes": 11,
+    "jp": "まけないように してね",
+    "en": "next turn!"
+  },
+  {
+    "offset": "0x0FBCA1",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FBCAF",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FBCBD",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FBCC3",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FBD2A",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FBD33",
+    "max_bytes": 7,
+    "jp": "アシナガのSP",
+    "en": "Ashnaga"
+  },
+  {
+    "offset": "0x0FBD3C",
+    "max_bytes": 7,
+    "jp": "<D3>せいくう<D4>は",
+    "en": "AntiAir"
+  },
+  {
+    "offset": "0x0FBD45",
+    "max_bytes": 11,
+    "jp": "ひこうナカマをブロック",
+    "en": "SP blocks"
+  },
+  {
+    "offset": "0x0FBD52",
+    "max_bytes": 5,
+    "jp": "できるんだ",
+    "en": "Fly!"
+  },
+  {
+    "offset": "0x0FBD5A",
+    "max_bytes": 7,
+    "jp": "カタキラウワで",
+    "en": "Atk w/"
+  },
+  {
+    "offset": "0x0FBD63",
+    "max_bytes": 9,
+    "jp": "アタックしておけば",
+    "en": "Katakira,"
+  },
+  {
+    "offset": "0x0FBD6E",
+    "max_bytes": 11,
+    "jp": "バーは1たい たおして",
+    "en": "and 1 Ba"
+  },
+  {
+    "offset": "0x0FBD7B",
+    "max_bytes": 6,
+    "jp": "おけるからね",
+    "en": "falls!"
+  },
+  {
+    "offset": "0x0FBD84",
+    "max_bytes": 6,
+    "jp": "つぎターンに",
+    "en": "Next,"
+  },
+  {
+    "offset": "0x0FBD8C",
+    "max_bytes": 12,
+    "jp": "バーが2たい アタックに",
+    "en": "if 2 Ba atk,"
+  },
+  {
+    "offset": "0x0FBDA6",
+    "max_bytes": 6,
+    "jp": "のこるでしょ",
+    "en": "left!"
+  },
+  {
+    "offset": "0x0FBDC4",
+    "max_bytes": 7,
+    "jp": "カタキラウワは",
+    "en": "KO a Ba"
+  },
+  {
+    "offset": "0x0FBDCD",
+    "max_bytes": 6,
+    "jp": "アタックして",
+    "en": "w/ Kat"
+  },
+  {
+    "offset": "0x0FBDD5",
+    "max_bytes": 9,
+    "jp": "バーをたおさないと",
+    "en": "or you'll"
+  },
+  {
+    "offset": "0x0FBDE0",
+    "max_bytes": 6,
+    "jp": "まけちゃうよ",
+    "en": "lose!"
+  },
+  {
+    "offset": "0x0FBDFE",
+    "max_bytes": 12,
+    "jp": "これじゃあ バー2たいに",
+    "en": "Now 2 Ba can"
+  },
+  {
+    "offset": "0x0FBE0C",
+    "max_bytes": 7,
+    "jp": "アタックされて",
+    "en": "atk & u"
+  },
+  {
+    "offset": "0x0FBE15",
+    "max_bytes": 6,
+    "jp": "まけちゃうよ",
+    "en": "lose!"
+  },
+  {
+    "offset": "0x0FBE3F",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ10<D4>",
+    "en": "Quiz 10"
+  },
+  {
+    "offset": "0x0FBE48",
+    "max_bytes": 12,
+    "jp": "なんとか つぎのターンに",
+    "en": "Don't lose"
+  },
+  {
+    "offset": "0x0FBE56",
+    "max_bytes": 11,
+    "jp": "まけないように してね",
+    "en": "next turn!"
+  },
+  {
+    "offset": "0x0FBF0C",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ11<D4>",
+    "en": "Quiz 11"
+  },
+  {
+    "offset": "0x0FBF15",
+    "max_bytes": 8,
+    "jp": "<PLAYER>の ターンだよ",
+    "en": "<PLAYER>'s turn"
+  },
+  {
+    "offset": "0x0FBF29",
+    "max_bytes": 11,
+    "jp": "さらに ひこうナカマが",
+    "en": "Plus, 3 Fly"
+  },
+  {
+    "offset": "0x0FBF36",
+    "max_bytes": 9,
+    "jp": "3たいも でてるよ",
+    "en": "are out!"
+  },
+  {
+    "offset": "0x0FBF42",
+    "max_bytes": 4,
+    "jp": "なんとか",
+    "en": "Try"
+  },
+  {
+    "offset": "0x0FBF48",
+    "max_bytes": 7,
+    "jp": "つぎのターンに",
+    "en": "not to"
+  },
+  {
+    "offset": "0x0FBF51",
+    "max_bytes": 11,
+    "jp": "まけないように してね",
+    "en": "lose next!"
+  }
+]

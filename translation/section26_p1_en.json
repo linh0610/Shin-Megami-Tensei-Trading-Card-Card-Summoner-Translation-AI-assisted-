@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0E4DCE",
+    "max_bytes": 2,
+    "jp": "ほれ",
+    "en": "Oy"
+  },
+  {
+    "offset": "0x0E4DD2",
+    "max_bytes": 8,
+    "jp": "なにを ぼさっと",
+    "en": "Why just"
+  },
+  {
+    "offset": "0x0E4DDC",
+    "max_bytes": 5,
+    "jp": "たっておる",
+    "en": "stand"
+  },
+  {
+    "offset": "0x0E4DE3",
+    "max_bytes": 6,
+    "jp": "すわらんか!",
+    "en": "Sit!"
+  },
+  {
+    "offset": "0x0E4DFB",
+    "max_bytes": 3,
+    "jp": "<PLAYER>どの",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E4E00",
+    "max_bytes": 9,
+    "jp": "まずは すわられよ",
+    "en": "sit down."
+  },
+  {
+    "offset": "0x0E4E1B",
+    "max_bytes": 3,
+    "jp": "<PLAYER>どの",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E4E20",
+    "max_bytes": 9,
+    "jp": "まずは すわられよ",
+    "en": "sit down."
+  },
+  {
+    "offset": "0x0E4E88",
+    "max_bytes": 2,
+    "jp": "ふむ",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0E4E8C",
+    "max_bytes": 6,
+    "jp": "そなた なは",
+    "en": "Your"
+  },
+  {
+    "offset": "0x0E4E94",
+    "max_bytes": 5,
+    "jp": "なんという",
+    "en": "name?"
+  },
+  {
+    "offset": "0x0E4E9C",
+    "max_bytes": 3,
+    "jp": "ほほう",
+    "en": "Oho"
+  },
+  {
+    "offset": "0x0E4EA5",
+    "max_bytes": 4,
+    "jp": "もうすか",
+    "en": "eh?"
+  },
+  {
+    "offset": "0x0E4EAC",
+    "max_bytes": 3,
+    "jp": "ここは",
+    "en": "The"
+  },
+  {
+    "offset": "0x0E4EB1",
+    "max_bytes": 9,
+    "jp": "<D3>ふだの ま<D4>じゃ",
+    "en": "Card Room"
+  },
+  {
+    "offset": "0x0E4EBC",
+    "max_bytes": 3,
+    "jp": "わしは",
+    "en": "I'm"
+  },
+  {
+    "offset": "0x0E4EC1",
+    "max_bytes": 9,
+    "jp": "イガラシ ともうす",
+    "en": "Igarashi,"
+  },
+  {
+    "offset": "0x0E4ECD",
+    "max_bytes": 11,
+    "jp": "しはんを つとめておる",
+    "en": "the master."
+  },
+  {
+    "offset": "0x0E4EDA",
+    "max_bytes": 7,
+    "jp": "せいようふうに",
+    "en": "In the"
+  },
+  {
+    "offset": "0x0E4EE3",
+    "max_bytes": 6,
+    "jp": "いいなおすと",
+    "en": "West,"
+  },
+  {
+    "offset": "0x0E4EEB",
+    "max_bytes": 6,
+    "jp": "コーチじゃな",
+    "en": "Coach."
+  },
+  {
+    "offset": "0x0E4EF7",
+    "max_bytes": 5,
+    "jp": "わたくしは",
+    "en": "I am"
+  },
+  {
+    "offset": "0x0E4EFE",
+    "max_bytes": 10,
+    "jp": "サクラ ともうします",
+    "en": "Sakura."
+  },
+  {
+    "offset": "0x0E4F0E",
+    "max_bytes": 4,
+    "jp": "サクラは",
+    "en": "She"
+  },
+  {
+    "offset": "0x0E4F14",
+    "max_bytes": 11,
+    "jp": "わしの 1ばんでしじゃ",
+    "en": "is #1 pupil"
+  },
+  {
+    "offset": "0x0E4F21",
+    "max_bytes": 13,
+    "jp": "どうだ あいてしてみるか?",
+    "en": "Care to duel?"
+  },
+  {
+    "offset": "0x0E4F3C",
+    "max_bytes": 4,
+    "jp": "どうじゃ",
+    "en": "Well"
+  },
+  {
+    "offset": "0x0E4F42",
+    "max_bytes": 3,
+    "jp": "<PLAYER>どの",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E4F47",
+    "max_bytes": 5,
+    "jp": "もう1ばん",
+    "en": "duel"
+  },
+  {
+    "offset": "0x0E4F4E",
+    "max_bytes": 9,
+    "jp": "たたかってみるか?",
+    "en": "again?"
+  },
+  {
+    "offset": "0x0E4F65",
+    "max_bytes": 7,
+    "jp": "よく ふたたび",
+    "en": "Welcome"
+  },
+  {
+    "offset": "0x0E4F6E",
+    "max_bytes": 5,
+    "jp": "まいられた",
+    "en": "back."
+  },
+  {
+    "offset": "0x0E4F75",
+    "max_bytes": 8,
+    "jp": "サクラと 1ばん",
+    "en": "Duel"
+  },
+  {
+    "offset": "0x0E4F7F",
+    "max_bytes": 9,
+    "jp": "たたかってみるか?",
+    "en": "Sakura?"
+  },
+  {
+    "offset": "0x0E4F96",
+    "max_bytes": 5,
+    "jp": "うわさでは",
+    "en": "Rumor"
+  },
+  {
+    "offset": "0x0E4F9D",
+    "max_bytes": 10,
+    "jp": "そなたは ひじょうに",
+    "en": "is you're"
+  },
+  {
+    "offset": "0x0E4FA9",
+    "max_bytes": 7,
+    "jp": "つよいと いう",
+    "en": "strong."
+  },
+  {
+    "offset": "0x0E4FB3",
+    "max_bytes": 4,
+    "jp": "どうじゃ",
+    "en": "Care"
+  },
+  {
+    "offset": "0x0E4FB9",
+    "max_bytes": 13,
+    "jp": "わしと たたかってみるか?",
+    "en": "to duel me?"
+  },
+  {
+    "offset": "0x0E4FCC",
+    "max_bytes": 8,
+    "jp": " おあいてします",
+    "en": " Accept"
+  },
+  {
+    "offset": "0x0E4FD6",
+    "max_bytes": 9,
+    "jp": " ごえんりょします",
+    "en": " Decline"
+  },
+  {
+    "offset": "0x0E4FF8",
+    "max_bytes": 2,
+    "jp": "うむ",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0E4FFC",
+    "max_bytes": 9,
+    "jp": "てかげんは せぬぞ",
+    "en": "No mercy!"
+  },
+  {
+    "offset": "0x0E5007",
+    "max_bytes": 6,
+    "jp": "こころせよっ",
+    "en": "Ready!"
+  },
+  {
+    "offset": "0x0E5023",
+    "max_bytes": 2,
+    "jp": "うむ",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0E5027",
+    "max_bytes": 9,
+    "jp": "しかと みとどけて",
+    "en": "I shall"
+  },
+  {
+    "offset": "0x0E5032",
+    "max_bytes": 3,
+    "jp": "やろう",
+    "en": "see"
+  },
+  {
+    "offset": "0x0E5059",
+    "max_bytes": 6,
+    "jp": "・・・そうか",
+    "en": "..Ah."
+  },
+  {
+    "offset": "0x0E5061",
+    "max_bytes": 5,
+    "jp": "では また",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0E5068",
+    "max_bytes": 10,
+    "jp": "たずねるが よかろう",
+    "en": "back soon."
+  },
+  {
+    "offset": "0x0E50D3",
+    "max_bytes": 10,
+    "jp": "デッキの じゅんびは",
+    "en": "Your deck"
+  },
+  {
+    "offset": "0x0E50DF",
+    "max_bytes": 7,
+    "jp": "よろしいかな?",
+    "en": "ready?"
+  },
+  {
+    "offset": "0x0E50EC",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0E50F9",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0E5125",
+    "max_bytes": 2,
+    "jp": "では",
+    "en": "So"
+  },
+  {
+    "offset": "0x0E5129",
+    "max_bytes": 6,
+    "jp": "サクラ たい",
+    "en": "Sak vs"
+  },
+  {
+    "offset": "0x0E5134",
+    "max_bytes": 9,
+    "jp": "しあい はじめっ!",
+    "en": "Begin!"
+  },
+  {
+    "offset": "0x0E5143",
+    "max_bytes": 6,
+    "jp": "せいいっぱい",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0E514B",
+    "max_bytes": 6,
+    "jp": "つとめさせて",
+    "en": "do my"
+  },
+  {
+    "offset": "0x0E5153",
+    "max_bytes": 6,
+    "jp": "いただきます",
+    "en": "best!"
+  },
+  {
+    "offset": "0x0E5212",
+    "max_bytes": 7,
+    "jp": "まいりましたわ",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x0E521B",
+    "max_bytes": 3,
+    "jp": "<PLAYER>さま",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0E5224",
+    "max_bytes": 3,
+    "jp": "おぬし",
+    "en": "You"
+  },
+  {
+    "offset": "0x0E5229",
+    "max_bytes": 9,
+    "jp": "なかなか やるのぉ",
+    "en": "are good!"
+  },
+  {
+    "offset": "0x0E5235",
+    "max_bytes": 8,
+    "jp": "サクラ カードを",
+    "en": "Sakura,"
+  },
+  {
+    "offset": "0x0E523F",
+    "max_bytes": 9,
+    "jp": "あげては どうかの",
+    "en": "a prize?"
+  },
+  {
+    "offset": "0x0E524E",
+    "max_bytes": 6,
+    "jp": "そうですわね",
+    "en": "Right."
+  },
+  {
+    "offset": "0x0E527E",
+    "max_bytes": 7,
+    "jp": "<D3>ティアマト<D4>",
+    "en": "Tiamat"
+  },
+  {
+    "offset": "0x0E52A2",
+    "max_bytes": 4,
+    "jp": "<D3>チン<D4>",
+    "en": "Zhen"
+  },
+  {
+    "offset": "0x0E52C3",
+    "max_bytes": 7,
+    "jp": "<D3>プールソン<D4>",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0E52E7",
+    "max_bytes": 7,
+    "jp": "<D3>アガシオン<D4>",
+    "en": "Agathio"
+  },
+  {
+    "offset": "0x0E530B",
+    "max_bytes": 8,
+    "jp": "<D3>ズェラロンズ<D4>",
+    "en": "Zelalonz"
+  },
+  {
+    "offset": "0x0E5330",
+    "max_bytes": 5,
+    "jp": "<D3>マウイ<D4>",
+    "en": "Maui"
+  },
+  {
+    "offset": "0x0E536B",
+    "max_bytes": 4,
+    "jp": "ごうけい",
+    "en": "Sum:"
+  },
+  {
+    "offset": "0x0E5379",
+    "max_bytes": 3,
+    "jp": "4まい",
+    "en": "x4"
+  },
+  {
+    "offset": "0x0E5386",
+    "max_bytes": 3,
+    "jp": "3まい",
+    "en": "x3"
+  },
+  {
+    "offset": "0x0E5393",
+    "max_bytes": 3,
+    "jp": "2まい",
+    "en": "x2"
+  },
+  {
+    "offset": "0x0E53A0",
+    "max_bytes": 3,
+    "jp": "1まい",
+    "en": "x1"
+  },
+  {
+    "offset": "0x0E53A5",
+    "max_bytes": 7,
+    "jp": "さしあげますわ",
+    "en": "for you"
+  },
+  {
+    "offset": "0x0E53AF",
+    "max_bytes": 10,
+    "jp": "つまらないものですが",
+    "en": "Not much,"
+  },
+  {
+    "offset": "0x0E53BB",
+    "max_bytes": 4,
+    "jp": "だいじに",
+    "en": "use"
+  },
+  {
+    "offset": "0x0E53C1",
+    "max_bytes": 8,
+    "jp": "つかってください",
+    "en": "it well."
+  },
+  {
+    "offset": "0x0E53D4",
+    "max_bytes": 6,
+    "jp": "ごめんなさい",
+    "en": "Sorry."
+  },
+  {
+    "offset": "0x0E53DC",
+    "max_bytes": 9,
+    "jp": "あげられるカードが",
+    "en": "No cards"
+  },
+  {
+    "offset": "0x0E53E7",
+    "max_bytes": 6,
+    "jp": "ありませんわ",
+    "en": "left."
+  },
+  {
+    "offset": "0x0E53FB",
+    "max_bytes": 8,
+    "jp": "よい しょうぶで",
+    "en": "A fine"
+  },
+  {
+    "offset": "0x0E5405",
+    "max_bytes": 6,
+    "jp": "ございました",
+    "en": "match."
+  },
+  {
+    "offset": "0x0E5462",
+    "max_bytes": 4,
+    "jp": "どうじゃ",
+    "en": "Well"
+  },
+  {
+    "offset": "0x0E5468",
+    "max_bytes": 3,
+    "jp": "<PLAYER>どの",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E546D",
+    "max_bytes": 5,
+    "jp": "もう1ばん",
+    "en": "duel"
+  },
+  {
+    "offset": "0x0E5474",
+    "max_bytes": 9,
+    "jp": "たたかってみるか?",
+    "en": "again?"
+  },
+  {
+    "offset": "0x0E5483",
+    "max_bytes": 8,
+    "jp": " おあいてします",
+    "en": " Accept"
+  },
+  {
+    "offset": "0x0E548D",
+    "max_bytes": 9,
+    "jp": " ごえんりょします",
+    "en": " Decline"
+  },
+  {
+    "offset": "0x0E54A7",
+    "max_bytes": 2,
+    "jp": "うむ",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0E54AB",
+    "max_bytes": 9,
+    "jp": "しかと みとどけて",
+    "en": "I shall"
+  },
+  {
+    "offset": "0x0E54B6",
+    "max_bytes": 3,
+    "jp": "やろう",
+    "en": "see"
+  },
+  {
+    "offset": "0x0E54E9",
+    "max_bytes": 6,
+    "jp": "・・・そうか",
+    "en": "..Ah."
+  },
+  {
+    "offset": "0x0E54F1",
+    "max_bytes": 5,
+    "jp": "では また",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0E54F8",
+    "max_bytes": 10,
+    "jp": "たずねるが よかろう",
+    "en": "back soon."
+  },
+  {
+    "offset": "0x0E5576",
+    "max_bytes": 4,
+    "jp": "デッキの",
+    "en": "Your"
+  },
+  {
+    "offset": "0x0E557C",
+    "max_bytes": 5,
+    "jp": "じゅんびは",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0E5583",
+    "max_bytes": 8,
+    "jp": "よろしいですか?",
+    "en": "ready?"
+  },
+  {
+    "offset": "0x0E5591",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0E559E",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0E55CA",
+    "max_bytes": 2,
+    "jp": "では",
+    "en": "So"
+  },
+  {
+    "offset": "0x0E55CE",
+    "max_bytes": 6,
+    "jp": "しはん たい",
+    "en": "Mst vs"
+  },
+  {
+    "offset": "0x0E55D9",
+    "max_bytes": 12,
+    "jp": "しあい はじめてください",
+    "en": "Begin match!"
+  },
+  {
+    "offset": "0x0E55EB",
+    "max_bytes": 7,
+    "jp": "まいられいっ!",
+    "en": "Engage!"
+  },
+  {
+    "offset": "0x0E5690",
+    "max_bytes": 7,
+    "jp": "この イガラシ",
+    "en": "I lost"
+  },
+  {
+    "offset": "0x0E5699",
+    "max_bytes": 9,
+    "jp": "たたかいの なかで",
+    "en": "myself in"
+  },
+  {
+    "offset": "0x0E56A4",
+    "max_bytes": 10,
+    "jp": "たたかいを わすれた",
+    "en": "the fight."
+  },
+  {
+    "offset": "0x0E56B0",
+    "max_bytes": 5,
+    "jp": "さすがじゃ",
+    "en": "Bravo"
+  },
+  {
+    "offset": "0x0E56B8",
+    "max_bytes": 7,
+    "jp": "ふむ カードを",
+    "en": "I give"
+  },
+  {
+    "offset": "0x0E56C1",
+    "max_bytes": 3,
+    "jp": "やろう",
+    "en": "you"
+  },
+  {
+    "offset": "0x0E56EE",
+    "max_bytes": 8,
+    "jp": "<D3>ヴァルキリー<D4>",
+    "en": "Valkyrie"
+  },
+  {
+    "offset": "0x0E5713",
+    "max_bytes": 7,
+    "jp": "<D3>カタパルト<D4>",
+    "en": "Cataplt"
+  },
+  {
+    "offset": "0x0E5737",
+    "max_bytes": 6,
+    "jp": "<D3>フツヌシ<D4>",
+    "en": "Futsun"
+  },
+  {
+    "offset": "0x0E575A",
+    "max_bytes": 9,
+    "jp": "<D3>セイコウのけん<D4>",
+    "en": "SeikoSwd"
+  },
+  {
+    "offset": "0x0E5780",
+    "max_bytes": 6,
+    "jp": "<D3>オシリス<D4>",
+    "en": "Osiris"
+  },
+  {
+    "offset": "0x0E57A3",
+    "max_bytes": 7,
+    "jp": "<D3>オードリー<D4>",
+    "en": "Audrey"
+  },
+  {
+    "offset": "0x0E57C7",
+    "max_bytes": 9,
+    "jp": "<D3>ギャリーベガー<D4>",
+    "en": "GarryBeg"
+  },
+  {
+    "offset": "0x0E5806",
+    "max_bytes": 4,
+    "jp": "ごうけい",
+    "en": "Sum:"
+  },
+  {
+    "offset": "0x0E5814",
+    "max_bytes": 3,
+    "jp": "4まい",
+    "en": "x4"
+  },
+  {
+    "offset": "0x0E5821",
+    "max_bytes": 3,
+    "jp": "3まい",
+    "en": "x3"
+  },
+  {
+    "offset": "0x0E582E",
+    "max_bytes": 3,
+    "jp": "2まい",
+    "en": "x2"
+  },
+  {
+    "offset": "0x0E583B",
+    "max_bytes": 3,
+    "jp": "1まい",
+    "en": "x1"
+  },
+  {
+    "offset": "0x0E5840",
+    "max_bytes": 3,
+    "jp": "やろう",
+    "en": "now"
+  },
+  {
+    "offset": "0x0E585F",
+    "max_bytes": 4,
+    "jp": "そうじゃ",
+    "en": "And"
+  },
+  {
+    "offset": "0x0E5865",
+    "max_bytes": 9,
+    "jp": "めずらしいカードも",
+    "en": "rare ones"
+  },
+  {
+    "offset": "0x0E5870",
+    "max_bytes": 3,
+    "jp": "やろう",
+    "en": "too"
+  },
+  {
+    "offset": "0x0E5886",
+    "max_bytes": 8,
+    "jp": "ふむ たいせつに",
+    "en": "Hm, use"
+  },
+  {
+    "offset": "0x0E5890",
+    "max_bytes": 7,
+    "jp": "つかうのじゃぞ",
+    "en": "it well"
+  },
+  {
+    "offset": "0x0E58A2",
+    "max_bytes": 10,
+    "jp": "と おもったが・・・",
+    "en": "I meant to"
+  },
+  {
+    "offset": "0x0E58AE",
+    "max_bytes": 10,
+    "jp": "カードがないようじゃ",
+    "en": "..no cards"
+  },
+  {
+    "offset": "0x0E58C6",
+    "max_bytes": 8,
+    "jp": "うむ なかなかの",
+    "en": "What a"
+  },
+  {
+    "offset": "0x0E58D0",
+    "max_bytes": 11,
+    "jp": "めいしょうぶで あった",
+    "en": "great duel!"
+  },
+  {
+    "offset": "0x0E5918",
+    "max_bytes": 4,
+    "jp": "どうじゃ",
+    "en": "Well"
+  },
+  {
+    "offset": "0x0E591E",
+    "max_bytes": 3,
+    "jp": "<PLAYER>どの",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E5923",
+    "max_bytes": 5,
+    "jp": "もう1ばん",
+    "en": "duel"
+  },
+  {
+    "offset": "0x0E592A",
+    "max_bytes": 9,
+    "jp": "たたかってみるか?",
+    "en": "again?"
+  },
+  {
+    "offset": "0x0E5939",
+    "max_bytes": 8,
+    "jp": " おあいてします",
+    "en": " Accept"
+  },
+  {
+    "offset": "0x0E5943",
+    "max_bytes": 9,
+    "jp": " ごえんりょします",
+    "en": " Decline"
+  },
+  {
+    "offset": "0x0E595D",
+    "max_bytes": 2,
+    "jp": "うむ",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0E5961",
+    "max_bytes": 9,
+    "jp": "てかげんは せぬぞ",
+    "en": "No mercy!"
+  },
+  {
+    "offset": "0x0E596C",
+    "max_bytes": 6,
+    "jp": "こころせよっ",
+    "en": "Ready!"
+  },
+  {
+    "offset": "0x0E598E",
+    "max_bytes": 6,
+    "jp": "・・・そうか",
+    "en": "..Ah."
+  },
+  {
+    "offset": "0x0E5996",
+    "max_bytes": 5,
+    "jp": "では また",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0E599D",
+    "max_bytes": 8,
+    "jp": "いつか おあいて",
+    "en": "duel"
+  },
+  {
+    "offset": "0x0E59A7",
+    "max_bytes": 4,
+    "jp": "いたそう",
+    "en": "soon"
+  },
+  {
+    "offset": "0x0E59D6",
+    "max_bytes": 3,
+    "jp": "なにか",
+    "en": "Hm?"
+  }
+]

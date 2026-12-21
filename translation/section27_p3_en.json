@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0E79D0",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0E79DD",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No edit"
+  },
+  {
+    "offset": "0x0E7A09",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E7A0F",
+    "max_bytes": 6,
+    "jp": "せいちょうを",
+    "en": "let's"
+  },
+  {
+    "offset": "0x0E7A17",
+    "max_bytes": 9,
+    "jp": "たしかめてあげるよ",
+    "en": "test you!"
+  },
+  {
+    "offset": "0x0E7A87",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんも",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E7A8D",
+    "max_bytes": 9,
+    "jp": "つよくなりましたね",
+    "en": "you grew!"
+  },
+  {
+    "offset": "0x0E7A98",
+    "max_bytes": 7,
+    "jp": "おしえることは",
+    "en": "No more"
+  },
+  {
+    "offset": "0x0E7AA1",
+    "max_bytes": 9,
+    "jp": "もう ありませんね",
+    "en": "to teach!"
+  },
+  {
+    "offset": "0x0E7AAD",
+    "max_bytes": 7,
+    "jp": "どれ カードを",
+    "en": "Take"
+  },
+  {
+    "offset": "0x0E7AB6",
+    "max_bytes": 6,
+    "jp": "あげましょう",
+    "en": "these:"
+  },
+  {
+    "offset": "0x0E7AE6",
+    "max_bytes": 7,
+    "jp": "<D3>ニギミタマ<D4>",
+    "en": "NigiMtm"
+  },
+  {
+    "offset": "0x0E7B0A",
+    "max_bytes": 7,
+    "jp": "<D3>ガン 5P<D4>",
+    "en": "Gun 5P"
+  },
+  {
+    "offset": "0x0E7B47",
+    "max_bytes": 4,
+    "jp": "ごうけい",
+    "en": "Sum:"
+  },
+  {
+    "offset": "0x0E7B55",
+    "max_bytes": 3,
+    "jp": "4まい",
+    "en": "4x"
+  },
+  {
+    "offset": "0x0E7B62",
+    "max_bytes": 3,
+    "jp": "3まい",
+    "en": "3x"
+  },
+  {
+    "offset": "0x0E7B6F",
+    "max_bytes": 3,
+    "jp": "2まい",
+    "en": "2x"
+  },
+  {
+    "offset": "0x0E7B7C",
+    "max_bytes": 3,
+    "jp": "1まい",
+    "en": "1x"
+  },
+  {
+    "offset": "0x0E7B81",
+    "max_bytes": 6,
+    "jp": "あげましょう",
+    "en": "yours!"
+  },
+  {
+    "offset": "0x0E7B8A",
+    "max_bytes": 5,
+    "jp": "これからも",
+    "en": "Keep"
+  },
+  {
+    "offset": "0x0E7B91",
+    "max_bytes": 9,
+    "jp": "がんばってください",
+    "en": "it up!"
+  },
+  {
+    "offset": "0x0E7BA5",
+    "max_bytes": 7,
+    "jp": "・・・・ごめん",
+    "en": "..Sorry"
+  },
+  {
+    "offset": "0x0E7BAE",
+    "max_bytes": 11,
+    "jp": "カードが きれちゃった",
+    "en": "Deck's out!"
+  },
+  {
+    "offset": "0x0E7BCC",
+    "max_bytes": 9,
+    "jp": "なんとか かてたよ",
+    "en": "Close win"
+  },
+  {
+    "offset": "0x0E7BEA",
+    "max_bytes": 4,
+    "jp": "ところで",
+    "en": "Say,"
+  },
+  {
+    "offset": "0x0E7BF0",
+    "max_bytes": 11,
+    "jp": "ランダムデッキバトルは",
+    "en": "Random Deck"
+  },
+  {
+    "offset": "0x0E7BFD",
+    "max_bytes": 10,
+    "jp": "1かいせんのバトルで",
+    "en": "is 1 round"
+  },
+  {
+    "offset": "0x0E7C0A",
+    "max_bytes": 7,
+    "jp": "しかも かつと",
+    "en": "& a win"
+  },
+  {
+    "offset": "0x0E7C13",
+    "max_bytes": 6,
+    "jp": "700マッカ",
+    "en": "700 Mc"
+  },
+  {
+    "offset": "0x0E7C1B",
+    "max_bytes": 12,
+    "jp": "もらえるから おとくだよ",
+    "en": "so it pays!"
+  },
+  {
+    "offset": "0x0E7C2A",
+    "max_bytes": 11,
+    "jp": "でも デッキがかってに",
+    "en": "But deck is"
+  },
+  {
+    "offset": "0x0E7C37",
+    "max_bytes": 8,
+    "jp": "つくられるからね",
+    "en": "auto-set"
+  },
+  {
+    "offset": "0x0E7C41",
+    "max_bytes": 9,
+    "jp": "そこがポイントだね",
+    "en": "the catch"
+  },
+  {
+    "offset": "0x0E7C90",
+    "max_bytes": 5,
+    "jp": "(カードが",
+    "en": "(Card"
+  },
+  {
+    "offset": "0x0E7C97",
+    "max_bytes": 10,
+    "jp": " ほんの あいだから",
+    "en": " came out"
+  },
+  {
+    "offset": "0x0E7CA3",
+    "max_bytes": 9,
+    "jp": " でてきた・・・)",
+    "en": " of book)"
+  },
+  {
+    "offset": "0x0E7CCF",
+    "max_bytes": 13,
+    "jp": "(カードを ゲットした!)",
+    "en": "(Got a card!)"
+  },
+  {
+    "offset": "0x0E7CEA",
+    "max_bytes": 10,
+    "jp": "(ほんが ある・・・",
+    "en": "(A book..."
+  },
+  {
+    "offset": "0x0E7CF6",
+    "max_bytes": 10,
+    "jp": " <D3>バトルのススメ<D4>",
+    "en": " \"BtlTips\""
+  },
+  {
+    "offset": "0x0E7D0D",
+    "max_bytes": 11,
+    "jp": " よんでみよう・・・)",
+    "en": " Read it..)"
+  },
+  {
+    "offset": "0x0E7D29",
+    "max_bytes": 12,
+    "jp": "HP4のガッタイナカマは",
+    "en": "4-HP Fusions"
+  },
+  {
+    "offset": "0x0E7D37",
+    "max_bytes": 8,
+    "jp": "SP<D3>さんげ<D4>で",
+    "en": "die to"
+  },
+  {
+    "offset": "0x0E7D41",
+    "max_bytes": 8,
+    "jp": "やられてしまうが",
+    "en": "Sange SP"
+  },
+  {
+    "offset": "0x0E7D4B",
+    "max_bytes": 12,
+    "jp": "しょうかんコストもひくい",
+    "en": "but low cost"
+  },
+  {
+    "offset": "0x0E7D5A",
+    "max_bytes": 10,
+    "jp": "つかいかたしだいでは",
+    "en": "Used well,"
+  },
+  {
+    "offset": "0x0E7D66",
+    "max_bytes": 12,
+    "jp": "きょうりょくな カードだ",
+    "en": "great cards!"
+  },
+  {
+    "offset": "0x0E7D8C",
+    "max_bytes": 11,
+    "jp": "ヒコウガッタイナカマを",
+    "en": "Add 1+ Fly"
+  },
+  {
+    "offset": "0x0E7D99",
+    "max_bytes": 7,
+    "jp": "1まいいじょう",
+    "en": "Fusion"
+  },
+  {
+    "offset": "0x0E7DA2",
+    "max_bytes": 6,
+    "jp": "いれるといい",
+    "en": "cards."
+  },
+  {
+    "offset": "0x0E7DAB",
+    "max_bytes": 4,
+    "jp": "あいての",
+    "en": "They"
+  },
+  {
+    "offset": "0x0E7DB1",
+    "max_bytes": 11,
+    "jp": "ノーマルヒコウナカマを",
+    "en": "hold Normal"
+  },
+  {
+    "offset": "0x0E7DBE",
+    "max_bytes": 7,
+    "jp": "おさえることが",
+    "en": "Flyers"
+  },
+  {
+    "offset": "0x0E7DC7",
+    "max_bytes": 3,
+    "jp": "できる",
+    "en": "off"
+  },
+  {
+    "offset": "0x0E7DDB",
+    "max_bytes": 8,
+    "jp": "マシンガンなどの",
+    "en": "MGun or"
+  },
+  {
+    "offset": "0x0E7DE5",
+    "max_bytes": 8,
+    "jp": "ナカマぜんたいへ",
+    "en": "all-foe"
+  },
+  {
+    "offset": "0x0E7DEF",
+    "max_bytes": 10,
+    "jp": "こうげきする SPや",
+    "en": "SPs and"
+  },
+  {
+    "offset": "0x0E7DFB",
+    "max_bytes": 5,
+    "jp": "アイテムは",
+    "en": "Items"
+  },
+  {
+    "offset": "0x0E7E03",
+    "max_bytes": 11,
+    "jp": "はやめに つかうほうが",
+    "en": "work best"
+  },
+  {
+    "offset": "0x0E7E10",
+    "max_bytes": 5,
+    "jp": "いいだろう",
+    "en": "early"
+  },
+  {
+    "offset": "0x0E7E18",
+    "max_bytes": 10,
+    "jp": "はやく つかうことで",
+    "en": "Early use"
+  },
+  {
+    "offset": "0x0E7E24",
+    "max_bytes": 10,
+    "jp": "あいての けいかくを",
+    "en": "can crush"
+  },
+  {
+    "offset": "0x0E7E30",
+    "max_bytes": 10,
+    "jp": "はやいうちに つぶす",
+    "en": "foe plans"
+  },
+  {
+    "offset": "0x0E7E3C",
+    "max_bytes": 9,
+    "jp": "ことができるからだ",
+    "en": "quickly!"
+  },
+  {
+    "offset": "0x0E7E55",
+    "max_bytes": 5,
+    "jp": "オレさまは",
+    "en": "I'm"
+  },
+  {
+    "offset": "0x0E7E5C",
+    "max_bytes": 12,
+    "jp": "ここで とっくんちゅうだ",
+    "en": "in training!"
+  },
+  {
+    "offset": "0x0E7E72",
+    "max_bytes": 10,
+    "jp": "しょうぶなら あとで",
+    "en": "I'll duel"
+  },
+  {
+    "offset": "0x0E7E7E",
+    "max_bytes": 5,
+    "jp": "してやるよ",
+    "en": "later"
+  },
+  {
+    "offset": "0x0E7EA3",
+    "max_bytes": 3,
+    "jp": "ここ?",
+    "en": "Eh?"
+  },
+  {
+    "offset": "0x0E7EA8",
+    "max_bytes": 8,
+    "jp": "クロサワコーチの",
+    "en": "Kuro's"
+  },
+  {
+    "offset": "0x0E7EB2",
+    "max_bytes": 5,
+    "jp": "へやだけど",
+    "en": "room,"
+  },
+  {
+    "offset": "0x0E7EB9",
+    "max_bytes": 12,
+    "jp": "あそびへやに なってるよ",
+    "en": "playroom now"
+  },
+  {
+    "offset": "0x0E7EC8",
+    "max_bytes": 4,
+    "jp": "オイラ?",
+    "en": "Me?"
+  },
+  {
+    "offset": "0x0E7ECE",
+    "max_bytes": 10,
+    "jp": "ラクガキしてるんだよ",
+    "en": "Doodling!"
+  },
+  {
+    "offset": "0x0E7EF3",
+    "max_bytes": 4,
+    "jp": "オイラ?",
+    "en": "Me?"
+  },
+  {
+    "offset": "0x0E7EF9",
+    "max_bytes": 10,
+    "jp": "ラクガキしてるんだよ",
+    "en": "Doodling!"
+  },
+  {
+    "offset": "0x0E7F06",
+    "max_bytes": 4,
+    "jp": "バトル?",
+    "en": "Btl?"
+  },
+  {
+    "offset": "0x0E7F0C",
+    "max_bytes": 8,
+    "jp": "みんな よわくて",
+    "en": "All weak"
+  },
+  {
+    "offset": "0x0E7F16",
+    "max_bytes": 6,
+    "jp": "つまんないや",
+    "en": "boring"
+  },
+  {
+    "offset": "0x0E7F37",
+    "max_bytes": 8,
+    "jp": "オイラとバトル?",
+    "en": "Duel me?"
+  },
+  {
+    "offset": "0x0E7F4C",
+    "max_bytes": 5,
+    "jp": "でもさっき",
+    "en": "But,"
+  },
+  {
+    "offset": "0x0E7F53",
+    "max_bytes": 10,
+    "jp": "すごい つよいヤツが",
+    "en": "a real ace"
+  },
+  {
+    "offset": "0x0E7F5F",
+    "max_bytes": 4,
+    "jp": "きたなあ",
+    "en": "came"
+  },
+  {
+    "offset": "0x0E7F66",
+    "max_bytes": 4,
+    "jp": "あいつは",
+    "en": "He's"
+  },
+  {
+    "offset": "0x0E7F6C",
+    "max_bytes": 10,
+    "jp": "つうじょうの ひとの",
+    "en": "vs normal,"
+  },
+  {
+    "offset": "0x0E7F78",
+    "max_bytes": 8,
+    "jp": "3ばいはつよいね",
+    "en": "3x tough"
+  },
+  {
+    "offset": "0x0E7F98",
+    "max_bytes": 8,
+    "jp": "オイラとバトル?",
+    "en": "Duel me?"
+  },
+  {
+    "offset": "0x0E7FA2",
+    "max_bytes": 8,
+    "jp": "クロサワコーチが",
+    "en": "Kurosawa"
+  },
+  {
+    "offset": "0x0E7FAC",
+    "max_bytes": 8,
+    "jp": "やれっていうなら",
+    "en": "says so,"
+  },
+  {
+    "offset": "0x0E7FB6",
+    "max_bytes": 3,
+    "jp": "いいよ",
+    "en": "ok!"
+  },
+  {
+    "offset": "0x0E7FBC",
+    "max_bytes": 5,
+    "jp": "じゅんびが",
+    "en": "When"
+  },
+  {
+    "offset": "0x0E7FC3",
+    "max_bytes": 4,
+    "jp": "できたら",
+    "en": "set,"
+  },
+  {
+    "offset": "0x0E7FC9",
+    "max_bytes": 6,
+    "jp": "むかいがわに",
+    "en": "sit"
+  },
+  {
+    "offset": "0x0E7FD1",
+    "max_bytes": 7,
+    "jp": "すわってくれよ",
+    "en": "across!"
+  },
+  {
+    "offset": "0x0E7FF0",
+    "max_bytes": 9,
+    "jp": "キミが くるまえに",
+    "en": "Before u,"
+  },
+  {
+    "offset": "0x0E7FFB",
+    "max_bytes": 5,
+    "jp": "きたヤツは",
+    "en": "a guy"
+  },
+  {
+    "offset": "0x0E8002",
+    "max_bytes": 9,
+    "jp": "すごくつよかったよ",
+    "en": "was tough"
+  },
+  {
+    "offset": "0x0E800E",
+    "max_bytes": 8,
+    "jp": "オイラとバトル?",
+    "en": "Duel me?"
+  },
+  {
+    "offset": "0x0E8018",
+    "max_bytes": 10,
+    "jp": "じゅんびが できたら",
+    "en": "When ready"
+  },
+  {
+    "offset": "0x0E8024",
+    "max_bytes": 6,
+    "jp": "むかいがわに",
+    "en": "sit"
+  },
+  {
+    "offset": "0x0E802C",
+    "max_bytes": 7,
+    "jp": "すわってくれよ",
+    "en": "across!"
+  },
+  {
+    "offset": "0x0E805A",
+    "max_bytes": 5,
+    "jp": "でも <PLAYER>は",
+    "en": "But <PLAYER>"
+  },
+  {
+    "offset": "0x0E8061",
+    "max_bytes": 10,
+    "jp": "なかなかつよいじゃん",
+    "en": "is strong!"
+  },
+  {
+    "offset": "0x0E806E",
+    "max_bytes": 8,
+    "jp": "でも ちょっぴり",
+    "en": "Still..."
+  },
+  {
+    "offset": "0x0E80B0",
+    "max_bytes": 7,
+    "jp": "また こんどな",
+    "en": "Later!"
+  },
+  {
+    "offset": "0x0E80D6",
+    "max_bytes": 8,
+    "jp": "この にんぎょう",
+    "en": "The doll"
+  },
+  {
+    "offset": "0x0E80E0",
+    "max_bytes": 9,
+    "jp": "どっかで みたこと",
+    "en": "looks"
+  },
+  {
+    "offset": "0x0E80EB",
+    "max_bytes": 11,
+    "jp": "あるんだよな・・・・?",
+    "en": "familiar..?"
+  },
+  {
+    "offset": "0x0E810D",
+    "max_bytes": 11,
+    "jp": "<D3>ハイランダー<D4>ルール",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0E811A",
+    "max_bytes": 9,
+    "jp": "なら バトルしても",
+    "en": "rule? Ok!"
+  },
+  {
+    "offset": "0x0E814E",
+    "max_bytes": 9,
+    "jp": "バトル したいの?",
+    "en": "Duel me?"
+  },
+  {
+    "offset": "0x0E8159",
+    "max_bytes": 6,
+    "jp": "むかいがわに",
+    "en": "Sit"
+  },
+  {
+    "offset": "0x0E8161",
+    "max_bytes": 6,
+    "jp": "すわってねぇ",
+    "en": "across"
+  },
+  {
+    "offset": "0x0E817E",
+    "max_bytes": 7,
+    "jp": "2000マッカ",
+    "en": "2000 Mc"
+  },
+  {
+    "offset": "0x0E8187",
+    "max_bytes": 5,
+    "jp": "もらったら",
+    "en": "first"
+  },
+  {
+    "offset": "0x0E81AD",
+    "max_bytes": 4,
+    "jp": "ほへ?!",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0E81B3",
+    "max_bytes": 8,
+    "jp": "クロサワコーチが",
+    "en": "Kurosawa"
+  },
+  {
+    "offset": "0x0E81BD",
+    "max_bytes": 9,
+    "jp": "きほんを おしえて",
+    "en": "teaching"
+  },
+  {
+    "offset": "0x0E81C8",
+    "max_bytes": 7,
+    "jp": "くれているの?",
+    "en": "basics?"
+  },
+  {
+    "offset": "0x0E81D7",
+    "max_bytes": 8,
+    "jp": "きいてこよっと!",
+    "en": "I'll go!"
+  },
+  {
+    "offset": "0x0E8241",
+    "max_bytes": 10,
+    "jp": "へへへ バトルする?",
+    "en": "Hehe duel?"
+  },
+  {
+    "offset": "0x0E8251",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E8259",
+    "max_bytes": 4,
+    "jp": " しない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E82D9",
+    "max_bytes": 7,
+    "jp": "バトルしようよ",
+    "en": "Duel!"
+  },
+  {
+    "offset": "0x0E82FA",
+    "max_bytes": 4,
+    "jp": "ようこそ",
+    "en": "Hi!"
+  },
+  {
+    "offset": "0x0E8300",
+    "max_bytes": 8,
+    "jp": "わたしはコーチの",
+    "en": "Coach"
+  },
+  {
+    "offset": "0x0E8318",
+    "max_bytes": 11,
+    "jp": "バトルで なやんでいる",
+    "en": "Training"
+  },
+  {
+    "offset": "0x0E8325",
+    "max_bytes": 5,
+    "jp": "サマナーを",
+    "en": "folks"
+  },
+  {
+    "offset": "0x0E832C",
+    "max_bytes": 12,
+    "jp": "とっくんして あげるのが",
+    "en": "stuck in btl"
+  },
+  {
+    "offset": "0x0E833A",
+    "max_bytes": 10,
+    "jp": "わたしの しめいです",
+    "en": "is my job!"
+  },
+  {
+    "offset": "0x0E8347",
+    "max_bytes": 10,
+    "jp": "いまは ツトムくんを",
+    "en": "Tsutomu..."
+  },
+  {
+    "offset": "0x0E8377",
+    "max_bytes": 7,
+    "jp": "えっと・・・・",
+    "en": "Um..."
+  },
+  {
+    "offset": "0x0E8380",
+    "max_bytes": 8,
+    "jp": "キミの なまえは",
+    "en": "You are?"
+  },
+  {
+    "offset": "0x0E838A",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0E8396",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんも",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0E839C",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "seeking"
+  },
+  {
+    "offset": "0x0E83A5",
+    "max_bytes": 11,
+    "jp": "あつめている ですな?",
+    "en": "Mitama too?"
+  },
+  {
+    "offset": "0x0E83C1",
+    "max_bytes": 4,
+    "jp": "おやおや",
+    "en": "Oh?"
+  },
+  {
+    "offset": "0x0E83C7",
+    "max_bytes": 8,
+    "jp": "まだ しらない?",
+    "en": "No idea?"
+  },
+  {
+    "offset": "0x0E83D1",
+    "max_bytes": 11,
+    "jp": "では バトルアリーナに",
+    "en": "Go to Arena"
+  },
+  {
+    "offset": "0x0E83EE",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "Seeking"
+  },
+  {
+    "offset": "0x0E83F7",
+    "max_bytes": 9,
+    "jp": "あつめてる ですね",
+    "en": "Mitamas?"
+  },
+  {
+    "offset": "0x0E8402",
+    "max_bytes": 9,
+    "jp": "アラミタマカードを",
+    "en": "AraMitama"
+  },
+  {
+    "offset": "0x0E840D",
+    "max_bytes": 5,
+    "jp": "あげるです",
+    "en": "for u"
+  },
+  {
+    "offset": "0x0E8415",
+    "max_bytes": 10,
+    "jp": "でも ユキヒコくんに",
+    "en": "If u beat"
+  },
+  {
+    "offset": "0x0E8421",
+    "max_bytes": 11,
+    "jp": "かてたらの はなしです",
+    "en": "Yukihiko!"
+  },
+  {
+    "offset": "0x0E8446",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "Seeking"
+  },
+  {
+    "offset": "0x0E844F",
+    "max_bytes": 8,
+    "jp": "あつめてるんだね",
+    "en": "Mitamas?"
+  },
+  {
+    "offset": "0x0E8459",
+    "max_bytes": 9,
+    "jp": "アラミタマカードを",
+    "en": "AraMitama"
+  },
+  {
+    "offset": "0x0E8464",
+    "max_bytes": 5,
+    "jp": "あげるです",
+    "en": "for u"
+  },
+  {
+    "offset": "0x0E846C",
+    "max_bytes": 10,
+    "jp": "でも ユキヒコくんに",
+    "en": "Yukihiko,"
+  }
+]

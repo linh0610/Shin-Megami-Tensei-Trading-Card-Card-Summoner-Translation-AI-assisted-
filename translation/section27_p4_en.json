@@ -1,0 +1,458 @@
+[
+  {
+    "offset": "0x0E8478",
+    "max_bytes": 5,
+    "jp": "かてたらの",
+    "en": "if u"
+  },
+  {
+    "offset": "0x0E847F",
+    "max_bytes": 5,
+    "jp": "はなしです",
+    "en": "win!"
+  },
+  {
+    "offset": "0x0E8499",
+    "max_bytes": 8,
+    "jp": "バトルアリーナで",
+    "en": "Arena"
+  },
+  {
+    "offset": "0x0E84A3",
+    "max_bytes": 11,
+    "jp": "バトルが できる ひが",
+    "en": "battle day"
+  },
+  {
+    "offset": "0x0E84C8",
+    "max_bytes": 5,
+    "jp": "すごいなー",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0E84CF",
+    "max_bytes": 7,
+    "jp": "ユキヒコくんに",
+    "en": "Beat"
+  },
+  {
+    "offset": "0x0E84D8",
+    "max_bytes": 9,
+    "jp": "かった ですか!?",
+    "en": "Yukihiko?"
+  },
+  {
+    "offset": "0x0E84E4",
+    "max_bytes": 7,
+    "jp": "やくそくどおり",
+    "en": "As said"
+  },
+  {
+    "offset": "0x0E84ED",
+    "max_bytes": 9,
+    "jp": "アラミタマカードを",
+    "en": "AraMitama"
+  },
+  {
+    "offset": "0x0E84F8",
+    "max_bytes": 8,
+    "jp": "あげるん ですな",
+    "en": "is yours"
+  },
+  {
+    "offset": "0x0E850A",
+    "max_bytes": 10,
+    "jp": "(アラミタマカードを",
+    "en": "(AraMitama"
+  },
+  {
+    "offset": "0x0E8516",
+    "max_bytes": 8,
+    "jp": " てにいれた!)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0E8556",
+    "max_bytes": 8,
+    "jp": "バトルアリーナで",
+    "en": "Arena"
+  },
+  {
+    "offset": "0x0E8560",
+    "max_bytes": 11,
+    "jp": "バトルが できる ひが",
+    "en": "battle day"
+  },
+  {
+    "offset": "0x0E85AC",
+    "max_bytes": 7,
+    "jp": "ユキヒコくんは",
+    "en": "You can"
+  },
+  {
+    "offset": "0x0E85B5",
+    "max_bytes": 10,
+    "jp": "かてない あいてじゃ",
+    "en": "still beat"
+  },
+  {
+    "offset": "0x0E85C1",
+    "max_bytes": 5,
+    "jp": "ないですぞ",
+    "en": "Yuki!"
+  },
+  {
+    "offset": "0x0E85C9",
+    "max_bytes": 7,
+    "jp": "ユキヒコくんに",
+    "en": "Beat"
+  },
+  {
+    "offset": "0x0E85D2",
+    "max_bytes": 5,
+    "jp": "かたないと",
+    "en": "Yuki"
+  },
+  {
+    "offset": "0x0E85D9",
+    "max_bytes": 7,
+    "jp": "ミタマカードは",
+    "en": "or no"
+  },
+  {
+    "offset": "0x0E85E2",
+    "max_bytes": 6,
+    "jp": "あげないです",
+    "en": "Mitama"
+  },
+  {
+    "offset": "0x0E85EB",
+    "max_bytes": 12,
+    "jp": "ユキヒコくんの デッキは",
+    "en": "Yuki's deck"
+  },
+  {
+    "offset": "0x0E85F9",
+    "max_bytes": 9,
+    "jp": "カードを どんどん",
+    "en": "discards"
+  },
+  {
+    "offset": "0x0E8604",
+    "max_bytes": 7,
+    "jp": "すてられるから",
+    "en": "a lot,"
+  },
+  {
+    "offset": "0x0E860E",
+    "max_bytes": 5,
+    "jp": "できるだけ",
+    "en": "so"
+  },
+  {
+    "offset": "0x0E8615",
+    "max_bytes": 10,
+    "jp": "はやく けっちゃくを",
+    "en": "use a deck"
+  },
+  {
+    "offset": "0x0E8621",
+    "max_bytes": 7,
+    "jp": "つけるデッキで",
+    "en": "to win"
+  },
+  {
+    "offset": "0x0E862A",
+    "max_bytes": 7,
+    "jp": "たたかうですぞ",
+    "en": "fast!"
+  },
+  {
+    "offset": "0x0E8634",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x0E863A",
+    "max_bytes": 5,
+    "jp": "がんばれー",
+    "en": "Go!!"
+  },
+  {
+    "offset": "0x0E865F",
+    "max_bytes": 5,
+    "jp": "ミスター<PLAYER>",
+    "en": "Mr.<PLAYER>!"
+  },
+  {
+    "offset": "0x0E8666",
+    "max_bytes": 12,
+    "jp": "2レンパイ ヨワイヨワイ",
+    "en": "Lost 2! Weak"
+  },
+  {
+    "offset": "0x0E8674",
+    "max_bytes": 10,
+    "jp": "デモ ミーハ バカニ",
+    "en": "But I no"
+  },
+  {
+    "offset": "0x0E8680",
+    "max_bytes": 5,
+    "jp": "シマセーン",
+    "en": "mock!"
+  },
+  {
+    "offset": "0x0E8688",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "We duel!"
+  },
+  {
+    "offset": "0x0E86A5",
+    "max_bytes": 5,
+    "jp": "ミスター<PLAYER>",
+    "en": "Mr.<PLAYER>!"
+  },
+  {
+    "offset": "0x0E86AC",
+    "max_bytes": 10,
+    "jp": "マダ 2000マッカ",
+    "en": "2000 Macca"
+  },
+  {
+    "offset": "0x0E86B8",
+    "max_bytes": 10,
+    "jp": "ゲット デキルカーモ",
+    "en": "maybe get?"
+  },
+  {
+    "offset": "0x0E86C5",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "We duel!"
+  },
+  {
+    "offset": "0x0E86DC",
+    "max_bytes": 5,
+    "jp": "ミスター<PLAYER>",
+    "en": "Mr.<PLAYER>!"
+  },
+  {
+    "offset": "0x0E86E3",
+    "max_bytes": 7,
+    "jp": "ツヨイ ツヨイ",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0E86EC",
+    "max_bytes": 10,
+    "jp": "デモ ミーハ アエテ",
+    "en": "But I dare"
+  },
+  {
+    "offset": "0x0E86F8",
+    "max_bytes": 10,
+    "jp": "チャレンジ シマース",
+    "en": "challenge!"
+  },
+  {
+    "offset": "0x0E8705",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "We duel!"
+  },
+  {
+    "offset": "0x0E872D",
+    "max_bytes": 11,
+    "jp": "ユーハ 2000マッカ",
+    "en": "2000 Macca"
+  },
+  {
+    "offset": "0x0E873A",
+    "max_bytes": 10,
+    "jp": "ゲット デキマセーン",
+    "en": "u no get!"
+  },
+  {
+    "offset": "0x0E8746",
+    "max_bytes": 8,
+    "jp": "デモ サイゴマデ",
+    "en": "Till end"
+  },
+  {
+    "offset": "0x0E8750",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "we duel!"
+  },
+  {
+    "offset": "0x0E8773",
+    "max_bytes": 8,
+    "jp": "2000マッカハ",
+    "en": "2000 Mc"
+  },
+  {
+    "offset": "0x0E877D",
+    "max_bytes": 9,
+    "jp": "ミーノ モノデース",
+    "en": "is mine!"
+  },
+  {
+    "offset": "0x0E87A8",
+    "max_bytes": 3,
+    "jp": "ふー!",
+    "en": "Oh!"
+  },
+  {
+    "offset": "0x0E87AD",
+    "max_bytes": 8,
+    "jp": "ドリルハンニャに",
+    "en": "D.Hannya"
+  },
+  {
+    "offset": "0x0E87B7",
+    "max_bytes": 12,
+    "jp": "へやを とられちゃったよ",
+    "en": "took our rm!"
+  },
+  {
+    "offset": "0x0E87CE",
+    "max_bytes": 9,
+    "jp": "サトシくん たち?",
+    "en": "Satoshi?"
+  },
+  {
+    "offset": "0x0E87D9",
+    "max_bytes": 12,
+    "jp": "たしか デュエルルームに",
+    "en": "In Duel Rm,"
+  },
+  {
+    "offset": "0x0E87E7",
+    "max_bytes": 7,
+    "jp": "いるとおもうよ",
+    "en": "I think"
+  },
+  {
+    "offset": "0x0E8800",
+    "max_bytes": 7,
+    "jp": "ユキヒコくんの",
+    "en": "Yuki's"
+  },
+  {
+    "offset": "0x0E8809",
+    "max_bytes": 9,
+    "jp": "やっているルールは",
+    "en": "rule set,"
+  },
+  {
+    "offset": "0x0E8814",
+    "max_bytes": 10,
+    "jp": "むかし オダコーチが",
+    "en": "Oda played"
+  },
+  {
+    "offset": "0x0E8820",
+    "max_bytes": 9,
+    "jp": "よく やっていたよ",
+    "en": "it a lot!"
+  },
+  {
+    "offset": "0x0E882C",
+    "max_bytes": 10,
+    "jp": "<D3>ハイランダー<D4>って",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0E8838",
+    "max_bytes": 5,
+    "jp": "いうんだろ",
+    "en": "yeah?"
+  },
+  {
+    "offset": "0x0E883F",
+    "max_bytes": 11,
+    "jp": "けっこう むずかしいよ",
+    "en": "It's tough!"
+  },
+  {
+    "offset": "0x0E885C",
+    "max_bytes": 6,
+    "jp": "オダコーチが",
+    "en": "Oda's"
+  },
+  {
+    "offset": "0x0E8869",
+    "max_bytes": 10,
+    "jp": "ハイランダーのへやを",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0E8875",
+    "max_bytes": 5,
+    "jp": "つくったよ",
+    "en": "room!"
+  },
+  {
+    "offset": "0x0E887D",
+    "max_bytes": 11,
+    "jp": "もう いってきたかい?",
+    "en": "Been there?"
+  },
+  {
+    "offset": "0x0E88A0",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E88A6",
+    "max_bytes": 10,
+    "jp": "かなり つよくなった",
+    "en": "so strong,"
+  },
+  {
+    "offset": "0x0E88B2",
+    "max_bytes": 8,
+    "jp": "って うわさだよ",
+    "en": "I hear!"
+  },
+  {
+    "offset": "0x0E88BD",
+    "max_bytes": 5,
+    "jp": "バトルして",
+    "en": "Wanna"
+  },
+  {
+    "offset": "0x0E88C4",
+    "max_bytes": 6,
+    "jp": "みないかい?",
+    "en": "duel?"
+  },
+  {
+    "offset": "0x0E88D0",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E88D8",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E8942",
+    "max_bytes": 4,
+    "jp": "いつでも",
+    "en": "Any"
+  },
+  {
+    "offset": "0x0E8948",
+    "max_bytes": 11,
+    "jp": "しょうぶ してあげるよ",
+    "en": "time, okay?"
+  }
+]

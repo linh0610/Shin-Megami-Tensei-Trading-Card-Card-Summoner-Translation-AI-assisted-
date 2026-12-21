@@ -1,0 +1,194 @@
+[
+  {
+    "offset": "0x0EB4BF",
+    "max_bytes": 8,
+    "jp": "あやかあやのひ3",
+    "en": ""
+  },
+  {
+    "offset": "0x0EB4CE",
+    "max_bytes": 4,
+    "jp": "あやかY",
+    "en": ""
+  },
+  {
+    "offset": "0x0EB4E4",
+    "max_bytes": 12,
+    "jp": "あやきにぃあゆY3のひく",
+    "en": ""
+  },
+  {
+    "offset": "0x0EBB42",
+    "max_bytes": 6,
+    "jp": "さあ <PLAYER>くん",
+    "en": "Now, <PLAYER>"
+  },
+  {
+    "offset": "0x0EBB4A",
+    "max_bytes": 11,
+    "jp": "どっちがかつとおもう?",
+    "en": "Who'll win?"
+  },
+  {
+    "offset": "0x0EBB58",
+    "max_bytes": 4,
+    "jp": "つよさを",
+    "en": "Pwr:"
+  },
+  {
+    "offset": "0x0EBB5E",
+    "max_bytes": 7,
+    "jp": "15だんかいで",
+    "en": "1 to 15"
+  },
+  {
+    "offset": "0x0EBB67",
+    "max_bytes": 6,
+    "jp": "つけてみたよ",
+    "en": "scale."
+  },
+  {
+    "offset": "0x0EBB6F",
+    "max_bytes": 9,
+    "jp": "さんこうに してね",
+    "en": "Use this!"
+  },
+  {
+    "offset": "0x0EBBAE",
+    "max_bytes": 10,
+    "jp": " タイゾー つよさ1",
+    "en": " Taizo  P1"
+  },
+  {
+    "offset": "0x0EBBDD",
+    "max_bytes": 10,
+    "jp": " ツトム  つよさ2",
+    "en": " Tsutom P2"
+  },
+  {
+    "offset": "0x0EBBF5",
+    "max_bytes": 10,
+    "jp": " アキ   つよさ4",
+    "en": " Aki    P4"
+  },
+  {
+    "offset": "0x0EBC0D",
+    "max_bytes": 10,
+    "jp": " リカ   つよさ3",
+    "en": " Rika   P3"
+  },
+  {
+    "offset": "0x0EBC3C",
+    "max_bytes": 10,
+    "jp": " マイケル つよさ3",
+    "en": " Mike   P3"
+  },
+  {
+    "offset": "0x0EBC6B",
+    "max_bytes": 10,
+    "jp": " ミホ   つよさ4",
+    "en": " Miho   P4"
+  },
+  {
+    "offset": "0x0EBC83",
+    "max_bytes": 10,
+    "jp": " タケシ  つよさ5",
+    "en": " Takesh P5"
+  },
+  {
+    "offset": "0x0EBC9B",
+    "max_bytes": 10,
+    "jp": " サトシ  つよさ7",
+    "en": " Satosh P7"
+  },
+  {
+    "offset": "0x0EBCB3",
+    "max_bytes": 10,
+    "jp": " ミドリ  つよさ8",
+    "en": " Midori P8"
+  },
+  {
+    "offset": "0x0EBCCB",
+    "max_bytes": 10,
+    "jp": " ユキヒコ つよさ7",
+    "en": " Yukihk P7"
+  },
+  {
+    "offset": "0x0EBCE3",
+    "max_bytes": 10,
+    "jp": " シズカ  つよさ9",
+    "en": " Shizuk P9"
+  },
+  {
+    "offset": "0x0EBCFB",
+    "max_bytes": 11,
+    "jp": " タクヤ  つよさ12",
+    "en": " Takuya P12"
+  },
+  {
+    "offset": "0x0EBD14",
+    "max_bytes": 11,
+    "jp": " サクラ  つよさ13",
+    "en": " Sakura P13"
+  },
+  {
+    "offset": "0x0EBD2D",
+    "max_bytes": 11,
+    "jp": " マユミ  つよさ12",
+    "en": " Mayumi P12"
+  },
+  {
+    "offset": "0x0EBD46",
+    "max_bytes": 11,
+    "jp": " オダ   つよさ14",
+    "en": " Oda    P14"
+  },
+  {
+    "offset": "0x0EBD5F",
+    "max_bytes": 11,
+    "jp": " サカモト つよさ13",
+    "en": " Sakamt P13"
+  },
+  {
+    "offset": "0x0EBD78",
+    "max_bytes": 11,
+    "jp": " クロサワ つよさ14",
+    "en": " Kurosw P14"
+  },
+  {
+    "offset": "0x0EBD91",
+    "max_bytes": 11,
+    "jp": " イガラシ つよさ15",
+    "en": " Igarsh P15"
+  },
+  {
+    "offset": "0x0EBDAA",
+    "max_bytes": 11,
+    "jp": " レイカ  つよさ15",
+    "en": " Reika  P15"
+  },
+  {
+    "offset": "0x0EBE4E",
+    "max_bytes": 7,
+    "jp": "じゃあ ボクは",
+    "en": "Then I"
+  },
+  {
+    "offset": "0x0EBE57",
+    "max_bytes": 10,
+    "jp": "キミと ちがうほうを",
+    "en": "pick who's"
+  },
+  {
+    "offset": "0x0EBE63",
+    "max_bytes": 4,
+    "jp": "えらぶよ",
+    "en": "left"
+  },
+  {
+    "offset": "0x0EBE6A",
+    "max_bytes": 11,
+    "jp": "けっかを みてみよう!",
+    "en": "Let's see!"
+  }
+]

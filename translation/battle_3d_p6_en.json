@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0F724E",
+    "max_bytes": 9,
+    "jp": "でもブロック・・・",
+    "en": "But blk.."
+  },
+  {
+    "offset": "0x0F7267",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F726C",
+    "max_bytes": 7,
+    "jp": "つぎのターンの",
+    "en": "think"
+  },
+  {
+    "offset": "0x0F7275",
+    "max_bytes": 12,
+    "jp": "じぶんのアタックのことを",
+    "en": "of your next"
+  },
+  {
+    "offset": "0x0F7283",
+    "max_bytes": 10,
+    "jp": "かんがえて みるのよ",
+    "en": "turn atk!"
+  },
+  {
+    "offset": "0x0F7293",
+    "max_bytes": 12,
+    "jp": "ミドリの ヒントなしじゃ",
+    "en": "Can't fight"
+  },
+  {
+    "offset": "0x0F72A1",
+    "max_bytes": 9,
+    "jp": "たたかえないのかよ",
+    "en": "w/o Mido,"
+  },
+  {
+    "offset": "0x0F72B0",
+    "max_bytes": 5,
+    "jp": "ウケケケケ",
+    "en": "Ukeke"
+  },
+  {
+    "offset": "0x0F72BB",
+    "max_bytes": 3,
+    "jp": "そうね",
+    "en": "Yes"
+  },
+  {
+    "offset": "0x0F72C0",
+    "max_bytes": 10,
+    "jp": "ここからは じぶんで",
+    "en": "Now try it"
+  },
+  {
+    "offset": "0x0F72CC",
+    "max_bytes": 9,
+    "jp": "やってみましょうね",
+    "en": "yourself!"
+  },
+  {
+    "offset": "0x0F72E3",
+    "max_bytes": 10,
+    "jp": "ち・・・バジリスクで",
+    "en": "Tch.Bet on"
+  },
+  {
+    "offset": "0x0F72EF",
+    "max_bytes": 4,
+    "jp": "くるかと",
+    "en": "your"
+  },
+  {
+    "offset": "0x0F72F5",
+    "max_bytes": 9,
+    "jp": "おもったのに・・・",
+    "en": "Basilisk."
+  },
+  {
+    "offset": "0x0F7304",
+    "max_bytes": 10,
+    "jp": "ブロックしたナカマは",
+    "en": "My blocker"
+  },
+  {
+    "offset": "0x0F7310",
+    "max_bytes": 8,
+    "jp": "まけちゃったデフ",
+    "en": "got KO'd"
+  },
+  {
+    "offset": "0x0F731A",
+    "max_bytes": 11,
+    "jp": "こんなんでいいデフか?",
+    "en": "Is this OK?"
+  },
+  {
+    "offset": "0x0F7390",
+    "max_bytes": 11,
+    "jp": "グレイマンと あいうち",
+    "en": "ties Graym,"
+  },
+  {
+    "offset": "0x0F739D",
+    "max_bytes": 11,
+    "jp": "できるけど もっといい",
+    "en": "but I know"
+  },
+  {
+    "offset": "0x0F73AA",
+    "max_bytes": 9,
+    "jp": "やりかたが あるよ",
+    "en": "a pro way"
+  },
+  {
+    "offset": "0x0F73C5",
+    "max_bytes": 11,
+    "jp": "もう ブロックエンドで",
+    "en": "Block End"
+  },
+  {
+    "offset": "0x0F73D2",
+    "max_bytes": 8,
+    "jp": "いいと おもうよ",
+    "en": "is fine!"
+  },
+  {
+    "offset": "0x0F73FA",
+    "max_bytes": 11,
+    "jp": "もう ブロックエンドで",
+    "en": "Block End"
+  },
+  {
+    "offset": "0x0F7407",
+    "max_bytes": 8,
+    "jp": "いいと おもうよ",
+    "en": "is fine!"
+  },
+  {
+    "offset": "0x0F742B",
+    "max_bytes": 11,
+    "jp": "1たいの グレイマンを",
+    "en": "You blocked"
+  },
+  {
+    "offset": "0x0F7438",
+    "max_bytes": 8,
+    "jp": "ブロックしたから",
+    "en": "1 Graym,"
+  },
+  {
+    "offset": "0x0F7442",
+    "max_bytes": 12,
+    "jp": "もう ブロックエンドして",
+    "en": "so Block End"
+  },
+  {
+    "offset": "0x0F7450",
+    "max_bytes": 7,
+    "jp": "いいとおもうわ",
+    "en": "is OK!"
+  },
+  {
+    "offset": "0x0F7481",
+    "max_bytes": 13,
+    "jp": "1たいは ブロックしないと",
+    "en": "Must block 1"
+  },
+  {
+    "offset": "0x0F7490",
+    "max_bytes": 8,
+    "jp": "まけてしまうわよ",
+    "en": "or lose!"
+  },
+  {
+    "offset": "0x0F74C5",
+    "max_bytes": 11,
+    "jp": "<D3>イルルヤンカシュ<D4>に",
+    "en": "\"Illuyank\""
+  },
+  {
+    "offset": "0x0F74F3",
+    "max_bytes": 6,
+    "jp": "またドゥンを",
+    "en": "Dulla."
+  },
+  {
+    "offset": "0x0F74FB",
+    "max_bytes": 8,
+    "jp": "ひいてきた デフ",
+    "en": "again!"
+  },
+  {
+    "offset": "0x0F7506",
+    "max_bytes": 10,
+    "jp": "ドゥンを しょうかん",
+    "en": "To summon"
+  },
+  {
+    "offset": "0x0F7512",
+    "max_bytes": 6,
+    "jp": "するためには",
+    "en": "Dulla,"
+  },
+  {
+    "offset": "0x0F751A",
+    "max_bytes": 12,
+    "jp": "このターンも アタックは",
+    "en": "no attack"
+  },
+  {
+    "offset": "0x0F7528",
+    "max_bytes": 4,
+    "jp": "なしデフ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F7532",
+    "max_bytes": 9,
+    "jp": "あら ドゥンなんて",
+    "en": "We need"
+  },
+  {
+    "offset": "0x0F753D",
+    "max_bytes": 9,
+    "jp": "ひつようないでしょ",
+    "en": "no Dulla!"
+  },
+  {
+    "offset": "0x0F7549",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER> got"
+  },
+  {
+    "offset": "0x0F7550",
+    "max_bytes": 8,
+    "jp": "わかったみたいね",
+    "en": "the idea"
+  },
+  {
+    "offset": "0x0F755A",
+    "max_bytes": 7,
+    "jp": "やって みなよ",
+    "en": "Go try!"
+  },
+  {
+    "offset": "0x0F7680",
+    "max_bytes": 6,
+    "jp": "そのナカマは",
+    "en": "That"
+  },
+  {
+    "offset": "0x0F7688",
+    "max_bytes": 8,
+    "jp": "もう アタックに",
+    "en": "demon's"
+  },
+  {
+    "offset": "0x0F7692",
+    "max_bytes": 8,
+    "jp": "えらばれているわ",
+    "en": "chosen!"
+  },
+  {
+    "offset": "0x0F76C5",
+    "max_bytes": 6,
+    "jp": "ツトムくんの",
+    "en": "Tsut"
+  },
+  {
+    "offset": "0x0F76CD",
+    "max_bytes": 9,
+    "jp": "アンタップしている",
+    "en": "only has"
+  },
+  {
+    "offset": "0x0F76D8",
+    "max_bytes": 10,
+    "jp": "ナカマは 1たいしか",
+    "en": "1 untapped"
+  },
+  {
+    "offset": "0x0F76E4",
+    "max_bytes": 5,
+    "jp": "いないのよ",
+    "en": "ally!"
+  },
+  {
+    "offset": "0x0F76EC",
+    "max_bytes": 9,
+    "jp": "ツトムくんのHPと",
+    "en": "Tsut HP &"
+  },
+  {
+    "offset": "0x0F76F7",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0F76FD",
+    "max_bytes": 9,
+    "jp": "ナカマのAPをみて",
+    "en": "demon AP,"
+  },
+  {
+    "offset": "0x0F7708",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "plan well!"
+  },
+  {
+    "offset": "0x0F7737",
+    "max_bytes": 7,
+    "jp": "ああ ツトムの",
+    "en": "Ah,Tsut"
+  },
+  {
+    "offset": "0x0F7752",
+    "max_bytes": 12,
+    "jp": "どんなに つよいナカマが",
+    "en": "Strong team"
+  },
+  {
+    "offset": "0x0F7760",
+    "max_bytes": 12,
+    "jp": "いても サマナーのHPが",
+    "en": "or not, Smnr"
+  },
+  {
+    "offset": "0x0F776E",
+    "max_bytes": 13,
+    "jp": "0になれば おしまいなのよ",
+    "en": "HP 0 = lose!"
+  },
+  {
+    "offset": "0x0F7781",
+    "max_bytes": 6,
+    "jp": "ウゥゥゥゥゥ",
+    "en": "Uuuugh"
+  },
+  {
+    "offset": "0x0F77BD",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ1<D4>",
+    "en": "Quiz 1"
+  },
+  {
+    "offset": "0x0F77C5",
+    "max_bytes": 10,
+    "jp": "あいうちに なっても",
+    "en": "Trades are"
+  },
+  {
+    "offset": "0x0F77D1",
+    "max_bytes": 4,
+    "jp": "いいから",
+    "en": "OK!"
+  },
+  {
+    "offset": "0x0F77D8",
+    "max_bytes": 8,
+    "jp": "アタックナカマを",
+    "en": "Block to"
+  },
+  {
+    "offset": "0x0F77E2",
+    "max_bytes": 8,
+    "jp": "ぜんぶ たおせる",
+    "en": "KO all"
+  },
+  {
+    "offset": "0x0F77EC",
+    "max_bytes": 11,
+    "jp": "ブロックを してみてね",
+    "en": "attackers!"
+  },
+  {
+    "offset": "0x0F782A",
+    "max_bytes": 10,
+    "jp": "かんたん だったかな",
+    "en": "Too easy?"
+  },
+  {
+    "offset": "0x0F7952",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ1<D4>",
+    "en": "Quiz 1"
+  },
+  {
+    "offset": "0x0F795A",
+    "max_bytes": 10,
+    "jp": "あいうちに なっても",
+    "en": "Trades are"
+  },
+  {
+    "offset": "0x0F7966",
+    "max_bytes": 4,
+    "jp": "いいから",
+    "en": "OK!"
+  },
+  {
+    "offset": "0x0F796D",
+    "max_bytes": 8,
+    "jp": "アタックナカマを",
+    "en": "Block to"
+  },
+  {
+    "offset": "0x0F7977",
+    "max_bytes": 8,
+    "jp": "ぜんぶ たおせる",
+    "en": "KO all"
+  },
+  {
+    "offset": "0x0F7981",
+    "max_bytes": 11,
+    "jp": "ブロックを してみてね",
+    "en": "attackers!"
+  },
+  {
+    "offset": "0x0F79E9",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0F79FD",
+    "max_bytes": 5,
+    "jp": "みてみよう",
+    "en": "Look!"
+  },
+  {
+    "offset": "0x0F7A09",
+    "max_bytes": 8,
+    "jp": "それだと ぜんぶ",
+    "en": "Won't KO"
+  },
+  {
+    "offset": "0x0F7A13",
+    "max_bytes": 6,
+    "jp": "たおせないよ",
+    "en": "all!"
+  },
+  {
+    "offset": "0x0F7A46",
+    "max_bytes": 2,
+    "jp": "では",
+    "en": "So"
+  },
+  {
+    "offset": "0x0F7A4A",
+    "max_bytes": 8,
+    "jp": "<D3>キキーモラ<D4>と",
+    "en": "Kikimora"
+  },
+  {
+    "offset": "0x0F7A54",
+    "max_bytes": 11,
+    "jp": "<D3>レギオン<D4>をみてみな",
+    "en": "& Legion:"
+  },
+  {
+    "offset": "0x0F7A73",
+    "max_bytes": 10,
+    "jp": "<D3>キキーモラ<D4>からは",
+    "en": "\"Kikimora\""
+  },
+  {
+    "offset": "0x0F7A89",
+    "max_bytes": 9,
+    "jp": "<D3>レギオン<D4>からは",
+    "en": "\"Legion\""
+  },
+  {
+    "offset": "0x0F7AA4",
+    "max_bytes": 8,
+    "jp": "ナカマに よって",
+    "en": "By ally"
+  },
+  {
+    "offset": "0x0F7AB9",
+    "max_bytes": 5,
+    "jp": "ちがうのは",
+    "en": "diff."
+  },
+  {
+    "offset": "0x0F7AC0",
+    "max_bytes": 8,
+    "jp": "へんじゃないか?",
+    "en": "Odd, eh?"
+  },
+  {
+    "offset": "0x0F7ACE",
+    "max_bytes": 10,
+    "jp": "それは そーいうもん",
+    "en": "I thought"
+  },
+  {
+    "offset": "0x0F7ADA",
+    "max_bytes": 11,
+    "jp": "だと おもっていたデフ",
+    "en": "it just is!"
+  },
+  {
+    "offset": "0x0F7AEB",
+    "max_bytes": 10,
+    "jp": "じつは ちゃんとした",
+    "en": "There is a"
+  },
+  {
+    "offset": "0x0F7AF7",
+    "max_bytes": 10,
+    "jp": "りゆうが あるんだよ",
+    "en": "reason!"
+  },
+  {
+    "offset": "0x0F7B04",
+    "max_bytes": 13,
+    "jp": "ナカマには ゾクセイがあり",
+    "en": "Demons: Align"
+  },
+  {
+    "offset": "0x0F7B13",
+    "max_bytes": 5,
+    "jp": "デッキには",
+    "en": "Decks"
+  },
+  {
+    "offset": "0x0F7B1A",
+    "max_bytes": 11,
+    "jp": "デッキゾクセイが ある",
+    "en": "Deck Align!"
+  },
+  {
+    "offset": "0x0F7B2B",
+    "max_bytes": 11,
+    "jp": "このゾクセイが おなじ",
+    "en": "When Aligns"
+  },
+  {
+    "offset": "0x0F7B38",
+    "max_bytes": 12,
+    "jp": "だったときに ナカマから",
+    "en": "match, that"
+  },
+  {
+    "offset": "0x0F7B46",
+    "max_bytes": 11,
+    "jp": "MAGがでてくるように",
+    "en": "demon makes"
+  },
+  {
+    "offset": "0x0F7B53",
+    "max_bytes": 4,
+    "jp": "なるんだ",
+    "en": "MAG!"
+  },
+  {
+    "offset": "0x0F7B5D",
+    "max_bytes": 11,
+    "jp": "ぼくのデッキゾクセイは",
+    "en": "My Deck is"
+  },
+  {
+    "offset": "0x0F7B75",
+    "max_bytes": 13,
+    "jp": "<D3>キキーモラ<D4>のゾクセイは",
+    "en": "Kikim's Align"
+  },
+  {
+    "offset": "0x0F7B84",
+    "max_bytes": 12,
+    "jp": "<D3>NC<D4>だから・・・・・",
+    "en": "is \"NC\",so.."
+  },
+  {
+    "offset": "0x0F7BB3",
+    "max_bytes": 10,
+    "jp": "ゾクセイが ぴったり",
+    "en": "Full Align"
+  },
+  {
+    "offset": "0x0F7BBF",
+    "max_bytes": 6,
+    "jp": "あっていると",
+    "en": "match,"
+  },
+  {
+    "offset": "0x0F7BD8",
+    "max_bytes": 8,
+    "jp": "そうだ 1つだけ",
+    "en": "Yes. If"
+  },
+  {
+    "offset": "0x0F7BE2",
+    "max_bytes": 9,
+    "jp": "おなじゾクセイなら",
+    "en": "1 aligns,"
+  },
+  {
+    "offset": "0x0F7BF7",
+    "max_bytes": 12,
+    "jp": "2つ おなじゾクセイなら",
+    "en": "if 2 match,"
+  },
+  {
+    "offset": "0x0F7C14",
+    "max_bytes": 5,
+    "jp": "ゾクセイが",
+    "en": "With"
+  },
+  {
+    "offset": "0x0F7C1B",
+    "max_bytes": 9,
+    "jp": "1つあっているのは",
+    "en": "1 match:"
+  },
+  {
+    "offset": "0x0F7C26",
+    "max_bytes": 7,
+    "jp": "<D3>レギオン<D4>だ",
+    "en": "Legion."
+  },
+  {
+    "offset": "0x0F7C3E",
+    "max_bytes": 12,
+    "jp": "デッキゾクセイは<D3>NC<D4>",
+    "en": "Deck is \"NC\""
+  },
+  {
+    "offset": "0x0F7C4C",
+    "max_bytes": 9,
+    "jp": "つまり カオスだけ",
+    "en": "So only"
+  },
+  {
+    "offset": "0x0F7C57",
+    "max_bytes": 12,
+    "jp": "あってるから・・・・・・",
+    "en": "Chaos fits.."
+  },
+  {
+    "offset": "0x0F7C8A",
+    "max_bytes": 3,
+    "jp": "ふーん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0F7CB5",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0F7CBB",
+    "max_bytes": 13,
+    "jp": "デッキゾクセイは<D3>LN<D4>に",
+    "en": "Deck Aln set"
+  },
+  {
+    "offset": "0x0F7CCA",
+    "max_bytes": 5,
+    "jp": "しておいた",
+    "en": "to LN"
+  },
+  {
+    "offset": "0x0F7CD2",
+    "max_bytes": 8,
+    "jp": "ここで クイズだ",
+    "en": "A quiz!"
+  },
+  {
+    "offset": "0x0F7CE0",
+    "max_bytes": 8,
+    "jp": "デッキゾクセイが",
+    "en": "If Deck"
+  },
+  {
+    "offset": "0x0F7CEA",
+    "max_bytes": 8,
+    "jp": "<D3>LN<D4>のばあい",
+    "en": "is \"LN\","
+  },
+  {
+    "offset": "0x0F7CF4",
+    "max_bytes": 11,
+    "jp": "<D3>キキーモラ<D4>が だす",
+    "en": "\"Kikimora\""
+  },
+  {
+    "offset": "0x0F7D0D",
+    "max_bytes": 13,
+    "jp": "<D3>キキーモラ<D4>のゾクセイは",
+    "en": "Kikim's Align"
+  },
+  {
+    "offset": "0x0F7D1C",
+    "max_bytes": 12,
+    "jp": "<D3>NC<D4>だから・・・・・",
+    "en": "is \"NC\",so.."
+  },
+  {
+    "offset": "0x0F7D2E",
+    "max_bytes": 7,
+    "jp": "うーん・・・・",
+    "en": "Hmm..."
+  },
+  {
+    "offset": "0x0F7D37",
+    "max_bytes": 12,
+    "jp": "まあ それなりにでるデフ",
+    "en": "A fair bit!"
+  },
+  {
+    "offset": "0x0F7D49",
+    "max_bytes": 9,
+    "jp": "おいおい ちゃんと",
+    "en": "Hey, pay"
+  },
+  {
+    "offset": "0x0F7D54",
+    "max_bytes": 10,
+    "jp": "はなし きいてたか?",
+    "en": "attention!"
+  },
+  {
+    "offset": "0x0F7D64",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F7D6B",
+    "max_bytes": 4,
+    "jp": "どうだ?",
+    "en": "you?"
+  },
+  {
+    "offset": "0x0F7D72",
+    "max_bytes": 8,
+    "jp": "デッキゾクセイが",
+    "en": "Deck Aln"
+  },
+  {
+    "offset": "0x0F7D83",
+    "max_bytes": 8,
+    "jp": "<D3>キキーモラ<D4>が",
+    "en": "Kikimora"
+  },
+  {
+    "offset": "0x0F7D8D",
+    "max_bytes": 10,
+    "jp": "<D3>NC<D4>だから・・・",
+    "en": "is \"NC\"..."
+  },
+  {
+    "offset": "0x0F7DE5",
+    "max_bytes": 3,
+    "jp": "うーん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0F7DEA",
+    "max_bytes": 8,
+    "jp": "もうすこし よく",
+    "en": "think a"
+  },
+  {
+    "offset": "0x0F7DF4",
+    "max_bytes": 10,
+    "jp": "かんがえて みてくれ",
+    "en": "bit more!"
+  },
+  {
+    "offset": "0x0F7E01",
+    "max_bytes": 13,
+    "jp": "<D3>キキーモラ<D4>のゾクセイは",
+    "en": "Kikim's Align"
+  },
+  {
+    "offset": "0x0F7E16",
+    "max_bytes": 12,
+    "jp": "デッキゾクセイは<D3>LN<D4>",
+    "en": "Deck is \"LN\""
+  },
+  {
+    "offset": "0x0F7E24",
+    "max_bytes": 13,
+    "jp": "ニュートラルがおなじだから",
+    "en": "Both Neutral!"
+  },
+  {
+    "offset": "0x0F7E3F",
+    "max_bytes": 3,
+    "jp": "そうだ",
+    "en": "Yes"
+  },
+  {
+    "offset": "0x0F7E4B",
+    "max_bytes": 8,
+    "jp": "デッキゾクセイが",
+    "en": "Deck Aln"
+  },
+  {
+    "offset": "0x0F7E5E",
+    "max_bytes": 8,
+    "jp": "<D3>キキーモラ<D4>が",
+    "en": "Kikimora"
+  },
+  {
+    "offset": "0x0F7E68",
+    "max_bytes": 10,
+    "jp": "だすMAGは・・・・",
+    "en": "gives..."
+  },
+  {
+    "offset": "0x0F7E87",
+    "max_bytes": 8,
+    "jp": "でていないだろう",
+    "en": "out, eh?"
+  },
+  {
+    "offset": "0x0F7E95",
+    "max_bytes": 5,
+    "jp": "ホントデフ",
+    "en": "True!"
+  },
+  {
+    "offset": "0x0F7EA0",
+    "max_bytes": 12,
+    "jp": "デッキゾクセイ<D3>NC<D4>の",
+    "en": "On \"NC\" Deck"
+  },
+  {
+    "offset": "0x0F7EAE",
+    "max_bytes": 4,
+    "jp": "こっちの",
+    "en": "this"
+  },
+  {
+    "offset": "0x0F7EB4",
+    "max_bytes": 12,
+    "jp": "<D3>キキーモラ<D4>は・・・・",
+    "en": "Kikimora..."
+  },
+  {
+    "offset": "0x0F7EDE",
+    "max_bytes": 8,
+    "jp": "では もういちど",
+    "en": "One more"
+  },
+  {
+    "offset": "0x0F7EE8",
+    "max_bytes": 4,
+    "jp": "クイズだ",
+    "en": "quiz"
+  },
+  {
+    "offset": "0x0F7EF2",
+    "max_bytes": 8,
+    "jp": "デッキゾクセイが",
+    "en": "If Deck"
+  },
+  {
+    "offset": "0x0F7EFC",
+    "max_bytes": 8,
+    "jp": "<D3>LN<D4>のばあい",
+    "en": "is \"LN\","
+  },
+  {
+    "offset": "0x0F7F06",
+    "max_bytes": 10,
+    "jp": "<D3>レギオン<D4>が だす",
+    "en": "\"Legion\""
+  },
+  {
+    "offset": "0x0F7F3A",
+    "max_bytes": 9,
+    "jp": "まったくゾクセイが",
+    "en": "No Aligns"
+  },
+  {
+    "offset": "0x0F7F45",
+    "max_bytes": 12,
+    "jp": "あわないデフから・・・・",
+    "en": "match at all"
+  },
+  {
+    "offset": "0x0F7F87",
+    "max_bytes": 3,
+    "jp": "うーん",
+    "en": "Hmm"
+  }
+]

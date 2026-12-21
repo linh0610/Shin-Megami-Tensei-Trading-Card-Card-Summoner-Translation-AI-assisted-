@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0F192F",
+    "max_bytes": 11,
+    "jp": "サマナーに2ダメージよ",
+    "en": "takes 2 dmg"
+  },
+  {
+    "offset": "0x0F1949",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>で",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1953",
+    "max_bytes": 13,
+    "jp": "<D3>ブロック<D4>するデフ・・・",
+    "en": "will Block..."
+  },
+  {
+    "offset": "0x0F1979",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F198E",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>は",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F19A2",
+    "max_bytes": 11,
+    "jp": "かんたんな けいさんね",
+    "en": "Easy math!"
+  },
+  {
+    "offset": "0x0F19AF",
+    "max_bytes": 11,
+    "jp": "<D3>プールソン<D4>は まけ",
+    "en": "Purson lost"
+  },
+  {
+    "offset": "0x0F19C8",
+    "max_bytes": 8,
+    "jp": "そして こんどは",
+    "en": "And now,"
+  },
+  {
+    "offset": "0x0F19D2",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "your"
+  },
+  {
+    "offset": "0x0F19D8",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>が",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F19E4",
+    "max_bytes": 9,
+    "jp": "<D3>タップ<D4>しちゃう",
+    "en": "is Tapped"
+  },
+  {
+    "offset": "0x0F19F0",
+    "max_bytes": 9,
+    "jp": "なんども いうけど",
+    "en": "Remember,"
+  },
+  {
+    "offset": "0x0F19FB",
+    "max_bytes": 8,
+    "jp": "<D3>タップ<D4>すると",
+    "en": "if Tap'd"
+  },
+  {
+    "offset": "0x0F1A05",
+    "max_bytes": 6,
+    "jp": "つぎのターン",
+    "en": "next,"
+  },
+  {
+    "offset": "0x0F1A0D",
+    "max_bytes": 12,
+    "jp": "<D3>ブロック<D4>はできないの",
+    "en": "can't Block!"
+  },
+  {
+    "offset": "0x0F1A27",
+    "max_bytes": 12,
+    "jp": "<D3>プールソン<D4>まけたデフ",
+    "en": "Purson lost!"
+  },
+  {
+    "offset": "0x0F1A36",
+    "max_bytes": 4,
+    "jp": "いいデフ",
+    "en": "Fine"
+  },
+  {
+    "offset": "0x0F1A3C",
+    "max_bytes": 11,
+    "jp": "つぎのターン しかえし",
+    "en": "Next turn,"
+  },
+  {
+    "offset": "0x0F1A49",
+    "max_bytes": 7,
+    "jp": "してやるデフよ",
+    "en": "payback"
+  },
+  {
+    "offset": "0x0F1A56",
+    "max_bytes": 10,
+    "jp": "さあ つづけるわよー",
+    "en": "Let's go!"
+  },
+  {
+    "offset": "0x0F1A62",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "Your"
+  },
+  {
+    "offset": "0x0F1A68",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>の",
+    "en": "Tangata's"
+  },
+  {
+    "offset": "0x0F1A81",
+    "max_bytes": 9,
+    "jp": "<D3>しょうかん<D4>した",
+    "en": "Summoned"
+  },
+  {
+    "offset": "0x0F1A8C",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>が",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1A96",
+    "max_bytes": 11,
+    "jp": "ナカマに なって・・・",
+    "en": "appears..."
+  },
+  {
+    "offset": "0x0F1AA3",
+    "max_bytes": 11,
+    "jp": "5ターンめに いくわよ",
+    "en": "Turn 5 now!"
+  },
+  {
+    "offset": "0x0F1AD0",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>が",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1ADA",
+    "max_bytes": 9,
+    "jp": "しょうかんされたね",
+    "en": "summoned!"
+  },
+  {
+    "offset": "0x0F1AE6",
+    "max_bytes": 8,
+    "jp": "てふだも ないし",
+    "en": "No hand,"
+  },
+  {
+    "offset": "0x0F1AF0",
+    "max_bytes": 13,
+    "jp": "あとは<D3>アタック<D4>するだけ",
+    "en": "just Attack!"
+  },
+  {
+    "offset": "0x0F1AFF",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F1B04",
+    "max_bytes": 12,
+    "jp": "<D3>アタック<D4>してみようよ",
+    "en": "try Attack!"
+  },
+  {
+    "offset": "0x0F1B16",
+    "max_bytes": 12,
+    "jp": "<D3>アタック<D4>するデフか?",
+    "en": "Attacking?"
+  },
+  {
+    "offset": "0x0F1B24",
+    "max_bytes": 12,
+    "jp": "さっき<D3>ひきわけ<D4>だった",
+    "en": "Wasn't it a"
+  },
+  {
+    "offset": "0x0F1B32",
+    "max_bytes": 4,
+    "jp": "はずデフ",
+    "en": "draw"
+  },
+  {
+    "offset": "0x0F1B38",
+    "max_bytes": 7,
+    "jp": "いみないデフよ",
+    "en": "No use!"
+  },
+  {
+    "offset": "0x0F1B45",
+    "max_bytes": 9,
+    "jp": "それはどうかなあ?",
+    "en": "You sure?"
+  },
+  {
+    "offset": "0x0F1B50",
+    "max_bytes": 4,
+    "jp": "ふふふふ",
+    "en": "Hehe"
+  },
+  {
+    "offset": "0x0F1B57",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F1B5C",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>を",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1B68",
+    "max_bytes": 10,
+    "jp": "<D3>アタック<D4>してみよ",
+    "en": "go Attack!"
+  },
+  {
+    "offset": "0x0F1B75",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>は",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1B7F",
+    "max_bytes": 13,
+    "jp": "<D3>カードじょうたい<D4>だから",
+    "en": "is Card-form,"
+  },
+  {
+    "offset": "0x0F1B8E",
+    "max_bytes": 13,
+    "jp": "<D3>アタック<D4>は できないよ",
+    "en": "can't Attack!"
+  },
+  {
+    "offset": "0x0F1BBD",
+    "max_bytes": 10,
+    "jp": "<D3>アタックマーク<D4>が",
+    "en": "Atk Mark"
+  },
+  {
+    "offset": "0x0F1BC9",
+    "max_bytes": 4,
+    "jp": "つくわよ",
+    "en": "set!"
+  },
+  {
+    "offset": "0x0F1BCF",
+    "max_bytes": 8,
+    "jp": "マークがついたら",
+    "en": "Once on,"
+  },
+  {
+    "offset": "0x0F1BD9",
+    "max_bytes": 11,
+    "jp": "<D3>ターンエンド<D4>してね",
+    "en": "End Turn!"
+  },
+  {
+    "offset": "0x0F1C13",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F1C1C",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1C28",
+    "max_bytes": 10,
+    "jp": "<D3>タップ<D4>しているわ",
+    "en": "is Tapped"
+  },
+  {
+    "offset": "0x0F1C4E",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F1C57",
+    "max_bytes": 9,
+    "jp": "あいている<D3>ば<D4>よ",
+    "en": "open slot"
+  },
+  {
+    "offset": "0x0F1C76",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F1C7F",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>ね",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1C9D",
+    "max_bytes": 11,
+    "jp": "それは タイゾーくんよ",
+    "en": "It's Taizo!"
+  },
+  {
+    "offset": "0x0F1CCB",
+    "max_bytes": 9,
+    "jp": "あいている<D3>ば<D4>よ",
+    "en": "Open slot"
+  },
+  {
+    "offset": "0x0F1CE9",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1CF5",
+    "max_bytes": 11,
+    "jp": "このターン アタックが",
+    "en": "can Attack"
+  },
+  {
+    "offset": "0x0F1D02",
+    "max_bytes": 5,
+    "jp": "できるわよ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F1D1D",
+    "max_bytes": 9,
+    "jp": "てふだを えらんで",
+    "en": "Pick Hand"
+  },
+  {
+    "offset": "0x0F1D28",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>を",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1D32",
+    "max_bytes": 10,
+    "jp": "<D3>しょうかん<D4>してね",
+    "en": "to Summon!"
+  },
+  {
+    "offset": "0x0F1D4F",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>を",
+    "en": "Summon"
+  },
+  {
+    "offset": "0x0F1D59",
+    "max_bytes": 10,
+    "jp": "<D3>しょうかん<D4>してね",
+    "en": "Purson!"
+  },
+  {
+    "offset": "0x0F1D7F",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>は",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1D89",
+    "max_bytes": 13,
+    "jp": "<D3>カードじょうたい<D4>だから",
+    "en": "is Card-form,"
+  },
+  {
+    "offset": "0x0F1D98",
+    "max_bytes": 13,
+    "jp": "<D3>アタック<D4>は ムリなのよ",
+    "en": "can't Attack!"
+  },
+  {
+    "offset": "0x0F1DC9",
+    "max_bytes": 9,
+    "jp": "あいている<D3>ば<D4>よ",
+    "en": "Open slot"
+  },
+  {
+    "offset": "0x0F1DD4",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>で",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1DE0",
+    "max_bytes": 9,
+    "jp": "<D3>アタック<D4>してね",
+    "en": "to Attack"
+  },
+  {
+    "offset": "0x0F1DFB",
+    "max_bytes": 8,
+    "jp": "てふだも ないし",
+    "en": "No hand,"
+  },
+  {
+    "offset": "0x0F1E18",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>で",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1E24",
+    "max_bytes": 12,
+    "jp": "<D3>アタック<D4>してみようね",
+    "en": "try Attack!"
+  },
+  {
+    "offset": "0x0F1E43",
+    "max_bytes": 4,
+    "jp": "このまま",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0F1E49",
+    "max_bytes": 13,
+    "jp": "<D3>アタック<D4>を えらんでね",
+    "en": "pick Attack!"
+  },
+  {
+    "offset": "0x0F1E72",
+    "max_bytes": 13,
+    "jp": "もう <D3>しょうかん<D4>できる",
+    "en": "No demons to"
+  },
+  {
+    "offset": "0x0F1E81",
+    "max_bytes": 9,
+    "jp": "ナカマは ないわよ",
+    "en": "Summon!"
+  },
+  {
+    "offset": "0x0F1EA0",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1EAC",
+    "max_bytes": 12,
+    "jp": "このターン<D3>アタック<D4>に",
+    "en": "will Attack"
+  },
+  {
+    "offset": "0x0F1EBA",
+    "max_bytes": 4,
+    "jp": "いくわよ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F1ED4",
+    "max_bytes": 9,
+    "jp": "<D3>ターンエンド<D4>を",
+    "en": "Pick End"
+  },
+  {
+    "offset": "0x0F1EDF",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "Turn!"
+  },
+  {
+    "offset": "0x0F1EF7",
+    "max_bytes": 9,
+    "jp": "<D3>ターンエンド<D4>を",
+    "en": "Pick End"
+  },
+  {
+    "offset": "0x0F1F02",
+    "max_bytes": 9,
+    "jp": "すると そのあとで",
+    "en": "Turn, and"
+  },
+  {
+    "offset": "0x0F1F0D",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>が",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1F19",
+    "max_bytes": 10,
+    "jp": "<D3>アタック<D4>にいくわ",
+    "en": "attacks!"
+  },
+  {
+    "offset": "0x0F1F49",
+    "max_bytes": 10,
+    "jp": "まだ<D3>プールソン<D4>を",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F1F55",
+    "max_bytes": 12,
+    "jp": "<D3>しょうかん<D4>してないわ",
+    "en": "not Summoned"
+  },
+  {
+    "offset": "0x0F1F7E",
+    "max_bytes": 13,
+    "jp": "てふだは 1まいもないわよ",
+    "en": "No hand left!"
+  },
+  {
+    "offset": "0x0F1F8D",
+    "max_bytes": 9,
+    "jp": "<D3>ターンエンド<D4>を",
+    "en": "Pick End"
+  },
+  {
+    "offset": "0x0F1F98",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "Turn!"
+  },
+  {
+    "offset": "0x0F1FC2",
+    "max_bytes": 5,
+    "jp": "5ターンめ",
+    "en": "Turn5"
+  },
+  {
+    "offset": "0x0F1FC9",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F1FD2",
+    "max_bytes": 4,
+    "jp": "ターンよ",
+    "en": "turn"
+  },
+  {
+    "offset": "0x0F1FDF",
+    "max_bytes": 3,
+    "jp": "これで",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0F1FE4",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>が",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F1FF0",
+    "max_bytes": 7,
+    "jp": "つかえるように",
+    "en": "can be"
+  },
+  {
+    "offset": "0x0F1FF9",
+    "max_bytes": 7,
+    "jp": "なったデフね!",
+    "en": "used!"
+  },
+  {
+    "offset": "0x0F2006",
+    "max_bytes": 10,
+    "jp": "<D3>タップ<D4>のはんたい",
+    "en": "Opposite"
+  },
+  {
+    "offset": "0x0F2012",
+    "max_bytes": 9,
+    "jp": "ナカマが つかえる",
+    "en": "of Tap,"
+  },
+  {
+    "offset": "0x0F201D",
+    "max_bytes": 6,
+    "jp": "じょうたいを",
+    "en": "active"
+  },
+  {
+    "offset": "0x0F2025",
+    "max_bytes": 13,
+    "jp": "<D3>アンタップ<D4>ってよぶのよ",
+    "en": "is \"Untap\"!"
+  },
+  {
+    "offset": "0x0F2040",
+    "max_bytes": 4,
+    "jp": "ふむふむ",
+    "en": "Hmm,"
+  },
+  {
+    "offset": "0x0F2046",
+    "max_bytes": 13,
+    "jp": "ボクの<D3>タンガタ・マヌ<D4>は",
+    "en": "my Tangata"
+  },
+  {
+    "offset": "0x0F2055",
+    "max_bytes": 9,
+    "jp": "<D3>アンタップ<D4>した",
+    "en": "Untapped"
+  },
+  {
+    "offset": "0x0F2060",
+    "max_bytes": 5,
+    "jp": "わけデフね",
+    "en": "then!"
+  },
+  {
+    "offset": "0x0F2068",
+    "max_bytes": 5,
+    "jp": "ふっふっふ",
+    "en": "Heheh"
+  },
+  {
+    "offset": "0x0F206F",
+    "max_bytes": 5,
+    "jp": "やったデフ",
+    "en": "Yeah!"
+  },
+  {
+    "offset": "0x0F2077",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "Your"
+  },
+  {
+    "offset": "0x0F207D",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>も",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F2087",
+    "max_bytes": 5,
+    "jp": "おなじめに",
+    "en": "gets"
+  },
+  {
+    "offset": "0x0F208E",
+    "max_bytes": 9,
+    "jp": "あわせてやれるデフ",
+    "en": "the same!"
+  },
+  {
+    "offset": "0x0F209A",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>で",
+    "en": "Tangata,"
+  },
+  {
+    "offset": "0x0F20A6",
+    "max_bytes": 10,
+    "jp": "<D3>アタック<D4>デフ!!",
+    "en": "Attack!!"
+  },
+  {
+    "offset": "0x0F20C5",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F20CA",
+    "max_bytes": 10,
+    "jp": "<D3>ブロック<D4>しないと",
+    "en": "Block, or"
+  },
+  {
+    "offset": "0x0F20D6",
+    "max_bytes": 7,
+    "jp": "2ダメージデフ",
+    "en": "2 dmg!"
+  },
+  {
+    "offset": "0x0F20E0",
+    "max_bytes": 12,
+    "jp": "さっさと<D3>プールソン<D4>で",
+    "en": "Use Purson"
+  },
+  {
+    "offset": "0x0F20EE",
+    "max_bytes": 10,
+    "jp": "<D3>ブロック<D4>するデフ",
+    "en": "to Block!"
+  },
+  {
+    "offset": "0x0F20FB",
+    "max_bytes": 6,
+    "jp": "そんでもって",
+    "en": "Then,"
+  },
+  {
+    "offset": "0x0F2103",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>は",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F210D",
+    "max_bytes": 6,
+    "jp": "まけるデフ!",
+    "en": "loses!"
+  },
+  {
+    "offset": "0x0F2119",
+    "max_bytes": 12,
+    "jp": "タイゾーくんは やっぱり",
+    "en": "Taizo really"
+  },
+  {
+    "offset": "0x0F2127",
+    "max_bytes": 11,
+    "jp": "<D3>アタック<D4>にきたわね",
+    "en": "Attacked!"
+  },
+  {
+    "offset": "0x0F2135",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F213C",
+    "max_bytes": 10,
+    "jp": "<D3>ブロック<D4>しないで",
+    "en": "skip Block"
+  },
+  {
+    "offset": "0x0F2148",
+    "max_bytes": 4,
+    "jp": "おこうね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F2152",
+    "max_bytes": 4,
+    "jp": "ふーん?",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0F2158",
+    "max_bytes": 10,
+    "jp": "それでもいいデフけど",
+    "en": "Fine, but"
+  },
+  {
+    "offset": "0x0F2164",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん に",
+    "en": "take"
+  },
+  {
+    "offset": "0x0F216B",
+    "max_bytes": 8,
+    "jp": "2ダメージデフよ",
+    "en": "2 dmg!"
+  },
+  {
+    "offset": "0x0F2181",
+    "max_bytes": 5,
+    "jp": "こんかいは",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0F2188",
+    "max_bytes": 10,
+    "jp": "<D3>ブロック<D4>しないで",
+    "en": "Block now;"
+  },
+  {
+    "offset": "0x0F2194",
+    "max_bytes": 10,
+    "jp": "<D3>ブロックエンド<D4>を",
+    "en": "pick Block"
+  },
+  {
+    "offset": "0x0F21A0",
+    "max_bytes": 7,
+    "jp": "えらんでみてね",
+    "en": "End!"
+  },
+  {
+    "offset": "0x0F21B5",
+    "max_bytes": 3,
+    "jp": "これで",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0F21BA",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん の",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0F21C1",
+    "max_bytes": 11,
+    "jp": "HPは<D3>2<D4>になるデフ",
+    "en": "HP hits 2!"
+  },
+  {
+    "offset": "0x0F21CF",
+    "max_bytes": 5,
+    "jp": "いくデフ!",
+    "en": "Go!"
+  },
+  {
+    "offset": "0x0F21D6",
+    "max_bytes": 11,
+    "jp": "<D3>タンガタ・マヌ<D4>!!",
+    "en": "Tangata!!"
+  },
+  {
+    "offset": "0x0F21FA",
+    "max_bytes": 7,
+    "jp": "フッフッフデフ",
+    "en": "Heheheh"
+  },
+  {
+    "offset": "0x0F2203",
+    "max_bytes": 9,
+    "jp": "ボクがかってるデフ",
+    "en": "I'm ahead"
+  },
+  {
+    "offset": "0x0F220E",
+    "max_bytes": 10,
+    "jp": "じぶんの さいのうが",
+    "en": "My skill's"
+  },
+  {
+    "offset": "0x0F221A",
+    "max_bytes": 5,
+    "jp": "こわいデフ",
+    "en": "scary"
+  },
+  {
+    "offset": "0x0F2225",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F222E",
+    "max_bytes": 10,
+    "jp": "<D3>タンガタ・マヌ<D4>は",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0F223A",
+    "max_bytes": 11,
+    "jp": "また<D3>タップ<D4>したわよ",
+    "en": "re-Tapped!"
+  },
+  {
+    "offset": "0x0F2293",
+    "max_bytes": 8,
+    "jp": "<D3>プールソン<D4>で",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F229D",
+    "max_bytes": 11,
+    "jp": "<D3>ブロック<D4>できるけど",
+    "en": "can Block,"
+  }
+]

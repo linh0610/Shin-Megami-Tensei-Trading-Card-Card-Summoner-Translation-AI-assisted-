@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0F35DA",
+    "max_bytes": 9,
+    "jp": "ブロックしてみてね",
+    "en": "Block it!"
+  },
+  {
+    "offset": "0x0F35FC",
+    "max_bytes": 13,
+    "jp": "プールソンは バジリスクの",
+    "en": "Purson lost"
+  },
+  {
+    "offset": "0x0F360B",
+    "max_bytes": 8,
+    "jp": "ブロックで まけ",
+    "en": "to block"
+  },
+  {
+    "offset": "0x0F3615",
+    "max_bytes": 13,
+    "jp": "バジリスクも プールソンの",
+    "en": "& Basil lost"
+  },
+  {
+    "offset": "0x0F3624",
+    "max_bytes": 8,
+    "jp": "アタックで まけ",
+    "en": "to atk!"
+  },
+  {
+    "offset": "0x0F362F",
+    "max_bytes": 9,
+    "jp": "ようは あいうちね",
+    "en": "A trade!"
+  },
+  {
+    "offset": "0x0F363B",
+    "max_bytes": 12,
+    "jp": "1たいの<D3>プールソン<D4>の",
+    "en": "One Purson's"
+  },
+  {
+    "offset": "0x0F3649",
+    "max_bytes": 5,
+    "jp": "アタックは",
+    "en": "atk"
+  },
+  {
+    "offset": "0x0F3651",
+    "max_bytes": 4,
+    "jp": "そのまま",
+    "en": "does"
+  },
+  {
+    "offset": "0x0F3657",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0F365D",
+    "max_bytes": 9,
+    "jp": "ダメージになるのよ",
+    "en": "damage!"
+  },
+  {
+    "offset": "0x0F366C",
+    "max_bytes": 5,
+    "jp": "やったデフ",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0F3673",
+    "max_bytes": 11,
+    "jp": "あいうち して・・・・",
+    "en": "We traded.."
+  },
+  {
+    "offset": "0x0F3681",
+    "max_bytes": 3,
+    "jp": "さらに",
+    "en": "And"
+  },
+  {
+    "offset": "0x0F3686",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん に",
+    "en": "<PLAYER> got"
+  },
+  {
+    "offset": "0x0F368D",
+    "max_bytes": 7,
+    "jp": "2ダメージデフ",
+    "en": "2 dmg!"
+  },
+  {
+    "offset": "0x0F3697",
+    "max_bytes": 8,
+    "jp": "そうだ ミドさん",
+    "en": "Oh Mido,"
+  },
+  {
+    "offset": "0x0F36A1",
+    "max_bytes": 9,
+    "jp": "しつもんがあるデフ",
+    "en": "question!"
+  },
+  {
+    "offset": "0x0F36AC",
+    "max_bytes": 7,
+    "jp": "まけたナカマは",
+    "en": "KO'd"
+  },
+  {
+    "offset": "0x0F36B5",
+    "max_bytes": 10,
+    "jp": "どこに いくデフか?",
+    "en": "go where?"
+  },
+  {
+    "offset": "0x0F36C5",
+    "max_bytes": 6,
+    "jp": "・・・・・・",
+    "en": "......"
+  },
+  {
+    "offset": "0x0F36CD",
+    "max_bytes": 9,
+    "jp": "もう わすれたの!",
+    "en": "Forgot?!"
+  },
+  {
+    "offset": "0x0F36E5",
+    "max_bytes": 10,
+    "jp": "・・・・・まあいいわ",
+    "en": "..Oh well."
+  },
+  {
+    "offset": "0x0F370C",
+    "max_bytes": 12,
+    "jp": "<D3>ば<D4>から いなくなった",
+    "en": "Lost cards"
+  },
+  {
+    "offset": "0x0F371A",
+    "max_bytes": 9,
+    "jp": "カードは<D3>ヨミ<D4>へ",
+    "en": "all go to"
+  },
+  {
+    "offset": "0x0F3725",
+    "max_bytes": 4,
+    "jp": "いくのよ",
+    "en": "Yomi"
+  },
+  {
+    "offset": "0x0F372F",
+    "max_bytes": 6,
+    "jp": "<D3>ヨミ<D4>??",
+    "en": "Yomi??"
+  },
+  {
+    "offset": "0x0F3737",
+    "max_bytes": 8,
+    "jp": "なんデフかそれ?",
+    "en": "Whazzat?"
+  },
+  {
+    "offset": "0x0F3745",
+    "max_bytes": 12,
+    "jp": "やくめをおえた カードの",
+    "en": "A grave for"
+  },
+  {
+    "offset": "0x0F3753",
+    "max_bytes": 11,
+    "jp": "はかば みたいなものよ",
+    "en": "used cards."
+  },
+  {
+    "offset": "0x0F3764",
+    "max_bytes": 9,
+    "jp": "そうデフ そうデフ",
+    "en": "Oh right,"
+  },
+  {
+    "offset": "0x0F376F",
+    "max_bytes": 8,
+    "jp": "おもいだしたデフ",
+    "en": "I recall"
+  },
+  {
+    "offset": "0x0F377A",
+    "max_bytes": 12,
+    "jp": "ところで<D3>ヨミ<D4>にいった",
+    "en": "Are demons"
+  },
+  {
+    "offset": "0x0F3788",
+    "max_bytes": 7,
+    "jp": "ナカマは もう",
+    "en": "in Yomi"
+  },
+  {
+    "offset": "0x0F3791",
+    "max_bytes": 9,
+    "jp": "つかえないデフか?",
+    "en": "unusable?"
+  },
+  {
+    "offset": "0x0F37A0",
+    "max_bytes": 6,
+    "jp": "・・・・・・",
+    "en": "......"
+  },
+  {
+    "offset": "0x0F37A8",
+    "max_bytes": 13,
+    "jp": "やっぱり おぼえてないのね",
+    "en": "You forgot..."
+  },
+  {
+    "offset": "0x0F37B8",
+    "max_bytes": 13,
+    "jp": "<D3>ヨミ<D4>にいった カードを",
+    "en": "Cards in Yomi"
+  },
+  {
+    "offset": "0x0F37C7",
+    "max_bytes": 13,
+    "jp": "バトルに よびもどしたりは",
+    "en": "can't come"
+  },
+  {
+    "offset": "0x0F37D6",
+    "max_bytes": 6,
+    "jp": "できないのよ",
+    "en": "back."
+  },
+  {
+    "offset": "0x0F37DF",
+    "max_bytes": 10,
+    "jp": "でも あんしんしてね",
+    "en": "But relax!"
+  },
+  {
+    "offset": "0x0F37EB",
+    "max_bytes": 13,
+    "jp": "べつのバトルなら カードは",
+    "en": "In new fights"
+  },
+  {
+    "offset": "0x0F37FA",
+    "max_bytes": 13,
+    "jp": "なんどでも つかえるからね",
+    "en": "use them all!"
+  },
+  {
+    "offset": "0x0F380A",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F380F",
+    "max_bytes": 10,
+    "jp": "<D3>ヨミ<D4>に ついては",
+    "en": "understand"
+  },
+  {
+    "offset": "0x0F381B",
+    "max_bytes": 7,
+    "jp": "わかったかな?",
+    "en": "Yomi?"
+  },
+  {
+    "offset": "0x0F3828",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0F3832",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " Got!"
+  },
+  {
+    "offset": "0x0F3848",
+    "max_bytes": 10,
+    "jp": "それなら もういちど",
+    "en": "Then let's"
+  },
+  {
+    "offset": "0x0F3854",
+    "max_bytes": 12,
+    "jp": "ヨミのせつめいを するね",
+    "en": "review Yomi!"
+  },
+  {
+    "offset": "0x0F386E",
+    "max_bytes": 9,
+    "jp": "さすが のみこみが",
+    "en": "You learn"
+  },
+  {
+    "offset": "0x0F3879",
+    "max_bytes": 5,
+    "jp": "はやいわね",
+    "en": "fast!"
+  },
+  {
+    "offset": "0x0F3880",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F3887",
+    "max_bytes": 11,
+    "jp": "おしえがいが あるわね",
+    "en": "so clever!"
+  },
+  {
+    "offset": "0x0F389F",
+    "max_bytes": 10,
+    "jp": "じゃあ つづけようね",
+    "en": "Continue!"
+  },
+  {
+    "offset": "0x0F38AB",
+    "max_bytes": 3,
+    "jp": "これで",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0F38B0",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん の",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0F38C1",
+    "max_bytes": 8,
+    "jp": "アタックにいった",
+    "en": "See how"
+  },
+  {
+    "offset": "0x0F38CB",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F38D4",
+    "max_bytes": 10,
+    "jp": "1たいのプールソンは",
+    "en": "1 Purson"
+  },
+  {
+    "offset": "0x0F38E0",
+    "max_bytes": 11,
+    "jp": "<D3>タップ<D4>してるでしょ",
+    "en": "is Tapped?"
+  },
+  {
+    "offset": "0x0F38F1",
+    "max_bytes": 12,
+    "jp": "そうデフ アタックすると",
+    "en": "Yep! Attacks"
+  },
+  {
+    "offset": "0x0F38FF",
+    "max_bytes": 4,
+    "jp": "ナカマは",
+    "en": "tap"
+  },
+  {
+    "offset": "0x0F3905",
+    "max_bytes": 9,
+    "jp": "タップするんデフね",
+    "en": "a demon!"
+  },
+  {
+    "offset": "0x0F3911",
+    "max_bytes": 11,
+    "jp": "でも エンドフェイズで",
+    "en": "End Phase:"
+  },
+  {
+    "offset": "0x0F391E",
+    "max_bytes": 12,
+    "jp": "もう1たいのプールソンが",
+    "en": "a 2nd Purson"
+  },
+  {
+    "offset": "0x0F392C",
+    "max_bytes": 8,
+    "jp": "でてきたデフから",
+    "en": "came, so"
+  },
+  {
+    "offset": "0x0F3937",
+    "max_bytes": 7,
+    "jp": "つぎのターンに",
+    "en": "if you"
+  },
+  {
+    "offset": "0x0F3940",
+    "max_bytes": 8,
+    "jp": "アタックされても",
+    "en": "atk next"
+  },
+  {
+    "offset": "0x0F394A",
+    "max_bytes": 12,
+    "jp": "1たいは たおせるデフ!",
+    "en": "I'll KO one!"
+  },
+  {
+    "offset": "0x0F395C",
+    "max_bytes": 10,
+    "jp": "さあ どうなるかな?",
+    "en": "We'll see!"
+  },
+  {
+    "offset": "0x0F3968",
+    "max_bytes": 11,
+    "jp": "4ターンめに いくわよ",
+    "en": "Turn 4 now!"
+  },
+  {
+    "offset": "0x0F3995",
+    "max_bytes": 9,
+    "jp": "ブロックできたわね",
+    "en": "Blocked!"
+  },
+  {
+    "offset": "0x0F39A0",
+    "max_bytes": 13,
+    "jp": "このまま ブロックエンドを",
+    "en": "Pick Block"
+  },
+  {
+    "offset": "0x0F39AF",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "End!"
+  },
+  {
+    "offset": "0x0F39D5",
+    "max_bytes": 5,
+    "jp": "ちがうわよ",
+    "en": "Nope!"
+  },
+  {
+    "offset": "0x0F39DC",
+    "max_bytes": 6,
+    "jp": "バジリスクで",
+    "en": "Block"
+  },
+  {
+    "offset": "0x0F39E4",
+    "max_bytes": 7,
+    "jp": "ブロックするの",
+    "en": "w/Basil"
+  },
+  {
+    "offset": "0x0F39FD",
+    "max_bytes": 6,
+    "jp": "これでいいわ",
+    "en": "Good!"
+  },
+  {
+    "offset": "0x0F3A05",
+    "max_bytes": 13,
+    "jp": "このまま ブロックエンドを",
+    "en": "Pick Block"
+  },
+  {
+    "offset": "0x0F3A14",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "End!"
+  },
+  {
+    "offset": "0x0F3A69",
+    "max_bytes": 11,
+    "jp": "ブロックは できてるわ",
+    "en": "You blocked"
+  },
+  {
+    "offset": "0x0F3A76",
+    "max_bytes": 13,
+    "jp": "このまま ブロックエンドを",
+    "en": "Pick Block"
+  },
+  {
+    "offset": "0x0F3A85",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "End!"
+  },
+  {
+    "offset": "0x0F3AB5",
+    "max_bytes": 7,
+    "jp": "まだブロックを",
+    "en": "Didn't"
+  },
+  {
+    "offset": "0x0F3ABE",
+    "max_bytes": 5,
+    "jp": "してないよ",
+    "en": "block"
+  },
+  {
+    "offset": "0x0F3AC5",
+    "max_bytes": 10,
+    "jp": "このままだと 4Pの",
+    "en": "Or take 4P"
+  },
+  {
+    "offset": "0x0F3AD1",
+    "max_bytes": 9,
+    "jp": "ダメージに なるわ",
+    "en": "damage!"
+  },
+  {
+    "offset": "0x0F3ADD",
+    "max_bytes": 7,
+    "jp": "アタックにきた",
+    "en": "Block"
+  },
+  {
+    "offset": "0x0F3AE6",
+    "max_bytes": 6,
+    "jp": "プールソンを",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F3AEE",
+    "max_bytes": 6,
+    "jp": "バジリスクで",
+    "en": "with"
+  },
+  {
+    "offset": "0x0F3AF6",
+    "max_bytes": 7,
+    "jp": "ブロックしてね",
+    "en": "Basil.!"
+  },
+  {
+    "offset": "0x0F3B2A",
+    "max_bytes": 12,
+    "jp": "いまひいた バジリスクを",
+    "en": "Summon new"
+  },
+  {
+    "offset": "0x0F3B38",
+    "max_bytes": 10,
+    "jp": "しょうかん しようね",
+    "en": "Basilisk!"
+  },
+  {
+    "offset": "0x0F3B45",
+    "max_bytes": 13,
+    "jp": "しょうかんできる カードは",
+    "en": "Summon cards"
+  },
+  {
+    "offset": "0x0F3B54",
+    "max_bytes": 12,
+    "jp": "しょうかん しておくのが",
+    "en": "when able;"
+  },
+  {
+    "offset": "0x0F3B62",
+    "max_bytes": 11,
+    "jp": "このゲームの きほんよ",
+    "en": "it's basic!"
+  },
+  {
+    "offset": "0x0F3B7B",
+    "max_bytes": 13,
+    "jp": "さっき しょうかんしたのは",
+    "en": "You summoned"
+  },
+  {
+    "offset": "0x0F3B8A",
+    "max_bytes": 12,
+    "jp": "バジリスク だったデフか",
+    "en": "Basilisk?!"
+  },
+  {
+    "offset": "0x0F3BB8",
+    "max_bytes": 7,
+    "jp": "また ナカマが",
+    "en": "Another"
+  },
+  {
+    "offset": "0x0F3BC1",
+    "max_bytes": 6,
+    "jp": "でてきたデフ",
+    "en": "demon!"
+  },
+  {
+    "offset": "0x0F3BC9",
+    "max_bytes": 10,
+    "jp": "それで どうするデフ",
+    "en": "What now?"
+  },
+  {
+    "offset": "0x0F3BD5",
+    "max_bytes": 10,
+    "jp": "アタックするデフか?",
+    "en": "Attacking?"
+  },
+  {
+    "offset": "0x0F3BE2",
+    "max_bytes": 9,
+    "jp": "きても いいデフよ",
+    "en": "Bring it!"
+  },
+  {
+    "offset": "0x0F3BED",
+    "max_bytes": 10,
+    "jp": "ぜんぜん よゆーデフ",
+    "en": "No sweat!"
+  },
+  {
+    "offset": "0x0F3BFD",
+    "max_bytes": 10,
+    "jp": "どっちが いいかな?",
+    "en": "Which one?"
+  },
+  {
+    "offset": "0x0F3C09",
+    "max_bytes": 4,
+    "jp": "わかる?",
+    "en": "See?"
+  },
+  {
+    "offset": "0x0F3C0F",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F3C15",
+    "max_bytes": 7,
+    "jp": "タイゾーくんが",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F3C1E",
+    "max_bytes": 7,
+    "jp": "ブロックできる",
+    "en": "blocker"
+  },
+  {
+    "offset": "0x0F3C27",
+    "max_bytes": 4,
+    "jp": "ナカマに",
+    "en": "is"
+  },
+  {
+    "offset": "0x0F3C2D",
+    "max_bytes": 9,
+    "jp": "プールソンがいるわ",
+    "en": "Purson!"
+  },
+  {
+    "offset": "0x0F3C39",
+    "max_bytes": 9,
+    "jp": "どうすれば いいか",
+    "en": "Think"
+  },
+  {
+    "offset": "0x0F3C44",
+    "max_bytes": 8,
+    "jp": "かんがえてみてね",
+    "en": "it over!"
+  },
+  {
+    "offset": "0x0F3C67",
+    "max_bytes": 8,
+    "jp": "アタックするの?",
+    "en": "Attack?"
+  },
+  {
+    "offset": "0x0F3C71",
+    "max_bytes": 11,
+    "jp": "やめたほうが いいわよ",
+    "en": "Don't do it"
+  },
+  {
+    "offset": "0x0F3C7E",
+    "max_bytes": 10,
+    "jp": "プールソンにブロック",
+    "en": "If Purson"
+  },
+  {
+    "offset": "0x0F3C8A",
+    "max_bytes": 11,
+    "jp": "されたら まけちゃうわ",
+    "en": "blocks, KO!"
+  },
+  {
+    "offset": "0x0F3CBF",
+    "max_bytes": 10,
+    "jp": "ターンエンドするの?",
+    "en": "End Turn?"
+  },
+  {
+    "offset": "0x0F3CCB",
+    "max_bytes": 8,
+    "jp": "まだ はやいわよ",
+    "en": "Too soon"
+  },
+  {
+    "offset": "0x0F3CD5",
+    "max_bytes": 12,
+    "jp": "バジリスクを しょうかん",
+    "en": "Didn't call"
+  },
+  {
+    "offset": "0x0F3CE3",
+    "max_bytes": 7,
+    "jp": "していないもの",
+    "en": "Basil.!"
+  },
+  {
+    "offset": "0x0F3CED",
+    "max_bytes": 13,
+    "jp": "しょうかんできる カードは",
+    "en": "Summon cards"
+  },
+  {
+    "offset": "0x0F3CFC",
+    "max_bytes": 12,
+    "jp": "しょうかん しておくのが",
+    "en": "when able;"
+  },
+  {
+    "offset": "0x0F3D0A",
+    "max_bytes": 11,
+    "jp": "このゲームの きほんよ",
+    "en": "it's basic!"
+  },
+  {
+    "offset": "0x0F3D2A",
+    "max_bytes": 3,
+    "jp": "そうね",
+    "en": "Yes"
+  },
+  {
+    "offset": "0x0F3D2F",
+    "max_bytes": 12,
+    "jp": "ここは アタックしないで",
+    "en": "Don't attack"
+  },
+  {
+    "offset": "0x0F3D3D",
+    "max_bytes": 10,
+    "jp": "ターンエンドするのが",
+    "en": "End Turn's"
+  },
+  {
+    "offset": "0x0F3D49",
+    "max_bytes": 7,
+    "jp": "いいとおもうわ",
+    "en": "best!"
+  },
+  {
+    "offset": "0x0F3D71",
+    "max_bytes": 7,
+    "jp": "5ターンめデフ",
+    "en": "Turn 5!"
+  },
+  {
+    "offset": "0x0F3D7A",
+    "max_bytes": 13,
+    "jp": "プールソンが<D3>アンタップ<D4>",
+    "en": "Purson Untaps"
+  },
+  {
+    "offset": "0x0F3D89",
+    "max_bytes": 10,
+    "jp": "して つかえるように",
+    "en": "to be used"
+  },
+  {
+    "offset": "0x0F3D95",
+    "max_bytes": 5,
+    "jp": "なったデフ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F3D9D",
+    "max_bytes": 6,
+    "jp": "いいカードを",
+    "en": "Good"
+  },
+  {
+    "offset": "0x0F3DC9",
+    "max_bytes": 5,
+    "jp": "キキーモラ",
+    "en": "Kiki."
+  },
+  {
+    "offset": "0x0F3DD0",
+    "max_bytes": 8,
+    "jp": "しょうかんデフ!",
+    "en": "Summon!"
+  },
+  {
+    "offset": "0x0F3DFC",
+    "max_bytes": 9,
+    "jp": "キキーモラね・・・",
+    "en": "Kikimora."
+  },
+  {
+    "offset": "0x0F3E07",
+    "max_bytes": 11,
+    "jp": "これで タイゾーくんの",
+    "en": "Now Taizo's"
+  },
+  {
+    "offset": "0x0F3E14",
+    "max_bytes": 8,
+    "jp": "つぎのターンには",
+    "en": "next trn"
+  },
+  {
+    "offset": "0x0F3E2E",
+    "max_bytes": 5,
+    "jp": "やったデフ",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0F3E35",
+    "max_bytes": 11,
+    "jp": "そのまえに このターン",
+    "en": "First, this"
+  },
+  {
+    "offset": "0x0F3E42",
+    "max_bytes": 11,
+    "jp": "アタックどうしようデフ",
+    "en": "turn's atk?"
+  },
+  {
+    "offset": "0x0F3E50",
+    "max_bytes": 6,
+    "jp": "バジリスクが",
+    "en": "Basil."
+  },
+  {
+    "offset": "0x0F3E58",
+    "max_bytes": 4,
+    "jp": "いるから",
+    "en": "here"
+  },
+  {
+    "offset": "0x0F3E5E",
+    "max_bytes": 10,
+    "jp": "あいうちデフ・・・・",
+    "en": "we trade.."
+  },
+  {
+    "offset": "0x0F3E6B",
+    "max_bytes": 10,
+    "jp": "アタックしないデフ!",
+    "en": "No attack!"
+  },
+  {
+    "offset": "0x0F3E77",
+    "max_bytes": 10,
+    "jp": "ターンエンドするデフ",
+    "en": "End Turn!"
+  },
+  {
+    "offset": "0x0F3E87",
+    "max_bytes": 12,
+    "jp": "タイゾーくんも むやみに",
+    "en": "Taizo won't"
+  },
+  {
+    "offset": "0x0F3E95",
+    "max_bytes": 10,
+    "jp": "アタックしないように",
+    "en": "rashly atk"
+  },
+  {
+    "offset": "0x0F3EA1",
+    "max_bytes": 5,
+    "jp": "なったわね",
+    "en": "now."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0F4AF4",
+    "max_bytes": 10,
+    "jp": "<D3>SP<D4>をつかうのよ",
+    "en": "Use \"SP\"!"
+  },
+  {
+    "offset": "0x0F4B00",
+    "max_bytes": 11,
+    "jp": "アチェリのカードをみて",
+    "en": "See Acheri."
+  },
+  {
+    "offset": "0x0F4B15",
+    "max_bytes": 13,
+    "jp": "<D3>アギ<D4>ってかいてあるデフ",
+    "en": "It says \"Agi\""
+  },
+  {
+    "offset": "0x0F4B24",
+    "max_bytes": 8,
+    "jp": "なんのことデフ?",
+    "en": "Meaning?"
+  },
+  {
+    "offset": "0x0F4B32",
+    "max_bytes": 5,
+    "jp": "<D3>アギ<D4>は",
+    "en": "\"Agi\""
+  },
+  {
+    "offset": "0x0F4B39",
+    "max_bytes": 10,
+    "jp": "ほのおのまほう なの",
+    "en": "is fire."
+  },
+  {
+    "offset": "0x0F4B45",
+    "max_bytes": 12,
+    "jp": "てきに 2Pのダメージを",
+    "en": "It deals 2P"
+  },
+  {
+    "offset": "0x0F4B53",
+    "max_bytes": 13,
+    "jp": "あたえる ことができるのよ",
+    "en": "dmg to a foe."
+  },
+  {
+    "offset": "0x0F4B66",
+    "max_bytes": 10,
+    "jp": "<D3>アギ<D4>を つかえば",
+    "en": "\"Agi\" can"
+  },
+  {
+    "offset": "0x0F4B7D",
+    "max_bytes": 10,
+    "jp": "たおすことができるわ",
+    "en": "defeat it!"
+  },
+  {
+    "offset": "0x0F4B9B",
+    "max_bytes": 10,
+    "jp": "プールソンの HPと",
+    "en": "Same HP as"
+  },
+  {
+    "offset": "0x0F4BA7",
+    "max_bytes": 6,
+    "jp": "おなじデフね",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F4BB3",
+    "max_bytes": 6,
+    "jp": "・・・デフ?",
+    "en": "...eh?"
+  },
+  {
+    "offset": "0x0F4BBE",
+    "max_bytes": 6,
+    "jp": "たおすことが",
+    "en": "It can"
+  },
+  {
+    "offset": "0x0F4BC9",
+    "max_bytes": 10,
+    "jp": "できる・・・・デフ?",
+    "en": "KO him..?"
+  },
+  {
+    "offset": "0x0F4BD9",
+    "max_bytes": 11,
+    "jp": "くわしい つかいかたは",
+    "en": "I'll show"
+  },
+  {
+    "offset": "0x0F4BE6",
+    "max_bytes": 13,
+    "jp": "アチェリを えらんだときに",
+    "en": "when you pick"
+  },
+  {
+    "offset": "0x0F4BF5",
+    "max_bytes": 7,
+    "jp": "せつめいするわ",
+    "en": "Acheri."
+  },
+  {
+    "offset": "0x0F4BFF",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F4C04",
+    "max_bytes": 13,
+    "jp": "<D3>アギ<D4>を タイゾーくんの",
+    "en": "use \"Agi\" on"
+  },
+  {
+    "offset": "0x0F4C13",
+    "max_bytes": 6,
+    "jp": "プールソンに",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F4C1B",
+    "max_bytes": 8,
+    "jp": "つかってみるのよ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F4C55",
+    "max_bytes": 3,
+    "jp": "だめよ",
+    "en": "No!"
+  },
+  {
+    "offset": "0x0F4C5A",
+    "max_bytes": 10,
+    "jp": "アタックに いったら",
+    "en": "Attacking"
+  },
+  {
+    "offset": "0x0F4C66",
+    "max_bytes": 9,
+    "jp": "このカードバトルに",
+    "en": "loses the"
+  },
+  {
+    "offset": "0x0F4C71",
+    "max_bytes": 7,
+    "jp": "まけちゃうわよ",
+    "en": "battle!"
+  },
+  {
+    "offset": "0x0F4C92",
+    "max_bytes": 7,
+    "jp": "つかうあいてを",
+    "en": "Choose"
+  },
+  {
+    "offset": "0x0F4C9B",
+    "max_bytes": 5,
+    "jp": "えらぶのよ",
+    "en": "a foe"
+  },
+  {
+    "offset": "0x0F4CA2",
+    "max_bytes": 12,
+    "jp": "こんかいは プールソンに",
+    "en": "Use it on"
+  },
+  {
+    "offset": "0x0F4CB0",
+    "max_bytes": 8,
+    "jp": "つかってみようね",
+    "en": "Purson!"
+  },
+  {
+    "offset": "0x0F4CFB",
+    "max_bytes": 12,
+    "jp": "タイゾーくんじゃ なくて",
+    "en": "Not Taizo!"
+  },
+  {
+    "offset": "0x0F4D22",
+    "max_bytes": 13,
+    "jp": "そこに ナカマは いないわ",
+    "en": "No demon here"
+  },
+  {
+    "offset": "0x0F4D44",
+    "max_bytes": 12,
+    "jp": "ふしぎかも しれないけど",
+    "en": "Seems odd,"
+  },
+  {
+    "offset": "0x0F4D52",
+    "max_bytes": 9,
+    "jp": "ドゥンはアタックに",
+    "en": "Dullahan"
+  },
+  {
+    "offset": "0x0F4D5D",
+    "max_bytes": 6,
+    "jp": "これないから",
+    "en": "can't"
+  },
+  {
+    "offset": "0x0F4D65",
+    "max_bytes": 7,
+    "jp": "だいじょうぶよ",
+    "en": "attack."
+  },
+  {
+    "offset": "0x0F4D90",
+    "max_bytes": 11,
+    "jp": "その ナカマではないわ",
+    "en": "Wrong demon"
+  },
+  {
+    "offset": "0x0F4DB0",
+    "max_bytes": 13,
+    "jp": "そこに ナカマは いないわ",
+    "en": "No demon here"
+  },
+  {
+    "offset": "0x0F4DE0",
+    "max_bytes": 11,
+    "jp": "その ナカマではないわ",
+    "en": "Wrong demon"
+  },
+  {
+    "offset": "0x0F4E00",
+    "max_bytes": 13,
+    "jp": "そこに ナカマは いないわ",
+    "en": "No demon here"
+  },
+  {
+    "offset": "0x0F4E30",
+    "max_bytes": 13,
+    "jp": "そこに ナカマは いないわ",
+    "en": "No demon here"
+  },
+  {
+    "offset": "0x0F4E4F",
+    "max_bytes": 6,
+    "jp": "プールソンを",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0F4E57",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "only!"
+  },
+  {
+    "offset": "0x0F4E6B",
+    "max_bytes": 8,
+    "jp": "さあ <D3>アギ<D4>を",
+    "en": "Now use"
+  },
+  {
+    "offset": "0x0F4E75",
+    "max_bytes": 6,
+    "jp": "つかうわよ!",
+    "en": "\"Agi\"!"
+  },
+  {
+    "offset": "0x0F4EAF",
+    "max_bytes": 2,
+    "jp": "まだ",
+    "en": "No"
+  },
+  {
+    "offset": "0x0F4EB3",
+    "max_bytes": 10,
+    "jp": "なんにもしていないわ",
+    "en": "action yet"
+  },
+  {
+    "offset": "0x0F4EC0",
+    "max_bytes": 7,
+    "jp": "しょうかんして",
+    "en": "Summon"
+  },
+  {
+    "offset": "0x0F4EC9",
+    "max_bytes": 9,
+    "jp": "アチェリの SPを",
+    "en": "Acheri &"
+  },
+  {
+    "offset": "0x0F4ED4",
+    "max_bytes": 8,
+    "jp": "つかってみましょ",
+    "en": "use SP!"
+  },
+  {
+    "offset": "0x0F4EF1",
+    "max_bytes": 12,
+    "jp": "しょうかんできるカードは",
+    "en": "Summon any"
+  },
+  {
+    "offset": "0x0F4EFF",
+    "max_bytes": 11,
+    "jp": "しょうかんしておくのが",
+    "en": "card, it's"
+  },
+  {
+    "offset": "0x0F4F0C",
+    "max_bytes": 4,
+    "jp": "きほんよ",
+    "en": "key!"
+  },
+  {
+    "offset": "0x0F4F25",
+    "max_bytes": 11,
+    "jp": "アチェリの <D3>アギ<D4>を",
+    "en": "Acheri Agi,"
+  },
+  {
+    "offset": "0x0F4F32",
+    "max_bytes": 7,
+    "jp": "つかってみてね",
+    "en": "try it!"
+  },
+  {
+    "offset": "0x0F4F89",
+    "max_bytes": 12,
+    "jp": "<D3>SP<D4>の つかいかたは",
+    "en": "Understand"
+  },
+  {
+    "offset": "0x0F4F97",
+    "max_bytes": 5,
+    "jp": "わかった?",
+    "en": "SP?"
+  },
+  {
+    "offset": "0x0F4F9E",
+    "max_bytes": 8,
+    "jp": "ほかの<D3>SP<D4>も",
+    "en": "Other SP"
+  },
+  {
+    "offset": "0x0F4FA8",
+    "max_bytes": 12,
+    "jp": "おなじように つかうのよ",
+    "en": "work alike."
+  },
+  {
+    "offset": "0x0F4FC6",
+    "max_bytes": 6,
+    "jp": "きほんてきに",
+    "en": "Mostly"
+  },
+  {
+    "offset": "0x0F4FDA",
+    "max_bytes": 12,
+    "jp": "そのナカマは <D3>タップ<D4>",
+    "en": "that demon"
+  },
+  {
+    "offset": "0x0F4FE8",
+    "max_bytes": 5,
+    "jp": "しちゃうの",
+    "en": "Taps."
+  },
+  {
+    "offset": "0x0F4FF9",
+    "max_bytes": 10,
+    "jp": "ひつような ばあいも",
+    "en": "is needed"
+  },
+  {
+    "offset": "0x0F5005",
+    "max_bytes": 4,
+    "jp": "あるのよ",
+    "en": "too!"
+  },
+  {
+    "offset": "0x0F500C",
+    "max_bytes": 9,
+    "jp": "<D3>アギ<D4>のばあいは",
+    "en": "For Agi,"
+  },
+  {
+    "offset": "0x0F5024",
+    "max_bytes": 7,
+    "jp": "つかったあとに",
+    "en": "it Taps"
+  },
+  {
+    "offset": "0x0F502D",
+    "max_bytes": 11,
+    "jp": "<D3>タップ<D4>しちゃうのよ",
+    "en": "after use!"
+  },
+  {
+    "offset": "0x0F503B",
+    "max_bytes": 9,
+    "jp": "<D3>SP<D4>のきほんは",
+    "en": "That's SP"
+  },
+  {
+    "offset": "0x0F5046",
+    "max_bytes": 7,
+    "jp": "こんなところね",
+    "en": "basics!"
+  },
+  {
+    "offset": "0x0F504F",
+    "max_bytes": 7,
+    "jp": "わかったかな?",
+    "en": "Got it?"
+  },
+  {
+    "offset": "0x0F505C",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0F5066",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " Got!"
+  },
+  {
+    "offset": "0x0F507C",
+    "max_bytes": 4,
+    "jp": "それなら",
+    "en": "Then"
+  },
+  {
+    "offset": "0x0F5082",
+    "max_bytes": 10,
+    "jp": "もういちど<D3>SP<D4>の",
+    "en": "review SP"
+  },
+  {
+    "offset": "0x0F508E",
+    "max_bytes": 8,
+    "jp": "せつめいするわよ",
+    "en": "again!"
+  },
+  {
+    "offset": "0x0F50A8",
+    "max_bytes": 8,
+    "jp": "わかったデフけど",
+    "en": "Got it,"
+  },
+  {
+    "offset": "0x0F50B2",
+    "max_bytes": 10,
+    "jp": "プールソンが・・・・",
+    "en": "but Purson"
+  },
+  {
+    "offset": "0x0F50BE",
+    "max_bytes": 9,
+    "jp": "ひどいデフ・・・・",
+    "en": "so sad..."
+  },
+  {
+    "offset": "0x0F50E8",
+    "max_bytes": 9,
+    "jp": "どう? アチェリは",
+    "en": "Acheri is"
+  },
+  {
+    "offset": "0x0F50F3",
+    "max_bytes": 13,
+    "jp": "けっこう つかえるでしょ?",
+    "en": "useful, huh?"
+  },
+  {
+    "offset": "0x0F5106",
+    "max_bytes": 8,
+    "jp": "ボクもアチェリの",
+    "en": "I want"
+  },
+  {
+    "offset": "0x0F5110",
+    "max_bytes": 12,
+    "jp": "<D3>アギ<D4>をつかいたいデフ",
+    "en": "Acheri's Agi"
+  },
+  {
+    "offset": "0x0F513D",
+    "max_bytes": 3,
+    "jp": "だから",
+    "en": "So"
+  },
+  {
+    "offset": "0x0F5142",
+    "max_bytes": 11,
+    "jp": "ドローは<D3>うん<D4>なのよ",
+    "en": "luck wins!"
+  },
+  {
+    "offset": "0x0F514F",
+    "max_bytes": 9,
+    "jp": "いいカードをひくと",
+    "en": "Good draw"
+  },
+  {
+    "offset": "0x0F515A",
+    "max_bytes": 10,
+    "jp": "すっごくゆうりなのよ",
+    "en": "is huge!"
+  },
+  {
+    "offset": "0x0F516A",
+    "max_bytes": 10,
+    "jp": "しょうかん・・・デフ",
+    "en": "Summon..."
+  },
+  {
+    "offset": "0x0F51AA",
+    "max_bytes": 12,
+    "jp": "ドゥンは HPが1だから",
+    "en": "Dullahan's"
+  },
+  {
+    "offset": "0x0F51B8",
+    "max_bytes": 12,
+    "jp": "あいてのナカマが いると",
+    "en": "1 HP, vs foe"
+  },
+  {
+    "offset": "0x0F51C6",
+    "max_bytes": 11,
+    "jp": "アタックにいけないデフ",
+    "en": "no attack!"
+  },
+  {
+    "offset": "0x0F51D4",
+    "max_bytes": 9,
+    "jp": "もしかしてドゥンは",
+    "en": "Dullahan"
+  },
+  {
+    "offset": "0x0F51DF",
+    "max_bytes": 13,
+    "jp": "よわいような きがするデフ",
+    "en": "seems weak..."
+  },
+  {
+    "offset": "0x0F51EE",
+    "max_bytes": 10,
+    "jp": "ターンエンドするデフ",
+    "en": "Turn End!"
+  },
+  {
+    "offset": "0x0F5219",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0F5220",
+    "max_bytes": 6,
+    "jp": "<D3>ドゥン<D4>を",
+    "en": "drew"
+  },
+  {
+    "offset": "0x0F5228",
+    "max_bytes": 5,
+    "jp": "ひいたのね",
+    "en": "Dulla"
+  },
+  {
+    "offset": "0x0F5230",
+    "max_bytes": 12,
+    "jp": "タイゾーくんのいうように",
+    "en": "Like Taizo"
+  },
+  {
+    "offset": "0x0F523E",
+    "max_bytes": 12,
+    "jp": "<D3>ドゥン<D4>はAPは6でも",
+    "en": "said, 6 AP,"
+  },
+  {
+    "offset": "0x0F524C",
+    "max_bytes": 12,
+    "jp": "HPが1だから ちょっと",
+    "en": "but 1 HP is"
+  },
+  {
+    "offset": "0x0F525A",
+    "max_bytes": 10,
+    "jp": "つかいにくい かもね",
+    "en": "tricky."
+  },
+  {
+    "offset": "0x0F5267",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F526C",
+    "max_bytes": 6,
+    "jp": "<D3>ドゥン<D4>は",
+    "en": "don't"
+  },
+  {
+    "offset": "0x0F5274",
+    "max_bytes": 10,
+    "jp": "しょうかん しないで",
+    "en": "summon it!"
+  },
+  {
+    "offset": "0x0F5281",
+    "max_bytes": 12,
+    "jp": "<D3>アチェリ<D4>の<D3>アギ<D4>を",
+    "en": "Acheri's Agi"
+  },
+  {
+    "offset": "0x0F528F",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "on his"
+  },
+  {
+    "offset": "0x0F5298",
+    "max_bytes": 10,
+    "jp": "ドゥンに つかうのよ",
+    "en": "Dullahan!"
+  },
+  {
+    "offset": "0x0F52A8",
+    "max_bytes": 3,
+    "jp": "なんか",
+    "en": "Uh,"
+  },
+  {
+    "offset": "0x0F52AD",
+    "max_bytes": 9,
+    "jp": "イヤなてんかいデフ",
+    "en": "bad news!"
+  },
+  {
+    "offset": "0x0F52C4",
+    "max_bytes": 6,
+    "jp": "キキーモラで",
+    "en": "Kiki"
+  },
+  {
+    "offset": "0x0F52CC",
+    "max_bytes": 9,
+    "jp": "ブロック・・・デフ",
+    "en": "blocks..."
+  },
+  {
+    "offset": "0x0F530A",
+    "max_bytes": 10,
+    "jp": "ドゥンは しょうかん",
+    "en": "Don't call"
+  },
+  {
+    "offset": "0x0F5316",
+    "max_bytes": 4,
+    "jp": "しないで",
+    "en": "him!"
+  },
+  {
+    "offset": "0x0F531C",
+    "max_bytes": 10,
+    "jp": "アチェリの<D3>アギ<D4>を",
+    "en": "Use Agi on"
+  },
+  {
+    "offset": "0x0F5328",
+    "max_bytes": 10,
+    "jp": "ドゥンに つかうのよ",
+    "en": "Dullahan!"
+  },
+  {
+    "offset": "0x0F534C",
+    "max_bytes": 8,
+    "jp": "アタックしないで",
+    "en": "No atk!"
+  },
+  {
+    "offset": "0x0F5356",
+    "max_bytes": 5,
+    "jp": "<D3>アギ<D4>を",
+    "en": "Use"
+  },
+  {
+    "offset": "0x0F535D",
+    "max_bytes": 6,
+    "jp": "つかいましょ",
+    "en": "\"Agi\"!"
+  },
+  {
+    "offset": "0x0F5375",
+    "max_bytes": 6,
+    "jp": "このナカマは",
+    "en": "Better"
+  },
+  {
+    "offset": "0x0F537D",
+    "max_bytes": 11,
+    "jp": "アタックしない ほうが",
+    "en": "not attack"
+  },
+  {
+    "offset": "0x0F538A",
+    "max_bytes": 4,
+    "jp": "いいかな",
+    "en": "now."
+  },
+  {
+    "offset": "0x0F53A8",
+    "max_bytes": 10,
+    "jp": "まだ タイゾーくんの",
+    "en": "Taizo has"
+  },
+  {
+    "offset": "0x0F53B4",
+    "max_bytes": 13,
+    "jp": "ドゥンが のこっているわよ",
+    "en": "Dullahan out!"
+  },
+  {
+    "offset": "0x0F53C4",
+    "max_bytes": 8,
+    "jp": "さきに ドゥンを",
+    "en": "Beat him"
+  },
+  {
+    "offset": "0x0F53CE",
+    "max_bytes": 5,
+    "jp": "<D3>アギ<D4>で",
+    "en": "with"
+  },
+  {
+    "offset": "0x0F53D5",
+    "max_bytes": 9,
+    "jp": "やっつけちゃおう!",
+    "en": "Agi 1st!"
+  },
+  {
+    "offset": "0x0F53F0",
+    "max_bytes": 11,
+    "jp": "そうね プールソンなら",
+    "en": "Yes, Purson"
+  },
+  {
+    "offset": "0x0F53FD",
+    "max_bytes": 6,
+    "jp": "キキーモラに",
+    "en": "beats"
+  },
+  {
+    "offset": "0x0F5405",
+    "max_bytes": 8,
+    "jp": "まけない もんね",
+    "en": "Kikimora"
+  },
+  {
+    "offset": "0x0F5410",
+    "max_bytes": 6,
+    "jp": "ターンエンド",
+    "en": "Turn"
+  },
+  {
+    "offset": "0x0F5418",
+    "max_bytes": 6,
+    "jp": "していいわよ",
+    "en": "End!"
+  },
+  {
+    "offset": "0x0F543C",
+    "max_bytes": 2,
+    "jp": "さあ",
+    "en": "Ok"
+  },
+  {
+    "offset": "0x0F5440",
+    "max_bytes": 10,
+    "jp": "アチェリの<D3>アギ<D4>を",
+    "en": "use Agi on"
+  },
+  {
+    "offset": "0x0F544C",
+    "max_bytes": 10,
+    "jp": "ドゥンに つかうのよ",
+    "en": "Dullahan!"
+  },
+  {
+    "offset": "0x0F5478",
+    "max_bytes": 7,
+    "jp": "そのナカマには",
+    "en": "Already"
+  },
+  {
+    "offset": "0x0F5481",
+    "max_bytes": 11,
+    "jp": "もう アタックマークが",
+    "en": "has Attack"
+  },
+  {
+    "offset": "0x0F548E",
+    "max_bytes": 7,
+    "jp": "ついているわよ",
+    "en": "marked!"
+  },
+  {
+    "offset": "0x0F54BC",
+    "max_bytes": 4,
+    "jp": "ねらいは",
+    "en": "Hit"
+  },
+  {
+    "offset": "0x0F54C2",
+    "max_bytes": 12,
+    "jp": "タイゾーくんじゃ なくて",
+    "en": "Dullahan,"
+  },
+  {
+    "offset": "0x0F54D0",
+    "max_bytes": 10,
+    "jp": "ドゥンを えらぶのよ",
+    "en": "not Taizo!"
+  },
+  {
+    "offset": "0x0F54F2",
+    "max_bytes": 11,
+    "jp": "その ナカマではないわ",
+    "en": "Wrong foe!"
+  },
+  {
+    "offset": "0x0F54FF",
+    "max_bytes": 10,
+    "jp": "ドゥンを えらぶのよ",
+    "en": "Dullahan!"
+  },
+  {
+    "offset": "0x0F551B",
+    "max_bytes": 3,
+    "jp": "あうっ",
+    "en": "Ow!"
+  },
+  {
+    "offset": "0x0F5520",
+    "max_bytes": 12,
+    "jp": "どんどんやられちゃうデフ",
+    "en": "Getting KO'd"
+  },
+  {
+    "offset": "0x0F5552",
+    "max_bytes": 8,
+    "jp": "ドゥンまで・・・",
+    "en": "Dullahan"
+  },
+  {
+    "offset": "0x0F555C",
+    "max_bytes": 9,
+    "jp": "やられたデフ・・・",
+    "en": "KO'd too."
+  },
+  {
+    "offset": "0x0F556B",
+    "max_bytes": 12,
+    "jp": "これでアタックにいっても",
+    "en": "Attacking"
+  },
+  {
+    "offset": "0x0F5579",
+    "max_bytes": 7,
+    "jp": "あんぜんでしょ",
+    "en": "is safe"
+  },
+  {
+    "offset": "0x0F5582",
+    "max_bytes": 11,
+    "jp": "そしてプールソン1たい",
+    "en": "Send Purson"
+  },
+  {
+    "offset": "0x0F558F",
+    "max_bytes": 5,
+    "jp": "アタックよ",
+    "en": "in!"
+  },
+  {
+    "offset": "0x0F55C0",
+    "max_bytes": 9,
+    "jp": "てふだに ドゥンが",
+    "en": "Dullahan"
+  }
+]

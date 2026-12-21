@@ -1,0 +1,152 @@
+[
+  {
+    "offset": "0x0F3EB4",
+    "max_bytes": 7,
+    "jp": "つぎのターンの",
+    "en": "To plan"
+  },
+  {
+    "offset": "0x0F3EBD",
+    "max_bytes": 11,
+    "jp": "ことをかんがえるのって",
+    "en": "ahead is"
+  },
+  {
+    "offset": "0x0F3ECA",
+    "max_bytes": 7,
+    "jp": "むずかしいけど",
+    "en": "hard,"
+  },
+  {
+    "offset": "0x0F3ED3",
+    "max_bytes": 7,
+    "jp": "たのしいでしょ",
+    "en": "but fun"
+  },
+  {
+    "offset": "0x0F3EDD",
+    "max_bytes": 9,
+    "jp": "さあ キキーモラが",
+    "en": "Kikimora"
+  },
+  {
+    "offset": "0x0F3EE8",
+    "max_bytes": 5,
+    "jp": "あらわれて",
+    "en": "came."
+  },
+  {
+    "offset": "0x0F3EEF",
+    "max_bytes": 10,
+    "jp": "6ターンに いくわよ",
+    "en": "To Turn 6!"
+  },
+  {
+    "offset": "0x0F3F17",
+    "max_bytes": 8,
+    "jp": "あら アチェリを",
+    "en": "Oh! Drew"
+  },
+  {
+    "offset": "0x0F3F21",
+    "max_bytes": 7,
+    "jp": "ドローしたのね",
+    "en": "Acheri!"
+  },
+  {
+    "offset": "0x0F3F2A",
+    "max_bytes": 10,
+    "jp": "さっそくしょうかんよ",
+    "en": "Summon it!"
+  },
+  {
+    "offset": "0x0F3F37",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F3F3C",
+    "max_bytes": 8,
+    "jp": "アタックのほうは",
+    "en": "will you"
+  },
+  {
+    "offset": "0x0F3F46",
+    "max_bytes": 7,
+    "jp": "どうしようか?",
+    "en": "attack?"
+  },
+  {
+    "offset": "0x0F3F50",
+    "max_bytes": 7,
+    "jp": "タイゾーくんが",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0F3F59",
+    "max_bytes": 12,
+    "jp": "ブロックできる ナカマは",
+    "en": "blockers are"
+  },
+  {
+    "offset": "0x0F3F67",
+    "max_bytes": 9,
+    "jp": "プールソン 2たい",
+    "en": "2 Pursons"
+  },
+  {
+    "offset": "0x0F3F72",
+    "max_bytes": 9,
+    "jp": "キキーモラ 1たい",
+    "en": "1 Kikim."
+  },
+  {
+    "offset": "0x0F3F7E",
+    "max_bytes": 8,
+    "jp": "どうすればいいか",
+    "en": "Do what?"
+  },
+  {
+    "offset": "0x0F3FA5",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F3FAA",
+    "max_bytes": 7,
+    "jp": "アタックなしで",
+    "en": "no-atk"
+  },
+  {
+    "offset": "0x0F3FB3",
+    "max_bytes": 8,
+    "jp": "ターンエンドして",
+    "en": "End Turn"
+  },
+  {
+    "offset": "0x0F3FBD",
+    "max_bytes": 11,
+    "jp": "せいかいだと おもうわ",
+    "en": "is right!"
+  },
+  {
+    "offset": "0x0F3FCE",
+    "max_bytes": 11,
+    "jp": "アタックこないデフか?",
+    "en": "No attack?"
+  },
+  {
+    "offset": "0x0F3FDE",
+    "max_bytes": 12,
+    "jp": "・・・・・・・・・・・・",
+    "en": "............"
+  },
+  {
+    "offset": "0x0F3FEF",
+    "max_bytes": 12,
+    "jp": "そっか ナカマがよわくて",
+    "en": "Weak demons,"
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x104D4A",
+    "max_bytes": 4,
+    "jp": "オホホホ",
+    "en": "Oho!"
+  },
+  {
+    "offset": "0x104D50",
+    "max_bytes": 11,
+    "jp": "かてると おもって?!",
+    "en": "U can win?!"
+  },
+  {
+    "offset": "0x104D65",
+    "max_bytes": 11,
+    "jp": "イカサマは なしよー!",
+    "en": "No cheats!"
+  },
+  {
+    "offset": "0x104D7A",
+    "max_bytes": 10,
+    "jp": "なんじの たましいを",
+    "en": "Take your"
+  },
+  {
+    "offset": "0x104D86",
+    "max_bytes": 6,
+    "jp": "いただこうか",
+    "en": "soul?"
+  },
+  {
+    "offset": "0x104DD3",
+    "max_bytes": 4,
+    "jp": "ちょっと",
+    "en": "This"
+  },
+  {
+    "offset": "0x104DD9",
+    "max_bytes": 8,
+    "jp": "まずいかな・・・",
+    "en": "is bad?"
+  },
+  {
+    "offset": "0x104DEB",
+    "max_bytes": 10,
+    "jp": "ヤバイ ヤバイよぉ!",
+    "en": "Bad! Bad!"
+  },
+  {
+    "offset": "0x104DFF",
+    "max_bytes": 9,
+    "jp": "げげ どうしよー!",
+    "en": "Gah,now?!"
+  },
+  {
+    "offset": "0x104E12",
+    "max_bytes": 7,
+    "jp": "わたしは・・・",
+    "en": "I won't"
+  },
+  {
+    "offset": "0x104E1B",
+    "max_bytes": 8,
+    "jp": "あきらめませんよ",
+    "en": "give up!"
+  },
+  {
+    "offset": "0x104E2D",
+    "max_bytes": 6,
+    "jp": "わが チカラ",
+    "en": "Do not"
+  },
+  {
+    "offset": "0x104E35",
+    "max_bytes": 8,
+    "jp": "あなどるでないぞ",
+    "en": "scorn me"
+  },
+  {
+    "offset": "0x104E47",
+    "max_bytes": 8,
+    "jp": "うーん まずいわ",
+    "en": "Hm, bad."
+  },
+  {
+    "offset": "0x104E51",
+    "max_bytes": 11,
+    "jp": "どうしようかしら・・・",
+    "en": "What now..."
+  },
+  {
+    "offset": "0x104E66",
+    "max_bytes": 8,
+    "jp": "このオレが・・・",
+    "en": "Me lose?"
+  },
+  {
+    "offset": "0x104E70",
+    "max_bytes": 9,
+    "jp": "まけるはずがない!",
+    "en": "No way!"
+  },
+  {
+    "offset": "0x104E83",
+    "max_bytes": 4,
+    "jp": "・・・・",
+    "en": "...."
+  },
+  {
+    "offset": "0x104E89",
+    "max_bytes": 8,
+    "jp": "な なまいきにー",
+    "en": "Cheeky!"
+  },
+  {
+    "offset": "0x104EC0",
+    "max_bytes": 7,
+    "jp": "わが たましい",
+    "en": "Take my"
+  },
+  {
+    "offset": "0x104EC9",
+    "max_bytes": 10,
+    "jp": "うばうつもりかっ!?",
+    "en": "soul?!"
+  },
+  {
+    "offset": "0x104EF5",
+    "max_bytes": 10,
+    "jp": "リードされてる・・・",
+    "en": "Behind..."
+  },
+  {
+    "offset": "0x104F01",
+    "max_bytes": 9,
+    "jp": "まだ あわてないよ",
+    "en": "Stay cool"
+  },
+  {
+    "offset": "0x104F14",
+    "max_bytes": 7,
+    "jp": "まだ たいして",
+    "en": "Not far"
+  },
+  {
+    "offset": "0x104F1D",
+    "max_bytes": 6,
+    "jp": "まけてないぜ",
+    "en": "behind"
+  },
+  {
+    "offset": "0x104F2D",
+    "max_bytes": 12,
+    "jp": "まだまだ これからだぞぉ",
+    "en": "Not over yet"
+  },
+  {
+    "offset": "0x104F43",
+    "max_bytes": 9,
+    "jp": "あなたも なかなか",
+    "en": "You're"
+  },
+  {
+    "offset": "0x104F4E",
+    "max_bytes": 9,
+    "jp": "おやりになる・・・",
+    "en": "not bad.."
+  },
+  {
+    "offset": "0x104F61",
+    "max_bytes": 5,
+    "jp": "ニンゲンも",
+    "en": "Human"
+  },
+  {
+    "offset": "0x104F68",
+    "max_bytes": 11,
+    "jp": "たのしませて くれるな",
+    "en": "amuses me!"
+  },
+  {
+    "offset": "0x104F7D",
+    "max_bytes": 8,
+    "jp": "リードされてるわ",
+    "en": "U lead,"
+  },
+  {
+    "offset": "0x104F87",
+    "max_bytes": 8,
+    "jp": "いまのうちだけよ",
+    "en": "for now."
+  },
+  {
+    "offset": "0x104F99",
+    "max_bytes": 8,
+    "jp": "おまえのリードだ",
+    "en": "U lead."
+  },
+  {
+    "offset": "0x104FA3",
+    "max_bytes": 8,
+    "jp": "なかなか やるな",
+    "en": "Not bad!"
+  },
+  {
+    "offset": "0x104FB5",
+    "max_bytes": 5,
+    "jp": "なまいきね",
+    "en": "Rude!"
+  },
+  {
+    "offset": "0x104FBC",
+    "max_bytes": 9,
+    "jp": "あなたの リードよ",
+    "en": "You lead."
+  },
+  {
+    "offset": "0x104FCF",
+    "max_bytes": 4,
+    "jp": "ちょっと",
+    "en": "Up a"
+  },
+  {
+    "offset": "0x104FD5",
+    "max_bytes": 10,
+    "jp": "リードしてるからって",
+    "en": "bit, don't"
+  },
+  {
+    "offset": "0x104FE1",
+    "max_bytes": 8,
+    "jp": "きどってるんじゃ",
+    "en": "get so"
+  },
+  {
+    "offset": "0x104FEB",
+    "max_bytes": 7,
+    "jp": "ないあるよー!",
+    "en": "cocky!"
+  },
+  {
+    "offset": "0x104FFC",
+    "max_bytes": 7,
+    "jp": "もっとわたしを",
+    "en": "Amuse"
+  },
+  {
+    "offset": "0x105005",
+    "max_bytes": 8,
+    "jp": "たのしませてみろ",
+    "en": "me more!"
+  },
+  {
+    "offset": "0x105051",
+    "max_bytes": 10,
+    "jp": "このターンでおわりに",
+    "en": "This turn"
+  },
+  {
+    "offset": "0x10505D",
+    "max_bytes": 6,
+    "jp": "してあげるよ",
+    "en": "is it!"
+  },
+  {
+    "offset": "0x10506D",
+    "max_bytes": 8,
+    "jp": "オレの かちだな",
+    "en": "My win."
+  },
+  {
+    "offset": "0x105077",
+    "max_bytes": 6,
+    "jp": "かくごしな!",
+    "en": "Ready!"
+  },
+  {
+    "offset": "0x105087",
+    "max_bytes": 3,
+    "jp": "ヘケケ",
+    "en": "Kek"
+  },
+  {
+    "offset": "0x10508C",
+    "max_bytes": 10,
+    "jp": "アタイの かちか?!",
+    "en": "My win?!"
+  },
+  {
+    "offset": "0x1050A0",
+    "max_bytes": 4,
+    "jp": "そろそろ",
+    "en": "Time"
+  },
+  {
+    "offset": "0x1050A6",
+    "max_bytes": 9,
+    "jp": "おわりにしましょう",
+    "en": "to end it"
+  },
+  {
+    "offset": "0x1050B9",
+    "max_bytes": 4,
+    "jp": "とどめを",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x1050BF",
+    "max_bytes": 7,
+    "jp": "さしてくれよう",
+    "en": "end it!"
+  },
+  {
+    "offset": "0x1050D0",
+    "max_bytes": 11,
+    "jp": "わたしの かちかしら?",
+    "en": "Did I win?"
+  },
+  {
+    "offset": "0x1050E5",
+    "max_bytes": 10,
+    "jp": "いっきに トドメだ!",
+    "en": "Finish it!"
+  },
+  {
+    "offset": "0x1050F9",
+    "max_bytes": 6,
+    "jp": "オホホホホホ",
+    "en": "Ohoho!"
+  },
+  {
+    "offset": "0x105101",
+    "max_bytes": 9,
+    "jp": "これで おわりだわ",
+    "en": "It's over"
+  },
+  {
+    "offset": "0x105114",
+    "max_bytes": 3,
+    "jp": "これで",
+    "en": "The"
+  },
+  {
+    "offset": "0x105119",
+    "max_bytes": 4,
+    "jp": "おわりね",
+    "en": "end!"
+  },
+  {
+    "offset": "0x10511F",
+    "max_bytes": 7,
+    "jp": "はひょひょー!",
+    "en": "Hyohyo!"
+  },
+  {
+    "offset": "0x105130",
+    "max_bytes": 10,
+    "jp": "おまえの めいうんも",
+    "en": "Your fate"
+  },
+  {
+    "offset": "0x10513C",
+    "max_bytes": 9,
+    "jp": "ここまでの ようだ",
+    "en": "ends here"
+  },
+  {
+    "offset": "0x105247",
+    "max_bytes": 13,
+    "jp": "オレの ナカマをみてみな!",
+    "en": "See my demon!"
+  },
+  {
+    "offset": "0x105326",
+    "max_bytes": 7,
+    "jp": "キタキタキター",
+    "en": "Yes!!"
+  },
+  {
+    "offset": "0x10532F",
+    "max_bytes": 6,
+    "jp": "このナカマで",
+    "en": "Demon!"
+  },
+  {
+    "offset": "0x105407",
+    "max_bytes": 5,
+    "jp": "ほんじつの",
+    "en": "Our"
+  },
+  {
+    "offset": "0x10540E",
+    "max_bytes": 9,
+    "jp": "メインディッシュで",
+    "en": "main dish"
+  },
+  {
+    "offset": "0x105419",
+    "max_bytes": 5,
+    "jp": "ございます",
+    "en": "here!"
+  },
+  {
+    "offset": "0x105502",
+    "max_bytes": 5,
+    "jp": "このナカマ",
+    "en": "Can u"
+  },
+  {
+    "offset": "0x105509",
+    "max_bytes": 12,
+    "jp": "おまえに とめられるか?",
+    "en": "stop my dmn?"
+  },
+  {
+    "offset": "0x1055F9",
+    "max_bytes": 6,
+    "jp": "このナカマを",
+    "en": "Beat"
+  },
+  {
+    "offset": "0x105601",
+    "max_bytes": 6,
+    "jp": "たおせるか!",
+    "en": "this?!"
+  },
+  {
+    "offset": "0x1057B5",
+    "max_bytes": 8,
+    "jp": "おまえの チカラ",
+    "en": "This'll"
+  },
+  {
+    "offset": "0x1057BF",
+    "max_bytes": 12,
+    "jp": "これで ためしてくれよう",
+    "en": "test ur pwr!"
+  },
+  {
+    "offset": "0x105885",
+    "max_bytes": 11,
+    "jp": "<D3>ほしのすなどけい<D4>は",
+    "en": "\"StarSand\""
+  },
+  {
+    "offset": "0x10589A",
+    "max_bytes": 10,
+    "jp": "<D3>ピクシーナイフ<D4>は",
+    "en": "\"PixieKnf\""
+  },
+  {
+    "offset": "0x1058AE",
+    "max_bytes": 11,
+    "jp": "<D3>ヤクシャのかめん<D4>は",
+    "en": "\"YakshaMk\""
+  },
+  {
+    "offset": "0x1058CF",
+    "max_bytes": 11,
+    "jp": "ハイランダーバトルでは",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x1058E4",
+    "max_bytes": 9,
+    "jp": "きんしカードじゃん",
+    "en": "banned!"
+  },
+  {
+    "offset": "0x1058F0",
+    "max_bytes": 4,
+    "jp": "ダメだよ",
+    "en": "Nope"
+  },
+  {
+    "offset": "0x1058F6",
+    "max_bytes": 11,
+    "jp": "バトルは おしまいだよ",
+    "en": "Duel's over"
+  },
+  {
+    "offset": "0x105912",
+    "max_bytes": 11,
+    "jp": "きんしカードですのよ!",
+    "en": "banned!"
+  },
+  {
+    "offset": "0x105920",
+    "max_bytes": 6,
+    "jp": "このバトルは",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x105928",
+    "max_bytes": 8,
+    "jp": "むこう ですわよ",
+    "en": "is void!"
+  },
+  {
+    "offset": "0x105941",
+    "max_bytes": 8,
+    "jp": "きんしカードだよ",
+    "en": "banned!"
+  },
+  {
+    "offset": "0x10594C",
+    "max_bytes": 6,
+    "jp": "そんなことも",
+    "en": "Didn't"
+  },
+  {
+    "offset": "0x105954",
+    "max_bytes": 6,
+    "jp": "しらないの?",
+    "en": "know?"
+  },
+  {
+    "offset": "0x10595C",
+    "max_bytes": 10,
+    "jp": "バトルは おしまいよ",
+    "en": "Duel over!"
+  },
+  {
+    "offset": "0x1059BC",
+    "max_bytes": 10,
+    "jp": "アタックしちゃおっと",
+    "en": "Attacking!"
+  },
+  {
+    "offset": "0x1059D0",
+    "max_bytes": 6,
+    "jp": "アタックだ!",
+    "en": "Attack"
+  },
+  {
+    "offset": "0x1059E0",
+    "max_bytes": 4,
+    "jp": "ヘケケッ",
+    "en": "Kek!"
+  },
+  {
+    "offset": "0x1059E6",
+    "max_bytes": 9,
+    "jp": "アタックだっち!!",
+    "en": "Attack!!"
+  },
+  {
+    "offset": "0x1059F9",
+    "max_bytes": 5,
+    "jp": "アタックで",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x105A00",
+    "max_bytes": 5,
+    "jp": "ございます",
+    "en": "atk!"
+  },
+  {
+    "offset": "0x105A0F",
+    "max_bytes": 10,
+    "jp": "アタックに まいるぞ",
+    "en": "I attack!"
+  },
+  {
+    "offset": "0x105A23",
+    "max_bytes": 9,
+    "jp": "アタックするわよ!",
+    "en": "Attack!"
+  },
+  {
+    "offset": "0x105A36",
+    "max_bytes": 8,
+    "jp": "アタックするぞ!",
+    "en": "Attack!"
+  },
+  {
+    "offset": "0x105A48",
+    "max_bytes": 4,
+    "jp": "オホホホ",
+    "en": "Oho!"
+  },
+  {
+    "offset": "0x105A4E",
+    "max_bytes": 7,
+    "jp": "アタックですわ",
+    "en": "Attack!"
+  },
+  {
+    "offset": "0x105A79",
+    "max_bytes": 7,
+    "jp": "アタックするぞ",
+    "en": "Attack!"
+  },
+  {
+    "offset": "0x105AAC",
+    "max_bytes": 12,
+    "jp": "え? わたしがまけたの?",
+    "en": "Huh? I lost?"
+  },
+  {
+    "offset": "0x105ABA",
+    "max_bytes": 5,
+    "jp": "うそー!!",
+    "en": "Lies!"
+  },
+  {
+    "offset": "0x105AC1",
+    "max_bytes": 10,
+    "jp": "しんじらんなーい!!",
+    "en": "No way!!"
+  },
+  {
+    "offset": "0x105AD5",
+    "max_bytes": 10,
+    "jp": "オレが まけるなんて",
+    "en": "Me, lose?!"
+  },
+  {
+    "offset": "0x105AE1",
+    "max_bytes": 10,
+    "jp": "なんて ニンゲンだ!",
+    "en": "A human?!"
+  },
+  {
+    "offset": "0x105AF5",
+    "max_bytes": 9,
+    "jp": "まけちったぜ・・・",
+    "en": "I lost..."
+  },
+  {
+    "offset": "0x105B08",
+    "max_bytes": 10,
+    "jp": "りょうりたいけつなら",
+    "en": "At cooking"
+  },
+  {
+    "offset": "0x105B14",
+    "max_bytes": 11,
+    "jp": "まけないのですが・・・",
+    "en": "I'd win..."
+  },
+  {
+    "offset": "0x105B29",
+    "max_bytes": 4,
+    "jp": "おまえに",
+    "en": "Lady"
+  },
+  {
+    "offset": "0x105B2F",
+    "max_bytes": 10,
+    "jp": "しょうりの めがみが",
+    "en": "Victory"
+  },
+  {
+    "offset": "0x105B3B",
+    "max_bytes": 9,
+    "jp": "ほほえんだようだな",
+    "en": "favors u."
+  },
+  {
+    "offset": "0x105B4E",
+    "max_bytes": 5,
+    "jp": "うっそーん",
+    "en": "No..."
+  },
+  {
+    "offset": "0x105B55",
+    "max_bytes": 8,
+    "jp": "まけちゃったわー",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x105B67",
+    "max_bytes": 9,
+    "jp": "オレのまけだ・・・",
+    "en": "I lost..."
+  },
+  {
+    "offset": "0x105B72",
+    "max_bytes": 11,
+    "jp": "だが こんどあうときは",
+    "en": "Next time,"
+  },
+  {
+    "offset": "0x105B7F",
+    "max_bytes": 9,
+    "jp": "そうはいかんぞ!!",
+    "en": "I'll win!"
+  },
+  {
+    "offset": "0x105B92",
+    "max_bytes": 5,
+    "jp": "・・・・・",
+    "en": "....."
+  },
+  {
+    "offset": "0x105B99",
+    "max_bytes": 7,
+    "jp": "あんたなんかに",
+    "en": "To you,"
+  },
+  {
+    "offset": "0x105BA2",
+    "max_bytes": 11,
+    "jp": "あんたなんかに・・・・",
+    "en": "to you...."
+  },
+  {
+    "offset": "0x105BB7",
+    "max_bytes": 6,
+    "jp": "くぬぅぅう!",
+    "en": "Grrgh!"
+  },
+  {
+    "offset": "0x105BBF",
+    "max_bytes": 8,
+    "jp": "くやしいねー!!",
+    "en": "So mad!!"
+  },
+  {
+    "offset": "0x105BD1",
+    "max_bytes": 8,
+    "jp": "はいぼくも また",
+    "en": "Defeat"
+  },
+  {
+    "offset": "0x105BDB",
+    "max_bytes": 9,
+    "jp": "これ すべてラーの",
+    "en": "is Ra's"
+  },
+  {
+    "offset": "0x105BE6",
+    "max_bytes": 7,
+    "jp": "ごいしか・・・",
+    "en": "will..?"
+  },
+  {
+    "offset": "0x105C00",
+    "max_bytes": 7,
+    "jp": "ちょろいもんね",
+    "en": "Easy!"
+  },
+  {
+    "offset": "0x105C09",
+    "max_bytes": 11,
+    "jp": "あんたじゃ かてないよ",
+    "en": "U can't win"
+  },
+  {
+    "offset": "0x105C1E",
+    "max_bytes": 10,
+    "jp": "えいえんの ねむりに",
+    "en": "I'd give"
+  },
+  {
+    "offset": "0x105C2A",
+    "max_bytes": 9,
+    "jp": "つかせて やっても",
+    "en": "u eternal"
+  },
+  {
+    "offset": "0x105C35",
+    "max_bytes": 8,
+    "jp": "よかったんだぜ!",
+    "en": "sleep!"
+  },
+  {
+    "offset": "0x105C47",
+    "max_bytes": 9,
+    "jp": "カッタ カッター!",
+    "en": "Won! Won!"
+  },
+  {
+    "offset": "0x105C52",
+    "max_bytes": 11,
+    "jp": "おまえ よわっちぃなぁ",
+    "en": "U're weak!"
+  },
+  {
+    "offset": "0x105C67",
+    "max_bytes": 12,
+    "jp": "たわいのない ひとですね",
+    "en": "You're weak."
+  },
+  {
+    "offset": "0x105C75",
+    "max_bytes": 11,
+    "jp": "わたしに かてないのは",
+    "en": "Of course u"
+  },
+  {
+    "offset": "0x105C82",
+    "max_bytes": 10,
+    "jp": "しかたのないことです",
+    "en": "can't win."
+  },
+  {
+    "offset": "0x105C96",
+    "max_bytes": 12,
+    "jp": "ワレは しょうりのめがみ",
+    "en": "I am Victory"
+  },
+  {
+    "offset": "0x105CA4",
+    "max_bytes": 12,
+    "jp": "そのていどの チカラでは",
+    "en": "That power"
+  },
+  {
+    "offset": "0x105CB2",
+    "max_bytes": 9,
+    "jp": "ワレには かてぬぞ",
+    "en": "can't win"
+  },
+  {
+    "offset": "0x105CC5",
+    "max_bytes": 4,
+    "jp": "あららら",
+    "en": "Oops"
+  },
+  {
+    "offset": "0x105CCB",
+    "max_bytes": 7,
+    "jp": "かっちゃったわ",
+    "en": "I won!"
+  },
+  {
+    "offset": "0x105CDC",
+    "max_bytes": 9,
+    "jp": "オマエは まだまだ",
+    "en": "You will"
+  },
+  {
+    "offset": "0x105CE7",
+    "max_bytes": 5,
+    "jp": "つよくなる",
+    "en": "grow!"
+  },
+  {
+    "offset": "0x105CEE",
+    "max_bytes": 12,
+    "jp": "いつでも かかってこい!",
+    "en": "Come anytime"
+  },
+  {
+    "offset": "0x105D04",
+    "max_bytes": 6,
+    "jp": "オホホホホホ",
+    "en": "Ohoho!"
+  },
+  {
+    "offset": "0x105D0C",
+    "max_bytes": 8,
+    "jp": "ごめん あそばせ",
+    "en": "Pardon!"
+  },
+  {
+    "offset": "0x105D16",
+    "max_bytes": 7,
+    "jp": "ホーホッホッホ",
+    "en": "Hohoho!"
+  },
+  {
+    "offset": "0x105D27",
+    "max_bytes": 9,
+    "jp": "ドリルハンニャさま",
+    "en": "D.Hannya!"
+  },
+  {
+    "offset": "0x105D3A",
+    "max_bytes": 10,
+    "jp": "はひょひょひょー!!",
+    "en": "Hahyohyo!!"
+  },
+  {
+    "offset": "0x105D4E",
+    "max_bytes": 8,
+    "jp": "フフフ きさまを",
+    "en": "Heh, I'd"
+  },
+  {
+    "offset": "0x105D58",
+    "max_bytes": 8,
+    "jp": "しんりのはかりに",
+    "en": "weigh u"
+  },
+  {
+    "offset": "0x105D62",
+    "max_bytes": 10,
+    "jp": "かけても よいのだぞ",
+    "en": "on Scales!"
+  },
+  {
+    "offset": "0x105E4C",
+    "max_bytes": 10,
+    "jp": "わはははははははっ!",
+    "en": "Wahahaha!"
+  }
+]

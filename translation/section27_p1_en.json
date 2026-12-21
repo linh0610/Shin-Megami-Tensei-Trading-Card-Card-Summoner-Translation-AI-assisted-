@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0E5D1B",
+    "max_bytes": 11,
+    "jp": "さっき ミドリちゃんに",
+    "en": "Vs. Midori"
+  },
+  {
+    "offset": "0x0E5D34",
+    "max_bytes": 9,
+    "jp": "ねえねえ やっぱり",
+    "en": "Hey, does"
+  },
+  {
+    "offset": "0x0E5D3F",
+    "max_bytes": 10,
+    "jp": "まけると くやしい?",
+    "en": "loss hurt?"
+  },
+  {
+    "offset": "0x0E5D4B",
+    "max_bytes": 7,
+    "jp": "なら あたしと",
+    "en": "Then"
+  },
+  {
+    "offset": "0x0E5D54",
+    "max_bytes": 8,
+    "jp": "バトルやろうよ?",
+    "en": "duel me?"
+  },
+  {
+    "offset": "0x0E5D73",
+    "max_bytes": 11,
+    "jp": "さっき ミドリちゃんに",
+    "en": "Vs. Midori"
+  },
+  {
+    "offset": "0x0E5D8C",
+    "max_bytes": 9,
+    "jp": "ねえねえ やっぱり",
+    "en": "Hey, want"
+  },
+  {
+    "offset": "0x0E5D97",
+    "max_bytes": 13,
+    "jp": "2000マッカ ほしいの?",
+    "en": "2000 Macca?"
+  },
+  {
+    "offset": "0x0E5DA6",
+    "max_bytes": 7,
+    "jp": "なら あたしと",
+    "en": "Then"
+  },
+  {
+    "offset": "0x0E5DAF",
+    "max_bytes": 8,
+    "jp": "バトルやろうよ?",
+    "en": "duel me?"
+  },
+  {
+    "offset": "0x0E5DBD",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E5DC5",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E5DEF",
+    "max_bytes": 7,
+    "jp": "えー なんでー",
+    "en": "Aw why?"
+  },
+  {
+    "offset": "0x0E5DF8",
+    "max_bytes": 5,
+    "jp": "やろーよー",
+    "en": "Duel!"
+  },
+  {
+    "offset": "0x0E5E20",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0E5E2D",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0E5E59",
+    "max_bytes": 9,
+    "jp": "たのしく やろーね",
+    "en": "Have fun!"
+  },
+  {
+    "offset": "0x0E5EA7",
+    "max_bytes": 7,
+    "jp": "えー まけたー",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x0E5EB0",
+    "max_bytes": 8,
+    "jp": "ちょーむかつくー",
+    "en": "So mad!"
+  },
+  {
+    "offset": "0x0E5EC6",
+    "max_bytes": 5,
+    "jp": "うほほーい",
+    "en": "Wahoo"
+  },
+  {
+    "offset": "0x0E5ECD",
+    "max_bytes": 9,
+    "jp": "あたしも なかなか",
+    "en": "I'm good!"
+  },
+  {
+    "offset": "0x0E5EEA",
+    "max_bytes": 6,
+    "jp": "ツトムくん?",
+    "en": "Tsu?"
+  },
+  {
+    "offset": "0x0E5F06",
+    "max_bytes": 7,
+    "jp": "・・・ふんふん",
+    "en": "...Hmm."
+  },
+  {
+    "offset": "0x0E5F0F",
+    "max_bytes": 11,
+    "jp": "なーるほど・ざ・・・・",
+    "en": "I see, so.."
+  },
+  {
+    "offset": "0x0E5F1C",
+    "max_bytes": 13,
+    "jp": "いやいや あれがこうで・・",
+    "en": "No, that's..."
+  },
+  {
+    "offset": "0x0E5F57",
+    "max_bytes": 10,
+    "jp": "オレさまの ことか?",
+    "en": "About me?"
+  },
+  {
+    "offset": "0x0E5F63",
+    "max_bytes": 8,
+    "jp": "ハハハハハ・・・",
+    "en": "Haha..."
+  },
+  {
+    "offset": "0x0E5F6D",
+    "max_bytes": 11,
+    "jp": "まあ きにしないでくれ",
+    "en": "Never mind."
+  },
+  {
+    "offset": "0x0E5FAC",
+    "max_bytes": 6,
+    "jp": "ツトムくんは",
+    "en": "Tsu"
+  },
+  {
+    "offset": "0x0E5FB4",
+    "max_bytes": 11,
+    "jp": "1せんめ かってるって",
+    "en": "said he won"
+  },
+  {
+    "offset": "0x0E5FC1",
+    "max_bytes": 5,
+    "jp": "いってたよ",
+    "en": "Rd 1."
+  },
+  {
+    "offset": "0x0E5FF1",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E5FF7",
+    "max_bytes": 4,
+    "jp": "でばんよ",
+    "en": "turn"
+  },
+  {
+    "offset": "0x0E5FFD",
+    "max_bytes": 10,
+    "jp": "じゅんびが できたら",
+    "en": "When ready"
+  },
+  {
+    "offset": "0x0E6009",
+    "max_bytes": 11,
+    "jp": "デュエルルームにきてね",
+    "en": "to Duel Rm!"
+  },
+  {
+    "offset": "0x0E603A",
+    "max_bytes": 8,
+    "jp": "2000マッカは",
+    "en": "2000 Mc"
+  },
+  {
+    "offset": "0x0E6044",
+    "max_bytes": 4,
+    "jp": "ぜったい",
+    "en": "sure"
+  },
+  {
+    "offset": "0x0E60A4",
+    "max_bytes": 8,
+    "jp": "2000マッカは",
+    "en": "2000 Mc"
+  },
+  {
+    "offset": "0x0E60AE",
+    "max_bytes": 4,
+    "jp": "ぜったい",
+    "en": "sure"
+  },
+  {
+    "offset": "0x0E6106",
+    "max_bytes": 5,
+    "jp": "ミスター<PLAYER>",
+    "en": "Mr. <PLAYER>"
+  },
+  {
+    "offset": "0x0E610D",
+    "max_bytes": 12,
+    "jp": "2レンパイ ヨワイヨワイ",
+    "en": "Lost 2! Weak"
+  },
+  {
+    "offset": "0x0E611B",
+    "max_bytes": 10,
+    "jp": "デモ ミーハ バカニ",
+    "en": "But me no"
+  },
+  {
+    "offset": "0x0E6127",
+    "max_bytes": 5,
+    "jp": "シマセーン",
+    "en": "mock!"
+  },
+  {
+    "offset": "0x0E612F",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "We duel!"
+  },
+  {
+    "offset": "0x0E614C",
+    "max_bytes": 5,
+    "jp": "ミスター<PLAYER>",
+    "en": "Mr. <PLAYER>"
+  },
+  {
+    "offset": "0x0E6153",
+    "max_bytes": 10,
+    "jp": "マダ 2000マッカ",
+    "en": "2000 Macca"
+  },
+  {
+    "offset": "0x0E615F",
+    "max_bytes": 10,
+    "jp": "ゲット デキルカーモ",
+    "en": "maybe get?"
+  },
+  {
+    "offset": "0x0E616C",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "We duel!"
+  },
+  {
+    "offset": "0x0E6183",
+    "max_bytes": 5,
+    "jp": "ミスター<PLAYER>",
+    "en": "Mr. <PLAYER>"
+  },
+  {
+    "offset": "0x0E618A",
+    "max_bytes": 7,
+    "jp": "ツヨイ ツヨイ",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0E6193",
+    "max_bytes": 10,
+    "jp": "デモ ミーハ アエテ",
+    "en": "But I dare"
+  },
+  {
+    "offset": "0x0E619F",
+    "max_bytes": 10,
+    "jp": "チャレンジ シマース",
+    "en": "challenge!"
+  },
+  {
+    "offset": "0x0E61AC",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "We duel!"
+  },
+  {
+    "offset": "0x0E61BB",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E61C3",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E61ED",
+    "max_bytes": 4,
+    "jp": "オーノー",
+    "en": "Ohno"
+  },
+  {
+    "offset": "0x0E61F3",
+    "max_bytes": 8,
+    "jp": "ユーハ ソレデモ",
+    "en": "Are you"
+  },
+  {
+    "offset": "0x0E61FD",
+    "max_bytes": 7,
+    "jp": "オトコデスカー",
+    "en": "a man?!"
+  },
+  {
+    "offset": "0x0E6227",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0E6234",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0E6260",
+    "max_bytes": 4,
+    "jp": "オーケー",
+    "en": "Okay"
+  },
+  {
+    "offset": "0x0E6266",
+    "max_bytes": 8,
+    "jp": "レッツ ファイト",
+    "en": "Fight!"
+  },
+  {
+    "offset": "0x0E62B3",
+    "max_bytes": 6,
+    "jp": "オーマイガー",
+    "en": "Oh my!"
+  },
+  {
+    "offset": "0x0E62BB",
+    "max_bytes": 6,
+    "jp": "マケマシター",
+    "en": "I lost"
+  },
+  {
+    "offset": "0x0E62CF",
+    "max_bytes": 4,
+    "jp": "ドウデス",
+    "en": "How?"
+  },
+  {
+    "offset": "0x0E62D5",
+    "max_bytes": 3,
+    "jp": "ミーハ",
+    "en": "I'm"
+  },
+  {
+    "offset": "0x0E62DA",
+    "max_bytes": 11,
+    "jp": "ナカナカ ツヨイデスヨ",
+    "en": "quite good!"
+  },
+  {
+    "offset": "0x0E62F0",
+    "max_bytes": 8,
+    "jp": "ヘイ! ツトム!",
+    "en": "Hey Tsu!"
+  },
+  {
+    "offset": "0x0E62FA",
+    "max_bytes": 8,
+    "jp": "ナニシテマスカ?",
+    "en": "What up?"
+  },
+  {
+    "offset": "0x0E630D",
+    "max_bytes": 7,
+    "jp": "・・・ほうほう",
+    "en": "...Aha."
+  },
+  {
+    "offset": "0x0E6316",
+    "max_bytes": 12,
+    "jp": "あんなゾクセイの・・・・",
+    "en": "That Align.."
+  },
+  {
+    "offset": "0x0E6324",
+    "max_bytes": 12,
+    "jp": "そんなカードを・・・・・",
+    "en": "That card..."
+  },
+  {
+    "offset": "0x0E635E",
+    "max_bytes": 9,
+    "jp": "オレさまのことか?",
+    "en": "About me?"
+  },
+  {
+    "offset": "0x0E6369",
+    "max_bytes": 8,
+    "jp": "ハハハハハ・・・",
+    "en": "Haha..."
+  },
+  {
+    "offset": "0x0E6373",
+    "max_bytes": 12,
+    "jp": "ハーワーユー サンキュー",
+    "en": "How ru? Thx!"
+  },
+  {
+    "offset": "0x0E6381",
+    "max_bytes": 9,
+    "jp": "え・・・・グッバイ",
+    "en": "Uh.. Bye!"
+  },
+  {
+    "offset": "0x0E63B3",
+    "max_bytes": 11,
+    "jp": "イッパイ ヘンナヒトネ",
+    "en": "Weird guy!"
+  },
+  {
+    "offset": "0x0E63C0",
+    "max_bytes": 7,
+    "jp": "デモ ツトムハ",
+    "en": "But Tsu"
+  },
+  {
+    "offset": "0x0E63C9",
+    "max_bytes": 13,
+    "jp": "2レンショウ ダッタデース",
+    "en": "has 2 wins!"
+  },
+  {
+    "offset": "0x0E6401",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0E6407",
+    "max_bytes": 4,
+    "jp": "でばんよ",
+    "en": "turn"
+  },
+  {
+    "offset": "0x0E640D",
+    "max_bytes": 10,
+    "jp": "じゅんびが できたら",
+    "en": "When ready"
+  },
+  {
+    "offset": "0x0E6419",
+    "max_bytes": 11,
+    "jp": "デュエルルームにきてね",
+    "en": "to Duel Rm!"
+  },
+  {
+    "offset": "0x0E6452",
+    "max_bytes": 11,
+    "jp": "ユーハ 2000マッカ",
+    "en": "You 2000 Mc"
+  },
+  {
+    "offset": "0x0E645F",
+    "max_bytes": 10,
+    "jp": "ゲット デキマセーン",
+    "en": "can't get!"
+  },
+  {
+    "offset": "0x0E646B",
+    "max_bytes": 8,
+    "jp": "デモ サイゴマデ",
+    "en": "But duel"
+  },
+  {
+    "offset": "0x0E6475",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "till end!"
+  },
+  {
+    "offset": "0x0E649C",
+    "max_bytes": 8,
+    "jp": "2000マッカハ",
+    "en": "2000 Mc,"
+  },
+  {
+    "offset": "0x0E64A6",
+    "max_bytes": 10,
+    "jp": "ミーガ モライマース",
+    "en": "I take it!"
+  },
+  {
+    "offset": "0x0E650D",
+    "max_bytes": 11,
+    "jp": "ユーハ 2000マッカ",
+    "en": "You 2000 Mc"
+  },
+  {
+    "offset": "0x0E651A",
+    "max_bytes": 10,
+    "jp": "ゲット デキマセーン",
+    "en": "can't get!"
+  },
+  {
+    "offset": "0x0E6526",
+    "max_bytes": 8,
+    "jp": "デモ サイゴマデ",
+    "en": "But duel"
+  },
+  {
+    "offset": "0x0E6530",
+    "max_bytes": 9,
+    "jp": "バトル スルデース",
+    "en": "till end!"
+  },
+  {
+    "offset": "0x0E6554",
+    "max_bytes": 8,
+    "jp": "2000マッカハ",
+    "en": "2000 Mc,"
+  },
+  {
+    "offset": "0x0E655E",
+    "max_bytes": 10,
+    "jp": "ミーガ モライマース",
+    "en": "I take it!"
+  },
+  {
+    "offset": "0x0E65A5",
+    "max_bytes": 8,
+    "jp": "オイラとバトル?",
+    "en": "Duel me?"
+  },
+  {
+    "offset": "0x0E65B8",
+    "max_bytes": 7,
+    "jp": "また こんどな",
+    "en": "Later!"
+  },
+  {
+    "offset": "0x0E6630",
+    "max_bytes": 10,
+    "jp": "オイラとバトルする?",
+    "en": "Duel me?"
+  },
+  {
+    "offset": "0x0E6644",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E664C",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E6676",
+    "max_bytes": 3,
+    "jp": "べつに",
+    "en": "Meh"
+  },
+  {
+    "offset": "0x0E667B",
+    "max_bytes": 4,
+    "jp": "オイラは",
+    "en": "I'm"
+  },
+  {
+    "offset": "0x0E6681",
+    "max_bytes": 9,
+    "jp": "どっちだっていいよ",
+    "en": "ok either"
+  },
+  {
+    "offset": "0x0E669D",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0E66AA",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0E66D6",
+    "max_bytes": 4,
+    "jp": "やっぱり",
+    "en": "Yep,"
+  },
+  {
+    "offset": "0x0E672B",
+    "max_bytes": 5,
+    "jp": "でも <PLAYER>は",
+    "en": "But <PLAYER>"
+  },
+  {
+    "offset": "0x0E6732",
+    "max_bytes": 10,
+    "jp": "なかなかつよいじゃん",
+    "en": "is strong!"
+  },
+  {
+    "offset": "0x0E675E",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0E6764",
+    "max_bytes": 10,
+    "jp": "まだまだ オイラには",
+    "en": "can't beat"
+  },
+  {
+    "offset": "0x0E6770",
+    "max_bytes": 5,
+    "jp": "かてないな",
+    "en": "me."
+  },
+  {
+    "offset": "0x0E6778",
+    "max_bytes": 9,
+    "jp": "キミが くるまえに",
+    "en": "Before u,"
+  },
+  {
+    "offset": "0x0E6783",
+    "max_bytes": 5,
+    "jp": "きたヤツは",
+    "en": "a guy"
+  },
+  {
+    "offset": "0x0E678A",
+    "max_bytes": 9,
+    "jp": "すごくつよかったよ",
+    "en": "was tough"
+  },
+  {
+    "offset": "0x0E67EB",
+    "max_bytes": 5,
+    "jp": "でも <PLAYER>は",
+    "en": "But <PLAYER>"
+  },
+  {
+    "offset": "0x0E67F2",
+    "max_bytes": 10,
+    "jp": "なかなかつよいじゃん",
+    "en": "is strong!"
+  },
+  {
+    "offset": "0x0E67FF",
+    "max_bytes": 8,
+    "jp": "でも ちょっぴり",
+    "en": "A little"
+  },
+  {
+    "offset": "0x0E688F",
+    "max_bytes": 7,
+    "jp": "また こんどな",
+    "en": "Later!"
+  },
+  {
+    "offset": "0x0E6901",
+    "max_bytes": 6,
+    "jp": "おってきたな",
+    "en": "Here?!"
+  },
+  {
+    "offset": "0x0E6909",
+    "max_bytes": 4,
+    "jp": "おやっ?",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0E690F",
+    "max_bytes": 10,
+    "jp": "ひとり たりないホー",
+    "en": "1 short,ho"
+  },
+  {
+    "offset": "0x0E691F",
+    "max_bytes": 8,
+    "jp": "どうでもいいホー",
+    "en": "So what!"
+  },
+  {
+    "offset": "0x0E6929",
+    "max_bytes": 8,
+    "jp": "おってきたことを",
+    "en": "You'll"
+  },
+  {
+    "offset": "0x0E6933",
+    "max_bytes": 11,
+    "jp": "こうかいさせてやるホー",
+    "en": "regret, ho!"
+  },
+  {
+    "offset": "0x0E6950",
+    "max_bytes": 10,
+    "jp": "また やってきたホー",
+    "en": "Back, ho!"
+  },
+  {
+    "offset": "0x0E6960",
+    "max_bytes": 9,
+    "jp": "こうで なくっちゃ",
+    "en": "Else it's"
+  },
+  {
+    "offset": "0x0E696B",
+    "max_bytes": 9,
+    "jp": "おもしろくないホー",
+    "en": "no fun,ho"
+  },
+  {
+    "offset": "0x0E6986",
+    "max_bytes": 4,
+    "jp": "こりずに",
+    "en": "Back"
+  },
+  {
+    "offset": "0x0E698C",
+    "max_bytes": 4,
+    "jp": "またまた",
+    "en": "to"
+  },
+  {
+    "offset": "0x0E6992",
+    "max_bytes": 9,
+    "jp": "やられに きたホー",
+    "en": "lose, ho!"
+  },
+  {
+    "offset": "0x0E69A1",
+    "max_bytes": 7,
+    "jp": "ケルベロスには",
+    "en": "Vs Cerb"
+  },
+  {
+    "offset": "0x0E69AA",
+    "max_bytes": 6,
+    "jp": "かてないのに",
+    "en": "can't"
+  },
+  {
+    "offset": "0x0E69B2",
+    "max_bytes": 7,
+    "jp": "ごくろうだホー",
+    "en": "win, ho"
+  },
+  {
+    "offset": "0x0E69F5",
+    "max_bytes": 5,
+    "jp": "こんかいの",
+    "en": "This"
+  },
+  {
+    "offset": "0x0E69FC",
+    "max_bytes": 4,
+    "jp": "あいては",
+    "en": "foe"
+  },
+  {
+    "offset": "0x0E6A02",
+    "max_bytes": 11,
+    "jp": "オイラたちじゃないホー",
+    "en": "isn't us,ho"
+  },
+  {
+    "offset": "0x0E6A13",
+    "max_bytes": 5,
+    "jp": "ネコマタが",
+    "en": "Neko"
+  },
+  {
+    "offset": "0x0E6A1A",
+    "max_bytes": 7,
+    "jp": "あいてするホー",
+    "en": "is, ho!"
+  },
+  {
+    "offset": "0x0E6A8F",
+    "max_bytes": 3,
+    "jp": "ふーん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0E6A94",
+    "max_bytes": 12,
+    "jp": "あんたとバトルするんだね",
+    "en": "You duel me?"
+  },
+  {
+    "offset": "0x0E6AA2",
+    "max_bytes": 8,
+    "jp": "たのしませてよね",
+    "en": "Amuse me"
+  },
+  {
+    "offset": "0x0E6AB8",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0E6AC0",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E6AE7",
+    "max_bytes": 3,
+    "jp": "ふーん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0E6AEC",
+    "max_bytes": 8,
+    "jp": "ようが ないなら",
+    "en": "No biz?"
+  },
+  {
+    "offset": "0x0E6AF6",
+    "max_bytes": 4,
+    "jp": "きえてよ",
+    "en": "Shoo"
+  },
+  {
+    "offset": "0x0E6B10",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0E6B1D",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0E6B49",
+    "max_bytes": 4,
+    "jp": "きゃはっ",
+    "en": "Kya!"
+  },
+  {
+    "offset": "0x0E6B4F",
+    "max_bytes": 8,
+    "jp": "あんた ホンキ?",
+    "en": "Serious?"
+  }
+]

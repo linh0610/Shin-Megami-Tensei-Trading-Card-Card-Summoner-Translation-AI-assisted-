@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0F55D6",
+    "max_bytes": 6,
+    "jp": "たりないから",
+    "en": "short,"
+  },
+  {
+    "offset": "0x0F55DE",
+    "max_bytes": 11,
+    "jp": "しょうかん できないわ",
+    "en": "no summon!"
+  },
+  {
+    "offset": "0x0F5606",
+    "max_bytes": 12,
+    "jp": "まだなんにもしていないわ",
+    "en": "Did nothing!"
+  },
+  {
+    "offset": "0x0F5627",
+    "max_bytes": 11,
+    "jp": "アタックにいけるときは",
+    "en": "If you can"
+  },
+  {
+    "offset": "0x0F5634",
+    "max_bytes": 12,
+    "jp": "アタックにいっておくのが",
+    "en": "attack, it's"
+  },
+  {
+    "offset": "0x0F5642",
+    "max_bytes": 4,
+    "jp": "きほんよ",
+    "en": "key!"
+  },
+  {
+    "offset": "0x0F566B",
+    "max_bytes": 8,
+    "jp": "ボクもアチェリを",
+    "en": "I'd draw"
+  },
+  {
+    "offset": "0x0F5675",
+    "max_bytes": 10,
+    "jp": "ドローしたいデフ・・",
+    "en": "Acheri.."
+  },
+  {
+    "offset": "0x0F568D",
+    "max_bytes": 10,
+    "jp": "しょうかん・・・デフ",
+    "en": "Summon..."
+  },
+  {
+    "offset": "0x0F56A7",
+    "max_bytes": 8,
+    "jp": "ナカマがいないと",
+    "en": "No ally,"
+  },
+  {
+    "offset": "0x0F56B1",
+    "max_bytes": 11,
+    "jp": "なんにも できないデフ",
+    "en": "can't act!"
+  },
+  {
+    "offset": "0x0F56BE",
+    "max_bytes": 10,
+    "jp": "ターンエンドするデフ",
+    "en": "End turn!"
+  },
+  {
+    "offset": "0x0F56ED",
+    "max_bytes": 5,
+    "jp": "こんかいも",
+    "en": "Use"
+  },
+  {
+    "offset": "0x0F56F4",
+    "max_bytes": 10,
+    "jp": "アチェリの<D3>アギ<D4>を",
+    "en": "Acheri Agi"
+  },
+  {
+    "offset": "0x0F5700",
+    "max_bytes": 8,
+    "jp": "つかってみようね",
+    "en": "again!"
+  },
+  {
+    "offset": "0x0F570B",
+    "max_bytes": 9,
+    "jp": "だれに つかうのか",
+    "en": "Pick who,"
+  },
+  {
+    "offset": "0x0F5716",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん が",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0F571D",
+    "max_bytes": 8,
+    "jp": "かんがえてみてね",
+    "en": "think!"
+  },
+  {
+    "offset": "0x0F5728",
+    "max_bytes": 6,
+    "jp": "まちがったら",
+    "en": "Wrong?"
+  },
+  {
+    "offset": "0x0F5730",
+    "max_bytes": 9,
+    "jp": "おしえてあげるから",
+    "en": "I'll help"
+  },
+  {
+    "offset": "0x0F5747",
+    "max_bytes": 3,
+    "jp": "ううっ",
+    "en": "Ugh"
+  },
+  {
+    "offset": "0x0F574C",
+    "max_bytes": 10,
+    "jp": "キョウツウ1ガタしか",
+    "en": "Common-1"
+  },
+  {
+    "offset": "0x0F5758",
+    "max_bytes": 5,
+    "jp": "いないデフ",
+    "en": "only!"
+  },
+  {
+    "offset": "0x0F575F",
+    "max_bytes": 8,
+    "jp": "ブロックするデフ",
+    "en": "I block!"
+  },
+  {
+    "offset": "0x0F57A0",
+    "max_bytes": 10,
+    "jp": "ドゥンは しょうかん",
+    "en": "Dullahan:"
+  },
+  {
+    "offset": "0x0F57AC",
+    "max_bytes": 4,
+    "jp": "しないで",
+    "en": "skip"
+  },
+  {
+    "offset": "0x0F57B2",
+    "max_bytes": 10,
+    "jp": "アチェリの<D3>アギ<D4>を",
+    "en": "Acheri's"
+  },
+  {
+    "offset": "0x0F57BF",
+    "max_bytes": 7,
+    "jp": "タイゾーくんの",
+    "en": "Agi on"
+  },
+  {
+    "offset": "0x0F57C8",
+    "max_bytes": 12,
+    "jp": "キキーモラに つかうのよ",
+    "en": "Taizo's Kiki"
+  },
+  {
+    "offset": "0x0F57FB",
+    "max_bytes": 11,
+    "jp": "だめよ そのナカマには",
+    "en": "No! It has"
+  },
+  {
+    "offset": "0x0F5808",
+    "max_bytes": 9,
+    "jp": "アタック いがいの",
+    "en": "another"
+  },
+  {
+    "offset": "0x0F5813",
+    "max_bytes": 13,
+    "jp": "つかいかたが あるじゃない",
+    "en": "use, not Atk!"
+  },
+  {
+    "offset": "0x0F5891",
+    "max_bytes": 7,
+    "jp": "そのナカマには",
+    "en": "That"
+  },
+  {
+    "offset": "0x0F589A",
+    "max_bytes": 11,
+    "jp": "もう アタックマークが",
+    "en": "has an Atk"
+  },
+  {
+    "offset": "0x0F58A7",
+    "max_bytes": 7,
+    "jp": "ついているわよ",
+    "en": "Mark!"
+  },
+  {
+    "offset": "0x0F58DA",
+    "max_bytes": 7,
+    "jp": "そのナカマには",
+    "en": "That"
+  },
+  {
+    "offset": "0x0F58E3",
+    "max_bytes": 11,
+    "jp": "もう アタックマークが",
+    "en": "has an Atk"
+  },
+  {
+    "offset": "0x0F58F0",
+    "max_bytes": 7,
+    "jp": "ついているわよ",
+    "en": "Mark!"
+  },
+  {
+    "offset": "0x0F591E",
+    "max_bytes": 11,
+    "jp": "いまは タイゾーくんに",
+    "en": "Taizo's not"
+  },
+  {
+    "offset": "0x0F592B",
+    "max_bytes": 11,
+    "jp": "つかうときじゃ ないと",
+    "en": "the target"
+  },
+  {
+    "offset": "0x0F5938",
+    "max_bytes": 5,
+    "jp": "おもうわよ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F594F",
+    "max_bytes": 11,
+    "jp": "その ナカマじゃないよ",
+    "en": "Wrong ally!"
+  },
+  {
+    "offset": "0x0F596C",
+    "max_bytes": 9,
+    "jp": "う,ううぅぅぅデフ",
+    "en": "U-ughhh.."
+  },
+  {
+    "offset": "0x0F599F",
+    "max_bytes": 4,
+    "jp": "これじゃ",
+    "en": "This"
+  },
+  {
+    "offset": "0x0F59A5",
+    "max_bytes": 12,
+    "jp": "しょうぶに ならないデフ",
+    "en": "is no match!"
+  },
+  {
+    "offset": "0x0F59D7",
+    "max_bytes": 10,
+    "jp": "ナカマを しょうかん",
+    "en": "Go summon"
+  },
+  {
+    "offset": "0x0F59E3",
+    "max_bytes": 3,
+    "jp": "してね",
+    "en": "one"
+  },
+  {
+    "offset": "0x0F59F8",
+    "max_bytes": 8,
+    "jp": "まだ アタックを",
+    "en": "Yet to"
+  },
+  {
+    "offset": "0x0F5A02",
+    "max_bytes": 7,
+    "jp": "していないわよ",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0F5A27",
+    "max_bytes": 11,
+    "jp": "アチェリの <D3>アギ<D4>を",
+    "en": "Acheri's"
+  },
+  {
+    "offset": "0x0F5A34",
+    "max_bytes": 6,
+    "jp": "つかわないと",
+    "en": "Agi!"
+  },
+  {
+    "offset": "0x0F5A3C",
+    "max_bytes": 8,
+    "jp": "もったいないわよ",
+    "en": "Use it!"
+  },
+  {
+    "offset": "0x0F5A62",
+    "max_bytes": 11,
+    "jp": "アタックにいけるときは",
+    "en": "If you can"
+  },
+  {
+    "offset": "0x0F5A6F",
+    "max_bytes": 12,
+    "jp": "アタックにいっておくのが",
+    "en": "attack, it's"
+  },
+  {
+    "offset": "0x0F5A7D",
+    "max_bytes": 4,
+    "jp": "きほんよ",
+    "en": "key!"
+  },
+  {
+    "offset": "0x0F5ABA",
+    "max_bytes": 9,
+    "jp": "アチェリ すっごく",
+    "en": "Acheri's"
+  },
+  {
+    "offset": "0x0F5AC5",
+    "max_bytes": 9,
+    "jp": "つよいデフ さきに",
+    "en": "strong! I"
+  },
+  {
+    "offset": "0x0F5AD0",
+    "max_bytes": 11,
+    "jp": "おしえてほしかったデフ",
+    "en": "wish I knew"
+  },
+  {
+    "offset": "0x0F5AE1",
+    "max_bytes": 7,
+    "jp": "だから きのう",
+    "en": "Told ya"
+  },
+  {
+    "offset": "0x0F5AEA",
+    "max_bytes": 9,
+    "jp": "おしえたじゃない!",
+    "en": "yest'day!"
+  },
+  {
+    "offset": "0x0F5B01",
+    "max_bytes": 8,
+    "jp": "やっとアチェリを",
+    "en": "Acheri!"
+  },
+  {
+    "offset": "0x0F5B16",
+    "max_bytes": 10,
+    "jp": "アチェリ しょうかん",
+    "en": "I can just"
+  },
+  {
+    "offset": "0x0F5B22",
+    "max_bytes": 11,
+    "jp": "するしか できないデフ",
+    "en": "call Acheri"
+  },
+  {
+    "offset": "0x0F5B49",
+    "max_bytes": 9,
+    "jp": "ターンエンド・・・",
+    "en": "End turn."
+  },
+  {
+    "offset": "0x0F5B70",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん の",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0F5B77",
+    "max_bytes": 12,
+    "jp": "アタックできる ナカマが",
+    "en": "can attack"
+  },
+  {
+    "offset": "0x0F5B85",
+    "max_bytes": 11,
+    "jp": "4たいも いるデフ・・",
+    "en": "w/ 4 allies"
+  },
+  {
+    "offset": "0x0F5B93",
+    "max_bytes": 13,
+    "jp": "ぜんぶで アタックにきたら",
+    "en": "If all hit,"
+  },
+  {
+    "offset": "0x0F5BA2",
+    "max_bytes": 5,
+    "jp": "ごうけいで",
+    "en": "it's"
+  },
+  {
+    "offset": "0x0F5BA9",
+    "max_bytes": 11,
+    "jp": "5ダメージデフね・・・",
+    "en": "5 damage..."
+  },
+  {
+    "offset": "0x0F5BBA",
+    "max_bytes": 10,
+    "jp": "・・? このターンに",
+    "en": "..? Even"
+  },
+  {
+    "offset": "0x0F5BC6",
+    "max_bytes": 12,
+    "jp": "ぜんぶで アタックしても",
+    "en": "if all hit,"
+  },
+  {
+    "offset": "0x0F5BD4",
+    "max_bytes": 8,
+    "jp": "4ダメージにしか",
+    "en": "only 4"
+  },
+  {
+    "offset": "0x0F5BDE",
+    "max_bytes": 6,
+    "jp": "ならないわよ",
+    "en": "dmg!"
+  },
+  {
+    "offset": "0x0F5BEA",
+    "max_bytes": 7,
+    "jp": "なんでデフか?",
+    "en": "Why?!"
+  },
+  {
+    "offset": "0x0F5C0F",
+    "max_bytes": 6,
+    "jp": "いるデフから",
+    "en": "so..."
+  },
+  {
+    "offset": "0x0F5C24",
+    "max_bytes": 9,
+    "jp": "5てんに なるデフ",
+    "en": "5 points!"
+  },
+  {
+    "offset": "0x0F5C33",
+    "max_bytes": 13,
+    "jp": "そうね たしかに 4たいで",
+    "en": "Yes, if 4"
+  },
+  {
+    "offset": "0x0F5C42",
+    "max_bytes": 7,
+    "jp": "アタックすれば",
+    "en": "attack,"
+  },
+  {
+    "offset": "0x0F5C4B",
+    "max_bytes": 6,
+    "jp": "そうなるわね",
+    "en": "true."
+  },
+  {
+    "offset": "0x0F5C54",
+    "max_bytes": 7,
+    "jp": "でも いちどに",
+    "en": "But"
+  },
+  {
+    "offset": "0x0F5C5D",
+    "max_bytes": 12,
+    "jp": "アタックできる ナカマは",
+    "en": "attackers"
+  },
+  {
+    "offset": "0x0F5C6B",
+    "max_bytes": 10,
+    "jp": "3たいまで でしょう",
+    "en": "cap at 3!"
+  },
+  {
+    "offset": "0x0F5C7B",
+    "max_bytes": 8,
+    "jp": "・・?・・・!!",
+    "en": "..?...!!"
+  },
+  {
+    "offset": "0x0F5C85",
+    "max_bytes": 8,
+    "jp": "そうだったデフ!",
+    "en": "Oh yeah!"
+  },
+  {
+    "offset": "0x0F5C8F",
+    "max_bytes": 12,
+    "jp": "アタックできる ナカマは",
+    "en": "Attackers"
+  },
+  {
+    "offset": "0x0F5C9D",
+    "max_bytes": 12,
+    "jp": "3たいまで だったデフ!",
+    "en": "cap at 3!"
+  },
+  {
+    "offset": "0x0F5CAC",
+    "max_bytes": 11,
+    "jp": "それなら このターンも",
+    "en": "Then I'll"
+  },
+  {
+    "offset": "0x0F5CB9",
+    "max_bytes": 10,
+    "jp": "なんとか なるデフね",
+    "en": "survive!"
+  },
+  {
+    "offset": "0x0F5CC6",
+    "max_bytes": 12,
+    "jp": "これで つぎのターンには",
+    "en": "Next turn,"
+  },
+  {
+    "offset": "0x0F5CD4",
+    "max_bytes": 7,
+    "jp": "せんぱいである",
+    "en": "your"
+  },
+  {
+    "offset": "0x0F5CDD",
+    "max_bytes": 10,
+    "jp": "ボクの じつりょくを",
+    "en": "senior'll"
+  },
+  {
+    "offset": "0x0F5CE9",
+    "max_bytes": 10,
+    "jp": "みせてあげられるデフ",
+    "en": "show you!"
+  },
+  {
+    "offset": "0x0F5CF9",
+    "max_bytes": 11,
+    "jp": "そうね つぎのターンに",
+    "en": "Sure, next"
+  },
+  {
+    "offset": "0x0F5D06",
+    "max_bytes": 10,
+    "jp": "なったら ぞんぶんに",
+    "en": "turn, go"
+  },
+  {
+    "offset": "0x0F5D12",
+    "max_bytes": 7,
+    "jp": "みせてあげてね",
+    "en": "all out"
+  },
+  {
+    "offset": "0x0F5D22",
+    "max_bytes": 12,
+    "jp": "タイゾーくんの ターンに",
+    "en": "Before Taizo"
+  },
+  {
+    "offset": "0x0F5D30",
+    "max_bytes": 5,
+    "jp": "なるまえに",
+    "en": "goes,"
+  },
+  {
+    "offset": "0x0F5D38",
+    "max_bytes": 6,
+    "jp": "このターンで",
+    "en": "let's"
+  },
+  {
+    "offset": "0x0F5D40",
+    "max_bytes": 6,
+    "jp": "けっちゃくを",
+    "en": "finish"
+  },
+  {
+    "offset": "0x0F5D48",
+    "max_bytes": 8,
+    "jp": "つけちゃおうかな",
+    "en": "it now!"
+  },
+  {
+    "offset": "0x0F5D52",
+    "max_bytes": 5,
+    "jp": "ね <PLAYER>くん",
+    "en": "ok <PLAYER>?"
+  },
+  {
+    "offset": "0x0F5D68",
+    "max_bytes": 11,
+    "jp": "これじゃ どうやっても",
+    "en": "Either way"
+  },
+  {
+    "offset": "0x0F5D75",
+    "max_bytes": 8,
+    "jp": "まけデフ・・・・",
+    "en": "I lose.."
+  },
+  {
+    "offset": "0x0F5D9B",
+    "max_bytes": 12,
+    "jp": "ドゥンの しょうかんには",
+    "en": "Dullahan"
+  },
+  {
+    "offset": "0x0F5DC3",
+    "max_bytes": 12,
+    "jp": "つかったほうが いいわよ",
+    "en": "is better!"
+  },
+  {
+    "offset": "0x0F5E2B",
+    "max_bytes": 11,
+    "jp": "アチェリの <D3>アギ<D4>を",
+    "en": "Acheri's"
+  },
+  {
+    "offset": "0x0F5E38",
+    "max_bytes": 6,
+    "jp": "つかわないと",
+    "en": "Agi!"
+  },
+  {
+    "offset": "0x0F5E40",
+    "max_bytes": 7,
+    "jp": "もったいないわ",
+    "en": "Use it!"
+  },
+  {
+    "offset": "0x0F5E76",
+    "max_bytes": 3,
+    "jp": "アギで",
+    "en": "Hit"
+  },
+  {
+    "offset": "0x0F5E7B",
+    "max_bytes": 7,
+    "jp": "タイゾーくんを",
+    "en": "Taizo"
+  },
+  {
+    "offset": "0x0F5E84",
+    "max_bytes": 9,
+    "jp": "ねらってもいいわね",
+    "en": "with Agi!"
+  },
+  {
+    "offset": "0x0F5E93",
+    "max_bytes": 6,
+    "jp": "よくないデフ",
+    "en": "No way"
+  },
+  {
+    "offset": "0x0F5EBB",
+    "max_bytes": 4,
+    "jp": "このまま",
+    "en": "Just"
+  },
+  {
+    "offset": "0x0F5EC1",
+    "max_bytes": 10,
+    "jp": "アチェリを たおして",
+    "en": "KO Acheri,"
+  },
+  {
+    "offset": "0x0F5ECD",
+    "max_bytes": 7,
+    "jp": "アタックしても",
+    "en": "attack"
+  },
+  {
+    "offset": "0x0F5ED6",
+    "max_bytes": 4,
+    "jp": "いいわね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0F5EE0",
+    "max_bytes": 4,
+    "jp": "せっかく",
+    "en": "Even"
+  },
+  {
+    "offset": "0x0F5F90",
+    "max_bytes": 7,
+    "jp": "そのナカマには",
+    "en": "That"
+  },
+  {
+    "offset": "0x0F5F99",
+    "max_bytes": 11,
+    "jp": "もう アタックマークが",
+    "en": "has an Atk"
+  },
+  {
+    "offset": "0x0F5FA6",
+    "max_bytes": 6,
+    "jp": "ついているわ",
+    "en": "Mark."
+  },
+  {
+    "offset": "0x0F5FE4",
+    "max_bytes": 4,
+    "jp": "アチェリ",
+    "en": "Lost"
+  },
+  {
+    "offset": "0x0F5FEA",
+    "max_bytes": 9,
+    "jp": "やられちゃったデフ",
+    "en": "Acheri..."
+  },
+  {
+    "offset": "0x0F6019",
+    "max_bytes": 6,
+    "jp": "そのままでは",
+    "en": "As is,"
+  },
+  {
+    "offset": "0x0F6021",
+    "max_bytes": 6,
+    "jp": "このターンに",
+    "en": "can't"
+  },
+  {
+    "offset": "0x0F6029",
+    "max_bytes": 6,
+    "jp": "かてないわよ",
+    "en": "win!"
+  },
+  {
+    "offset": "0x0F6032",
+    "max_bytes": 9,
+    "jp": "まだ やれることが",
+    "en": "More to"
+  },
+  {
+    "offset": "0x0F603D",
+    "max_bytes": 5,
+    "jp": "あるはずよ",
+    "en": "do!"
+  },
+  {
+    "offset": "0x0F6068",
+    "max_bytes": 3,
+    "jp": "どう?",
+    "en": "So?"
+  },
+  {
+    "offset": "0x0F606D",
+    "max_bytes": 11,
+    "jp": "これで カードバトルに",
+    "en": "Card fights"
+  },
+  {
+    "offset": "0x0F607A",
+    "max_bytes": 9,
+    "jp": "だいぶなれたでしょ",
+    "en": "easy now?"
+  },
+  {
+    "offset": "0x0F60C5",
+    "max_bytes": 2,
+    "jp": "では",
+    "en": "Ok"
+  },
+  {
+    "offset": "0x0F60C9",
+    "max_bytes": 7,
+    "jp": "せつめいするわ",
+    "en": "listen!"
+  },
+  {
+    "offset": "0x0F60D2",
+    "max_bytes": 6,
+    "jp": "キキーモラを",
+    "en": "Kiki:"
+  },
+  {
+    "offset": "0x0F60DA",
+    "max_bytes": 7,
+    "jp": "みてちょうだい",
+    "en": "look!"
+  },
+  {
+    "offset": "0x0F60F6",
+    "max_bytes": 9,
+    "jp": "もう わかるわよね",
+    "en": "you know!"
+  },
+  {
+    "offset": "0x0F6101",
+    "max_bytes": 5,
+    "jp": "そのしたに",
+    "en": "Under"
+  },
+  {
+    "offset": "0x0F611A",
+    "max_bytes": 10,
+    "jp": "え? どれどれデフ?",
+    "en": "Eh? Where?"
+  },
+  {
+    "offset": "0x0F6131",
+    "max_bytes": 4,
+    "jp": "うんうん",
+    "en": "Yeah"
+  },
+  {
+    "offset": "0x0F6137",
+    "max_bytes": 10,
+    "jp": "こんなの あったデフ",
+    "en": "Saw that,"
+  },
+  {
+    "offset": "0x0F6143",
+    "max_bytes": 3,
+    "jp": "いみが",
+    "en": "no"
+  },
+  {
+    "offset": "0x0F6148",
+    "max_bytes": 9,
+    "jp": "わかんなかったデフ",
+    "en": "clue!"
+  },
+  {
+    "offset": "0x0F6157",
+    "max_bytes": 8,
+    "jp": "タイゾーくんには",
+    "en": "Taizo, I"
+  },
+  {
+    "offset": "0x0F6161",
+    "max_bytes": 4,
+    "jp": "まえにも",
+    "en": "said"
+  },
+  {
+    "offset": "0x0F6167",
+    "max_bytes": 9,
+    "jp": "おしえてあげたわよ",
+    "en": "before!"
+  },
+  {
+    "offset": "0x0F6176",
+    "max_bytes": 6,
+    "jp": "まあいいデフ",
+    "en": "Anyway"
+  },
+  {
+    "offset": "0x0F617E",
+    "max_bytes": 4,
+    "jp": "ミドさん",
+    "en": "Mido"
+  },
+  {
+    "offset": "0x0F6184",
+    "max_bytes": 9,
+    "jp": "さきにすすめるデフ",
+    "en": "go ahead!"
+  },
+  {
+    "offset": "0x0F618F",
+    "max_bytes": 10,
+    "jp": "どういういみデフか?",
+    "en": "Meaning?"
+  },
+  {
+    "offset": "0x0F619F",
+    "max_bytes": 7,
+    "jp": "ひだりのすうじ",
+    "en": "Left #,"
+  }
+]

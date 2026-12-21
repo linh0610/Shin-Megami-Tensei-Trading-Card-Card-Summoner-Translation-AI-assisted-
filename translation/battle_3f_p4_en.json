@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0FE92A",
+    "max_bytes": 10,
+    "jp": "ざんねん はずれだよ",
+    "en": "Sorry, no!"
+  },
+  {
+    "offset": "0x0FE937",
+    "max_bytes": 12,
+    "jp": "ナラシンハをプールソンで",
+    "en": "Naras/Purson"
+  },
+  {
+    "offset": "0x0FE945",
+    "max_bytes": 9,
+    "jp": "プールソンをルフで",
+    "en": "Purs/Rukh"
+  },
+  {
+    "offset": "0x0FE950",
+    "max_bytes": 8,
+    "jp": "ブロックされると",
+    "en": "blocked,"
+  },
+  {
+    "offset": "0x0FE95A",
+    "max_bytes": 12,
+    "jp": "ルフが のこっちゃうんだ",
+    "en": "Rukh stays!"
+  },
+  {
+    "offset": "0x0FE97A",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FE983",
+    "max_bytes": 12,
+    "jp": "ナラシンハをプールソンで",
+    "en": "Naras/Purson"
+  },
+  {
+    "offset": "0x0FE991",
+    "max_bytes": 9,
+    "jp": "プールソンをルフで",
+    "en": "Purs/Rukh"
+  },
+  {
+    "offset": "0x0FE99C",
+    "max_bytes": 8,
+    "jp": "ブロックされると",
+    "en": "blocked,"
+  },
+  {
+    "offset": "0x0FE9A6",
+    "max_bytes": 12,
+    "jp": "ルフが のこっちゃうんだ",
+    "en": "Rukh stays!"
+  },
+  {
+    "offset": "0x0FE9B5",
+    "max_bytes": 10,
+    "jp": "ひこうナカマのルフは",
+    "en": "Flyer Rukh"
+  },
+  {
+    "offset": "0x0FE9C1",
+    "max_bytes": 6,
+    "jp": "どうやっても",
+    "en": "can't"
+  },
+  {
+    "offset": "0x0FE9C9",
+    "max_bytes": 11,
+    "jp": "ブロックできないからね",
+    "en": "be blocked!"
+  },
+  {
+    "offset": "0x0FE9E8",
+    "max_bytes": 8,
+    "jp": "よーくかんがえて",
+    "en": "Think it"
+  },
+  {
+    "offset": "0x0FE9F2",
+    "max_bytes": 4,
+    "jp": "きめてよ",
+    "en": "over"
+  },
+  {
+    "offset": "0x0FEA67",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ19<D4>",
+    "en": "Quiz 19"
+  },
+  {
+    "offset": "0x0FEA70",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FEA7B",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FEA86",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FEA93",
+    "max_bytes": 6,
+    "jp": "<PLAYER>のターンで",
+    "en": "<PLAYER> trn,"
+  },
+  {
+    "offset": "0x0FEA9B",
+    "max_bytes": 11,
+    "jp": "<D3>きずぐすり 3P<D4>を",
+    "en": "\"Med 3P\""
+  },
+  {
+    "offset": "0x0FEAA8",
+    "max_bytes": 5,
+    "jp": "もってるよ",
+    "en": "held!"
+  },
+  {
+    "offset": "0x0FEAB0",
+    "max_bytes": 5,
+    "jp": "わかったら",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0FEAB7",
+    "max_bytes": 10,
+    "jp": "こたえを えらんでね",
+    "en": "an answer!"
+  },
+  {
+    "offset": "0x0FEAC4",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FEAD2",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FEAE0",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FEAE6",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FEB03",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ19<D4>",
+    "en": "Quiz 19"
+  },
+  {
+    "offset": "0x0FEB0C",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FEB17",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FEB22",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FEB3A",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0FEB40",
+    "max_bytes": 11,
+    "jp": "<D3>きずぐすり 3P<D4>を",
+    "en": "is holding"
+  },
+  {
+    "offset": "0x0FEB4D",
+    "max_bytes": 6,
+    "jp": "もっているわ",
+    "en": "Med 3P"
+  },
+  {
+    "offset": "0x0FEB56",
+    "max_bytes": 9,
+    "jp": "ピクシーも いるし",
+    "en": "Pixie's"
+  },
+  {
+    "offset": "0x0FEB61",
+    "max_bytes": 10,
+    "jp": "かりに けっちゃくが",
+    "en": "out; a win"
+  },
+  {
+    "offset": "0x0FEB6D",
+    "max_bytes": 6,
+    "jp": "つくとしても",
+    "en": "may"
+  },
+  {
+    "offset": "0x0FEB75",
+    "max_bytes": 11,
+    "jp": "じかんが かかりそうね",
+    "en": "take time."
+  },
+  {
+    "offset": "0x0FEB83",
+    "max_bytes": 12,
+    "jp": "さあ かつのは どっち?",
+    "en": "So who wins?"
+  },
+  {
+    "offset": "0x0FEB99",
+    "max_bytes": 4,
+    "jp": " ハナコ",
+    "en": " Han"
+  },
+  {
+    "offset": "0x0FEB9F",
+    "max_bytes": 8,
+    "jp": " どちらでもない",
+    "en": " Neither"
+  },
+  {
+    "offset": "0x0FEBC2",
+    "max_bytes": 10,
+    "jp": "ざんねん はずれだよ",
+    "en": "Sorry, no!"
+  },
+  {
+    "offset": "0x0FEBE0",
+    "max_bytes": 11,
+    "jp": "すごいね せいかいだよ",
+    "en": "Wow, right!"
+  },
+  {
+    "offset": "0x0FEBEE",
+    "max_bytes": 6,
+    "jp": "このターンに",
+    "en": "Using"
+  },
+  {
+    "offset": "0x0FEBF6",
+    "max_bytes": 9,
+    "jp": "ピクシーのディアと",
+    "en": "Pixie Dia"
+  },
+  {
+    "offset": "0x0FEC01",
+    "max_bytes": 11,
+    "jp": "<D3>きずぐすり 3P<D4>を",
+    "en": "& Med 3P"
+  },
+  {
+    "offset": "0x0FEC0E",
+    "max_bytes": 4,
+    "jp": "つかうと",
+    "en": "now,"
+  },
+  {
+    "offset": "0x0FEC1C",
+    "max_bytes": 13,
+    "jp": "10になるから 1ターンは",
+    "en": "is 10; 1 turn"
+  },
+  {
+    "offset": "0x0FEC2B",
+    "max_bytes": 8,
+    "jp": "ディオニュソスを",
+    "en": "Dionysus"
+  },
+  {
+    "offset": "0x0FEC35",
+    "max_bytes": 13,
+    "jp": "ブロックしなくても すむの",
+    "en": "needs no blk!"
+  },
+  {
+    "offset": "0x0FEC45",
+    "max_bytes": 12,
+    "jp": "あとは 1かいピクシーで",
+    "en": "Just 1 Pixie"
+  },
+  {
+    "offset": "0x0FEC53",
+    "max_bytes": 7,
+    "jp": "ブロックすれば",
+    "en": "block"
+  },
+  {
+    "offset": "0x0FEC5C",
+    "max_bytes": 11,
+    "jp": "HPが なくなるまえに",
+    "en": "before 0 HP"
+  },
+  {
+    "offset": "0x0FEC69",
+    "max_bytes": 10,
+    "jp": "かつことが できるわ",
+    "en": "wins it!"
+  },
+  {
+    "offset": "0x0FEC76",
+    "max_bytes": 8,
+    "jp": "よく 5ターンも",
+    "en": "Seeing 5"
+  },
+  {
+    "offset": "0x0FEC80",
+    "max_bytes": 12,
+    "jp": "さきのことが わかったね",
+    "en": "turns ahead!"
+  },
+  {
+    "offset": "0x0FECA0",
+    "max_bytes": 8,
+    "jp": "よーくかんがえて",
+    "en": "Think it"
+  },
+  {
+    "offset": "0x0FECAA",
+    "max_bytes": 4,
+    "jp": "きめてよ",
+    "en": "over"
+  },
+  {
+    "offset": "0x0FED1F",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ20<D4>",
+    "en": "Quiz 20"
+  },
+  {
+    "offset": "0x0FED28",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FED33",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FED3E",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FED4B",
+    "max_bytes": 6,
+    "jp": "<PLAYER>のターンで",
+    "en": "<PLAYER> trn"
+  },
+  {
+    "offset": "0x0FED53",
+    "max_bytes": 8,
+    "jp": "てふだは ないよ",
+    "en": "no hand!"
+  },
+  {
+    "offset": "0x0FED5D",
+    "max_bytes": 5,
+    "jp": "わかったら",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0FED64",
+    "max_bytes": 10,
+    "jp": "こたえを えらんでね",
+    "en": "an answer!"
+  },
+  {
+    "offset": "0x0FED71",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FED7F",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FED8D",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FED93",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FEDB0",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ20<D4>",
+    "en": "Quiz 20"
+  },
+  {
+    "offset": "0x0FEDB9",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FEDC4",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FEDCF",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FEDE7",
+    "max_bytes": 12,
+    "jp": "さあ かつのは どっち?",
+    "en": "So who wins?"
+  },
+  {
+    "offset": "0x0FEDFD",
+    "max_bytes": 4,
+    "jp": " ハナコ",
+    "en": " Han"
+  },
+  {
+    "offset": "0x0FEE03",
+    "max_bytes": 8,
+    "jp": " どちらでもない",
+    "en": " Neither"
+  },
+  {
+    "offset": "0x0FEE26",
+    "max_bytes": 10,
+    "jp": "ざんねん はずれだよ",
+    "en": "Sorry, no!"
+  },
+  {
+    "offset": "0x0FEE44",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FEE4D",
+    "max_bytes": 9,
+    "jp": "チャグリンのSPも",
+    "en": "Chagrin &"
+  },
+  {
+    "offset": "0x0FEE58",
+    "max_bytes": 11,
+    "jp": "ドリルハンニャのSPも",
+    "en": "D.Hannya's"
+  },
+  {
+    "offset": "0x0FEE65",
+    "max_bytes": 9,
+    "jp": "ふうじられてるから",
+    "en": "SP sealed"
+  },
+  {
+    "offset": "0x0FEE71",
+    "max_bytes": 11,
+    "jp": "ドリルハンニャはSPを",
+    "en": "D.Hannya SP"
+  },
+  {
+    "offset": "0x0FEE7E",
+    "max_bytes": 6,
+    "jp": "つかえないし",
+    "en": "locked"
+  },
+  {
+    "offset": "0x0FEE86",
+    "max_bytes": 13,
+    "jp": "チャグリンがアタックしても",
+    "en": "Chagrin's atk"
+  },
+  {
+    "offset": "0x0FEE95",
+    "max_bytes": 10,
+    "jp": "ブロックされちゃうよ",
+    "en": "is blkd."
+  },
+  {
+    "offset": "0x0FEEA2",
+    "max_bytes": 13,
+    "jp": "マルスムが アタックしたら",
+    "en": "If Marsm atks"
+  },
+  {
+    "offset": "0x0FEEB1",
+    "max_bytes": 7,
+    "jp": "つぎのターンに",
+    "en": "next,"
+  },
+  {
+    "offset": "0x0FEEBA",
+    "max_bytes": 10,
+    "jp": "<D3>ヤングでんせつ<D4>で",
+    "en": "Yng Legend"
+  },
+  {
+    "offset": "0x0FEEC6",
+    "max_bytes": 7,
+    "jp": "やられちゃうし",
+    "en": "KOs it."
+  },
+  {
+    "offset": "0x0FEED0",
+    "max_bytes": 5,
+    "jp": "どっちとも",
+    "en": "Both"
+  },
+  {
+    "offset": "0x0FEED7",
+    "max_bytes": 9,
+    "jp": "なにもできないから",
+    "en": "are stuck"
+  },
+  {
+    "offset": "0x0FEEE2",
+    "max_bytes": 11,
+    "jp": "このまま ひきわけって",
+    "en": "so it's a"
+  },
+  {
+    "offset": "0x0FEEEF",
+    "max_bytes": 7,
+    "jp": "いうところかな",
+    "en": "tie!"
+  },
+  {
+    "offset": "0x0FEF0A",
+    "max_bytes": 8,
+    "jp": "よーくかんがえて",
+    "en": "Think it"
+  },
+  {
+    "offset": "0x0FEF14",
+    "max_bytes": 4,
+    "jp": "きめてよ",
+    "en": "over"
+  },
+  {
+    "offset": "0x0FEF90",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ21<D4>",
+    "en": "Quiz 21"
+  },
+  {
+    "offset": "0x0FEFA7",
+    "max_bytes": 12,
+    "jp": "ここから どうしようか?",
+    "en": "What to do?"
+  },
+  {
+    "offset": "0x0FEFE1",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FEFE9",
+    "max_bytes": 4,
+    "jp": "ちょっと",
+    "en": "Bit"
+  },
+  {
+    "offset": "0x0FEFEF",
+    "max_bytes": 10,
+    "jp": "かんたんすぎたかな?",
+    "en": "too easy?"
+  },
+  {
+    "offset": "0x0FF005",
+    "max_bytes": 12,
+    "jp": "それじゃあ まけちゃうよ",
+    "en": "You'll lose!"
+  },
+  {
+    "offset": "0x0FF05F",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ21<D4>",
+    "en": "Quiz 21"
+  },
+  {
+    "offset": "0x0FF076",
+    "max_bytes": 12,
+    "jp": "ここから どうしようか?",
+    "en": "What to do?"
+  },
+  {
+    "offset": "0x0FF0E7",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ22<D4>",
+    "en": "Quiz 22"
+  },
+  {
+    "offset": "0x0FF0F0",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FF0FB",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FF106",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FF113",
+    "max_bytes": 6,
+    "jp": "<PLAYER>のターンで",
+    "en": "<PLAYER> trn"
+  },
+  {
+    "offset": "0x0FF11B",
+    "max_bytes": 8,
+    "jp": "てふだは ないよ",
+    "en": "no hand!"
+  },
+  {
+    "offset": "0x0FF125",
+    "max_bytes": 5,
+    "jp": "わかったら",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0FF12C",
+    "max_bytes": 10,
+    "jp": "こたえを えらんでね",
+    "en": "an answer!"
+  },
+  {
+    "offset": "0x0FF139",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FF147",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FF155",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FF15B",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FF178",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ22<D4>",
+    "en": "Quiz 22"
+  },
+  {
+    "offset": "0x0FF181",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FF18C",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FF197",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FF1AF",
+    "max_bytes": 12,
+    "jp": "さあ かつのは どっち?",
+    "en": "So who wins?"
+  },
+  {
+    "offset": "0x0FF1C2",
+    "max_bytes": 6,
+    "jp": " ハナコさん",
+    "en": " Hanak"
+  },
+  {
+    "offset": "0x0FF1CA",
+    "max_bytes": 8,
+    "jp": " どちらでもない",
+    "en": " Neither"
+  },
+  {
+    "offset": "0x0FF1F1",
+    "max_bytes": 10,
+    "jp": "ざんねん はずれだよ",
+    "en": "Sorry, no!"
+  },
+  {
+    "offset": "0x0FF20F",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FF217",
+    "max_bytes": 13,
+    "jp": "<D3>ゲイボルク<D4>はつかっても",
+    "en": "Use Gae Bolg:"
+  },
+  {
+    "offset": "0x0FF226",
+    "max_bytes": 8,
+    "jp": "タップしないけど",
+    "en": "no tap,"
+  },
+  {
+    "offset": "0x0FF230",
+    "max_bytes": 10,
+    "jp": "2Pのダメージでしょ",
+    "en": "2P damage!"
+  },
+  {
+    "offset": "0x0FF24C",
+    "max_bytes": 13,
+    "jp": "スカアハの アタック2たい",
+    "en": "2 Scath. atks"
+  },
+  {
+    "offset": "0x0FF25B",
+    "max_bytes": 11,
+    "jp": "1たい ブロックされて",
+    "en": "1 is blkd,"
+  },
+  {
+    "offset": "0x0FF268",
+    "max_bytes": 12,
+    "jp": "ぜんぶで 7Pのダメージ",
+    "en": "7P dmg total"
+  },
+  {
+    "offset": "0x0FF283",
+    "max_bytes": 11,
+    "jp": "ちょっと たりないよね",
+    "en": "not enough!"
+  },
+  {
+    "offset": "0x0FF291",
+    "max_bytes": 11,
+    "jp": "つぎのターンになったら",
+    "en": "Next turn,"
+  },
+  {
+    "offset": "0x0FF29E",
+    "max_bytes": 11,
+    "jp": "トラロックの<D3>アギ<D4>で",
+    "en": "Tlaloc Agi"
+  },
+  {
+    "offset": "0x0FF2AF",
+    "max_bytes": 7,
+    "jp": "まけちゃうんだ",
+    "en": "KOs you"
+  },
+  {
+    "offset": "0x0FF2CA",
+    "max_bytes": 8,
+    "jp": "よーくかんがえて",
+    "en": "Think it"
+  },
+  {
+    "offset": "0x0FF2D4",
+    "max_bytes": 4,
+    "jp": "きめてよ",
+    "en": "over"
+  },
+  {
+    "offset": "0x0FF350",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ23<D4>",
+    "en": "Quiz 23"
+  },
+  {
+    "offset": "0x0FF359",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-choice!"
+  },
+  {
+    "offset": "0x0FF364",
+    "max_bytes": 9,
+    "jp": "かつのは どっちか",
+    "en": "Who wins?"
+  },
+  {
+    "offset": "0x0FF36F",
+    "max_bytes": 10,
+    "jp": "よーく かんがえてね",
+    "en": "Think hard"
+  },
+  {
+    "offset": "0x0FF37C",
+    "max_bytes": 6,
+    "jp": "<PLAYER>のターンで",
+    "en": "<PLAYER> trn"
+  },
+  {
+    "offset": "0x0FF384",
+    "max_bytes": 8,
+    "jp": "てふだは ないよ",
+    "en": "no hand!"
+  },
+  {
+    "offset": "0x0FF38E",
+    "max_bytes": 5,
+    "jp": "わかったら",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0FF395",
+    "max_bytes": 10,
+    "jp": "こたえを えらんでね",
+    "en": "an answer!"
+  },
+  {
+    "offset": "0x0FF3A2",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FF3B0",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FF3BE",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FF3C4",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  }
+]

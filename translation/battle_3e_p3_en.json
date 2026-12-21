@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0F9BAE",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0F9BB6",
+    "max_bytes": 12,
+    "jp": "できるだけ APのたかい",
+    "en": "Blocking max"
+  },
+  {
+    "offset": "0x0F9BC4",
+    "max_bytes": 13,
+    "jp": "ナカマを ブロックするのが",
+    "en": "AP demons is"
+  },
+  {
+    "offset": "0x0F9BD3",
+    "max_bytes": 5,
+    "jp": "いいんだよ",
+    "en": "best!"
+  },
+  {
+    "offset": "0x0F9BDB",
+    "max_bytes": 3,
+    "jp": "ムリに",
+    "en": "No"
+  },
+  {
+    "offset": "0x0F9BE0",
+    "max_bytes": 9,
+    "jp": "<D3>ひこうナカマ<D4>を",
+    "en": "need to"
+  },
+  {
+    "offset": "0x0F9BEB",
+    "max_bytes": 9,
+    "jp": "ブロックすることは",
+    "en": "block a"
+  },
+  {
+    "offset": "0x0F9BF6",
+    "max_bytes": 4,
+    "jp": "ないよね",
+    "en": "Fly."
+  },
+  {
+    "offset": "0x0F9C0E",
+    "max_bytes": 10,
+    "jp": "ざんねん はずれだよ",
+    "en": "Sorry, no!"
+  },
+  {
+    "offset": "0x0F9C1B",
+    "max_bytes": 9,
+    "jp": "<D3>ひこうナカマ<D4>を",
+    "en": "Ignore"
+  },
+  {
+    "offset": "0x0F9C26",
+    "max_bytes": 7,
+    "jp": "きに しないで",
+    "en": "Flying"
+  },
+  {
+    "offset": "0x0F9C2F",
+    "max_bytes": 8,
+    "jp": "かんがえてみると",
+    "en": "demons &"
+  },
+  {
+    "offset": "0x0F9C39",
+    "max_bytes": 10,
+    "jp": "いいんだけどな・・・",
+    "en": "rethink..."
+  },
+  {
+    "offset": "0x0F9C77",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ6<D4>",
+    "en": "Quiz 6"
+  },
+  {
+    "offset": "0x0F9C7F",
+    "max_bytes": 8,
+    "jp": "<PLAYER>の ターンだよ",
+    "en": "<PLAYER>'s turn"
+  },
+  {
+    "offset": "0x0F9C89",
+    "max_bytes": 6,
+    "jp": "どのナカマで",
+    "en": "Which"
+  },
+  {
+    "offset": "0x0F9C91",
+    "max_bytes": 8,
+    "jp": "アタックにいく?",
+    "en": "attacks?"
+  },
+  {
+    "offset": "0x0F9C9C",
+    "max_bytes": 8,
+    "jp": "アタックナカマを",
+    "en": "Pick who"
+  },
+  {
+    "offset": "0x0F9CA6",
+    "max_bytes": 6,
+    "jp": "えらんでから",
+    "en": "atks,"
+  },
+  {
+    "offset": "0x0F9CAE",
+    "max_bytes": 9,
+    "jp": "ターンエンドしてね",
+    "en": "End Turn!"
+  },
+  {
+    "offset": "0x0F9CD1",
+    "max_bytes": 6,
+    "jp": "まちがいだよ",
+    "en": "Wrong!"
+  },
+  {
+    "offset": "0x0F9CD9",
+    "max_bytes": 8,
+    "jp": "すごく かんたん",
+    "en": "It's so"
+  },
+  {
+    "offset": "0x0F9CE3",
+    "max_bytes": 6,
+    "jp": "なんだけどな",
+    "en": "easy.."
+  },
+  {
+    "offset": "0x0F9D55",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ6<D4>",
+    "en": "Quiz 6"
+  },
+  {
+    "offset": "0x0F9D5D",
+    "max_bytes": 8,
+    "jp": "<PLAYER>の ターンだよ",
+    "en": "<PLAYER>'s turn"
+  },
+  {
+    "offset": "0x0F9D67",
+    "max_bytes": 6,
+    "jp": "どのナカマで",
+    "en": "Which"
+  },
+  {
+    "offset": "0x0F9D6F",
+    "max_bytes": 8,
+    "jp": "アタックにいく?",
+    "en": "attacks?"
+  },
+  {
+    "offset": "0x0F9DA3",
+    "max_bytes": 5,
+    "jp": "2たいとも",
+    "en": "Both"
+  },
+  {
+    "offset": "0x0F9DAA",
+    "max_bytes": 9,
+    "jp": "アタックにいくのが",
+    "en": "attack is"
+  },
+  {
+    "offset": "0x0F9DB5",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "right!"
+  },
+  {
+    "offset": "0x0F9DBD",
+    "max_bytes": 8,
+    "jp": "かんたんだった?",
+    "en": "Easy?"
+  },
+  {
+    "offset": "0x0F9DCB",
+    "max_bytes": 7,
+    "jp": "ひこうナカマで",
+    "en": "If Fly"
+  },
+  {
+    "offset": "0x0F9DD4",
+    "max_bytes": 6,
+    "jp": "かてるときは",
+    "en": "wins,"
+  },
+  {
+    "offset": "0x0F9DDC",
+    "max_bytes": 8,
+    "jp": "アタックいくのが",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0F9DE6",
+    "max_bytes": 8,
+    "jp": "あたりまえだよね",
+    "en": "For sure"
+  },
+  {
+    "offset": "0x0F9DF1",
+    "max_bytes": 9,
+    "jp": "それじゃ けっかを",
+    "en": "Now let's"
+  },
+  {
+    "offset": "0x0F9DFC",
+    "max_bytes": 5,
+    "jp": "みてみよう",
+    "en": "see!"
+  },
+  {
+    "offset": "0x0F9E46",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ7<D4>",
+    "en": "Quiz 7"
+  },
+  {
+    "offset": "0x0F9E4E",
+    "max_bytes": 8,
+    "jp": "どっちのナカマで",
+    "en": "Which"
+  },
+  {
+    "offset": "0x0F9E58",
+    "max_bytes": 9,
+    "jp": "アタックにいくのが",
+    "en": "should"
+  },
+  {
+    "offset": "0x0F9E63",
+    "max_bytes": 7,
+    "jp": "ただしいかな?",
+    "en": "attack?"
+  },
+  {
+    "offset": "0x0F9E6D",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0F9E7B",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0F9E89",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0F9E8F",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0F9EBC",
+    "max_bytes": 4,
+    "jp": "これなら",
+    "en": "Now,"
+  },
+  {
+    "offset": "0x0F9EC2",
+    "max_bytes": 11,
+    "jp": "ザックームがアタックに",
+    "en": "if Zaqqum"
+  },
+  {
+    "offset": "0x0F9ECF",
+    "max_bytes": 6,
+    "jp": "きたとしても",
+    "en": "atks,"
+  },
+  {
+    "offset": "0x0F9ED8",
+    "max_bytes": 7,
+    "jp": "ヴィゾフニルで",
+    "en": "Vidofnr"
+  },
+  {
+    "offset": "0x0F9EE1",
+    "max_bytes": 10,
+    "jp": "ブロックできるでしょ",
+    "en": "can block!"
+  },
+  {
+    "offset": "0x0F9EEE",
+    "max_bytes": 9,
+    "jp": "それにAP1だって",
+    "en": "And 1-AP"
+  },
+  {
+    "offset": "0x0F9EF9",
+    "max_bytes": 8,
+    "jp": "ひこうナカマなら",
+    "en": "Flyer is"
+  },
+  {
+    "offset": "0x0F9F03",
+    "max_bytes": 11,
+    "jp": "ブロックもされないから",
+    "en": "unblocked,"
+  },
+  {
+    "offset": "0x0F9F10",
+    "max_bytes": 9,
+    "jp": "バーはアタックだね",
+    "en": "Ba atks!"
+  },
+  {
+    "offset": "0x0F9F3C",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "left"
+  },
+  {
+    "offset": "0x0F9F43",
+    "max_bytes": 6,
+    "jp": "ザックームを",
+    "en": "Save a"
+  },
+  {
+    "offset": "0x0F9F4B",
+    "max_bytes": 11,
+    "jp": "ブロックできるナカマは",
+    "en": "blocker for"
+  },
+  {
+    "offset": "0x0F9F58",
+    "max_bytes": 10,
+    "jp": "のこしておかないとね",
+    "en": "Zaqqum!"
+  },
+  {
+    "offset": "0x0F9F7E",
+    "max_bytes": 3,
+    "jp": "あーあ",
+    "en": "Aw,"
+  },
+  {
+    "offset": "0x0F9F83",
+    "max_bytes": 5,
+    "jp": "はずれだよ",
+    "en": "nope!"
+  },
+  {
+    "offset": "0x0F9F95",
+    "max_bytes": 4,
+    "jp": "ないけど",
+    "en": "left"
+  },
+  {
+    "offset": "0x0F9F9C",
+    "max_bytes": 6,
+    "jp": "ザックームを",
+    "en": "All"
+  },
+  {
+    "offset": "0x0F9FA4",
+    "max_bytes": 10,
+    "jp": "ブロックできるナカマ",
+    "en": "but Zaqqum"
+  },
+  {
+    "offset": "0x0F9FB0",
+    "max_bytes": 4,
+    "jp": "いがいは",
+    "en": "blkr"
+  },
+  {
+    "offset": "0x0F9FB6",
+    "max_bytes": 9,
+    "jp": "アタックしないとね",
+    "en": "must atk!"
+  },
+  {
+    "offset": "0x0F9FDB",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ7<D4>",
+    "en": "Quiz 7"
+  },
+  {
+    "offset": "0x0F9FE3",
+    "max_bytes": 8,
+    "jp": "どっちのナカマで",
+    "en": "Which"
+  },
+  {
+    "offset": "0x0F9FED",
+    "max_bytes": 9,
+    "jp": "アタックにいくのが",
+    "en": "should"
+  },
+  {
+    "offset": "0x0F9FF8",
+    "max_bytes": 7,
+    "jp": "ただしいかな?",
+    "en": "attack?"
+  },
+  {
+    "offset": "0x0FA079",
+    "max_bytes": 3,
+    "jp": "あーあ",
+    "en": "Aw,"
+  },
+  {
+    "offset": "0x0FA07E",
+    "max_bytes": 5,
+    "jp": "はずれだよ",
+    "en": "nope!"
+  },
+  {
+    "offset": "0x0FA085",
+    "max_bytes": 8,
+    "jp": "とにかくアタック",
+    "en": "Just atk"
+  },
+  {
+    "offset": "0x0FA08F",
+    "max_bytes": 5,
+    "jp": "してみよう",
+    "en": "& see"
+  },
+  {
+    "offset": "0x0FA0A8",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FA0B0",
+    "max_bytes": 9,
+    "jp": "それじゃ アタック",
+    "en": "Now let's"
+  },
+  {
+    "offset": "0x0FA0BB",
+    "max_bytes": 5,
+    "jp": "してみよう",
+    "en": "atk!"
+  },
+  {
+    "offset": "0x0FA0F3",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ8<D4>",
+    "en": "Quiz 8"
+  },
+  {
+    "offset": "0x0FA0FB",
+    "max_bytes": 8,
+    "jp": "どっちのナカマで",
+    "en": "Which"
+  },
+  {
+    "offset": "0x0FA105",
+    "max_bytes": 9,
+    "jp": "アタックにいくのが",
+    "en": "should"
+  },
+  {
+    "offset": "0x0FA110",
+    "max_bytes": 7,
+    "jp": "ただしいかな?",
+    "en": "attack?"
+  },
+  {
+    "offset": "0x0FA11A",
+    "max_bytes": 6,
+    "jp": "うまくやれば",
+    "en": "Smart"
+  },
+  {
+    "offset": "0x0FA122",
+    "max_bytes": 11,
+    "jp": "つぎのじぶんのターンで",
+    "en": "next-turn"
+  },
+  {
+    "offset": "0x0FA12F",
+    "max_bytes": 4,
+    "jp": "かてるよ",
+    "en": "win!"
+  },
+  {
+    "offset": "0x0FA136",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FA144",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FA152",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FA158",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FA185",
+    "max_bytes": 11,
+    "jp": "HP3のヴィゾフニルは",
+    "en": "3HP Vidofnr"
+  },
+  {
+    "offset": "0x0FA192",
+    "max_bytes": 11,
+    "jp": "プールソンを ブロック",
+    "en": "blocks"
+  },
+  {
+    "offset": "0x0FA19F",
+    "max_bytes": 6,
+    "jp": "できるでしょ",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0FA1A8",
+    "max_bytes": 7,
+    "jp": "つぎのターンに",
+    "en": "Next,"
+  },
+  {
+    "offset": "0x0FA1B1",
+    "max_bytes": 11,
+    "jp": "2たいでアタックすれば",
+    "en": "both attack"
+  },
+  {
+    "offset": "0x0FA1BE",
+    "max_bytes": 6,
+    "jp": "かてるでしょ",
+    "en": "& win!"
+  },
+  {
+    "offset": "0x0FA1E7",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "left"
+  },
+  {
+    "offset": "0x0FA1EE",
+    "max_bytes": 6,
+    "jp": "プールソンを",
+    "en": "Save a"
+  },
+  {
+    "offset": "0x0FA1F6",
+    "max_bytes": 11,
+    "jp": "ブロックできるナカマは",
+    "en": "blocker for"
+  },
+  {
+    "offset": "0x0FA203",
+    "max_bytes": 10,
+    "jp": "のこしておかないとね",
+    "en": "Purson!"
+  },
+  {
+    "offset": "0x0FA229",
+    "max_bytes": 9,
+    "jp": "なにも しないの?",
+    "en": "Nothing?"
+  },
+  {
+    "offset": "0x0FA234",
+    "max_bytes": 4,
+    "jp": "それだと",
+    "en": "That"
+  },
+  {
+    "offset": "0x0FA23A",
+    "max_bytes": 6,
+    "jp": "かてないよね",
+    "en": "loses!"
+  },
+  {
+    "offset": "0x0FA2B0",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ8<D4>",
+    "en": "Quiz 8"
+  },
+  {
+    "offset": "0x0FA2B8",
+    "max_bytes": 8,
+    "jp": "どっちのナカマで",
+    "en": "Which"
+  },
+  {
+    "offset": "0x0FA2C2",
+    "max_bytes": 9,
+    "jp": "アタックにいくのが",
+    "en": "should"
+  },
+  {
+    "offset": "0x0FA2CD",
+    "max_bytes": 7,
+    "jp": "ただしいかな?",
+    "en": "attack?"
+  },
+  {
+    "offset": "0x0FA2FA",
+    "max_bytes": 3,
+    "jp": "あーあ",
+    "en": "Aw,"
+  },
+  {
+    "offset": "0x0FA2FF",
+    "max_bytes": 5,
+    "jp": "はずれだよ",
+    "en": "nope!"
+  },
+  {
+    "offset": "0x0FA306",
+    "max_bytes": 8,
+    "jp": "とにかくアタック",
+    "en": "Just atk"
+  },
+  {
+    "offset": "0x0FA310",
+    "max_bytes": 5,
+    "jp": "してみよう",
+    "en": "& see"
+  },
+  {
+    "offset": "0x0FA329",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FA331",
+    "max_bytes": 7,
+    "jp": "よくわかったね",
+    "en": "Smart!"
+  },
+  {
+    "offset": "0x0FA33A",
+    "max_bytes": 8,
+    "jp": "とにかくアタック",
+    "en": "Just atk"
+  },
+  {
+    "offset": "0x0FA344",
+    "max_bytes": 5,
+    "jp": "してみよう",
+    "en": "& see"
+  },
+  {
+    "offset": "0x0FA379",
+    "max_bytes": 9,
+    "jp": "<PLAYER>くんは なかなか",
+    "en": "<PLAYER>, nice"
+  },
+  {
+    "offset": "0x0FA384",
+    "max_bytes": 8,
+    "jp": "いい てふだデフ",
+    "en": "hand!"
+  },
+  {
+    "offset": "0x0FA392",
+    "max_bytes": 12,
+    "jp": "さいこうの てふだだぜぇ",
+    "en": "Best hand!"
+  },
+  {
+    "offset": "0x0FA3A0",
+    "max_bytes": 4,
+    "jp": "いくぜぇ",
+    "en": "Go!"
+  },
+  {
+    "offset": "0x0FA3A6",
+    "max_bytes": 7,
+    "jp": "ウケケケケケッ",
+    "en": "Kekeke!"
+  },
+  {
+    "offset": "0x0FA3BB",
+    "max_bytes": 3,
+    "jp": "オグン",
+    "en": "Go,"
+  },
+  {
+    "offset": "0x0FA3C0",
+    "max_bytes": 7,
+    "jp": "しょうかーん!",
+    "en": "Ogun!"
+  },
+  {
+    "offset": "0x0FA3D4",
+    "max_bytes": 4,
+    "jp": "オグン?",
+    "en": "Ogun"
+  },
+  {
+    "offset": "0x0FA3DA",
+    "max_bytes": 10,
+    "jp": "しらないカードデフ!",
+    "en": "Unknown?"
+  },
+  {
+    "offset": "0x0FA401",
+    "max_bytes": 5,
+    "jp": "そうだぜぇ",
+    "en": "Yeah!"
+  },
+  {
+    "offset": "0x0FA415",
+    "max_bytes": 11,
+    "jp": "するから ドゥンよりも",
+    "en": "than Dull."
+  },
+  {
+    "offset": "0x0FA422",
+    "max_bytes": 7,
+    "jp": "つかえるぜぇ!",
+    "en": "Better!"
+  },
+  {
+    "offset": "0x0FA42C",
+    "max_bytes": 2,
+    "jp": "よし",
+    "en": "OK"
+  },
+  {
+    "offset": "0x0FA430",
+    "max_bytes": 9,
+    "jp": "ターンエンドだぜぇ",
+    "en": "End Turn!"
+  },
+  {
+    "offset": "0x0FA465",
+    "max_bytes": 13,
+    "jp": "ドゥンをひいたデフか・・・",
+    "en": "Got Dullahan?"
+  },
+  {
+    "offset": "0x0FA474",
+    "max_bytes": 10,
+    "jp": "まだ だせないデフね",
+    "en": "Can't yet."
+  },
+  {
+    "offset": "0x0FA481",
+    "max_bytes": 13,
+    "jp": "ボクの いうとおりにやれば",
+    "en": "Do what I say"
+  },
+  {
+    "offset": "0x0FA490",
+    "max_bytes": 12,
+    "jp": "きっと たぶん おそらく",
+    "en": "sure, maybe"
+  },
+  {
+    "offset": "0x0FA49E",
+    "max_bytes": 11,
+    "jp": "だいじょうぶデフ・・・",
+    "en": "we're OK..."
+  },
+  {
+    "offset": "0x0FA4AB",
+    "max_bytes": 6,
+    "jp": "しんじるデフ",
+    "en": "Trust!"
+  },
+  {
+    "offset": "0x0FA4C5",
+    "max_bytes": 6,
+    "jp": "うるさいデフ",
+    "en": "Quiet!"
+  },
+  {
+    "offset": "0x0FA4CE",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0FA4D3",
+    "max_bytes": 5,
+    "jp": "とりあえず",
+    "en": "first"
+  },
+  {
+    "offset": "0x0FA4DA",
+    "max_bytes": 10,
+    "jp": "しょうかん するデフ",
+    "en": "summon!"
+  },
+  {
+    "offset": "0x0FA512",
+    "max_bytes": 10,
+    "jp": "ナカマは できるだけ",
+    "en": "Summon w/"
+  },
+  {
+    "offset": "0x0FA51E",
+    "max_bytes": 5,
+    "jp": "むだなく ",
+    "en": "no"
+  },
+  {
+    "offset": "0x0FA525",
+    "max_bytes": 9,
+    "jp": "しょうかんするのが",
+    "en": "waste is"
+  },
+  {
+    "offset": "0x0FA530",
+    "max_bytes": 5,
+    "jp": "きほんデフ",
+    "en": "basic"
+  },
+  {
+    "offset": "0x0FA538",
+    "max_bytes": 9,
+    "jp": "ここはプールソンを",
+    "en": "Summon"
+  },
+  {
+    "offset": "0x0FA543",
+    "max_bytes": 9,
+    "jp": "しょうかんするデフ",
+    "en": "Purson!"
+  },
+  {
+    "offset": "0x0FA56F",
+    "max_bytes": 8,
+    "jp": "それで いいデフ",
+    "en": "Good!"
+  },
+  {
+    "offset": "0x0FA583",
+    "max_bytes": 8,
+    "jp": "ひつよう だから",
+    "en": "needed,"
+  },
+  {
+    "offset": "0x0FA58D",
+    "max_bytes": 13,
+    "jp": "しょうかん できないデフよ",
+    "en": "can't summon!"
+  },
+  {
+    "offset": "0x0FA5BA",
+    "max_bytes": 8,
+    "jp": "それで いいデフ",
+    "en": "Good!"
+  },
+  {
+    "offset": "0x0FA5C4",
+    "max_bytes": 12,
+    "jp": "しょうかんが おわったら",
+    "en": "When done,"
+  },
+  {
+    "offset": "0x0FA5D2",
+    "max_bytes": 8,
+    "jp": "ターンエンドデフ",
+    "en": "End Turn"
+  },
+  {
+    "offset": "0x0FA5FC",
+    "max_bytes": 6,
+    "jp": "ひつようデフ",
+    "en": "needed"
+  },
+  {
+    "offset": "0x0FA604",
+    "max_bytes": 11,
+    "jp": "しょうかんできないデフ",
+    "en": "Can't call!"
+  }
+]

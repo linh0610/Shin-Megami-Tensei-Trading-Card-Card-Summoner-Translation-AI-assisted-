@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0FD176",
+    "max_bytes": 6,
+    "jp": "とってみてね",
+    "en": "play!"
+  },
+  {
+    "offset": "0x0FD2C7",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FD2CF",
+    "max_bytes": 11,
+    "jp": "アリスと ぶたいへいは",
+    "en": "Alice&Soldr"
+  },
+  {
+    "offset": "0x0FD2DC",
+    "max_bytes": 7,
+    "jp": "つぎのターンに",
+    "en": "if left"
+  },
+  {
+    "offset": "0x0FD2E5",
+    "max_bytes": 7,
+    "jp": "のこっていると",
+    "en": "next tn"
+  },
+  {
+    "offset": "0x0FD2EF",
+    "max_bytes": 7,
+    "jp": "まけちゃうから",
+    "en": "u lose,"
+  },
+  {
+    "offset": "0x0FD2F8",
+    "max_bytes": 11,
+    "jp": "やまふだに もどすんだ",
+    "en": "put in deck"
+  },
+  {
+    "offset": "0x0FD306",
+    "max_bytes": 13,
+    "jp": "もどしてから<D3>みちづれ<D4>で",
+    "en": "then DragDwn"
+  },
+  {
+    "offset": "0x0FD315",
+    "max_bytes": 12,
+    "jp": "やまふだを すてさせれば",
+    "en": "mills deck,"
+  },
+  {
+    "offset": "0x0FD323",
+    "max_bytes": 10,
+    "jp": "このバトル かならず",
+    "en": "so surely"
+  },
+  {
+    "offset": "0x0FD32F",
+    "max_bytes": 9,
+    "jp": "<PLAYER>くんが かてるよ",
+    "en": "<PLAYER>'ll win!"
+  },
+  {
+    "offset": "0x0FD377",
+    "max_bytes": 9,
+    "jp": "<D3>あくまののろい<D4>",
+    "en": "EvilCurse"
+  },
+  {
+    "offset": "0x0FD390",
+    "max_bytes": 7,
+    "jp": "<D3>めいかいは<D4>",
+    "en": "HadesWv"
+  },
+  {
+    "offset": "0x0FD399",
+    "max_bytes": 12,
+    "jp": "なんて つかうときかなぁ",
+    "en": "When to use?"
+  },
+  {
+    "offset": "0x0FD3BE",
+    "max_bytes": 7,
+    "jp": "<D3>みちづれ<D4>を",
+    "en": "DragDwn"
+  },
+  {
+    "offset": "0x0FD3C7",
+    "max_bytes": 10,
+    "jp": "つかうのは いいけど",
+    "en": "is OK, but"
+  },
+  {
+    "offset": "0x0FD3D3",
+    "max_bytes": 13,
+    "jp": "タイミングが もんだいだよ",
+    "en": "timing's key!"
+  },
+  {
+    "offset": "0x0FD41E",
+    "max_bytes": 8,
+    "jp": "ひだりの ミキヤ",
+    "en": "L Mikiya"
+  },
+  {
+    "offset": "0x0FD436",
+    "max_bytes": 7,
+    "jp": "みぎの ミキヤ",
+    "en": "R Mikya"
+  },
+  {
+    "offset": "0x0FD44D",
+    "max_bytes": 6,
+    "jp": "ケモノ1ガタ",
+    "en": "Beast1"
+  },
+  {
+    "offset": "0x0FD455",
+    "max_bytes": 10,
+    "jp": "は アタックいがいの",
+    "en": "has uses"
+  },
+  {
+    "offset": "0x0FD462",
+    "max_bytes": 6,
+    "jp": "つかいかたが",
+    "en": "beyond"
+  },
+  {
+    "offset": "0x0FD46A",
+    "max_bytes": 10,
+    "jp": "あったけどなあ・・・",
+    "en": "attack..."
+  },
+  {
+    "offset": "0x0FD485",
+    "max_bytes": 9,
+    "jp": "ドッペルゲンガーは",
+    "en": "Doppelg"
+  },
+  {
+    "offset": "0x0FD490",
+    "max_bytes": 13,
+    "jp": "AP5も あったのに・・・",
+    "en": "had 5 AP too."
+  },
+  {
+    "offset": "0x0FD4AE",
+    "max_bytes": 5,
+    "jp": "ネルガルは",
+    "en": "Nergl"
+  },
+  {
+    "offset": "0x0FD4B5",
+    "max_bytes": 9,
+    "jp": "アタック できたと",
+    "en": "could've"
+  },
+  {
+    "offset": "0x0FD4C0",
+    "max_bytes": 10,
+    "jp": "おもうけどなあ・・・",
+    "en": "attacked.."
+  },
+  {
+    "offset": "0x0FD4E2",
+    "max_bytes": 9,
+    "jp": "ポルターガイストを",
+    "en": "Poltergt,"
+  },
+  {
+    "offset": "0x0FD4ED",
+    "max_bytes": 12,
+    "jp": "アタックする ひつようは",
+    "en": "no need to"
+  },
+  {
+    "offset": "0x0FD4FB",
+    "max_bytes": 7,
+    "jp": "ないとおもうよ",
+    "en": "attack."
+  },
+  {
+    "offset": "0x0FD518",
+    "max_bytes": 6,
+    "jp": "うまくやれば",
+    "en": "Play"
+  },
+  {
+    "offset": "0x0FD520",
+    "max_bytes": 10,
+    "jp": "かてるバトルなんだよ",
+    "en": "smart&win!"
+  },
+  {
+    "offset": "0x0FD52C",
+    "max_bytes": 8,
+    "jp": "ざんねんだったね",
+    "en": "Too bad!"
+  },
+  {
+    "offset": "0x0FD6CF",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ15<D4>",
+    "en": "Quiz 15"
+  },
+  {
+    "offset": "0x0FD6E4",
+    "max_bytes": 12,
+    "jp": "いちばんいい こうどうを",
+    "en": "Make best"
+  },
+  {
+    "offset": "0x0FD6F2",
+    "max_bytes": 6,
+    "jp": "とってみてね",
+    "en": "play!"
+  },
+  {
+    "offset": "0x0FD8A0",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ16<D4>",
+    "en": "Quiz 16"
+  },
+  {
+    "offset": "0x0FD8A9",
+    "max_bytes": 5,
+    "jp": "あいてには",
+    "en": "Foe's"
+  },
+  {
+    "offset": "0x0FD8B0",
+    "max_bytes": 6,
+    "jp": "アスタロトが",
+    "en": "Astrth"
+  },
+  {
+    "offset": "0x0FD8B8",
+    "max_bytes": 3,
+    "jp": "いるよ",
+    "en": "out"
+  },
+  {
+    "offset": "0x0FD8C2",
+    "max_bytes": 7,
+    "jp": "ナカマのほうは",
+    "en": "Allies'"
+  },
+  {
+    "offset": "0x0FD8D7",
+    "max_bytes": 5,
+    "jp": "ひくめだね",
+    "en": "low.."
+  },
+  {
+    "offset": "0x0FD8DF",
+    "max_bytes": 10,
+    "jp": "もう あきらめるしか",
+    "en": "Gotta give"
+  },
+  {
+    "offset": "0x0FD8EB",
+    "max_bytes": 6,
+    "jp": "ないのかな?",
+    "en": "up?"
+  },
+  {
+    "offset": "0x0FD8F4",
+    "max_bytes": 12,
+    "jp": "やまふだが0まい だけど",
+    "en": "0-card deck,"
+  },
+  {
+    "offset": "0x0FD902",
+    "max_bytes": 12,
+    "jp": "クイズだから ひきわけは",
+    "en": "quiz has no"
+  },
+  {
+    "offset": "0x0FD910",
+    "max_bytes": 4,
+    "jp": "ないんだ",
+    "en": "tie."
+  },
+  {
+    "offset": "0x0FD916",
+    "max_bytes": 7,
+    "jp": "きにしないでね",
+    "en": "It's OK"
+  },
+  {
+    "offset": "0x0FDAD8",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FDAE0",
+    "max_bytes": 8,
+    "jp": "アスタロトのSP",
+    "en": "Astrth's"
+  },
+  {
+    "offset": "0x0FDAEA",
+    "max_bytes": 9,
+    "jp": "<D3>ロストワード<D4>が",
+    "en": "LostWord"
+  },
+  {
+    "offset": "0x0FDAF5",
+    "max_bytes": 12,
+    "jp": "SPを ふうじているんだ",
+    "en": "seals SPs!"
+  },
+  {
+    "offset": "0x0FDB04",
+    "max_bytes": 11,
+    "jp": "ヌエの<D3>きょうえん<D4>も",
+    "en": "Nue's Feast"
+  },
+  {
+    "offset": "0x0FDB11",
+    "max_bytes": 8,
+    "jp": "ケツアルカトルの",
+    "en": "Quetzl's"
+  },
+  {
+    "offset": "0x0FDB1B",
+    "max_bytes": 7,
+    "jp": "<D3>せいくう<D4>も",
+    "en": "AirCtrl"
+  },
+  {
+    "offset": "0x0FDB24",
+    "max_bytes": 11,
+    "jp": "ふうじられているんだよ",
+    "en": "are sealed!"
+  },
+  {
+    "offset": "0x0FDB32",
+    "max_bytes": 11,
+    "jp": "ヌエはブロックできるし",
+    "en": "Nue blocks,"
+  },
+  {
+    "offset": "0x0FDB3F",
+    "max_bytes": 8,
+    "jp": "ケツアルカトルは",
+    "en": "&Quetzal"
+  },
+  {
+    "offset": "0x0FDB49",
+    "max_bytes": 13,
+    "jp": "ブロックのとき ひこうには",
+    "en": "isn't Fly on"
+  },
+  {
+    "offset": "0x0FDB58",
+    "max_bytes": 6,
+    "jp": "ならないんだ",
+    "en": "block!"
+  },
+  {
+    "offset": "0x0FDB76",
+    "max_bytes": 5,
+    "jp": "はずれだよ",
+    "en": "Nope!"
+  },
+  {
+    "offset": "0x0FDB7E",
+    "max_bytes": 9,
+    "jp": "アスタロトのSPは",
+    "en": "Astrth SP"
+  },
+  {
+    "offset": "0x0FDB89",
+    "max_bytes": 11,
+    "jp": "<D3>ロストワード<D4>だから",
+    "en": "is LostWord"
+  },
+  {
+    "offset": "0x0FDB96",
+    "max_bytes": 11,
+    "jp": "ちょっと かんがえれば",
+    "en": "Think a bit"
+  },
+  {
+    "offset": "0x0FDBA3",
+    "max_bytes": 10,
+    "jp": "わかるのにな・・・・",
+    "en": "you'd see."
+  },
+  {
+    "offset": "0x0FDBD5",
+    "max_bytes": 7,
+    "jp": "<D3>クイズ16<D4>",
+    "en": "Quiz 16"
+  },
+  {
+    "offset": "0x0FDBDE",
+    "max_bytes": 10,
+    "jp": "もう あきらめるしか",
+    "en": "Gotta give"
+  },
+  {
+    "offset": "0x0FDBEA",
+    "max_bytes": 6,
+    "jp": "ないのかな?",
+    "en": "up?"
+  },
+  {
+    "offset": "0x0FDBF2",
+    "max_bytes": 9,
+    "jp": "よーくかんがえてね",
+    "en": "Think..."
+  },
+  {
+    "offset": "0x0FDC5B",
+    "max_bytes": 5,
+    "jp": "ブレイクは",
+    "en": "Break"
+  },
+  {
+    "offset": "0x0FDC62",
+    "max_bytes": 11,
+    "jp": "ナカマのSPのひとつで",
+    "en": "is a useful"
+  },
+  {
+    "offset": "0x0FDC7C",
+    "max_bytes": 13,
+    "jp": "とても やくにたつSPなの",
+    "en": "demon SP!"
+  },
+  {
+    "offset": "0x0FDC8F",
+    "max_bytes": 4,
+    "jp": "そうデフ",
+    "en": "Yep!"
+  },
+  {
+    "offset": "0x0FDC95",
+    "max_bytes": 9,
+    "jp": "ものすごいSPデフ",
+    "en": "Great SP!"
+  },
+  {
+    "offset": "0x0FDCA0",
+    "max_bytes": 10,
+    "jp": "ブレイクがなかったら",
+    "en": "Without it"
+  },
+  {
+    "offset": "0x0FDCAC",
+    "max_bytes": 13,
+    "jp": "タクヤくんに かってたデフ",
+    "en": "I'd beat Taku"
+  },
+  {
+    "offset": "0x0FDCBF",
+    "max_bytes": 7,
+    "jp": "ホントかなあ?",
+    "en": "Really?"
+  },
+  {
+    "offset": "0x0FDCC8",
+    "max_bytes": 8,
+    "jp": "まあ さっきより",
+    "en": "Better"
+  },
+  {
+    "offset": "0x0FDCD2",
+    "max_bytes": 8,
+    "jp": "いい しょうぶが",
+    "en": "match,"
+  },
+  {
+    "offset": "0x0FDCDC",
+    "max_bytes": 9,
+    "jp": "できたのはたしかね",
+    "en": "for sure."
+  },
+  {
+    "offset": "0x0FDCE8",
+    "max_bytes": 9,
+    "jp": "わたしの ばにいる",
+    "en": "Check my"
+  },
+  {
+    "offset": "0x0FDCF3",
+    "max_bytes": 11,
+    "jp": "ヤツフサを みてくれる",
+    "en": "Yatsufusa!"
+  },
+  {
+    "offset": "0x0FDD0B",
+    "max_bytes": 12,
+    "jp": "タクヤくんが つかってた",
+    "en": "Unlike what"
+  },
+  {
+    "offset": "0x0FDD19",
+    "max_bytes": 12,
+    "jp": "ナカマとは ちがうデフね",
+    "en": "Takuya used!"
+  },
+  {
+    "offset": "0x0FDD2B",
+    "max_bytes": 9,
+    "jp": "ブレイクの SPは",
+    "en": "Break SP"
+  },
+  {
+    "offset": "0x0FDD36",
+    "max_bytes": 4,
+    "jp": "おおくの",
+    "en": "is"
+  },
+  {
+    "offset": "0x0FDD3C",
+    "max_bytes": 10,
+    "jp": "ナカマがもっているわ",
+    "en": "on many!"
+  },
+  {
+    "offset": "0x0FDD49",
+    "max_bytes": 3,
+    "jp": "だから",
+    "en": "So"
+  },
+  {
+    "offset": "0x0FDD4E",
+    "max_bytes": 10,
+    "jp": "しっかり おぼえてね",
+    "en": "remember!"
+  },
+  {
+    "offset": "0x0FDD5B",
+    "max_bytes": 10,
+    "jp": "それでは ヤツフサを",
+    "en": "Yatsufusa,"
+  },
+  {
+    "offset": "0x0FDD67",
+    "max_bytes": 9,
+    "jp": "アタックさせるわ!",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0FDD85",
+    "max_bytes": 7,
+    "jp": "タイゾーくんは",
+    "en": "Taizo,"
+  },
+  {
+    "offset": "0x0FDD8E",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0FDD94",
+    "max_bytes": 6,
+    "jp": "プールソンで",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0FDD9C",
+    "max_bytes": 8,
+    "jp": "ブロックしてみて",
+    "en": "block!"
+  },
+  {
+    "offset": "0x0FDDB2",
+    "max_bytes": 6,
+    "jp": "わかったデフ",
+    "en": "Gotcha"
+  },
+  {
+    "offset": "0x0FDDCF",
+    "max_bytes": 6,
+    "jp": "ヤツフサには",
+    "en": "Yatsfs"
+  },
+  {
+    "offset": "0x0FDDD7",
+    "max_bytes": 12,
+    "jp": "ブレイクのSPがあるから",
+    "en": "has Break SP"
+  },
+  {
+    "offset": "0x0FDDE5",
+    "max_bytes": 6,
+    "jp": "プールソンの",
+    "en": "Purson"
+  },
+  {
+    "offset": "0x0FDDED",
+    "max_bytes": 6,
+    "jp": "まけ デフね",
+    "en": "loses!"
+  },
+  {
+    "offset": "0x0FDE01",
+    "max_bytes": 9,
+    "jp": "あら タイゾーくん",
+    "en": "Oh Taizo,"
+  },
+  {
+    "offset": "0x0FDE0C",
+    "max_bytes": 8,
+    "jp": "ブレイク りかい",
+    "en": "got Brk"
+  },
+  {
+    "offset": "0x0FDE16",
+    "max_bytes": 5,
+    "jp": "できたのね",
+    "en": "now?"
+  },
+  {
+    "offset": "0x0FDE1D",
+    "max_bytes": 6,
+    "jp": "そのとおりよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FDE29",
+    "max_bytes": 9,
+    "jp": "さっきの バトルで",
+    "en": "Last duel"
+  },
+  {
+    "offset": "0x0FDE34",
+    "max_bytes": 8,
+    "jp": "マスターしたデフ",
+    "en": "I got it"
+  },
+  {
+    "offset": "0x0FDE3E",
+    "max_bytes": 10,
+    "jp": "ころんでも タダでは",
+    "en": "I bounce"
+  },
+  {
+    "offset": "0x0FDE4A",
+    "max_bytes": 7,
+    "jp": "おきないんデフ",
+    "en": "back!"
+  },
+  {
+    "offset": "0x0FDE6F",
+    "max_bytes": 7,
+    "jp": "じゃあね・・・",
+    "en": "Well..."
+  },
+  {
+    "offset": "0x0FDE78",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0FDE7E",
+    "max_bytes": 8,
+    "jp": "タンガタ・マヌで",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0FDE88",
+    "max_bytes": 9,
+    "jp": "アタック してみて",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0FDE94",
+    "max_bytes": 4,
+    "jp": "わたしは",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0FDE9A",
+    "max_bytes": 5,
+    "jp": "ヤツフサで",
+    "en": "block"
+  },
+  {
+    "offset": "0x0FDEA1",
+    "max_bytes": 7,
+    "jp": "ブロックするわ",
+    "en": "w/Ytsfs"
+  },
+  {
+    "offset": "0x0FDEAE",
+    "max_bytes": 6,
+    "jp": "ヤツフサには",
+    "en": "Yatsfs"
+  },
+  {
+    "offset": "0x0FDEB6",
+    "max_bytes": 12,
+    "jp": "ブレイクのSPがあるから",
+    "en": "has Break SP"
+  },
+  {
+    "offset": "0x0FDEC4",
+    "max_bytes": 4,
+    "jp": "こんども",
+    "en": "he"
+  },
+  {
+    "offset": "0x0FDECA",
+    "max_bytes": 9,
+    "jp": "ヤツフサのかちデフ",
+    "en": "wins too!"
+  },
+  {
+    "offset": "0x0FDED9",
+    "max_bytes": 8,
+    "jp": "タンガタ・マヌは",
+    "en": "Tangata"
+  },
+  {
+    "offset": "0x0FDEE3",
+    "max_bytes": 6,
+    "jp": "どうなるの?",
+    "en": "then?"
+  },
+  {
+    "offset": "0x0FDEEF",
+    "max_bytes": 8,
+    "jp": "やられちゃうデフ",
+    "en": "It's KO!"
+  },
+  {
+    "offset": "0x0FDF01",
+    "max_bytes": 10,
+    "jp": "タンガタ・マヌだけが",
+    "en": "Only Tangt"
+  },
+  {
+    "offset": "0x0FDF0D",
+    "max_bytes": 7,
+    "jp": "たおされるの?",
+    "en": "falls?"
+  },
+  {
+    "offset": "0x0FDF1A",
+    "max_bytes": 4,
+    "jp": "そうデフ",
+    "en": "Yep!"
+  },
+  {
+    "offset": "0x0FDF20",
+    "max_bytes": 8,
+    "jp": "ブレイクのSPは",
+    "en": "Break SP"
+  },
+  {
+    "offset": "0x0FDF2A",
+    "max_bytes": 8,
+    "jp": "つよいデフからね",
+    "en": "is tough"
+  },
+  {
+    "offset": "0x0FDF35",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんも",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0FDF3B",
+    "max_bytes": 10,
+    "jp": "そうおもうデフよね?",
+    "en": "u agree?"
+  },
+  {
+    "offset": "0x0FDF4B",
+    "max_bytes": 4,
+    "jp": " おもう",
+    "en": " Yes"
+  },
+  {
+    "offset": "0x0FDF51",
+    "max_bytes": 6,
+    "jp": " おもわない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0FDF68",
+    "max_bytes": 3,
+    "jp": "さすが",
+    "en": "Ah,"
+  },
+  {
+    "offset": "0x0FDF6D",
+    "max_bytes": 9,
+    "jp": "ボクのこうはいデフ",
+    "en": "my pupil!"
+  },
+  {
+    "offset": "0x0FDF78",
+    "max_bytes": 8,
+    "jp": "おしえてないのに",
+    "en": "Not told"
+  },
+  {
+    "offset": "0x0FDF82",
+    "max_bytes": 11,
+    "jp": "ちゃんとわかってるデフ",
+    "en": "yet u know!"
+  },
+  {
+    "offset": "0x0FDFA5",
+    "max_bytes": 8,
+    "jp": "ちがうんデフか?",
+    "en": "No way?"
+  },
+  {
+    "offset": "0x0FDFAF",
+    "max_bytes": 10,
+    "jp": "そんなわけないデフ!",
+    "en": "Can't be!"
+  },
+  {
+    "offset": "0x0FDFBF",
+    "max_bytes": 5,
+    "jp": "とりあえず",
+    "en": "Just"
+  },
+  {
+    "offset": "0x0FDFC6",
+    "max_bytes": 9,
+    "jp": "アタックしてみてね",
+    "en": "attack!"
+  },
+  {
+    "offset": "0x0FDFD1",
+    "max_bytes": 9,
+    "jp": "すぐに わかるわよ",
+    "en": "U'll see!"
+  },
+  {
+    "offset": "0x0FDFE0",
+    "max_bytes": 8,
+    "jp": "それもそうデフね",
+    "en": "True..."
+  },
+  {
+    "offset": "0x0FDFEA",
+    "max_bytes": 9,
+    "jp": "アタックさせるデフ",
+    "en": "Attack!"
+  },
+  {
+    "offset": "0x0FE01B",
+    "max_bytes": 4,
+    "jp": "あれ??",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0FE021",
+    "max_bytes": 7,
+    "jp": "ヤツフサだけが",
+    "en": "Yatsfs"
+  },
+  {
+    "offset": "0x0FE02A",
+    "max_bytes": 8,
+    "jp": "たおされたデフ?",
+    "en": "only KO?"
+  },
+  {
+    "offset": "0x0FE035",
+    "max_bytes": 4,
+    "jp": "ミドさん",
+    "en": "Mido"
+  },
+  {
+    "offset": "0x0FE03B",
+    "max_bytes": 10,
+    "jp": "これでいいんデフか?",
+    "en": "is it OK?"
+  },
+  {
+    "offset": "0x0FE04B",
+    "max_bytes": 7,
+    "jp": "これでいいのよ",
+    "en": "It is!"
+  },
+  {
+    "offset": "0x0FE054",
+    "max_bytes": 11,
+    "jp": "ブレイクっていうSPは",
+    "en": "Break SP is"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "offset": "0x0F7F8C",
+    "max_bytes": 8,
+    "jp": "もうすこし よく",
+    "en": "Think a"
+  },
+  {
+    "offset": "0x0F7F96",
+    "max_bytes": 10,
+    "jp": "かんがえて みてくれ",
+    "en": "bit more."
+  },
+  {
+    "offset": "0x0F7FA3",
+    "max_bytes": 12,
+    "jp": "<D3>レギオン<D4>のゾクセイは",
+    "en": "Legion is"
+  },
+  {
+    "offset": "0x0F7FB7",
+    "max_bytes": 12,
+    "jp": "デッキゾクセイは<D3>LN<D4>",
+    "en": "Deck is LN"
+  },
+  {
+    "offset": "0x0F7FDF",
+    "max_bytes": 8,
+    "jp": "あー いまボクが",
+    "en": "I was"
+  },
+  {
+    "offset": "0x0F7FE9",
+    "max_bytes": 6,
+    "jp": "こたえようと",
+    "en": "gonna"
+  },
+  {
+    "offset": "0x0F7FF1",
+    "max_bytes": 8,
+    "jp": "おもっていたデフ",
+    "en": "answer!"
+  }
+]

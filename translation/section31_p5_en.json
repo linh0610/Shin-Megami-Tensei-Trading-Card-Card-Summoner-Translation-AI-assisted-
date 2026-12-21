@@ -1,0 +1,32 @@
+[
+  {
+    "offset": "0x0EF3D0",
+    "max_bytes": 7,
+    "jp": "ひつようだろう",
+    "en": "needed."
+  },
+  {
+    "offset": "0x0EF3DA",
+    "max_bytes": 8,
+    "jp": "ガッタイナカマを",
+    "en": "For many"
+  },
+  {
+    "offset": "0x0EF3E4",
+    "max_bytes": 8,
+    "jp": "おおくいれるなら",
+    "en": "Fusions,"
+  },
+  {
+    "offset": "0x0EF3EE",
+    "max_bytes": 13,
+    "jp": "0MAGのノーマルナカマを",
+    "en": "0MAG Normals"
+  },
+  {
+    "offset": "0x0EF3FD",
+    "max_bytes": 11,
+    "jp": "たくさん いれることだ",
+    "en": "are a must."
+  }
+]

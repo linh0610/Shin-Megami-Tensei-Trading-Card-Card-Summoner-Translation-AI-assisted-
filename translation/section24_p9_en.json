@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0E1FAA",
+    "max_bytes": 9,
+    "jp": " でてきた・・・)",
+    "en": " a book.)"
+  },
+  {
+    "offset": "0x0E2021",
+    "max_bytes": 13,
+    "jp": "(カードを ゲットした!)",
+    "en": "(Got a card!)"
+  },
+  {
+    "offset": "0x0E204A",
+    "max_bytes": 12,
+    "jp": "しょうぶして もらうぜぇ",
+    "en": "Battle me!"
+  },
+  {
+    "offset": "0x0E2058",
+    "max_bytes": 4,
+    "jp": "さっさと",
+    "en": "Sit"
+  },
+  {
+    "offset": "0x0E205E",
+    "max_bytes": 9,
+    "jp": "テーブルに つけよ",
+    "en": "at table!"
+  },
+  {
+    "offset": "0x0E2086",
+    "max_bytes": 5,
+    "jp": "なんだよー",
+    "en": "What?"
+  },
+  {
+    "offset": "0x0E208D",
+    "max_bytes": 8,
+    "jp": "そんなに おれい",
+    "en": "You want"
+  },
+  {
+    "offset": "0x0E2097",
+    "max_bytes": 10,
+    "jp": "いってほしいのかよー",
+    "en": "thanks?!"
+  },
+  {
+    "offset": "0x0E20C7",
+    "max_bytes": 10,
+    "jp": "<D3>ビギナーバトル<D4>の",
+    "en": "Beg. Btl:"
+  },
+  {
+    "offset": "0x0E20D3",
+    "max_bytes": 10,
+    "jp": "おかえしを したいの",
+    "en": "repay you!"
+  },
+  {
+    "offset": "0x0E20EF",
+    "max_bytes": 7,
+    "jp": " バトルをする",
+    "en": " Battle"
+  },
+  {
+    "offset": "0x0E20F8",
+    "max_bytes": 4,
+    "jp": " しない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E2189",
+    "max_bytes": 7,
+    "jp": "てれなくたって",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0E2192",
+    "max_bytes": 8,
+    "jp": "いいのに・・・・",
+    "en": "be shy.."
+  },
+  {
+    "offset": "0x0E21B7",
+    "max_bytes": 11,
+    "jp": "1せんめ ツトムくんに",
+    "en": "R1: Tsutomu"
+  },
+  {
+    "offset": "0x0E21C4",
+    "max_bytes": 7,
+    "jp": "まけちゃったの",
+    "en": "beat me"
+  },
+  {
+    "offset": "0x0E21CD",
+    "max_bytes": 5,
+    "jp": "2せんめは",
+    "en": "R2, I"
+  },
+  {
+    "offset": "0x0E21D4",
+    "max_bytes": 12,
+    "jp": "ぜったいに かたなくちゃ",
+    "en": "have to win!"
+  },
+  {
+    "offset": "0x0E21F7",
+    "max_bytes": 11,
+    "jp": "1せんめ ツトムくんに",
+    "en": "R1: Tsutomu"
+  },
+  {
+    "offset": "0x0E2204",
+    "max_bytes": 7,
+    "jp": "まけちゃったの",
+    "en": "beat me"
+  },
+  {
+    "offset": "0x0E220D",
+    "max_bytes": 5,
+    "jp": "2せんめは",
+    "en": "R2, I"
+  },
+  {
+    "offset": "0x0E2214",
+    "max_bytes": 12,
+    "jp": "ぜったいに かたなくちゃ",
+    "en": "have to win!"
+  },
+  {
+    "offset": "0x0E224D",
+    "max_bytes": 3,
+    "jp": "ねっ!",
+    "en": "See"
+  },
+  {
+    "offset": "0x0E2252",
+    "max_bytes": 12,
+    "jp": "すっごく はやいでしょ!",
+    "en": "how fast?!"
+  },
+  {
+    "offset": "0x0E2276",
+    "max_bytes": 3,
+    "jp": "ねっ!",
+    "en": "See"
+  },
+  {
+    "offset": "0x0E227B",
+    "max_bytes": 12,
+    "jp": "すっごく はやいでしょ!",
+    "en": "how fast?!"
+  },
+  {
+    "offset": "0x0E2297",
+    "max_bytes": 8,
+    "jp": "カウンターにいる",
+    "en": "Counter"
+  },
+  {
+    "offset": "0x0E22A1",
+    "max_bytes": 10,
+    "jp": "メガネの おんなのこ",
+    "en": "specs girl"
+  },
+  {
+    "offset": "0x0E22AD",
+    "max_bytes": 8,
+    "jp": "リカって いうの",
+    "en": "is Rika."
+  },
+  {
+    "offset": "0x0E22B8",
+    "max_bytes": 3,
+    "jp": "あのコ",
+    "en": "She"
+  },
+  {
+    "offset": "0x0E22BD",
+    "max_bytes": 9,
+    "jp": "すっごい にげあし",
+    "en": "runs away"
+  },
+  {
+    "offset": "0x0E22C8",
+    "max_bytes": 5,
+    "jp": "はやいのよ",
+    "en": "fast!"
+  },
+  {
+    "offset": "0x0E22E8",
+    "max_bytes": 8,
+    "jp": "もうミタマカード",
+    "en": "Got all"
+  },
+  {
+    "offset": "0x0E22F2",
+    "max_bytes": 9,
+    "jp": "あつめちゃったの?",
+    "en": "Mitamas?"
+  },
+  {
+    "offset": "0x0E22FD",
+    "max_bytes": 5,
+    "jp": "すごいのね",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0E2321",
+    "max_bytes": 5,
+    "jp": "ショップに",
+    "en": "Shop"
+  },
+  {
+    "offset": "0x0E2328",
+    "max_bytes": 7,
+    "jp": "すごーいカオの",
+    "en": "had an"
+  },
+  {
+    "offset": "0x0E2331",
+    "max_bytes": 10,
+    "jp": "おじいさんが いたわ",
+    "en": "odd elder."
+  },
+  {
+    "offset": "0x0E233D",
+    "max_bytes": 11,
+    "jp": "アクマかしら・・・?!",
+    "en": "A demon..?!"
+  },
+  {
+    "offset": "0x0E2371",
+    "max_bytes": 4,
+    "jp": "わたしと",
+    "en": "Me?"
+  },
+  {
+    "offset": "0x0E2384",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Fight"
+  },
+  {
+    "offset": "0x0E238C",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No btl"
+  },
+  {
+    "offset": "0x0E23A4",
+    "max_bytes": 8,
+    "jp": "まけないもんっ!",
+    "en": "I'll win"
+  },
+  {
+    "offset": "0x0E2404",
+    "max_bytes": 3,
+    "jp": "つぎは",
+    "en": "Try"
+  },
+  {
+    "offset": "0x0E2409",
+    "max_bytes": 7,
+    "jp": "あいて してね",
+    "en": "me next"
+  },
+  {
+    "offset": "0x0E2438",
+    "max_bytes": 11,
+    "jp": "しょうきんで カードは",
+    "en": "Got cards"
+  },
+  {
+    "offset": "0x0E2445",
+    "max_bytes": 7,
+    "jp": "そろえたかな?",
+    "en": "w/$$$?"
+  },
+  {
+    "offset": "0x0E2452",
+    "max_bytes": 7,
+    "jp": " バトルをする",
+    "en": " Battle"
+  },
+  {
+    "offset": "0x0E245B",
+    "max_bytes": 4,
+    "jp": " しない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0E2470",
+    "max_bytes": 12,
+    "jp": "ゆうふくだと まいにちが",
+    "en": "Rich life is"
+  },
+  {
+    "offset": "0x0E247E",
+    "max_bytes": 6,
+    "jp": "たいくつだよ",
+    "en": "boring"
+  },
+  {
+    "offset": "0x0E2486",
+    "max_bytes": 9,
+    "jp": "バトルで しげきを",
+    "en": "I seek a"
+  },
+  {
+    "offset": "0x0E2491",
+    "max_bytes": 8,
+    "jp": "もとめているんだ",
+    "en": "btl rush"
+  },
+  {
+    "offset": "0x0E250A",
+    "max_bytes": 8,
+    "jp": "ああ ゆうふくな",
+    "en": "Ah, I"
+  },
+  {
+    "offset": "0x0E2514",
+    "max_bytes": 9,
+    "jp": "じぶんの うまれが",
+    "en": "hate my"
+  },
+  {
+    "offset": "0x0E251F",
+    "max_bytes": 6,
+    "jp": "うとましいよ",
+    "en": "riches"
+  },
+  {
+    "offset": "0x0E2545",
+    "max_bytes": 6,
+    "jp": "やあ <PLAYER>くん",
+    "en": "Hi <PLAYER>!"
+  },
+  {
+    "offset": "0x0E254D",
+    "max_bytes": 10,
+    "jp": "カードは あつまって",
+    "en": "Got cards"
+  },
+  {
+    "offset": "0x0E2559",
+    "max_bytes": 5,
+    "jp": "きたかな?",
+    "en": "yet?"
+  },
+  {
+    "offset": "0x0E2561",
+    "max_bytes": 9,
+    "jp": "こんかいは ボクは",
+    "en": "I'm the"
+  },
+  {
+    "offset": "0x0E256C",
+    "max_bytes": 8,
+    "jp": "しゅさいしゃだよ",
+    "en": "host, so"
+  },
+  {
+    "offset": "0x0E2576",
+    "max_bytes": 10,
+    "jp": "バトルは しないんだ",
+    "en": "no battles"
+  },
+  {
+    "offset": "0x0E2583",
+    "max_bytes": 10,
+    "jp": "さあ サマナーたちよ",
+    "en": "Summoners,"
+  },
+  {
+    "offset": "0x0E258F",
+    "max_bytes": 7,
+    "jp": "こころゆくまで",
+    "en": "enjoy"
+  },
+  {
+    "offset": "0x0E2598",
+    "max_bytes": 7,
+    "jp": "カードバトルを",
+    "en": "battle!"
+  },
+  {
+    "offset": "0x0E25AF",
+    "max_bytes": 7,
+    "jp": "ってかんじかな",
+    "en": "Sort of"
+  },
+  {
+    "offset": "0x0E25B8",
+    "max_bytes": 9,
+    "jp": "がんばって ボクを",
+    "en": "Try to"
+  },
+  {
+    "offset": "0x0E25C3",
+    "max_bytes": 10,
+    "jp": "たのしませて くれよ",
+    "en": "amuse me!"
+  },
+  {
+    "offset": "0x0E25FB",
+    "max_bytes": 6,
+    "jp": "やあ <PLAYER>くん",
+    "en": "Hi <PLAYER>!"
+  },
+  {
+    "offset": "0x0E2603",
+    "max_bytes": 11,
+    "jp": "がんばって しょうきん",
+    "en": "Go win the"
+  },
+  {
+    "offset": "0x0E2610",
+    "max_bytes": 7,
+    "jp": "てに いれてね",
+    "en": "prize!"
+  },
+  {
+    "offset": "0x0E2630",
+    "max_bytes": 6,
+    "jp": "やあ <PLAYER>くん",
+    "en": "Hi <PLAYER>!"
+  },
+  {
+    "offset": "0x0E2638",
+    "max_bytes": 10,
+    "jp": "みんなの せいせきを",
+    "en": "Wanna see"
+  },
+  {
+    "offset": "0x0E2644",
+    "max_bytes": 8,
+    "jp": "しりたいのかな?",
+    "en": "records?"
+  },
+  {
+    "offset": "0x0E264F",
+    "max_bytes": 10,
+    "jp": "えっと 1かいせんが",
+    "en": "Well, Rd 1"
+  },
+  {
+    "offset": "0x0E265B",
+    "max_bytes": 12,
+    "jp": "おわったところで・・・・",
+    "en": "is over..."
+  },
+  {
+    "offset": "0x0E2675",
+    "max_bytes": 7,
+    "jp": " 0しょうは?",
+    "en": " 0-win?"
+  },
+  {
+    "offset": "0x0E267E",
+    "max_bytes": 7,
+    "jp": " 1しょうは?",
+    "en": " 1-win?"
+  },
+  {
+    "offset": "0x0E2696",
+    "max_bytes": 10,
+    "jp": "0しょうなのは・・・",
+    "en": "At 0 wins:"
+  },
+  {
+    "offset": "0x0E26A3",
+    "max_bytes": 12,
+    "jp": "マイケル 0しょう1ぱい",
+    "en": "Michael 0W1L"
+  },
+  {
+    "offset": "0x0E26B1",
+    "max_bytes": 12,
+    "jp": "タイゾー 0しょう1ぱい",
+    "en": "Taizo   0W1L"
+  },
+  {
+    "offset": "0x0E26BF",
+    "max_bytes": 12,
+    "jp": "アキ   0しょう1ぱい",
+    "en": "Aki     0W1L"
+  },
+  {
+    "offset": "0x0E26D9",
+    "max_bytes": 10,
+    "jp": "1しょうなのは・・・",
+    "en": "At 1 win:"
+  },
+  {
+    "offset": "0x0E26E6",
+    "max_bytes": 12,
+    "jp": "ミドリ  1しょう0はい",
+    "en": "Midori  1W0L"
+  },
+  {
+    "offset": "0x0E26F4",
+    "max_bytes": 12,
+    "jp": "ツトム  1しょう0はい",
+    "en": "Tsutomu 1W0L"
+  },
+  {
+    "offset": "0x0E2702",
+    "max_bytes": 12,
+    "jp": "タケシ  1しょう0はい",
+    "en": "Takeshi 1W0L"
+  },
+  {
+    "offset": "0x0E2710",
+    "max_bytes": 12,
+    "jp": "リカ   1しょう0はい",
+    "en": "Rika    1W0L"
+  },
+  {
+    "offset": "0x0E272D",
+    "max_bytes": 8,
+    "jp": "えっと <PLAYER>くんは",
+    "en": "Uh, <PLAYER>,"
+  },
+  {
+    "offset": "0x0E2737",
+    "max_bytes": 11,
+    "jp": "0しょう1ぱい なんだ",
+    "en": "you're 0W1L"
+  },
+  {
+    "offset": "0x0E2744",
+    "max_bytes": 6,
+    "jp": "がんばってね",
+    "en": "Go, <PLAYER>!"
+  },
+  {
+    "offset": "0x0E2759",
+    "max_bytes": 7,
+    "jp": " 0しょうは?",
+    "en": " 0-win?"
+  },
+  {
+    "offset": "0x0E2762",
+    "max_bytes": 7,
+    "jp": " 1しょうは?",
+    "en": " 1-win?"
+  },
+  {
+    "offset": "0x0E277A",
+    "max_bytes": 10,
+    "jp": "0しょうなのは・・・",
+    "en": "At 0 wins:"
+  },
+  {
+    "offset": "0x0E2787",
+    "max_bytes": 12,
+    "jp": "マイケル 0しょう1ぱい",
+    "en": "Michael 0W1L"
+  },
+  {
+    "offset": "0x0E2795",
+    "max_bytes": 12,
+    "jp": "タイゾー 0しょう1ぱい",
+    "en": "Taizo   0W1L"
+  },
+  {
+    "offset": "0x0E27A3",
+    "max_bytes": 12,
+    "jp": "アキ   0しょう1ぱい",
+    "en": "Aki     0W1L"
+  },
+  {
+    "offset": "0x0E27B1",
+    "max_bytes": 12,
+    "jp": "ミドリ  0しょう1ぱい",
+    "en": "Midori  0W1L"
+  },
+  {
+    "offset": "0x0E27CB",
+    "max_bytes": 10,
+    "jp": "1しょうなのは・・・",
+    "en": "At 1 win:"
+  },
+  {
+    "offset": "0x0E27D8",
+    "max_bytes": 12,
+    "jp": "ツトム  1しょう0はい",
+    "en": "Tsutomu 1W0L"
+  },
+  {
+    "offset": "0x0E27E6",
+    "max_bytes": 12,
+    "jp": "タケシ  1しょう0はい",
+    "en": "Takeshi 1W0L"
+  },
+  {
+    "offset": "0x0E27F4",
+    "max_bytes": 12,
+    "jp": "リカ   1しょう0はい",
+    "en": "Rika    1W0L"
+  },
+  {
+    "offset": "0x0E2811",
+    "max_bytes": 8,
+    "jp": "えっと <PLAYER>くんは",
+    "en": "Uh, <PLAYER>,"
+  },
+  {
+    "offset": "0x0E281B",
+    "max_bytes": 11,
+    "jp": "1しょう0はい なんだ",
+    "en": "you're 1W0L"
+  },
+  {
+    "offset": "0x0E2828",
+    "max_bytes": 8,
+    "jp": "じゅんちょうだね",
+    "en": "On track"
+  },
+  {
+    "offset": "0x0E2867",
+    "max_bytes": 6,
+    "jp": "やあ <PLAYER>くん",
+    "en": "Hi <PLAYER>!"
+  },
+  {
+    "offset": "0x0E286F",
+    "max_bytes": 10,
+    "jp": "みんなの せいせきを",
+    "en": "Wanna see"
+  },
+  {
+    "offset": "0x0E287B",
+    "max_bytes": 8,
+    "jp": "しりたいのかな?",
+    "en": "records?"
+  },
+  {
+    "offset": "0x0E2889",
+    "max_bytes": 10,
+    "jp": "えっと 2かいせんが",
+    "en": "Well, Rd 2"
+  },
+  {
+    "offset": "0x0E2895",
+    "max_bytes": 12,
+    "jp": "おわったところで・・・・",
+    "en": "is over..."
+  },
+  {
+    "offset": "0x0E28A7",
+    "max_bytes": 7,
+    "jp": " 0しょうは?",
+    "en": " 0-win?"
+  },
+  {
+    "offset": "0x0E28B0",
+    "max_bytes": 7,
+    "jp": " 1しょうは?",
+    "en": " 1-win?"
+  },
+  {
+    "offset": "0x0E28B9",
+    "max_bytes": 7,
+    "jp": " 2しょうは?",
+    "en": " 2-win?"
+  },
+  {
+    "offset": "0x0E28D9",
+    "max_bytes": 10,
+    "jp": "0しょうなのは・・・",
+    "en": "At 0 wins:"
+  },
+  {
+    "offset": "0x0E28E6",
+    "max_bytes": 12,
+    "jp": "タイゾー 0しょう2はい",
+    "en": "Taizo   0W2L"
+  },
+  {
+    "offset": "0x0E2900",
+    "max_bytes": 10,
+    "jp": "1しょうなのは・・・",
+    "en": "At 1 win:"
+  },
+  {
+    "offset": "0x0E290D",
+    "max_bytes": 12,
+    "jp": "マイケル 1しょう1ぱい",
+    "en": "Michael 1W1L"
+  },
+  {
+    "offset": "0x0E291B",
+    "max_bytes": 12,
+    "jp": "アキ   1しょう1ぱい",
+    "en": "Aki     1W1L"
+  },
+  {
+    "offset": "0x0E2929",
+    "max_bytes": 12,
+    "jp": "タケシ  1しょう1ぱい",
+    "en": "Takeshi 1W1L"
+  },
+  {
+    "offset": "0x0E2937",
+    "max_bytes": 12,
+    "jp": "リカ   1しょう1ぱい",
+    "en": "Rika    1W1L"
+  },
+  {
+    "offset": "0x0E2951",
+    "max_bytes": 10,
+    "jp": "2しょうなのは・・・",
+    "en": "At 2 wins:"
+  },
+  {
+    "offset": "0x0E295E",
+    "max_bytes": 12,
+    "jp": "ミドリ  2しょう0はい",
+    "en": "Midori  2W0L"
+  },
+  {
+    "offset": "0x0E296C",
+    "max_bytes": 12,
+    "jp": "ツトム  2しょう0はい",
+    "en": "Tsutomu 2W0L"
+  },
+  {
+    "offset": "0x0E298F",
+    "max_bytes": 8,
+    "jp": "えっと <PLAYER>くんは",
+    "en": "Uh, <PLAYER>,"
+  },
+  {
+    "offset": "0x0E2999",
+    "max_bytes": 11,
+    "jp": "0しょう2はい なんだ",
+    "en": "you're 0W2L"
+  },
+  {
+    "offset": "0x0E29A7",
+    "max_bytes": 2,
+    "jp": "もう",
+    "en": "No"
+  },
+  {
+    "offset": "0x0E29AB",
+    "max_bytes": 11,
+    "jp": "ゆうしょうできないけど",
+    "en": "title shot,"
+  },
+  {
+    "offset": "0x0E29B8",
+    "max_bytes": 8,
+    "jp": "さいごの バトル",
+    "en": "last btl"
+  },
+  {
+    "offset": "0x0E29E6",
+    "max_bytes": 10,
+    "jp": "0しょうなのは・・・",
+    "en": "At 0 wins:"
+  },
+  {
+    "offset": "0x0E29F3",
+    "max_bytes": 12,
+    "jp": "タイゾー 0しょう2はい",
+    "en": "Taizo   0W2L"
+  },
+  {
+    "offset": "0x0E2A09",
+    "max_bytes": 12,
+    "jp": "マイケル 0しょう2はい",
+    "en": "Michael 0W2L"
+  },
+  {
+    "offset": "0x0E2A23",
+    "max_bytes": 10,
+    "jp": "1しょうなのは・・・",
+    "en": "At 1 win:"
+  },
+  {
+    "offset": "0x0E2A38",
+    "max_bytes": 12,
+    "jp": "マイケル 1しょう1ぱい",
+    "en": "Michael 1W1L"
+  },
+  {
+    "offset": "0x0E2A46",
+    "max_bytes": 12,
+    "jp": "アキ   1しょう1ぱい",
+    "en": "Aki     1W1L"
+  },
+  {
+    "offset": "0x0E2A54",
+    "max_bytes": 12,
+    "jp": "タケシ  1しょう1ぱい",
+    "en": "Takeshi 1W1L"
+  },
+  {
+    "offset": "0x0E2A63",
+    "max_bytes": 12,
+    "jp": "リカ   1しょう1ぱい",
+    "en": "Rika    1W1L"
+  },
+  {
+    "offset": "0x0E2A71",
+    "max_bytes": 12,
+    "jp": "ミドリ  1しょう1ぱい",
+    "en": "Midori  1W1L"
+  },
+  {
+    "offset": "0x0E2A8B",
+    "max_bytes": 10,
+    "jp": "2しょうなのは・・・",
+    "en": "At 2 wins:"
+  },
+  {
+    "offset": "0x0E2A98",
+    "max_bytes": 12,
+    "jp": "ツトム  2しょう0はい",
+    "en": "Tsutomu 2W0L"
+  },
+  {
+    "offset": "0x0E2ABB",
+    "max_bytes": 8,
+    "jp": "えっと <PLAYER>くんは",
+    "en": "Uh, <PLAYER>,"
+  },
+  {
+    "offset": "0x0E2AC5",
+    "max_bytes": 11,
+    "jp": "1しょう1ぱい なんだ",
+    "en": "you're 1W1L"
+  },
+  {
+    "offset": "0x0E2AD3",
+    "max_bytes": 9,
+    "jp": "まだ ゆうしょうの",
+    "en": "Still got"
+  },
+  {
+    "offset": "0x0E2ADE",
+    "max_bytes": 10,
+    "jp": "かのうせいは あるよ",
+    "en": "a shot!"
+  },
+  {
+    "offset": "0x0E2B08",
+    "max_bytes": 10,
+    "jp": "0しょうなのは・・・",
+    "en": "At 0 wins:"
+  },
+  {
+    "offset": "0x0E2B15",
+    "max_bytes": 12,
+    "jp": "タイゾー 0しょう2はい",
+    "en": "Taizo   0W2L"
+  },
+  {
+    "offset": "0x0E2B23",
+    "max_bytes": 12,
+    "jp": "マイケル 0しょう2はい",
+    "en": "Michael 0W2L"
+  },
+  {
+    "offset": "0x0E2B3D",
+    "max_bytes": 10,
+    "jp": "1しょうなのは・・・",
+    "en": "At 1 win:"
+  },
+  {
+    "offset": "0x0E2B4A",
+    "max_bytes": 12,
+    "jp": "ミドリ  1しょう1ぱい",
+    "en": "Midori  1W1L"
+  },
+  {
+    "offset": "0x0E2B58",
+    "max_bytes": 12,
+    "jp": "アキ   1しょう1ぱい",
+    "en": "Aki     1W1L"
+  },
+  {
+    "offset": "0x0E2B66",
+    "max_bytes": 12,
+    "jp": "タケシ  1しょう1ぱい",
+    "en": "Takeshi 1W1L"
+  },
+  {
+    "offset": "0x0E2B74",
+    "max_bytes": 12,
+    "jp": "リカ   1しょう1ぱい",
+    "en": "Rika    1W1L"
+  }
+]

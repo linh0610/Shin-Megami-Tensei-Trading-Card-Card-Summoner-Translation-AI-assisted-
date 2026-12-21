@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0FA63F",
+    "max_bytes": 13,
+    "jp": "しょうかんできる ナカマは",
+    "en": "Summon any"
+  },
+  {
+    "offset": "0x0FA64E",
+    "max_bytes": 10,
+    "jp": "できるだけ むだなく",
+    "en": "demon you"
+  },
+  {
+    "offset": "0x0FA65A",
+    "max_bytes": 9,
+    "jp": "しょうかんするのが",
+    "en": "can; it's"
+  },
+  {
+    "offset": "0x0FA665",
+    "max_bytes": 5,
+    "jp": "きほんデフ",
+    "en": "basic"
+  },
+  {
+    "offset": "0x0FA696",
+    "max_bytes": 9,
+    "jp": "つよいのひいたぜぇ",
+    "en": "Good draw"
+  },
+  {
+    "offset": "0x0FA6A2",
+    "max_bytes": 5,
+    "jp": "ケッケッケ",
+    "en": "Keke!"
+  },
+  {
+    "offset": "0x0FA6A9",
+    "max_bytes": 10,
+    "jp": "おまえらのもってない",
+    "en": "I'll play"
+  },
+  {
+    "offset": "0x0FA6B5",
+    "max_bytes": 7,
+    "jp": "つよーいカード",
+    "en": "strong"
+  },
+  {
+    "offset": "0x0FA6BE",
+    "max_bytes": 12,
+    "jp": "いっぱい だしてやるぜぇ",
+    "en": "rare cards!"
+  },
+  {
+    "offset": "0x0FA6CD",
+    "max_bytes": 13,
+    "jp": "グレイマン しょうかーん!",
+    "en": "Call Grayman!"
+  },
+  {
+    "offset": "0x0FA6E7",
+    "max_bytes": 13,
+    "jp": "グレイマン! しらないデフ",
+    "en": "Grayman? New!"
+  },
+  {
+    "offset": "0x0FA703",
+    "max_bytes": 5,
+    "jp": "ずるいデフ",
+    "en": "Foul!"
+  },
+  {
+    "offset": "0x0FA70A",
+    "max_bytes": 13,
+    "jp": "しらないカードばっかりデフ",
+    "en": "All new cards"
+  },
+  {
+    "offset": "0x0FA71D",
+    "max_bytes": 8,
+    "jp": "ウケケケケケケッ",
+    "en": "Ukekeke!"
+  },
+  {
+    "offset": "0x0FA727",
+    "max_bytes": 5,
+    "jp": "おまえには",
+    "en": "You"
+  },
+  {
+    "offset": "0x0FA72E",
+    "max_bytes": 11,
+    "jp": "こーんなつよいカードは",
+    "en": "don't have"
+  },
+  {
+    "offset": "0x0FA73B",
+    "max_bytes": 6,
+    "jp": "ないだろう!",
+    "en": "these!"
+  },
+  {
+    "offset": "0x0FA744",
+    "max_bytes": 2,
+    "jp": "よし",
+    "en": "OK"
+  },
+  {
+    "offset": "0x0FA748",
+    "max_bytes": 9,
+    "jp": "ターンエンドだぜぇ",
+    "en": "End Turn!"
+  },
+  {
+    "offset": "0x0FA77D",
+    "max_bytes": 11,
+    "jp": "むむ あのグレイマンは",
+    "en": "Oh, Grayman"
+  },
+  {
+    "offset": "0x0FA78A",
+    "max_bytes": 8,
+    "jp": "まずいデフ・・・",
+    "en": "is bad.."
+  },
+  {
+    "offset": "0x0FA795",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0FA79A",
+    "max_bytes": 5,
+    "jp": "とりあえず",
+    "en": "first"
+  },
+  {
+    "offset": "0x0FA7A1",
+    "max_bytes": 10,
+    "jp": "しょうかん するデフ",
+    "en": "summon!"
+  },
+  {
+    "offset": "0x0FA7D8",
+    "max_bytes": 7,
+    "jp": "その ナカマは",
+    "en": "Loses"
+  },
+  {
+    "offset": "0x0FA7E1",
+    "max_bytes": 12,
+    "jp": "グレイマンに まけるデフ",
+    "en": "to Grayman!"
+  },
+  {
+    "offset": "0x0FA7EF",
+    "max_bytes": 6,
+    "jp": "バジリスクを",
+    "en": "Summon"
+  },
+  {
+    "offset": "0x0FA7F7",
+    "max_bytes": 9,
+    "jp": "しょうかんするデフ",
+    "en": "Basilisk!"
+  },
+  {
+    "offset": "0x0FA803",
+    "max_bytes": 4,
+    "jp": "ちなみに",
+    "en": "FYI,"
+  },
+  {
+    "offset": "0x0FA809",
+    "max_bytes": 7,
+    "jp": "まだ ドゥンは",
+    "en": "no"
+  },
+  {
+    "offset": "0x0FA812",
+    "max_bytes": 7,
+    "jp": "だせないデフよ",
+    "en": "Dulla."
+  },
+  {
+    "offset": "0x0FA82B",
+    "max_bytes": 7,
+    "jp": "バジリスクかよ",
+    "en": "Basil?"
+  },
+  {
+    "offset": "0x0FA834",
+    "max_bytes": 5,
+    "jp": "ウケケケッ",
+    "en": "Ukeke"
+  },
+  {
+    "offset": "0x0FA83B",
+    "max_bytes": 12,
+    "jp": "よわよわのヘボヘボナカマ",
+    "en": "Puny, weak"
+  },
+  {
+    "offset": "0x0FA849",
+    "max_bytes": 6,
+    "jp": "ばっかりだぜ",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0FA855",
+    "max_bytes": 9,
+    "jp": "そんなことないデフ",
+    "en": "Not true!"
+  },
+  {
+    "offset": "0x0FA860",
+    "max_bytes": 6,
+    "jp": "グレイマンを",
+    "en": "We can"
+  },
+  {
+    "offset": "0x0FA868",
+    "max_bytes": 11,
+    "jp": "あいうちに できるデフ",
+    "en": "tie Graym!"
+  },
+  {
+    "offset": "0x0FA888",
+    "max_bytes": 9,
+    "jp": "ここは アタックに",
+    "en": "Don't atk"
+  },
+  {
+    "offset": "0x0FA893",
+    "max_bytes": 10,
+    "jp": "いかないで ようすを",
+    "en": "now; just"
+  },
+  {
+    "offset": "0x0FA89F",
+    "max_bytes": 10,
+    "jp": "みたほうが いいデフ",
+    "en": "wait, see!"
+  },
+  {
+    "offset": "0x0FA8BB",
+    "max_bytes": 4,
+    "jp": "ケケケケ",
+    "en": "Keke"
+  },
+  {
+    "offset": "0x0FA8C1",
+    "max_bytes": 9,
+    "jp": "アタックしたほうが",
+    "en": "Better to"
+  },
+  {
+    "offset": "0x0FA8D7",
+    "max_bytes": 4,
+    "jp": "いまなら",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0FA8DD",
+    "max_bytes": 8,
+    "jp": "ブロックしないで",
+    "en": "I won't"
+  },
+  {
+    "offset": "0x0FA8F3",
+    "max_bytes": 5,
+    "jp": "まけおしみ",
+    "en": "Sore"
+  },
+  {
+    "offset": "0x0FA8FA",
+    "max_bytes": 6,
+    "jp": "いってるデフ",
+    "en": "loser!"
+  },
+  {
+    "offset": "0x0FA92A",
+    "max_bytes": 13,
+    "jp": "しょうかんできる ナカマは",
+    "en": "Summon any"
+  },
+  {
+    "offset": "0x0FA939",
+    "max_bytes": 10,
+    "jp": "できるだけ むだなく",
+    "en": "demon you"
+  },
+  {
+    "offset": "0x0FA945",
+    "max_bytes": 9,
+    "jp": "しょうかんするのが",
+    "en": "can; it's"
+  },
+  {
+    "offset": "0x0FA950",
+    "max_bytes": 5,
+    "jp": "きほんデフ",
+    "en": "basic"
+  },
+  {
+    "offset": "0x0FA982",
+    "max_bytes": 4,
+    "jp": "ウケケケ",
+    "en": "Uke!"
+  },
+  {
+    "offset": "0x0FA988",
+    "max_bytes": 7,
+    "jp": "おどろくなよー",
+    "en": "Behold!"
+  },
+  {
+    "offset": "0x0FA995",
+    "max_bytes": 5,
+    "jp": "もう1たい",
+    "en": "A 2nd"
+  },
+  {
+    "offset": "0x0FA99C",
+    "max_bytes": 5,
+    "jp": "グレイマン",
+    "en": "Graym"
+  },
+  {
+    "offset": "0x0FA9A3",
+    "max_bytes": 8,
+    "jp": "しょうかんだぜぇ",
+    "en": "summon!"
+  },
+  {
+    "offset": "0x0FA9B8",
+    "max_bytes": 2,
+    "jp": "また",
+    "en": "2x"
+  },
+  {
+    "offset": "0x0FA9DA",
+    "max_bytes": 13,
+    "jp": "ちゃんとした ナカマだぜぇ",
+    "en": "A real demon!"
+  },
+  {
+    "offset": "0x0FA9E9",
+    "max_bytes": 5,
+    "jp": "おまえらが",
+    "en": "You"
+  },
+  {
+    "offset": "0x0FA9F0",
+    "max_bytes": 8,
+    "jp": "よわいナカマしか",
+    "en": "just got"
+  },
+  {
+    "offset": "0x0FA9FA",
+    "max_bytes": 11,
+    "jp": "もってない だけだぜぇ",
+    "en": "weak demons"
+  },
+  {
+    "offset": "0x0FAA08",
+    "max_bytes": 9,
+    "jp": "ターンエンドだぜぇ",
+    "en": "End Turn!"
+  },
+  {
+    "offset": "0x0FAA13",
+    "max_bytes": 7,
+    "jp": "つぎのターンが",
+    "en": "Next"
+  },
+  {
+    "offset": "0x0FAA1C",
+    "max_bytes": 12,
+    "jp": "きたら もっとすごいこと",
+    "en": "turn, I'll"
+  },
+  {
+    "offset": "0x0FAA2A",
+    "max_bytes": 7,
+    "jp": "みせてやるぜぇ",
+    "en": "top it!"
+  },
+  {
+    "offset": "0x0FAA34",
+    "max_bytes": 7,
+    "jp": "まだアタックは",
+    "en": "I won't"
+  },
+  {
+    "offset": "0x0FAA3D",
+    "max_bytes": 7,
+    "jp": "しないでおいて",
+    "en": "attack"
+  },
+  {
+    "offset": "0x0FAA46",
+    "max_bytes": 4,
+    "jp": "やるぜぇ",
+    "en": "yet!"
+  },
+  {
+    "offset": "0x0FAA50",
+    "max_bytes": 6,
+    "jp": "このままじゃ",
+    "en": "If so,"
+  },
+  {
+    "offset": "0x0FAA58",
+    "max_bytes": 5,
+    "jp": "まずいデフ",
+    "en": "uh oh"
+  },
+  {
+    "offset": "0x0FAA7E",
+    "max_bytes": 5,
+    "jp": "こんなとき",
+    "en": "Wish"
+  },
+  {
+    "offset": "0x0FAA85",
+    "max_bytes": 5,
+    "jp": "ミドさんが",
+    "en": "Mido"
+  },
+  {
+    "offset": "0x0FAA8C",
+    "max_bytes": 12,
+    "jp": "いたらいいのにデフ・・・",
+    "en": "was here..."
+  },
+  {
+    "offset": "0x0FAAEC",
+    "max_bytes": 7,
+    "jp": "よし てふだは",
+    "en": "My hand"
+  },
+  {
+    "offset": "0x0FAAF5",
+    "max_bytes": 8,
+    "jp": "これで いいぜぇ",
+    "en": "is fine!"
+  },
+  {
+    "offset": "0x0FAAFF",
+    "max_bytes": 13,
+    "jp": "おら さっさとはじめるぜ!",
+    "en": "Let's start!"
+  },
+  {
+    "offset": "0x0FAB3A",
+    "max_bytes": 8,
+    "jp": "ドゥンかよ・・・",
+    "en": "Dulla..."
+  },
+  {
+    "offset": "0x0FAB44",
+    "max_bytes": 9,
+    "jp": "キョウツウ1ガタで",
+    "en": "Common-1"
+  },
+  {
+    "offset": "0x0FAB4F",
+    "max_bytes": 8,
+    "jp": "ブロックできるぜ",
+    "en": "blocks!"
+  },
+  {
+    "offset": "0x0FAB6D",
+    "max_bytes": 7,
+    "jp": "アチェリ・・・",
+    "en": "Acheri."
+  },
+  {
+    "offset": "0x0FAB76",
+    "max_bytes": 11,
+    "jp": "やな カードがでたぜぇ",
+    "en": "Nasty card!"
+  },
+  {
+    "offset": "0x0FAB9D",
+    "max_bytes": 7,
+    "jp": "グレイマン!!",
+    "en": "Grayman"
+  },
+  {
+    "offset": "0x0FABA6",
+    "max_bytes": 9,
+    "jp": "しょうかん だぜぇ",
+    "en": "summon!"
+  },
+  {
+    "offset": "0x0FABC3",
+    "max_bytes": 7,
+    "jp": "シウテクトリの",
+    "en": "Xiuhtec"
+  },
+  {
+    "offset": "0x0FABCC",
+    "max_bytes": 10,
+    "jp": "しょうかんだぜぇ!!",
+    "en": "summon!!"
+  },
+  {
+    "offset": "0x0FAC0A",
+    "max_bytes": 10,
+    "jp": "ちっ ちょっとぐらい",
+    "en": "Tch! Up a"
+  },
+  {
+    "offset": "0x0FAC16",
+    "max_bytes": 10,
+    "jp": "リードしてるからって",
+    "en": "bit, don't"
+  },
+  {
+    "offset": "0x0FAC22",
+    "max_bytes": 9,
+    "jp": "なめんじゃねえぞ!",
+    "en": "be cocky!"
+  },
+  {
+    "offset": "0x0FAC3D",
+    "max_bytes": 7,
+    "jp": "ウケケケケケッ",
+    "en": "Ukekeke"
+  },
+  {
+    "offset": "0x0FAC46",
+    "max_bytes": 12,
+    "jp": "オレさまの リードだぜぇ",
+    "en": "I'm leading!"
+  },
+  {
+    "offset": "0x0FAC54",
+    "max_bytes": 7,
+    "jp": "ざまーみやがれ",
+    "en": "Sucker!"
+  },
+  {
+    "offset": "0x0FAC71",
+    "max_bytes": 5,
+    "jp": "おめーには",
+    "en": "Won't"
+  },
+  {
+    "offset": "0x0FAC78",
+    "max_bytes": 6,
+    "jp": "まけねーぜぇ",
+    "en": "lose!"
+  },
+  {
+    "offset": "0x0FACAD",
+    "max_bytes": 3,
+    "jp": "ちっ!",
+    "en": "Tch"
+  },
+  {
+    "offset": "0x0FACB2",
+    "max_bytes": 11,
+    "jp": "このぐらいの リードは",
+    "en": "It's just a"
+  },
+  {
+    "offset": "0x0FACBF",
+    "max_bytes": 9,
+    "jp": "ハンデのうちだぜぇ",
+    "en": "handicap!"
+  },
+  {
+    "offset": "0x0FACF8",
+    "max_bytes": 8,
+    "jp": "アタックだぜぇ!",
+    "en": "Attack!"
+  },
+  {
+    "offset": "0x0FAD2F",
+    "max_bytes": 7,
+    "jp": "ウケケケケケッ",
+    "en": "Ukekeke"
+  },
+  {
+    "offset": "0x0FAD3C",
+    "max_bytes": 9,
+    "jp": "やっぱり てめーは",
+    "en": "You sure"
+  },
+  {
+    "offset": "0x0FAD72",
+    "max_bytes": 12,
+    "jp": "くそ ながいバトルだぜぇ",
+    "en": "Long battle!"
+  },
+  {
+    "offset": "0x0FAD80",
+    "max_bytes": 4,
+    "jp": "さっさと",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0FAD86",
+    "max_bytes": 9,
+    "jp": "おわらせてやるぜぇ",
+    "en": "end it!"
+  },
+  {
+    "offset": "0x0FADAC",
+    "max_bytes": 7,
+    "jp": "・・・・・・・",
+    "en": "......."
+  },
+  {
+    "offset": "0x0FADC9",
+    "max_bytes": 6,
+    "jp": "ウケケケケッ",
+    "en": "Ukeke!"
+  },
+  {
+    "offset": "0x0FADD1",
+    "max_bytes": 9,
+    "jp": "やっぱ オレさまは",
+    "en": "I'm"
+  },
+  {
+    "offset": "0x0FADDC",
+    "max_bytes": 8,
+    "jp": "さいこうだぜ!!",
+    "en": "the best"
+  },
+  {
+    "offset": "0x0FAE1A",
+    "max_bytes": 6,
+    "jp": "<D3>クイズ9<D4>",
+    "en": "Quiz 9"
+  },
+  {
+    "offset": "0x0FAE22",
+    "max_bytes": 12,
+    "jp": "どんな アタックをすれば",
+    "en": "How do we"
+  },
+  {
+    "offset": "0x0FAE30",
+    "max_bytes": 5,
+    "jp": "いいかな?",
+    "en": "atk?"
+  },
+  {
+    "offset": "0x0FAE41",
+    "max_bytes": 6,
+    "jp": "きをつけてね",
+    "en": "Watch!"
+  },
+  {
+    "offset": "0x0FAEC1",
+    "max_bytes": 6,
+    "jp": "せいかいだよ",
+    "en": "Right!"
+  },
+  {
+    "offset": "0x0FAEC9",
+    "max_bytes": 8,
+    "jp": "キクリヒメのSP",
+    "en": "Kikuri's"
+  },
+  {
+    "offset": "0x0FAED3",
+    "max_bytes": 7,
+    "jp": "<D3>ゆうあい<D4>は",
+    "en": "SP Love"
+  },
+  {
+    "offset": "0x0FAEDC",
+    "max_bytes": 11,
+    "jp": "アタックできないんだよ",
+    "en": "can't atk!"
+  },
+  {
+    "offset": "0x0FAEEA",
+    "max_bytes": 7,
+    "jp": "しってたかな?",
+    "en": "Knew?"
+  },
+  {
+    "offset": "0x0FAEFD",
+    "max_bytes": 7,
+    "jp": "あいてのSPも",
+    "en": "Foe SP,"
+  },
+  {
+    "offset": "0x0FAF06",
+    "max_bytes": 9,
+    "jp": "ちゃんと みようね",
+    "en": "check it!"
+  },
+  {
+    "offset": "0x0FAFED",
+    "max_bytes": 5,
+    "jp": "<D3>バー<D4>と",
+    "en": "Ba &"
+  },
+  {
+    "offset": "0x0FAFF4",
+    "max_bytes": 13,
+    "jp": "<D3>ルフ<D4>でアタックをしたわ",
+    "en": "Rukh attacked"
+  },
+  {
+    "offset": "0x0FB003",
+    "max_bytes": 8,
+    "jp": "さあ ブロックを",
+    "en": "Try to"
+  },
+  {
+    "offset": "0x0FB00D",
+    "max_bytes": 6,
+    "jp": "やってみてね",
+    "en": "block!"
+  },
+  {
+    "offset": "0x0FB03F",
+    "max_bytes": 11,
+    "jp": "ほら ブロックしてみて",
+    "en": "Try block!"
+  },
+  {
+    "offset": "0x0FB064",
+    "max_bytes": 3,
+    "jp": "どう?",
+    "en": "So?"
+  },
+  {
+    "offset": "0x0FB069",
+    "max_bytes": 10,
+    "jp": "ブロックするナカマを",
+    "en": "Can't pick"
+  },
+  {
+    "offset": "0x0FB075",
+    "max_bytes": 8,
+    "jp": "えらべないでしょ",
+    "en": "blocker?"
+  },
+  {
+    "offset": "0x0FB097",
+    "max_bytes": 3,
+    "jp": "ふふふ",
+    "en": "Hee"
+  },
+  {
+    "offset": "0x0FB09C",
+    "max_bytes": 5,
+    "jp": "とりあえず",
+    "en": "Just"
+  },
+  {
+    "offset": "0x0FB0A3",
+    "max_bytes": 8,
+    "jp": "ブロックエンドを",
+    "en": "Blk End"
+  },
+  {
+    "offset": "0x0FB0AD",
+    "max_bytes": 5,
+    "jp": "えらんでね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0FB0D8",
+    "max_bytes": 3,
+    "jp": "じつは",
+    "en": "See"
+  },
+  {
+    "offset": "0x0FB0DD",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん の",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0FB0E4",
+    "max_bytes": 5,
+    "jp": "ナカマでは",
+    "en": "team"
+  },
+  {
+    "offset": "0x0FB0EC",
+    "max_bytes": 10,
+    "jp": "<D3>バー<D4>も<D3>ルフ<D4>も",
+    "en": "can't blk"
+  },
+  {
+    "offset": "0x0FB0F8",
+    "max_bytes": 10,
+    "jp": "ブロックできないのよ",
+    "en": "Ba & Rukh!"
+  },
+  {
+    "offset": "0x0FB105",
+    "max_bytes": 4,
+    "jp": "それはね",
+    "en": "Why?"
+  },
+  {
+    "offset": "0x0FB10B",
+    "max_bytes": 10,
+    "jp": "<D3>バー<D4>も<D3>ルフ<D4>も",
+    "en": "Ba & Rukh"
+  },
+  {
+    "offset": "0x0FB117",
+    "max_bytes": 11,
+    "jp": "<D3>ひこうナカマ<D4>でしょ",
+    "en": "are Flyers!"
+  },
+  {
+    "offset": "0x0FB125",
+    "max_bytes": 7,
+    "jp": "アタックにきた",
+    "en": "Flying"
+  },
+  {
+    "offset": "0x0FB12E",
+    "max_bytes": 9,
+    "jp": "<D3>ひこうナカマ<D4>を",
+    "en": "attackers"
+  },
+  {
+    "offset": "0x0FB139",
+    "max_bytes": 9,
+    "jp": "ブロックできるのは",
+    "en": "need"
+  },
+  {
+    "offset": "0x0FB144",
+    "max_bytes": 12,
+    "jp": "<D3>ひこうナカマ<D4>だけなの",
+    "en": "Flyers only!"
+  },
+  {
+    "offset": "0x0FB153",
+    "max_bytes": 9,
+    "jp": "そらを とんでいる",
+    "en": "For a sky"
+  },
+  {
+    "offset": "0x0FB15E",
+    "max_bytes": 10,
+    "jp": "ナカマの アタックは",
+    "en": "demon atk,"
+  },
+  {
+    "offset": "0x0FB16B",
+    "max_bytes": 8,
+    "jp": "ブロックするにも",
+    "en": "to block"
+  },
+  {
+    "offset": "0x0FB175",
+    "max_bytes": 12,
+    "jp": "そらを とんでいなくちゃ",
+    "en": "you must fly"
+  },
+  {
+    "offset": "0x0FB183",
+    "max_bytes": 9,
+    "jp": "いけないってことね",
+    "en": "too, see?"
+  },
+  {
+    "offset": "0x0FB18F",
+    "max_bytes": 6,
+    "jp": "どう <PLAYER>くん",
+    "en": "So, <PLAYER>"
+  },
+  {
+    "offset": "0x0FB197",
+    "max_bytes": 7,
+    "jp": "わかったかな?",
+    "en": "got it?"
+  },
+  {
+    "offset": "0x0FB1A4",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0FB1AE",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " Yes"
+  }
+]

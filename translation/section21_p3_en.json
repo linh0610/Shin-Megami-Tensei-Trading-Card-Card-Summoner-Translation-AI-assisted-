@@ -1,0 +1,788 @@
+[
+  {
+    "offset": "0x0DAE2F",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんが",
+    "en": "If <PLAYER>"
+  },
+  {
+    "offset": "0x0DAE35",
+    "max_bytes": 9,
+    "jp": "かったら カードを",
+    "en": "wins, it"
+  },
+  {
+    "offset": "0x0DAE40",
+    "max_bytes": 8,
+    "jp": "かえしてあげるよ",
+    "en": "returns!"
+  },
+  {
+    "offset": "0x0DAE5B",
+    "max_bytes": 7,
+    "jp": "でも まけたら",
+    "en": "On loss"
+  },
+  {
+    "offset": "0x0DAE64",
+    "max_bytes": 8,
+    "jp": "<D3>キジムナー<D4>は",
+    "en": "Kijimuna"
+  },
+  {
+    "offset": "0x0DAE6E",
+    "max_bytes": 8,
+    "jp": "<D3>クシミタマ<D4>と",
+    "en": "KushiMit"
+  },
+  {
+    "offset": "0x0DAE78",
+    "max_bytes": 10,
+    "jp": "トレードしてもらうよ",
+    "en": "trade 'em!"
+  },
+  {
+    "offset": "0x0DAEA3",
+    "max_bytes": 7,
+    "jp": "でも まけたら",
+    "en": "On loss"
+  },
+  {
+    "offset": "0x0DAEAC",
+    "max_bytes": 8,
+    "jp": "<D3>クシミタマ<D4>は",
+    "en": "KushiMit"
+  },
+  {
+    "offset": "0x0DAEB6",
+    "max_bytes": 7,
+    "jp": "<D3>アンズー<D4>と",
+    "en": "w/ Anzu"
+  },
+  {
+    "offset": "0x0DAEBF",
+    "max_bytes": 10,
+    "jp": "トレードしてもらうよ",
+    "en": "trade 'em!"
+  },
+  {
+    "offset": "0x0DAEED",
+    "max_bytes": 7,
+    "jp": "<D3>アンズー<D4>を",
+    "en": "Anzu,"
+  },
+  {
+    "offset": "0x0DAEF6",
+    "max_bytes": 11,
+    "jp": "<D3>Bハワイフロスト<D4>と",
+    "en": "B.Hawaii"
+  },
+  {
+    "offset": "0x0DAF03",
+    "max_bytes": 6,
+    "jp": "トレードだよ",
+    "en": "trade!"
+  },
+  {
+    "offset": "0x0DAF1F",
+    "max_bytes": 4,
+    "jp": "やったよ",
+    "en": "Yay!"
+  },
+  {
+    "offset": "0x0DAF25",
+    "max_bytes": 11,
+    "jp": "<D3>Bハワイフロスト<D4>で",
+    "en": "w/ B.Hawaii"
+  },
+  {
+    "offset": "0x0DAF3D",
+    "max_bytes": 11,
+    "jp": "カードを ゲットしたよ",
+    "en": "got a card!"
+  },
+  {
+    "offset": "0x0DAF4B",
+    "max_bytes": 11,
+    "jp": "<D3>Bハワイフロスト<D4>は",
+    "en": "B.Hawaii"
+  },
+  {
+    "offset": "0x0DAF58",
+    "max_bytes": 10,
+    "jp": "たくさんもってるから",
+    "en": "I got tons"
+  },
+  {
+    "offset": "0x0DAF64",
+    "max_bytes": 4,
+    "jp": "ぜんぜん",
+    "en": "it's"
+  },
+  {
+    "offset": "0x0DAF6A",
+    "max_bytes": 10,
+    "jp": "いらないカードなんだ",
+    "en": "not needed"
+  },
+  {
+    "offset": "0x0DAFB1",
+    "max_bytes": 6,
+    "jp": " よそうする",
+    "en": " Guess"
+  },
+  {
+    "offset": "0x0DAFB9",
+    "max_bytes": 7,
+    "jp": " もういいです",
+    "en": " No thx"
+  },
+  {
+    "offset": "0x0DAFD1",
+    "max_bytes": 7,
+    "jp": "トーナメントが",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0DAFDA",
+    "max_bytes": 5,
+    "jp": "はじまるよ",
+    "en": "is on"
+  },
+  {
+    "offset": "0x0DAFFF",
+    "max_bytes": 11,
+    "jp": "また トレードしようね",
+    "en": "Trade again"
+  },
+  {
+    "offset": "0x0DB032",
+    "max_bytes": 8,
+    "jp": "<PLAYER>くんの かちだ",
+    "en": "<PLAYER> wins!"
+  },
+  {
+    "offset": "0x0DB03C",
+    "max_bytes": 10,
+    "jp": "トレードは なしだね",
+    "en": "No trade."
+  },
+  {
+    "offset": "0x0DB048",
+    "max_bytes": 6,
+    "jp": "ざんねんだな",
+    "en": "Shame!"
+  },
+  {
+    "offset": "0x0DB064",
+    "max_bytes": 11,
+    "jp": "このカードは かえすよ",
+    "en": "I return it"
+  },
+  {
+    "offset": "0x0DB079",
+    "max_bytes": 12,
+    "jp": "1つしかないのにな・・・",
+    "en": "Only got 1.."
+  },
+  {
+    "offset": "0x0DB147",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0DB15B",
+    "max_bytes": 10,
+    "jp": "いま ユキヒコくんと",
+    "en": "Yukihiko &"
+  },
+  {
+    "offset": "0x0DB167",
+    "max_bytes": 6,
+    "jp": "タクヤくんが",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0DB16F",
+    "max_bytes": 7,
+    "jp": "たたかっている",
+    "en": "battle!"
+  },
+  {
+    "offset": "0x0DB19E",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0DB1A3",
+    "max_bytes": 6,
+    "jp": "アクマたいじ",
+    "en": "Demons"
+  },
+  {
+    "offset": "0x0DB1B9",
+    "max_bytes": 6,
+    "jp": "ボクもはやく",
+    "en": "Me too"
+  },
+  {
+    "offset": "0x0DB1C1",
+    "max_bytes": 8,
+    "jp": "バトルアリーナで",
+    "en": "at Arena"
+  },
+  {
+    "offset": "0x0DB1DA",
+    "max_bytes": 10,
+    "jp": "じつは ミタマカード",
+    "en": "My Mitamas"
+  },
+  {
+    "offset": "0x0DB1E6",
+    "max_bytes": 13,
+    "jp": "まだ あつまってないんデフ",
+    "en": "aren't all in"
+  },
+  {
+    "offset": "0x0DB235",
+    "max_bytes": 6,
+    "jp": "まえの こと",
+    "en": "Before"
+  },
+  {
+    "offset": "0x0DB24E",
+    "max_bytes": 6,
+    "jp": " おこってる",
+    "en": " Mad?"
+  },
+  {
+    "offset": "0x0DB256",
+    "max_bytes": 9,
+    "jp": " そんなことないよ",
+    "en": " Not mad"
+  },
+  {
+    "offset": "0x0DB270",
+    "max_bytes": 5,
+    "jp": "そう・・・",
+    "en": "Oh..."
+  },
+  {
+    "offset": "0x0DB277",
+    "max_bytes": 11,
+    "jp": "じゃあ かえしてあげる",
+    "en": "I'll return"
+  },
+  {
+    "offset": "0x0DB293",
+    "max_bytes": 9,
+    "jp": "これでいいんでしょ",
+    "en": "Happy now"
+  },
+  {
+    "offset": "0x0DB2B0",
+    "max_bytes": 3,
+    "jp": "じゃあ",
+    "en": "Ok,"
+  },
+  {
+    "offset": "0x0DB2B5",
+    "max_bytes": 8,
+    "jp": "かえすのやーめた",
+    "en": "I keep!"
+  },
+  {
+    "offset": "0x0DB2DF",
+    "max_bytes": 7,
+    "jp": "トーナメントで",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0DB300",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん の",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0DB307",
+    "max_bytes": 9,
+    "jp": "カードコレクション",
+    "en": "card list"
+  },
+  {
+    "offset": "0x0DB312",
+    "max_bytes": 4,
+    "jp": "みせてよ",
+    "en": "show"
+  },
+  {
+    "offset": "0x0DB371",
+    "max_bytes": 4,
+    "jp": "あんまり",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0DB377",
+    "max_bytes": 5,
+    "jp": "いいカード",
+    "en": "great"
+  },
+  {
+    "offset": "0x0DB37E",
+    "max_bytes": 6,
+    "jp": "もってないね",
+    "en": "cards."
+  },
+  {
+    "offset": "0x0DB3A0",
+    "max_bytes": 3,
+    "jp": "うわー",
+    "en": "Wow"
+  },
+  {
+    "offset": "0x0DB3A5",
+    "max_bytes": 10,
+    "jp": "デッキにはいってない",
+    "en": "Non-deck"
+  },
+  {
+    "offset": "0x0DB3B1",
+    "max_bytes": 7,
+    "jp": "すごいカードを",
+    "en": "awesome"
+  },
+  {
+    "offset": "0x0DB3BA",
+    "max_bytes": 5,
+    "jp": "もってるね",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0DB3CB",
+    "max_bytes": 10,
+    "jp": "ねえ トーナメントの",
+    "en": "Hey, guess"
+  },
+  {
+    "offset": "0x0DB3D7",
+    "max_bytes": 8,
+    "jp": "ゆうしょうしゃを",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0DB3E1",
+    "max_bytes": 7,
+    "jp": "あててみようよ",
+    "en": "winner!"
+  },
+  {
+    "offset": "0x0DB3EB",
+    "max_bytes": 9,
+    "jp": "ボクが あたったら",
+    "en": "If I win,"
+  },
+  {
+    "offset": "0x0DB3F6",
+    "max_bytes": 6,
+    "jp": "そのカードと",
+    "en": "trade"
+  },
+  {
+    "offset": "0x0DB3FE",
+    "max_bytes": 10,
+    "jp": "<D3>カイメイジュウ<D4>を",
+    "en": "Kaimei"
+  },
+  {
+    "offset": "0x0DB40A",
+    "max_bytes": 11,
+    "jp": "トレードしてくれない?",
+    "en": "for yours?"
+  },
+  {
+    "offset": "0x0DB41B",
+    "max_bytes": 3,
+    "jp": " はい",
+    "en": " Y"
+  },
+  {
+    "offset": "0x0DB420",
+    "max_bytes": 4,
+    "jp": " いいえ",
+    "en": " No"
+  },
+  {
+    "offset": "0x0DB43B",
+    "max_bytes": 7,
+    "jp": "トーナメントが",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0DB444",
+    "max_bytes": 5,
+    "jp": "はじまるよ",
+    "en": "is on"
+  },
+  {
+    "offset": "0x0DB46A",
+    "max_bytes": 10,
+    "jp": "そのカード すっごく",
+    "en": "That card"
+  },
+  {
+    "offset": "0x0DB476",
+    "max_bytes": 8,
+    "jp": "めずらしいもんね",
+    "en": "is rare!"
+  },
+  {
+    "offset": "0x0DB480",
+    "max_bytes": 10,
+    "jp": "とりかえられないよね",
+    "en": "Can't swap"
+  },
+  {
+    "offset": "0x0DB507",
+    "max_bytes": 8,
+    "jp": "げんきか ニャー",
+    "en": "Ok, nya?"
+  },
+  {
+    "offset": "0x0DB541",
+    "max_bytes": 6,
+    "jp": "ドラオさまは",
+    "en": "Draoh:"
+  },
+  {
+    "offset": "0x0DB549",
+    "max_bytes": 7,
+    "jp": "だんなさまから",
+    "en": "his dad"
+  },
+  {
+    "offset": "0x0DB552",
+    "max_bytes": 7,
+    "jp": "かっていただく",
+    "en": "buys"
+  },
+  {
+    "offset": "0x0DB55B",
+    "max_bytes": 10,
+    "jp": "きちょうなカードしか",
+    "en": "rare cards"
+  },
+  {
+    "offset": "0x0DB568",
+    "max_bytes": 8,
+    "jp": "おもちでないので",
+    "en": "only, so"
+  },
+  {
+    "offset": "0x0DB572",
+    "max_bytes": 10,
+    "jp": "レアのひくいカードに",
+    "en": "low-rarity"
+  },
+  {
+    "offset": "0x0DB57E",
+    "max_bytes": 11,
+    "jp": "きょうみが あるのです",
+    "en": "hooks him."
+  },
+  {
+    "offset": "0x0DB58C",
+    "max_bytes": 11,
+    "jp": "きっと あなたにとって",
+    "en": "Stuff u"
+  },
+  {
+    "offset": "0x0DB599",
+    "max_bytes": 10,
+    "jp": "かちのない カードを",
+    "en": "call junk,"
+  },
+  {
+    "offset": "0x0DB5A5",
+    "max_bytes": 12,
+    "jp": "ほしがると おもいますよ",
+    "en": "he'll want!"
+  },
+  {
+    "offset": "0x0DB5B4",
+    "max_bytes": 7,
+    "jp": "トレードすると",
+    "en": "Trade"
+  },
+  {
+    "offset": "0x0DB5BD",
+    "max_bytes": 8,
+    "jp": "ドラオさまからは",
+    "en": "w/ Draoh"
+  },
+  {
+    "offset": "0x0DB5C7",
+    "max_bytes": 10,
+    "jp": "きちょうな カードが",
+    "en": "rare cards"
+  },
+  {
+    "offset": "0x0DB5D3",
+    "max_bytes": 8,
+    "jp": "もらえるでしょう",
+    "en": "he gives"
+  },
+  {
+    "offset": "0x0DB5DE",
+    "max_bytes": 11,
+    "jp": "なんどもトレードすると",
+    "en": "Trade a lot"
+  },
+  {
+    "offset": "0x0DB5EB",
+    "max_bytes": 5,
+    "jp": "ものすごい",
+    "en": "ultra"
+  },
+  {
+    "offset": "0x0DB5F2",
+    "max_bytes": 10,
+    "jp": "きちょうな カードが",
+    "en": "rare cards"
+  },
+  {
+    "offset": "0x0DB5FE",
+    "max_bytes": 13,
+    "jp": "もらえるかも しれないです",
+    "en": "may be yours!"
+  },
+  {
+    "offset": "0x0DB60E",
+    "max_bytes": 11,
+    "jp": "かねもちの ふこうとは",
+    "en": "Rich kids'"
+  },
+  {
+    "offset": "0x0DB61B",
+    "max_bytes": 7,
+    "jp": "こういうことを",
+    "en": "woe is"
+  },
+  {
+    "offset": "0x0DB624",
+    "max_bytes": 11,
+    "jp": "いうのでしょうか・・・",
+    "en": "like this.."
+  },
+  {
+    "offset": "0x0DB65F",
+    "max_bytes": 9,
+    "jp": "おまえ なんかには",
+    "en": "No way I"
+  },
+  {
+    "offset": "0x0DB66A",
+    "max_bytes": 5,
+    "jp": "まけないぜ",
+    "en": "lose!"
+  },
+  {
+    "offset": "0x0DB672",
+    "max_bytes": 6,
+    "jp": "ホッホッホー",
+    "en": "Hohoho"
+  },
+  {
+    "offset": "0x0DB67A",
+    "max_bytes": 7,
+    "jp": "なーんちゃって",
+    "en": "Kidding"
+  },
+  {
+    "offset": "0x0DB683",
+    "max_bytes": 7,
+    "jp": "うっそだよーん",
+    "en": "Psych!"
+  },
+  {
+    "offset": "0x0DB6B7",
+    "max_bytes": 7,
+    "jp": "アカデミーには",
+    "en": "Academy"
+  },
+  {
+    "offset": "0x0DB6C0",
+    "max_bytes": 8,
+    "jp": "ほかの アクマも",
+    "en": "has more"
+  },
+  {
+    "offset": "0x0DB6CA",
+    "max_bytes": 6,
+    "jp": "きているわよ",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0DB6D3",
+    "max_bytes": 5,
+    "jp": "なんとなく",
+    "en": "I can"
+  },
+  {
+    "offset": "0x0DB6DA",
+    "max_bytes": 9,
+    "jp": "わかるのよ・・・・",
+    "en": "sense it."
+  },
+  {
+    "offset": "0x0DB6EE",
+    "max_bytes": 7,
+    "jp": "いろんなものに",
+    "en": "Chat w/"
+  },
+  {
+    "offset": "0x0DB6F7",
+    "max_bytes": 11,
+    "jp": "はなしかけてみることね",
+    "en": "everything!"
+  },
+  {
+    "offset": "0x0DB70C",
+    "max_bytes": 3,
+    "jp": "そうね",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0DB711",
+    "max_bytes": 11,
+    "jp": "きっと みどりいろした",
+    "en": "In a green"
+  },
+  {
+    "offset": "0x0DB71E",
+    "max_bytes": 12,
+    "jp": "ばしょに いるとおもうわ",
+    "en": "place, I bet"
+  },
+  {
+    "offset": "0x0DB751",
+    "max_bytes": 7,
+    "jp": "カードバトルは",
+    "en": "Duels:"
+  },
+  {
+    "offset": "0x0DB763",
+    "max_bytes": 8,
+    "jp": "すげえ カードを",
+    "en": "top card"
+  },
+  {
+    "offset": "0x0DB76D",
+    "max_bytes": 8,
+    "jp": "ひいてきたやつが",
+    "en": "drawers"
+  },
+  {
+    "offset": "0x0DB7B2",
+    "max_bytes": 5,
+    "jp": "ヒッホー!",
+    "en": "Heho!"
+  },
+  {
+    "offset": "0x0DB7B9",
+    "max_bytes": 6,
+    "jp": "じゃなかった",
+    "en": "I mean"
+  },
+  {
+    "offset": "0x0DB7C1",
+    "max_bytes": 9,
+    "jp": "おげんきですかー?",
+    "en": "all good?"
+  },
+  {
+    "offset": "0x0DB803",
+    "max_bytes": 9,
+    "jp": "タクヤー まけろー",
+    "en": "Boo Taku!"
+  },
+  {
+    "offset": "0x0DB80E",
+    "max_bytes": 10,
+    "jp": "ユキヒコ イケー!!",
+    "en": "Yukihiko!!"
+  },
+  {
+    "offset": "0x0DB81B",
+    "max_bytes": 4,
+    "jp": "なんだよ",
+    "en": "Hey!"
+  },
+  {
+    "offset": "0x0DB821",
+    "max_bytes": 11,
+    "jp": "タクヤなんか まければ",
+    "en": "Let Takuya"
+  },
+  {
+    "offset": "0x0DB82E",
+    "max_bytes": 5,
+    "jp": "いいんだよ",
+    "en": "lose!"
+  },
+  {
+    "offset": "0x0DB836",
+    "max_bytes": 6,
+    "jp": "はなしかたが",
+    "en": "Speech"
+  },
+  {
+    "offset": "0x0DB83E",
+    "max_bytes": 4,
+    "jp": "ちがう?",
+    "en": "off?"
+  },
+  {
+    "offset": "0x0DB844",
+    "max_bytes": 11,
+    "jp": "そんなこと しらねえよ",
+    "en": "Who cares!"
+  },
+  {
+    "offset": "0x0DB87C",
+    "max_bytes": 4,
+    "jp": "しばらく",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0DB882",
+    "max_bytes": 8,
+    "jp": "とっくんしてから",
+    "en": "train up"
+  },
+  {
+    "offset": "0x0DB88C",
+    "max_bytes": 7,
+    "jp": "トーナメントに",
+    "en": "for the"
+  },
+  {
+    "offset": "0x0DB895",
+    "max_bytes": 4,
+    "jp": "いどむよ",
+    "en": "cup!"
+  },
+  {
+    "offset": "0x0DB8A7",
+    "max_bytes": 9,
+    "jp": "もうちょっとしたら",
+    "en": "In a bit,"
+  },
+  {
+    "offset": "0x0DB8B2",
+    "max_bytes": 11,
+    "jp": "トーナメントに でるよ",
+    "en": "I'll enter!"
+  }
+]
