@@ -1,119 +1,704 @@
 [
-  {"offset": "0x0B586F", "max_bytes": 6, "jp": "ないかしら?", "en": "maybe?"},
-  {"offset": "0x0B588B", "max_bytes": 7, "jp": "<PLAYER>くん・・・・", "en": "<PLAYER>..."},
-  {"offset": "0x0B5894", "max_bytes": 11, "jp": "さいきん じょしトイレ", "en": "You keep"},
-  {"offset": "0x0B58A1", "max_bytes": 11, "jp": "ばかりに いってるのね", "en": "visiting"},
-  {"offset": "0x0B58AF", "max_bytes": 10, "jp": "サマナーランク・・・", "en": "Girls' WC."},
-  {"offset": "0x0B58BB", "max_bytes": 8, "jp": "きにしてないの?", "en": "No rank"},
-  {"offset": "0x0B58C5", "max_bytes": 8, "jp": "まあ いいけどね", "en": "worries?"},
-  {"offset": "0x0B58DB", "max_bytes": 2, "jp": "ねえ", "en": "Hi"},
-  {"offset": "0x0B58DF", "max_bytes": 4, "jp": "<PLAYER>くんは", "en": "<PLAYER>."},
-  {"offset": "0x0B58E5", "max_bytes": 7, "jp": "わたしのことを", "en": "Did u"},
-  {"offset": "0x0B58EF", "max_bytes": 10, "jp": "ただの アカデミーの", "en": "think I'm"},
-  {"offset": "0x0B58FB", "max_bytes": 6, "jp": "おねえさんと", "en": "just a"},
-  {"offset": "0x0B5903", "max_bytes": 9, "jp": "おもっていたでしょ", "en": "clerk?"},
-  {"offset": "0x0B590F", "max_bytes": 5, "jp": "ふっふっふ", "en": "Hehe!"},
-  {"offset": "0x0B5916", "max_bytes": 8, "jp": "あ・ま・い・わね", "en": "Naive!"},
-  {"offset": "0x0B5920", "max_bytes": 6, "jp": "わたしだって", "en": "I'm a"},
-  {"offset": "0x0B5928", "max_bytes": 10, "jp": "カードサマナーなのよ", "en": "Summoner!"},
-  {"offset": "0x0B5935", "max_bytes": 3, "jp": "どう?", "en": "So,"},
-  {"offset": "0x0B593A", "max_bytes": 6, "jp": "バトルする?", "en": "duel?"},
-  {"offset": "0x0B5946", "max_bytes": 6, "jp": " バトルする", "en": " Duel"},
-  {"offset": "0x0B594E", "max_bytes": 9, "jp": " <D3>ゴッドドロー<D4>", "en": " GodDraw"},
-  {"offset": "0x0B5959", "max_bytes": 4, "jp": " やめる", "en": " Bye"},
-  {"offset": "0x0B596E", "max_bytes": 3, "jp": "ふふふ", "en": "Heh"},
-  {"offset": "0x0B5973", "max_bytes": 7, "jp": "では しょうぶ", "en": "Let's"},
-  {"offset": "0x0B597C", "max_bytes": 6, "jp": "しましょうね", "en": "duel!"},
-  {"offset": "0x0B59C6", "max_bytes": 9, "jp": "また きてください", "en": "See ya!"},
-  {"offset": "0x0B59DA", "max_bytes": 4, "jp": "くじびき", "en": "Try"},
-  {"offset": "0x0B59E0", "max_bytes": 9, "jp": "<D3>ゴッドドロー<D4>を", "en": "God Draw"},
-  {"offset": "0x0B59EB", "max_bytes": 6, "jp": "やりますか?", "en": "lotto?"},
-  {"offset": "0x0B59F3", "max_bytes": 13, "jp": "1かい 150マッカですよ", "en": "150 Macca/try"},
-  {"offset": "0x0B5A06", "max_bytes": 12, "jp": " <D3>ゴッドドロー<D4> する", "en": " God Draw"},
-  {"offset": "0x0B5A14", "max_bytes": 4, "jp": " しない", "en": " No"},
-  {"offset": "0x0B5A43", "max_bytes": 4, "jp": "おかねが", "en": "Not"},
-  {"offset": "0x0B5A49", "max_bytes": 9, "jp": "たりないみたいです", "en": "enough M."},
-  {"offset": "0x0B5A55", "max_bytes": 8, "jp": "また りようして", "en": "Come"},
-  {"offset": "0x0B5A5F", "max_bytes": 4, "jp": "ください", "en": "back"},
-  {"offset": "0x0B5A7D", "max_bytes": 9, "jp": "どれかを えらんで", "en": "Pick one"},
-  {"offset": "0x0B5A88", "max_bytes": 5, "jp": "くださいね", "en": "now!"},
-  {"offset": "0x0B5A97", "max_bytes": 5, "jp": " Aのくじ", "en": " LotA"},
-  {"offset": "0x0B5A9E", "max_bytes": 5, "jp": " Bのくじ", "en": " LotB"},
-  {"offset": "0x0B5AA5", "max_bytes": 5, "jp": " Cのくじ", "en": " LotC"},
-  {"offset": "0x0B5AAC", "max_bytes": 5, "jp": " Dのくじ", "en": " LotD"},
-  {"offset": "0x0B5B4D", "max_bytes": 13, "jp": "えーと・・・・・・・・・・", "en": "Hmm.........."},
-  {"offset": "0x0B5B5F", "max_bytes": 13, "jp": "・・・・・・・・・・・・・", "en": "............."},
-  {"offset": "0x0B5B71", "max_bytes": 13, "jp": "・・・・・・・・・・・・・", "en": "............."},
-  {"offset": "0x0B5B93", "max_bytes": 5, "jp": "すごい!!", "en": "Whoa!"},
-  {"offset": "0x0B5B9A", "max_bytes": 7, "jp": "めっちゃくちゃ", "en": "Super"},
-  {"offset": "0x0B5BA3", "max_bytes": 10, "jp": "めずらしい カードが", "en": "rare card!"},
-  {"offset": "0x0B5BAF", "max_bytes": 4, "jp": "でました", "en": "Got!"},
-  {"offset": "0x0B5C3A", "max_bytes": 6, "jp": "このカードは", "en": "You"},
-  {"offset": "0x0B5C42", "max_bytes": 6, "jp": "ここで しか", "en": "only"},
-  {"offset": "0x0B5C4A", "max_bytes": 10, "jp": "てに はいらないのよ", "en": "get it hr!"},
-  {"offset": "0x0B5C6B", "max_bytes": 5, "jp": "すごい!!", "en": "Whoa!"},
-  {"offset": "0x0B5C72", "max_bytes": 4, "jp": "とっても", "en": "Very"},
-  {"offset": "0x0B5C78", "max_bytes": 10, "jp": "めずらしい カードが", "en": "rare card!"},
-  {"offset": "0x0B5C84", "max_bytes": 4, "jp": "でました", "en": "Got!"},
-  {"offset": "0x0B5E4B", "max_bytes": 7, "jp": "よかったですね", "en": "Nice!"},
-  {"offset": "0x0B5E54", "max_bytes": 4, "jp": "けっこう", "en": "Fair"},
-  {"offset": "0x0B5E5A", "max_bytes": 10, "jp": "めずらしい カードが", "en": "rare card!"},
-  {"offset": "0x0B5E66", "max_bytes": 4, "jp": "でました", "en": "Got!"},
-  {"offset": "0x0B602D", "max_bytes": 7, "jp": "よかったですね", "en": "Nice!"},
-  {"offset": "0x0B6036", "max_bytes": 6, "jp": "ちょっとだけ", "en": "Kinda"},
-  {"offset": "0x0B603E", "max_bytes": 10, "jp": "めずらしい カードが", "en": "rare card!"},
-  {"offset": "0x0B604A", "max_bytes": 4, "jp": "でました", "en": "Got!"},
-  {"offset": "0x0B6211", "max_bytes": 7, "jp": "ざんねんですね", "en": "Too bad"},
-  {"offset": "0x0B621A", "max_bytes": 4, "jp": "あんまり", "en": "Not"},
-  {"offset": "0x0B6220", "max_bytes": 11, "jp": "めずらしい カードでは", "en": "a very rare"},
-  {"offset": "0x0B622D", "max_bytes": 5, "jp": "ありません", "en": "card."},
-  {"offset": "0x0B6513", "max_bytes": 7, "jp": "ざんねんですね", "en": "Too bad"},
-  {"offset": "0x0B651C", "max_bytes": 4, "jp": "ぜんぜん", "en": "Not"},
-  {"offset": "0x0B6522", "max_bytes": 11, "jp": "めずらしい カードでは", "en": "a rare card"},
-  {"offset": "0x0B652F", "max_bytes": 5, "jp": "ありません", "en": "here."},
-  {"offset": "0x0B681C", "max_bytes": 11, "jp": "このカードが でました", "en": "Got this!"},
-  {"offset": "0x0B683C", "max_bytes": 6, "jp": "もういっかい", "en": "Draw"},
-  {"offset": "0x0B6844", "max_bytes": 10, "jp": "くじびき しますか?", "en": "again?"},
-  {"offset": "0x0B6854", "max_bytes": 3, "jp": " はい", "en": " Y"},
-  {"offset": "0x0B6859", "max_bytes": 5, "jp": " やらない", "en": " No"},
-  {"offset": "0x0B6892", "max_bytes": 8, "jp": "また りようして", "en": "Come"},
-  {"offset": "0x0B689C", "max_bytes": 4, "jp": "ください", "en": "back"},
-  {"offset": "0x0B68C7", "max_bytes": 4, "jp": "ここから", "en": "This"},
-  {"offset": "0x0B68CD", "max_bytes": 12, "jp": "<D3>ハイランダー<D4>のへやへ", "en": "way to"},
-  {"offset": "0x0B68DB", "max_bytes": 4, "jp": "いけるよ", "en": "High"},
-  {"offset": "0x0B69AA", "max_bytes": 3, "jp": "なんだ", "en": "Huh"},
-  {"offset": "0x0B69AF", "max_bytes": 8, "jp": "オレと バトルを", "en": "Wanna"},
-  {"offset": "0x0B69B9", "max_bytes": 7, "jp": "するつもりか?", "en": "duel?"},
-  {"offset": "0x0B69C3", "max_bytes": 9, "jp": "その こころいきは", "en": "I like"},
-  {"offset": "0x0B69CE", "max_bytes": 6, "jp": "かってやるが", "en": "guts,"},
-  {"offset": "0x0B69D7", "max_bytes": 7, "jp": "おまえは まだ", "en": "but u"},
-  {"offset": "0x0B69E0", "max_bytes": 7, "jp": "カードバトルを", "en": "gotta"},
-  {"offset": "0x0B69E9", "max_bytes": 7, "jp": "おぼえるほうが", "en": "learn"},
-  {"offset": "0x0B69F2", "max_bytes": 4, "jp": "さきだな", "en": "1st!"},
-  {"offset": "0x0B6A38", "max_bytes": 5, "jp": "ジュースも", "en": "Had"},
-  {"offset": "0x0B6A3F", "max_bytes": 6, "jp": "のんだデフし", "en": "soda!"},
-  {"offset": "0x0B6A47", "max_bytes": 10, "jp": "ショップで カードを", "en": "Let's buy"},
-  {"offset": "0x0B6A53", "max_bytes": 6, "jp": "みていくデフ", "en": "cards!"},
-  {"offset": "0x0B6B08", "max_bytes": 8, "jp": "デュエルルームは", "en": "Duel Rm"},
-  {"offset": "0x0B6B12", "max_bytes": 4, "jp": "ここデフ", "en": "here"},
-  {"offset": "0x0B6B19", "max_bytes": 3, "jp": "<PLAYER>くん", "en": "<PLAYER>,"},
-  {"offset": "0x0B6B1E", "max_bytes": 7, "jp": "まだ カードを", "en": "no new"},
-  {"offset": "0x0B6B27", "max_bytes": 9, "jp": "かってない デフね", "en": "cards?"},
-  {"offset": "0x0B6B32", "max_bytes": 11, "jp": "はやく かってくるデフ", "en": "Go buy one!"},
-  {"offset": "0x0B6C12", "max_bytes": 3, "jp": "<PLAYER>くん", "en": "<PLAYER>,"},
-  {"offset": "0x0B6C17", "max_bytes": 5, "jp": "おたがいに", "en": "let's"},
-  {"offset": "0x0B6C1E", "max_bytes": 8, "jp": "よせん とっぱを", "en": "clear"},
-  {"offset": "0x0B6C28", "max_bytes": 5, "jp": "めざすデフ", "en": "qual!"},
-  {"offset": "0x0B6D42", "max_bytes": 3, "jp": "<PLAYER>くん", "en": "<PLAYER>,"},
-  {"offset": "0x0B6D47", "max_bytes": 12, "jp": "けっしょうトーナメントの", "en": "before the"},
-  {"offset": "0x0B6D55", "max_bytes": 3, "jp": "まえに", "en": "end"},
-  {"offset": "0x0B6D5B", "max_bytes": 4, "jp": "カードを", "en": "buy"},
-  {"offset": "0x0B6D61", "max_bytes": 6, "jp": "かいそろえて", "en": "better"},
-  {"offset": "0x0B6D69", "max_bytes": 10, "jp": "きたほうが いいわよ", "en": "cards ok?"},
-  {"offset": "0x0B6E2E", "max_bytes": 3, "jp": "<PLAYER>くん", "en": "<PLAYER>,"},
-  {"offset": "0x0B6E33", "max_bytes": 12, "jp": "おたがいに がんばろーね", "en": "good luck!"},
-  {"offset": "0x0B6E41", "max_bytes": 8, "jp": "けっしょうせんで", "en": "Hope we"},
-  {"offset": "0x0B6E4B", "max_bytes": 11, "jp": "たたかえると いいわね", "en": "meet in fin"},
-  {"offset": "0x0B6FEE", "max_bytes": 10, "jp": "オレさまに かつまで", "en": "Beat me"},
-  {"offset": "0x0B7008", "max_bytes": 10, "jp": "ほら さっさとこいよ", "en": "Come on!"}
+  {
+    "offset": "0x0B586F",
+    "max_bytes": 6,
+    "jp": "ないかしら?",
+    "en": "maybe?"
+  },
+  {
+    "offset": "0x0B588B",
+    "max_bytes": 7,
+    "jp": "<PLAYER>くん・・・・",
+    "en": "<PLAYER>..."
+  },
+  {
+    "offset": "0x0B5894",
+    "max_bytes": 11,
+    "jp": "さいきん じょしトイレ",
+    "en": "You keep"
+  },
+  {
+    "offset": "0x0B58A1",
+    "max_bytes": 11,
+    "jp": "ばかりに いってるのね",
+    "en": "visiting"
+  },
+  {
+    "offset": "0x0B58AF",
+    "max_bytes": 10,
+    "jp": "サマナーランク・・・",
+    "en": "Girls' WC."
+  },
+  {
+    "offset": "0x0B58BB",
+    "max_bytes": 8,
+    "jp": "きにしてないの?",
+    "en": "No rank"
+  },
+  {
+    "offset": "0x0B58C5",
+    "max_bytes": 8,
+    "jp": "まあ いいけどね",
+    "en": "worries?"
+  },
+  {
+    "offset": "0x0B58DB",
+    "max_bytes": 2,
+    "jp": "ねえ",
+    "en": "Hi"
+  },
+  {
+    "offset": "0x0B58DF",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>."
+  },
+  {
+    "offset": "0x0B58E5",
+    "max_bytes": 7,
+    "jp": "わたしのことを",
+    "en": "Did u"
+  },
+  {
+    "offset": "0x0B58EF",
+    "max_bytes": 10,
+    "jp": "ただの アカデミーの",
+    "en": "think I'm"
+  },
+  {
+    "offset": "0x0B58FB",
+    "max_bytes": 6,
+    "jp": "おねえさんと",
+    "en": "just a"
+  },
+  {
+    "offset": "0x0B5903",
+    "max_bytes": 9,
+    "jp": "おもっていたでしょ",
+    "en": "clerk?"
+  },
+  {
+    "offset": "0x0B590F",
+    "max_bytes": 5,
+    "jp": "ふっふっふ",
+    "en": "Hehe!"
+  },
+  {
+    "offset": "0x0B5916",
+    "max_bytes": 8,
+    "jp": "あ・ま・い・わね",
+    "en": "Naive!"
+  },
+  {
+    "offset": "0x0B5920",
+    "max_bytes": 6,
+    "jp": "わたしだって",
+    "en": "I'm a"
+  },
+  {
+    "offset": "0x0B5928",
+    "max_bytes": 10,
+    "jp": "カードサマナーなのよ",
+    "en": "Summoner!"
+  },
+  {
+    "offset": "0x0B5935",
+    "max_bytes": 3,
+    "jp": "どう?",
+    "en": "So,"
+  },
+  {
+    "offset": "0x0B593A",
+    "max_bytes": 6,
+    "jp": "バトルする?",
+    "en": "duel?"
+  },
+  {
+    "offset": "0x0B5946",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0B594E",
+    "max_bytes": 9,
+    "jp": " <D3>ゴッドドロー<D4>",
+    "en": " God Draw"
+  },
+  {
+    "offset": "0x0B5959",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " Bye"
+  },
+  {
+    "offset": "0x0B596E",
+    "max_bytes": 3,
+    "jp": "ふふふ",
+    "en": "Heh"
+  },
+  {
+    "offset": "0x0B5973",
+    "max_bytes": 7,
+    "jp": "では しょうぶ",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0B597C",
+    "max_bytes": 6,
+    "jp": "しましょうね",
+    "en": "duel!"
+  },
+  {
+    "offset": "0x0B59C6",
+    "max_bytes": 9,
+    "jp": "また きてください",
+    "en": "See ya!"
+  },
+  {
+    "offset": "0x0B59DA",
+    "max_bytes": 4,
+    "jp": "くじびき",
+    "en": "Try"
+  },
+  {
+    "offset": "0x0B59E0",
+    "max_bytes": 9,
+    "jp": "<D3>ゴッドドロー<D4>を",
+    "en": "God Draw"
+  },
+  {
+    "offset": "0x0B59EB",
+    "max_bytes": 6,
+    "jp": "やりますか?",
+    "en": "lotto?"
+  },
+  {
+    "offset": "0x0B59F3",
+    "max_bytes": 13,
+    "jp": "1かい 150マッカですよ",
+    "en": "150 Macca/try"
+  },
+  {
+    "offset": "0x0B5A06",
+    "max_bytes": 12,
+    "jp": " <D3>ゴッドドロー<D4> する",
+    "en": " God Draw"
+  },
+  {
+    "offset": "0x0B5A14",
+    "max_bytes": 4,
+    "jp": " しない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0B5A43",
+    "max_bytes": 4,
+    "jp": "おかねが",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0B5A49",
+    "max_bytes": 9,
+    "jp": "たりないみたいです",
+    "en": "enough M."
+  },
+  {
+    "offset": "0x0B5A55",
+    "max_bytes": 8,
+    "jp": "また りようして",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0B5A5F",
+    "max_bytes": 4,
+    "jp": "ください",
+    "en": "back"
+  },
+  {
+    "offset": "0x0B5A7D",
+    "max_bytes": 9,
+    "jp": "どれかを えらんで",
+    "en": "Pick one"
+  },
+  {
+    "offset": "0x0B5A88",
+    "max_bytes": 5,
+    "jp": "くださいね",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0B5A97",
+    "max_bytes": 5,
+    "jp": " Aのくじ",
+    "en": " LotA"
+  },
+  {
+    "offset": "0x0B5A9E",
+    "max_bytes": 5,
+    "jp": " Bのくじ",
+    "en": " LotB"
+  },
+  {
+    "offset": "0x0B5AA5",
+    "max_bytes": 5,
+    "jp": " Cのくじ",
+    "en": " LotC"
+  },
+  {
+    "offset": "0x0B5AAC",
+    "max_bytes": 5,
+    "jp": " Dのくじ",
+    "en": " LotD"
+  },
+  {
+    "offset": "0x0B5B4D",
+    "max_bytes": 13,
+    "jp": "えーと・・・・・・・・・・",
+    "en": "Hmm.........."
+  },
+  {
+    "offset": "0x0B5B5F",
+    "max_bytes": 13,
+    "jp": "・・・・・・・・・・・・・",
+    "en": "............."
+  },
+  {
+    "offset": "0x0B5B71",
+    "max_bytes": 13,
+    "jp": "・・・・・・・・・・・・・",
+    "en": "............."
+  },
+  {
+    "offset": "0x0B5B93",
+    "max_bytes": 5,
+    "jp": "すごい!!",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0B5B9A",
+    "max_bytes": 7,
+    "jp": "めっちゃくちゃ",
+    "en": "Super"
+  },
+  {
+    "offset": "0x0B5BA3",
+    "max_bytes": 10,
+    "jp": "めずらしい カードが",
+    "en": "rare card!"
+  },
+  {
+    "offset": "0x0B5BAF",
+    "max_bytes": 4,
+    "jp": "でました",
+    "en": "Got!"
+  },
+  {
+    "offset": "0x0B5C3A",
+    "max_bytes": 6,
+    "jp": "このカードは",
+    "en": "You"
+  },
+  {
+    "offset": "0x0B5C42",
+    "max_bytes": 6,
+    "jp": "ここで しか",
+    "en": "only"
+  },
+  {
+    "offset": "0x0B5C4A",
+    "max_bytes": 10,
+    "jp": "てに はいらないのよ",
+    "en": "get it hr!"
+  },
+  {
+    "offset": "0x0B5C6B",
+    "max_bytes": 5,
+    "jp": "すごい!!",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0B5C72",
+    "max_bytes": 4,
+    "jp": "とっても",
+    "en": "Very"
+  },
+  {
+    "offset": "0x0B5C78",
+    "max_bytes": 10,
+    "jp": "めずらしい カードが",
+    "en": "rare card!"
+  },
+  {
+    "offset": "0x0B5C84",
+    "max_bytes": 4,
+    "jp": "でました",
+    "en": "Got!"
+  },
+  {
+    "offset": "0x0B5E4B",
+    "max_bytes": 7,
+    "jp": "よかったですね",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0B5E54",
+    "max_bytes": 4,
+    "jp": "けっこう",
+    "en": "Fair"
+  },
+  {
+    "offset": "0x0B5E5A",
+    "max_bytes": 10,
+    "jp": "めずらしい カードが",
+    "en": "rare card!"
+  },
+  {
+    "offset": "0x0B5E66",
+    "max_bytes": 4,
+    "jp": "でました",
+    "en": "Got!"
+  },
+  {
+    "offset": "0x0B602D",
+    "max_bytes": 7,
+    "jp": "よかったですね",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0B6036",
+    "max_bytes": 6,
+    "jp": "ちょっとだけ",
+    "en": "Kinda"
+  },
+  {
+    "offset": "0x0B603E",
+    "max_bytes": 10,
+    "jp": "めずらしい カードが",
+    "en": "rare card!"
+  },
+  {
+    "offset": "0x0B604A",
+    "max_bytes": 4,
+    "jp": "でました",
+    "en": "Got!"
+  },
+  {
+    "offset": "0x0B6211",
+    "max_bytes": 7,
+    "jp": "ざんねんですね",
+    "en": "Too bad"
+  },
+  {
+    "offset": "0x0B621A",
+    "max_bytes": 4,
+    "jp": "あんまり",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0B6220",
+    "max_bytes": 11,
+    "jp": "めずらしい カードでは",
+    "en": "a very rare"
+  },
+  {
+    "offset": "0x0B622D",
+    "max_bytes": 5,
+    "jp": "ありません",
+    "en": "card."
+  },
+  {
+    "offset": "0x0B6513",
+    "max_bytes": 7,
+    "jp": "ざんねんですね",
+    "en": "Too bad"
+  },
+  {
+    "offset": "0x0B651C",
+    "max_bytes": 4,
+    "jp": "ぜんぜん",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0B6522",
+    "max_bytes": 11,
+    "jp": "めずらしい カードでは",
+    "en": "a rare card"
+  },
+  {
+    "offset": "0x0B652F",
+    "max_bytes": 5,
+    "jp": "ありません",
+    "en": "here."
+  },
+  {
+    "offset": "0x0B681C",
+    "max_bytes": 11,
+    "jp": "このカードが でました",
+    "en": "Got this!"
+  },
+  {
+    "offset": "0x0B683C",
+    "max_bytes": 6,
+    "jp": "もういっかい",
+    "en": "Draw"
+  },
+  {
+    "offset": "0x0B6844",
+    "max_bytes": 10,
+    "jp": "くじびき しますか?",
+    "en": "again?"
+  },
+  {
+    "offset": "0x0B6854",
+    "max_bytes": 3,
+    "jp": " はい",
+    "en": " Y"
+  },
+  {
+    "offset": "0x0B6859",
+    "max_bytes": 5,
+    "jp": " やらない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0B6892",
+    "max_bytes": 8,
+    "jp": "また りようして",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0B689C",
+    "max_bytes": 4,
+    "jp": "ください",
+    "en": "back"
+  },
+  {
+    "offset": "0x0B68C7",
+    "max_bytes": 4,
+    "jp": "ここから",
+    "en": "This"
+  },
+  {
+    "offset": "0x0B68CD",
+    "max_bytes": 12,
+    "jp": "<D3>ハイランダー<D4>のへやへ",
+    "en": "way to"
+  },
+  {
+    "offset": "0x0B68DB",
+    "max_bytes": 4,
+    "jp": "いけるよ",
+    "en": "High"
+  },
+  {
+    "offset": "0x0B69AA",
+    "max_bytes": 3,
+    "jp": "なんだ",
+    "en": "Huh"
+  },
+  {
+    "offset": "0x0B69AF",
+    "max_bytes": 8,
+    "jp": "オレと バトルを",
+    "en": "Wanna"
+  },
+  {
+    "offset": "0x0B69B9",
+    "max_bytes": 7,
+    "jp": "するつもりか?",
+    "en": "duel?"
+  },
+  {
+    "offset": "0x0B69C3",
+    "max_bytes": 9,
+    "jp": "その こころいきは",
+    "en": "I like"
+  },
+  {
+    "offset": "0x0B69CE",
+    "max_bytes": 6,
+    "jp": "かってやるが",
+    "en": "guts,"
+  },
+  {
+    "offset": "0x0B69D7",
+    "max_bytes": 7,
+    "jp": "おまえは まだ",
+    "en": "but u"
+  },
+  {
+    "offset": "0x0B69E0",
+    "max_bytes": 7,
+    "jp": "カードバトルを",
+    "en": "gotta"
+  },
+  {
+    "offset": "0x0B69E9",
+    "max_bytes": 7,
+    "jp": "おぼえるほうが",
+    "en": "learn"
+  },
+  {
+    "offset": "0x0B69F2",
+    "max_bytes": 4,
+    "jp": "さきだな",
+    "en": "1st!"
+  },
+  {
+    "offset": "0x0B6A38",
+    "max_bytes": 5,
+    "jp": "ジュースも",
+    "en": "Had"
+  },
+  {
+    "offset": "0x0B6A3F",
+    "max_bytes": 6,
+    "jp": "のんだデフし",
+    "en": "soda!"
+  },
+  {
+    "offset": "0x0B6A47",
+    "max_bytes": 10,
+    "jp": "ショップで カードを",
+    "en": "Let's buy"
+  },
+  {
+    "offset": "0x0B6A53",
+    "max_bytes": 6,
+    "jp": "みていくデフ",
+    "en": "cards!"
+  },
+  {
+    "offset": "0x0B6B08",
+    "max_bytes": 8,
+    "jp": "デュエルルームは",
+    "en": "Duel Rm"
+  },
+  {
+    "offset": "0x0B6B12",
+    "max_bytes": 4,
+    "jp": "ここデフ",
+    "en": "here"
+  },
+  {
+    "offset": "0x0B6B19",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0B6B1E",
+    "max_bytes": 7,
+    "jp": "まだ カードを",
+    "en": "no new"
+  },
+  {
+    "offset": "0x0B6B27",
+    "max_bytes": 9,
+    "jp": "かってない デフね",
+    "en": "cards?"
+  },
+  {
+    "offset": "0x0B6B32",
+    "max_bytes": 11,
+    "jp": "はやく かってくるデフ",
+    "en": "Go buy one!"
+  },
+  {
+    "offset": "0x0B6C12",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0B6C17",
+    "max_bytes": 5,
+    "jp": "おたがいに",
+    "en": "let's"
+  },
+  {
+    "offset": "0x0B6C1E",
+    "max_bytes": 8,
+    "jp": "よせん とっぱを",
+    "en": "clear"
+  },
+  {
+    "offset": "0x0B6C28",
+    "max_bytes": 5,
+    "jp": "めざすデフ",
+    "en": "qual!"
+  },
+  {
+    "offset": "0x0B6D42",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0B6D47",
+    "max_bytes": 12,
+    "jp": "けっしょうトーナメントの",
+    "en": "before the"
+  },
+  {
+    "offset": "0x0B6D55",
+    "max_bytes": 3,
+    "jp": "まえに",
+    "en": "end"
+  },
+  {
+    "offset": "0x0B6D5B",
+    "max_bytes": 4,
+    "jp": "カードを",
+    "en": "buy"
+  },
+  {
+    "offset": "0x0B6D61",
+    "max_bytes": 6,
+    "jp": "かいそろえて",
+    "en": "better"
+  },
+  {
+    "offset": "0x0B6D69",
+    "max_bytes": 10,
+    "jp": "きたほうが いいわよ",
+    "en": "cards ok?"
+  },
+  {
+    "offset": "0x0B6E2E",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0B6E33",
+    "max_bytes": 12,
+    "jp": "おたがいに がんばろーね",
+    "en": "good luck!"
+  },
+  {
+    "offset": "0x0B6E41",
+    "max_bytes": 8,
+    "jp": "けっしょうせんで",
+    "en": "Hope we"
+  },
+  {
+    "offset": "0x0B6E4B",
+    "max_bytes": 11,
+    "jp": "たたかえると いいわね",
+    "en": "meet in fin"
+  },
+  {
+    "offset": "0x0B6FEE",
+    "max_bytes": 10,
+    "jp": "オレさまに かつまで",
+    "en": "Beat me"
+  },
+  {
+    "offset": "0x0B7008",
+    "max_bytes": 10,
+    "jp": "ほら さっさとこいよ",
+    "en": "Come on!"
+  }
 ]

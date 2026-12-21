@@ -97,7 +97,7 @@ def main() -> int:
     def default_translations() -> list[Path]:
         tr_dir = Path("translation")
         files: list[Path] = []
-        for pattern in ("intro_en.json", "section*_en.json", "tutorial*_en.json", "battle*_en.json", "menus_en.json"):
+        for pattern in ("intro_en.json", "section*_en.json", "tutorial*_en.json", "battle*_en.json", "missed*_en.json", "menus_en.json"):
             files.extend(sorted(tr_dir.glob(pattern)))
         return files
 
@@ -110,12 +110,21 @@ def main() -> int:
     )
     parser.add_argument("--fixed-tables", nargs="*", type=Path, default=[Path("translation/cards_en.json")], help="Fixed-width name translation JSON files")
     parser.add_argument("--raw-blocks", nargs="*", type=Path, default=[Path("translation/prologue_en.json")], help="Raw text block translation JSON files")
-    parser.add_argument("--skills", nargs="*", type=Path, default=[Path("translation/sp_skills_en.json")], help="2-byte Bank 0x0B / card lore JSON files")
+    def default_skills() -> list[Path]:
+        tr_dir = Path("translation")
+        files: list[Path] = []
+        for pattern in ("sp_skills_en.json", "card_lore*_en.json"):
+            files.extend(sorted(tr_dir.glob(pattern)))
+        return files
+
+    parser.add_argument("--skills", nargs="*", type=Path, default=None, help="2-byte Bank 0x0B / card lore JSON files")
     parser.add_argument("--out-rom", type=Path, default=Path("build/card_summoner_en_proto.gbc"), help="Output patched .gbc path")
     parser.add_argument("--out-ips", type=Path, default=Path("build/card_summoner_en_proto.ips"), help="Output .ips patch path")
     args = parser.parse_args()
     if args.translations is None:
         args.translations = default_translations()
+    if args.skills is None:
+        args.skills = default_skills()
 
     orig = args.rom.read_bytes()
     patched = bytearray(orig)

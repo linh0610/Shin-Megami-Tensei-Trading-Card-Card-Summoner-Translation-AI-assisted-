@@ -1,0 +1,1538 @@
+[
+  {
+    "offset": "0x0B646E",
+    "max_bytes": 15,
+    "jp": "にかあFYれぜあFYわじいひ7",
+    "en": ""
+  },
+  {
+    "offset": "0x0B763A",
+    "max_bytes": 3,
+    "jp": "<PLAYER>!!",
+    "en": "<PLAYER>!!"
+  },
+  {
+    "offset": "0x0B7C1C",
+    "max_bytes": 3,
+    "jp": "<PLAYER>!!",
+    "en": "<PLAYER>!!"
+  },
+  {
+    "offset": "0x0B875F",
+    "max_bytes": 13,
+    "jp": "HP16の アームコンプを",
+    "en": "16HP ArmCOMP"
+  },
+  {
+    "offset": "0x0B8848",
+    "max_bytes": 12,
+    "jp": "ん? HP16のことか?",
+    "en": "Hm? My 16HP?"
+  },
+  {
+    "offset": "0x0B957B",
+    "max_bytes": 6,
+    "jp": "MAXHPが",
+    "en": "Max HP"
+  },
+  {
+    "offset": "0x0BA7F6",
+    "max_bytes": 11,
+    "jp": "MAXHPが 14Pに",
+    "en": "Max HP 14P"
+  },
+  {
+    "offset": "0x0BA92B",
+    "max_bytes": 9,
+    "jp": "オレは2F 3Fへ",
+    "en": "To 2F/3F,"
+  },
+  {
+    "offset": "0x0BAB8F",
+    "max_bytes": 11,
+    "jp": "MAXHPは 16Pに",
+    "en": "Max HP 16P"
+  },
+  {
+    "offset": "0x0BB4F9",
+    "max_bytes": 12,
+    "jp": "MAXHPは 16Pか?",
+    "en": "Max HP: 16P?"
+  },
+  {
+    "offset": "0x0BB559",
+    "max_bytes": 8,
+    "jp": "HPが 16Pの",
+    "en": "a 16P HP"
+  },
+  {
+    "offset": "0x0BB593",
+    "max_bytes": 7,
+    "jp": "(HP20Pの",
+    "en": "(20P HP"
+  },
+  {
+    "offset": "0x0BB685",
+    "max_bytes": 9,
+    "jp": "オレは2F,3Fへ",
+    "en": "To 2F,3F,"
+  },
+  {
+    "offset": "0x0BD3A2",
+    "max_bytes": 3,
+    "jp": "ん?!",
+    "en": "?!"
+  },
+  {
+    "offset": "0x0BD887",
+    "max_bytes": 10,
+    "jp": " RF(おくじょう)",
+    "en": " RF(Roof)"
+  },
+  {
+    "offset": "0x0BD8F5",
+    "max_bytes": 10,
+    "jp": " RF(おくじょう)",
+    "en": " RF(Roof)"
+  },
+  {
+    "offset": "0x0BD901",
+    "max_bytes": 7,
+    "jp": " BF(ちか)",
+    "en": " BF(B1)"
+  },
+  {
+    "offset": "0x0BDAEC",
+    "max_bytes": 7,
+    "jp": " BF(ちか)",
+    "en": " BF(B1)"
+  },
+  {
+    "offset": "0x0BDDBF",
+    "max_bytes": 3,
+    "jp": "3Fは",
+    "en": "3F"
+  },
+  {
+    "offset": "0x0BE0D3",
+    "max_bytes": 10,
+    "jp": " RF(おくじょう)",
+    "en": " RF(Roof)"
+  },
+  {
+    "offset": "0x0BE174",
+    "max_bytes": 10,
+    "jp": "グぅグあ0YAはひれ",
+    "en": ""
+  },
+  {
+    "offset": "0x0BF1A4",
+    "max_bytes": 7,
+    "jp": "MAGについて",
+    "en": "on MAG,"
+  },
+  {
+    "offset": "0x0BF22A",
+    "max_bytes": 8,
+    "jp": "でてきたMAGは",
+    "en": "MAG made"
+  },
+  {
+    "offset": "0x0BF265",
+    "max_bytes": 8,
+    "jp": "ナカマはMAGを",
+    "en": "had MAG"
+  },
+  {
+    "offset": "0x0BF286",
+    "max_bytes": 11,
+    "jp": "MAGを だすためには",
+    "en": "To make MAG"
+  },
+  {
+    "offset": "0x0BF2A2",
+    "max_bytes": 11,
+    "jp": "MAGがひつよう なの",
+    "en": "needs MAG!"
+  },
+  {
+    "offset": "0x0BF2B3",
+    "max_bytes": 7,
+    "jp": "???????",
+    "en": "???????"
+  },
+  {
+    "offset": "0x0BF3C6",
+    "max_bytes": 9,
+    "jp": "MAGを だすには",
+    "en": "For MAG,"
+  },
+  {
+    "offset": "0x0BF45F",
+    "max_bytes": 5,
+    "jp": "MAGなの",
+    "en": "MAG!"
+  },
+  {
+    "offset": "0x0BF4EE",
+    "max_bytes": 8,
+    "jp": "MAGのことデフ",
+    "en": "MAG, eh!"
+  },
+  {
+    "offset": "0x0BF684",
+    "max_bytes": 9,
+    "jp": "でてくる MAGは",
+    "en": "MAG made"
+  },
+  {
+    "offset": "0x0BF87A",
+    "max_bytes": 8,
+    "jp": "でてくるMAGも",
+    "en": "MAG made"
+  },
+  {
+    "offset": "0x0BF930",
+    "max_bytes": 8,
+    "jp": "おおい MAGが",
+    "en": "more MAG"
+  },
+  {
+    "offset": "0x0BF958",
+    "max_bytes": 4,
+    "jp": "MAGと",
+    "en": "MAG,"
+  },
+  {
+    "offset": "0x0BF969",
+    "max_bytes": 4,
+    "jp": "MAGを",
+    "en": "MAG."
+  },
+  {
+    "offset": "0x0BF97B",
+    "max_bytes": 11,
+    "jp": "おおいほうの MAGが",
+    "en": "Higher MAG"
+  },
+  {
+    "offset": "0x0BF9B4",
+    "max_bytes": 4,
+    "jp": "MAGは",
+    "en": "MAG"
+  },
+  {
+    "offset": "0x0BF9E5",
+    "max_bytes": 7,
+    "jp": "APや HPが",
+    "en": "AP & HP"
+  },
+  {
+    "offset": "0x0BF9F8",
+    "max_bytes": 9,
+    "jp": "より MAGをだす",
+    "en": "more MAG"
+  },
+  {
+    "offset": "0x0BFA27",
+    "max_bytes": 4,
+    "jp": "MAGを",
+    "en": "MAG"
+  },
+  {
+    "offset": "0x0BFA8D",
+    "max_bytes": 10,
+    "jp": "MAGの かんけいが",
+    "en": "MAG rules"
+  },
+  {
+    "offset": "0x0BFCA2",
+    "max_bytes": 5,
+    "jp": "HP  5",
+    "en": "HP  5"
+  },
+  {
+    "offset": "0x0C00EF",
+    "max_bytes": 12,
+    "jp": "APが6で つよいデフ!",
+    "en": "6 AP, tough!"
+  },
+  {
+    "offset": "0x0C015A",
+    "max_bytes": 9,
+    "jp": "6MAG ひつよう",
+    "en": "6 MAG!"
+  },
+  {
+    "offset": "0x0C0176",
+    "max_bytes": 3,
+    "jp": "???",
+    "en": "???"
+  },
+  {
+    "offset": "0x0C017B",
+    "max_bytes": 11,
+    "jp": "6MAG だすためには",
+    "en": "To get 6MAG"
+  },
+  {
+    "offset": "0x0C0C71",
+    "max_bytes": 3,
+    "jp": "<PLAYER> に",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0C14FA",
+    "max_bytes": 10,
+    "jp": "でも SPはMAGが",
+    "en": "SP if MAG"
+  },
+  {
+    "offset": "0x0C1D47",
+    "max_bytes": 4,
+    "jp": "ぼだしす",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1D59",
+    "max_bytes": 4,
+    "jp": "ぼだしせ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1D6B",
+    "max_bytes": 4,
+    "jp": "ぼだしそ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1D7D",
+    "max_bytes": 4,
+    "jp": "ぼだした",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1D8F",
+    "max_bytes": 4,
+    "jp": "ぼだしち",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1E0C",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1E1E",
+    "max_bytes": 4,
+    "jp": "ぼだしす",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1E4F",
+    "max_bytes": 9,
+    "jp": "MAGがはっせい!",
+    "en": "MAG flows"
+  },
+  {
+    "offset": "0x0C1EB7",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1EC9",
+    "max_bytes": 4,
+    "jp": "ぼだしせ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1F40",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1F52",
+    "max_bytes": 4,
+    "jp": "ぼだしそ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C1F6E",
+    "max_bytes": 7,
+    "jp": "SPをつかう!",
+    "en": "Use SP!"
+  },
+  {
+    "offset": "0x0C1FF8",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C200A",
+    "max_bytes": 4,
+    "jp": "ぼだしつ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C209D",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C20AF",
+    "max_bytes": 4,
+    "jp": "ぼだした",
+    "en": ""
+  },
+  {
+    "offset": "0x0C2202",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C2214",
+    "max_bytes": 4,
+    "jp": "ぼだしち",
+    "en": ""
+  },
+  {
+    "offset": "0x0C226A",
+    "max_bytes": 11,
+    "jp": "のこっていた MAGも",
+    "en": "LeftoverMAG"
+  },
+  {
+    "offset": "0x0C23AB",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C23BD",
+    "max_bytes": 4,
+    "jp": "ぼだしそ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C2E2E",
+    "max_bytes": 10,
+    "jp": "ライト(LIGHT)",
+    "en": "Light"
+  },
+  {
+    "offset": "0x0C2E78",
+    "max_bytes": 9,
+    "jp": "ダーク(DARK)",
+    "en": "Dark"
+  },
+  {
+    "offset": "0x0C2EC1",
+    "max_bytes": 7,
+    "jp": "ロウ(LAW)",
+    "en": "Law"
+  },
+  {
+    "offset": "0x0C2F08",
+    "max_bytes": 10,
+    "jp": "カオス(CHAOS)",
+    "en": "Chaos"
+  },
+  {
+    "offset": "0x0C3013",
+    "max_bytes": 8,
+    "jp": "つうしょう LL",
+    "en": "aka LL"
+  },
+  {
+    "offset": "0x0C3079",
+    "max_bytes": 8,
+    "jp": "つうしょう LN",
+    "en": "aka LN"
+  },
+  {
+    "offset": "0x0C30DC",
+    "max_bytes": 8,
+    "jp": "つうしょう LC",
+    "en": "aka LC"
+  },
+  {
+    "offset": "0x0C3141",
+    "max_bytes": 8,
+    "jp": "つうしょう NL",
+    "en": "aka NL"
+  },
+  {
+    "offset": "0x0C31A7",
+    "max_bytes": 8,
+    "jp": "つうしょう NC",
+    "en": "aka NC"
+  },
+  {
+    "offset": "0x0C3209",
+    "max_bytes": 8,
+    "jp": "つうしょう DL",
+    "en": "aka DL"
+  },
+  {
+    "offset": "0x0C326F",
+    "max_bytes": 8,
+    "jp": "つうしょう DN",
+    "en": "aka DN"
+  },
+  {
+    "offset": "0x0C32D2",
+    "max_bytes": 8,
+    "jp": "つうしょう DC",
+    "en": "aka DC"
+  },
+  {
+    "offset": "0x0C3345",
+    "max_bytes": 8,
+    "jp": "つうしょう NN",
+    "en": "aka NN"
+  },
+  {
+    "offset": "0x0C34AF",
+    "max_bytes": 9,
+    "jp": "ときだけ MAGは",
+    "en": "only, MAG"
+  },
+  {
+    "offset": "0x0C48C6",
+    "max_bytes": 10,
+    "jp": "HP12で やるんだ",
+    "en": "at HP 12!"
+  },
+  {
+    "offset": "0x0C6DF7",
+    "max_bytes": 10,
+    "jp": "ミドリ VS タクヤ",
+    "en": "Mid vs Tak"
+  },
+  {
+    "offset": "0x0C6E03",
+    "max_bytes": 7,
+    "jp": "<PLAYER> VS アキ",
+    "en": "<PLAYER>vsAki"
+  },
+  {
+    "offset": "0x0C7D4A",
+    "max_bytes": 8,
+    "jp": "でてくるMAGが",
+    "en": "MAG made"
+  },
+  {
+    "offset": "0x0C8208",
+    "max_bytes": 9,
+    "jp": "MAGが たくさん",
+    "en": "much MAG"
+  },
+  {
+    "offset": "0x0C821B",
+    "max_bytes": 4,
+    "jp": "MAGが",
+    "en": "MAG"
+  },
+  {
+    "offset": "0x0C825B",
+    "max_bytes": 9,
+    "jp": "MAGを たくさん",
+    "en": "much MAG,"
+  },
+  {
+    "offset": "0x0C826F",
+    "max_bytes": 5,
+    "jp": "4MAGで",
+    "en": "4-MAG"
+  },
+  {
+    "offset": "0x0C846D",
+    "max_bytes": 9,
+    "jp": "MAGが なければ",
+    "en": "if no MAG"
+  },
+  {
+    "offset": "0x0C8ABE",
+    "max_bytes": 8,
+    "jp": "オレが MAGを",
+    "en": "my MAG"
+  },
+  {
+    "offset": "0x0C8D0A",
+    "max_bytes": 8,
+    "jp": "あいてのMAGを",
+    "en": "foe MAG"
+  },
+  {
+    "offset": "0x0C8E0D",
+    "max_bytes": 7,
+    "jp": "HPが3いかの",
+    "en": "HP 1-3"
+  },
+  {
+    "offset": "0x0C8E45",
+    "max_bytes": 7,
+    "jp": "HP6ぐらいが",
+    "en": "6 HP is"
+  },
+  {
+    "offset": "0x0C95D5",
+    "max_bytes": 5,
+    "jp": "SPなんだ",
+    "en": "SPs."
+  },
+  {
+    "offset": "0x0CA12D",
+    "max_bytes": 6,
+    "jp": "  MAG2",
+    "en": "  MAG2"
+  },
+  {
+    "offset": "0x0CA2D3",
+    "max_bytes": 5,
+    "jp": "SPなんだ",
+    "en": "SPs."
+  },
+  {
+    "offset": "0x0CA84F",
+    "max_bytes": 7,
+    "jp": "HPは  5だ",
+    "en": "HP is 5"
+  },
+  {
+    "offset": "0x0CA85C",
+    "max_bytes": 5,
+    "jp": "HPが5!",
+    "en": "5 HP!"
+  },
+  {
+    "offset": "0x0CA86E",
+    "max_bytes": 10,
+    "jp": "APが6の ナカマが",
+    "en": "6-AP demon"
+  },
+  {
+    "offset": "0x0CB501",
+    "max_bytes": 3,
+    "jp": "OSの",
+    "en": "OS"
+  },
+  {
+    "offset": "0x0CBDB6",
+    "max_bytes": 3,
+    "jp": "  の",
+    "en": "   "
+  },
+  {
+    "offset": "0x0CC838",
+    "max_bytes": 5,
+    "jp": "ねいオひ3",
+    "en": ""
+  },
+  {
+    "offset": "0x0CCD29",
+    "max_bytes": 7,
+    "jp": "HPを へらす",
+    "en": "HP-loss"
+  },
+  {
+    "offset": "0x0CCD45",
+    "max_bytes": 10,
+    "jp": "HPかいふくのSPと",
+    "en": "Heal SP &"
+  },
+  {
+    "offset": "0x0CCDBE",
+    "max_bytes": 9,
+    "jp": "HPかいふくのSP",
+    "en": "Heal SP,"
+  },
+  {
+    "offset": "0x0CCE91",
+    "max_bytes": 7,
+    "jp": "アレは HPを",
+    "en": "Has HP"
+  },
+  {
+    "offset": "0x0CCF70",
+    "max_bytes": 6,
+    "jp": "AP HPの",
+    "en": "AP/HP"
+  },
+  {
+    "offset": "0x0CD283",
+    "max_bytes": 9,
+    "jp": "BF(ちかしつ)に",
+    "en": "to BF(B1)"
+  },
+  {
+    "offset": "0x0D1F5B",
+    "max_bytes": 11,
+    "jp": "AP HPだけじゃなく",
+    "en": "not AP/HP,"
+  },
+  {
+    "offset": "0x0D203F",
+    "max_bytes": 7,
+    "jp": "APが たかく",
+    "en": "high AP"
+  },
+  {
+    "offset": "0x0D2238",
+    "max_bytes": 8,
+    "jp": "しらない SPが",
+    "en": "a new SP"
+  },
+  {
+    "offset": "0x0D2F21",
+    "max_bytes": 10,
+    "jp": "HPガ 0ニナルマデ",
+    "en": "till HP 0"
+  },
+  {
+    "offset": "0x0DA835",
+    "max_bytes": 9,
+    "jp": "BF(ちかしつ)で",
+    "en": "in BF(B1)"
+  },
+  {
+    "offset": "0x0DFB4C",
+    "max_bytes": 3,
+    "jp": "<PLAYER>か!",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0E0476",
+    "max_bytes": 3,
+    "jp": "<PLAYER>っ!",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0E112B",
+    "max_bytes": 10,
+    "jp": "5MAGの ナカマは",
+    "en": "5-MAG ones"
+  },
+  {
+    "offset": "0x0E139A",
+    "max_bytes": 7,
+    "jp": "SPの 1つは",
+    "en": "1 SP is"
+  },
+  {
+    "offset": "0x0E13AF",
+    "max_bytes": 7,
+    "jp": "MAGコストが",
+    "en": "Cost is"
+  },
+  {
+    "offset": "0x0E2CB8",
+    "max_bytes": 11,
+    "jp": "しょうかんが 4MAG",
+    "en": "4-MAG sum."
+  },
+  {
+    "offset": "0x0E2CE4",
+    "max_bytes": 9,
+    "jp": "まずは MAGだよ",
+    "en": "MAG 1st!"
+  },
+  {
+    "offset": "0x0E43AF",
+    "max_bytes": 7,
+    "jp": "HPは10です",
+    "en": "HP: 10."
+  },
+  {
+    "offset": "0x0E44D2",
+    "max_bytes": 9,
+    "jp": "4MAGで たりる",
+    "en": "4-MAG OK"
+  },
+  {
+    "offset": "0x0E4BA7",
+    "max_bytes": 7,
+    "jp": "HPは10です",
+    "en": "HP: 10."
+  },
+  {
+    "offset": "0x0E4CCA",
+    "max_bytes": 9,
+    "jp": "4MAGで たりる",
+    "en": "4-MAG OK"
+  },
+  {
+    "offset": "0x0E72B2",
+    "max_bytes": 3,
+    "jp": "2Fで",
+    "en": "2F,"
+  },
+  {
+    "offset": "0x0E7D83",
+    "max_bytes": 7,
+    "jp": "4MAGいかの",
+    "en": "1-4 MAG"
+  },
+  {
+    "offset": "0x0E8864",
+    "max_bytes": 3,
+    "jp": "1Fに",
+    "en": "1F"
+  },
+  {
+    "offset": "0x0EB106",
+    "max_bytes": 4,
+    "jp": "あやかY",
+    "en": ""
+  },
+  {
+    "offset": "0x0EB4CE",
+    "max_bytes": 4,
+    "jp": "あやかY",
+    "en": ""
+  },
+  {
+    "offset": "0x0EC28C",
+    "max_bytes": 3,
+    "jp": "<PLAYER> は",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0EE3EE",
+    "max_bytes": 3,
+    "jp": "<PLAYER> は",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0EF2BF",
+    "max_bytes": 9,
+    "jp": "5MAGいじょうの",
+    "en": "5+ MAG"
+  },
+  {
+    "offset": "0x0EF2CA",
+    "max_bytes": 10,
+    "jp": "MAGコストのSPや",
+    "en": "SP cost &"
+  },
+  {
+    "offset": "0x0EF2E5",
+    "max_bytes": 10,
+    "jp": "あいてのMAGを4に",
+    "en": "foe MAG=4"
+  },
+  {
+    "offset": "0x0EF328",
+    "max_bytes": 11,
+    "jp": "MAGコストが7MAG",
+    "en": "Cost: 7 MAG"
+  },
+  {
+    "offset": "0x0EF35F",
+    "max_bytes": 11,
+    "jp": "MAGコストが5MAG",
+    "en": "Cost: 5 MAG"
+  },
+  {
+    "offset": "0x0EF3B0",
+    "max_bytes": 11,
+    "jp": "MAGコストが4MAG",
+    "en": "Cost: 4 MAG"
+  },
+  {
+    "offset": "0x0F04FA",
+    "max_bytes": 3,
+    "jp": "???",
+    "en": "???"
+  },
+  {
+    "offset": "0x0F0FB1",
+    "max_bytes": 9,
+    "jp": "APは2 HPは3",
+    "en": "AP2, HP3."
+  },
+  {
+    "offset": "0x0F0FD3",
+    "max_bytes": 10,
+    "jp": "HPが 0にならない",
+    "en": "HP not 0,"
+  },
+  {
+    "offset": "0x0F1985",
+    "max_bytes": 7,
+    "jp": "AP2 HP3",
+    "en": "AP2 HP3"
+  },
+  {
+    "offset": "0x0F1998",
+    "max_bytes": 7,
+    "jp": "AP2 HP2",
+    "en": "AP2 HP2"
+  },
+  {
+    "offset": "0x0F1A74",
+    "max_bytes": 10,
+    "jp": "HPは 3にもどって",
+    "en": "HP to 3,"
+  },
+  {
+    "offset": "0x0F23FB",
+    "max_bytes": 3,
+    "jp": "え??",
+    "en": "Eh?"
+  },
+  {
+    "offset": "0x0F2A1D",
+    "max_bytes": 7,
+    "jp": "HP5だからね",
+    "en": "HP is 5"
+  },
+  {
+    "offset": "0x0F2B49",
+    "max_bytes": 8,
+    "jp": "4MAGが でて",
+    "en": "4MAG out"
+  },
+  {
+    "offset": "0x0F3702",
+    "max_bytes": 8,
+    "jp": "HPが0になって",
+    "en": "0 HP or"
+  },
+  {
+    "offset": "0x0F3E1E",
+    "max_bytes": 10,
+    "jp": "6MAGが でるわよ",
+    "en": "6 MAG out!"
+  },
+  {
+    "offset": "0x0F4065",
+    "max_bytes": 9,
+    "jp": "3MAG つかって",
+    "en": "Use 3MAG"
+  },
+  {
+    "offset": "0x0F42E1",
+    "max_bytes": 11,
+    "jp": "6MAG でてきたデフ",
+    "en": "6MAG's out!"
+  },
+  {
+    "offset": "0x0F4B72",
+    "max_bytes": 9,
+    "jp": "HP2の ナカマを",
+    "en": "2-HP foes"
+  },
+  {
+    "offset": "0x0F4B8D",
+    "max_bytes": 12,
+    "jp": "HP2の ナカマデフか?",
+    "en": "2-HP demons?"
+  },
+  {
+    "offset": "0x0F4FF0",
+    "max_bytes": 7,
+    "jp": "あと MAGが",
+    "en": "and MAG"
+  },
+  {
+    "offset": "0x0F5017",
+    "max_bytes": 11,
+    "jp": "2MAGが ひつようで",
+    "en": "needs 2 MAG"
+  },
+  {
+    "offset": "0x0F55CB",
+    "max_bytes": 9,
+    "jp": "あるけど MAGが",
+    "en": "but MAG's"
+  },
+  {
+    "offset": "0x0F5BF3",
+    "max_bytes": 12,
+    "jp": "AP2のナカマが 1たい",
+    "en": "1 AP2 demon,"
+  },
+  {
+    "offset": "0x0F5C01",
+    "max_bytes": 12,
+    "jp": "AP1のナカマが 3たい",
+    "en": "3 AP1 demons"
+  },
+  {
+    "offset": "0x0F5DA9",
+    "max_bytes": 11,
+    "jp": "6MAGも つかうのよ",
+    "en": "uses 6 MAG!"
+  },
+  {
+    "offset": "0x0F5DB6",
+    "max_bytes": 11,
+    "jp": "MAGは ほかのことに",
+    "en": "other uses"
+  },
+  {
+    "offset": "0x0F60EE",
+    "max_bytes": 6,
+    "jp": "APとHPは",
+    "en": "AP/HP,"
+  },
+  {
+    "offset": "0x0F61F6",
+    "max_bytes": 10,
+    "jp": "MAGの いみデフね",
+    "en": "means MAG!"
+  },
+  {
+    "offset": "0x0F6277",
+    "max_bytes": 11,
+    "jp": "みぎが でてくるMAG",
+    "en": "Rgt=Out MAG"
+  },
+  {
+    "offset": "0x0F628C",
+    "max_bytes": 12,
+    "jp": "でも ナカマが MAGを",
+    "en": "Demon MAG"
+  },
+  {
+    "offset": "0x0F62A6",
+    "max_bytes": 9,
+    "jp": "MAGは ターンの",
+    "en": "Turn MAG"
+  },
+  {
+    "offset": "0x0F6371",
+    "max_bytes": 11,
+    "jp": "おおいMAGが ないと",
+    "en": "more MAG,"
+  },
+  {
+    "offset": "0x0F63DD",
+    "max_bytes": 11,
+    "jp": "ナカマは MAGをだす",
+    "en": "MAG-making"
+  },
+  {
+    "offset": "0x0F6464",
+    "max_bytes": 9,
+    "jp": "MAGの かんけい",
+    "en": "MAG link"
+  },
+  {
+    "offset": "0x0F655D",
+    "max_bytes": 7,
+    "jp": "Mは MAGを",
+    "en": "M = MAG"
+  },
+  {
+    "offset": "0x0F6CCA",
+    "max_bytes": 11,
+    "jp": "HPが0に なったから",
+    "en": "HP hit 0"
+  },
+  {
+    "offset": "0x0F6CFA",
+    "max_bytes": 11,
+    "jp": "HPが1 のこったから",
+    "en": "1 HP left"
+  },
+  {
+    "offset": "0x0F7384",
+    "max_bytes": 10,
+    "jp": "バジリスクは AP3",
+    "en": "Baslsk AP3"
+  },
+  {
+    "offset": "0x0F7740",
+    "max_bytes": 12,
+    "jp": "HPが 0になったデフ!",
+    "en": "HP hit 0!"
+  },
+  {
+    "offset": "0x0F7A7F",
+    "max_bytes": 8,
+    "jp": "2MAGが でて",
+    "en": "2MAG out"
+  },
+  {
+    "offset": "0x0F7A94",
+    "max_bytes": 10,
+    "jp": "1MAGが でるデフ",
+    "en": "1MAG out!"
+  },
+  {
+    "offset": "0x0F7AAE",
+    "max_bytes": 9,
+    "jp": "でてくる MAGが",
+    "en": "MAG made"
+  },
+  {
+    "offset": "0x0F7B9D",
+    "max_bytes": 8,
+    "jp": "でてくるMAGは",
+    "en": "MAG made"
+  },
+  {
+    "offset": "0x0F7BA7",
+    "max_bytes": 6,
+    "jp": "2MAGだな",
+    "en": "2 MAG!"
+  },
+  {
+    "offset": "0x0F7BC7",
+    "max_bytes": 11,
+    "jp": "2MAG でるデフか?",
+    "en": "gives 2MAG?"
+  },
+  {
+    "offset": "0x0F7BED",
+    "max_bytes": 7,
+    "jp": "1MAG でて",
+    "en": "1 MAG"
+  },
+  {
+    "offset": "0x0F7C05",
+    "max_bytes": 9,
+    "jp": "2MAG でるんだ",
+    "en": "2 MAG!"
+  },
+  {
+    "offset": "0x0F7C70",
+    "max_bytes": 8,
+    "jp": "でてくるMAGは",
+    "en": "MAG made"
+  },
+  {
+    "offset": "0x0F7C7A",
+    "max_bytes": 10,
+    "jp": "1MAG になるんだ",
+    "en": "is 1 MAG!"
+  },
+  {
+    "offset": "0x0F7D01",
+    "max_bytes": 9,
+    "jp": "MAGはいくつだ?",
+    "en": "what MAG?"
+  },
+  {
+    "offset": "0x0F7DB5",
+    "max_bytes": 5,
+    "jp": " 2MAG",
+    "en": " 2MAG"
+  },
+  {
+    "offset": "0x0F7DBC",
+    "max_bytes": 5,
+    "jp": " 1MAG",
+    "en": " 1MAG"
+  },
+  {
+    "offset": "0x0F7DC3",
+    "max_bytes": 5,
+    "jp": " 0MAG",
+    "en": " 0MAG"
+  },
+  {
+    "offset": "0x0F7E7F",
+    "max_bytes": 6,
+    "jp": "1MAGしか",
+    "en": "1 MAG"
+  },
+  {
+    "offset": "0x0F7ECD",
+    "max_bytes": 11,
+    "jp": "2MAG でているんだ",
+    "en": "gives 2MAG!"
+  },
+  {
+    "offset": "0x0F7F12",
+    "max_bytes": 10,
+    "jp": "MAGは いくつだ?",
+    "en": "what MAG?"
+  },
+  {
+    "offset": "0x0F7F57",
+    "max_bytes": 5,
+    "jp": " 2MAG",
+    "en": " 2MAG"
+  },
+  {
+    "offset": "0x0F7F5E",
+    "max_bytes": 5,
+    "jp": " 1MAG",
+    "en": " 1MAG"
+  },
+  {
+    "offset": "0x0F7F65",
+    "max_bytes": 5,
+    "jp": " 0MAG",
+    "en": " 0MAG"
+  },
+  {
+    "offset": "0x0F7FC5",
+    "max_bytes": 12,
+    "jp": "さあ MAGはいくつだ?",
+    "en": "So what MAG?"
+  },
+  {
+    "offset": "0x0F8047",
+    "max_bytes": 10,
+    "jp": "MAGが でないので",
+    "en": "w/ no MAG,"
+  },
+  {
+    "offset": "0x0F8053",
+    "max_bytes": 13,
+    "jp": "サマナーの 4MAGだけで",
+    "en": "use only 4MAG"
+  },
+  {
+    "offset": "0x0F80B0",
+    "max_bytes": 11,
+    "jp": "そのナカマは MAGを",
+    "en": "add no MAG,"
+  },
+  {
+    "offset": "0x0F80D9",
+    "max_bytes": 9,
+    "jp": "MAGは ふえない",
+    "en": "MAG stays"
+  },
+  {
+    "offset": "0x0F81EA",
+    "max_bytes": 11,
+    "jp": "MAGは いくつかな?",
+    "en": "what MAG?"
+  },
+  {
+    "offset": "0x0F8255",
+    "max_bytes": 5,
+    "jp": " 2MAG",
+    "en": " 2MAG"
+  },
+  {
+    "offset": "0x0F825C",
+    "max_bytes": 5,
+    "jp": " 1MAG",
+    "en": " 1MAG"
+  },
+  {
+    "offset": "0x0F8263",
+    "max_bytes": 5,
+    "jp": " 0MAG",
+    "en": " 0MAG"
+  },
+  {
+    "offset": "0x0F8340",
+    "max_bytes": 11,
+    "jp": "MAGは いくつかな?",
+    "en": "what MAG?"
+  },
+  {
+    "offset": "0x0F83A2",
+    "max_bytes": 5,
+    "jp": " 2MAG",
+    "en": " 2MAG"
+  },
+  {
+    "offset": "0x0F83A9",
+    "max_bytes": 5,
+    "jp": " 1MAG",
+    "en": " 1MAG"
+  },
+  {
+    "offset": "0x0F83B0",
+    "max_bytes": 5,
+    "jp": " 0MAG",
+    "en": " 0MAG"
+  },
+  {
+    "offset": "0x0F83E4",
+    "max_bytes": 8,
+    "jp": "MAGがでるんだ",
+    "en": "more MAG"
+  },
+  {
+    "offset": "0x0F8408",
+    "max_bytes": 11,
+    "jp": "2MAGで せいかいだ",
+    "en": "2MAG is it!"
+  },
+  {
+    "offset": "0x0F8465",
+    "max_bytes": 8,
+    "jp": "MAGがでるんだ",
+    "en": "more MAG"
+  },
+  {
+    "offset": "0x0F8489",
+    "max_bytes": 11,
+    "jp": "2MAGが せいかいだ",
+    "en": "2MAG is it!"
+  },
+  {
+    "offset": "0x0F84B8",
+    "max_bytes": 11,
+    "jp": "0MAGじゃ ないだろ",
+    "en": "not 0 MAG!"
+  },
+  {
+    "offset": "0x0F84DF",
+    "max_bytes": 12,
+    "jp": "だから ぜんぶで6MAG",
+    "en": "6 MAG total"
+  },
+  {
+    "offset": "0x0F8542",
+    "max_bytes": 13,
+    "jp": "きっと 3MAGでるデフ!",
+    "en": "Makes 3 MAG!"
+  },
+  {
+    "offset": "0x0F8762",
+    "max_bytes": 11,
+    "jp": "HPが2しか ないデフ",
+    "en": "only 2 HP!"
+  },
+  {
+    "offset": "0x0F8E86",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x0F9A04",
+    "max_bytes": 7,
+    "jp": "HPは12だね",
+    "en": "HP: 12."
+  },
+  {
+    "offset": "0x0F9A25",
+    "max_bytes": 8,
+    "jp": "いちばん HPが",
+    "en": "least HP"
+  },
+  {
+    "offset": "0x0F9B25",
+    "max_bytes": 8,
+    "jp": "いちばん HPが",
+    "en": "least HP"
+  },
+  {
+    "offset": "0x0F9F31",
+    "max_bytes": 9,
+    "jp": "<PLAYER>の HPは2しか",
+    "en": "<PLAYER> has 2HP"
+  },
+  {
+    "offset": "0x0F9F8A",
+    "max_bytes": 9,
+    "jp": "<PLAYER>の HPは2しか",
+    "en": "<PLAYER> has 2HP"
+  },
+  {
+    "offset": "0x0FA1DC",
+    "max_bytes": 9,
+    "jp": "<PLAYER>の HPは3しか",
+    "en": "<PLAYER> has 3HP"
+  },
+  {
+    "offset": "0x0FA408",
+    "max_bytes": 11,
+    "jp": "4MAGで しょうかん",
+    "en": "4MAG summon"
+  },
+  {
+    "offset": "0x0FA579",
+    "max_bytes": 8,
+    "jp": "ドゥンは6MAG",
+    "en": "Dul 6MAG"
+  },
+  {
+    "offset": "0x0FA5F2",
+    "max_bytes": 8,
+    "jp": "ドゥンは6MAG",
+    "en": "Dul 6MAG"
+  },
+  {
+    "offset": "0x0FA6F6",
+    "max_bytes": 11,
+    "jp": "AP3 HP3 デフ!",
+    "en": "3 AP, 3 HP!"
+  },
+  {
+    "offset": "0x0FAAB8",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x0FAE38",
+    "max_bytes": 7,
+    "jp": "HPは2Pだよ",
+    "en": "HP: 2P."
+  },
+  {
+    "offset": "0x0FB672",
+    "max_bytes": 4,
+    "jp": "MAGを",
+    "en": "MAG"
+  },
+  {
+    "offset": "0x0FBF1F",
+    "max_bytes": 7,
+    "jp": "でも HPが1",
+    "en": "But 1HP"
+  },
+  {
+    "offset": "0x0FC26B",
+    "max_bytes": 5,
+    "jp": "SPだから",
+    "en": "a SP,"
+  },
+  {
+    "offset": "0x0FC5D6",
+    "max_bytes": 10,
+    "jp": "おたがいに HPが3",
+    "en": "Both: 3 HP"
+  },
+  {
+    "offset": "0x0FC6FD",
+    "max_bytes": 11,
+    "jp": "AP3 HP3にすれば",
+    "en": "at AP3 HP3,"
+  },
+  {
+    "offset": "0x0FD156",
+    "max_bytes": 8,
+    "jp": "あいての SPに",
+    "en": "foe's SP"
+  },
+  {
+    "offset": "0x0FD4DB",
+    "max_bytes": 5,
+    "jp": "APが0の",
+    "en": "0-AP"
+  },
+  {
+    "offset": "0x0FD6D8",
+    "max_bytes": 10,
+    "jp": "SPに きを つけて",
+    "en": "Watch SP,"
+  },
+  {
+    "offset": "0x0FD8CB",
+    "max_bytes": 10,
+    "jp": "ちょっと APHPが",
+    "en": "AP/HP bit"
+  },
+  {
+    "offset": "0x0FE146",
+    "max_bytes": 10,
+    "jp": "ヤツフサは  AP2",
+    "en": "Yats: AP2"
+  },
+  {
+    "offset": "0x0FE152",
+    "max_bytes": 10,
+    "jp": "       HP1",
+    "en": "       HP1"
+  },
+  {
+    "offset": "0x0FE15E",
+    "max_bytes": 10,
+    "jp": "プールソンは AP2",
+    "en": "Purs: AP2"
+  },
+  {
+    "offset": "0x0FE16A",
+    "max_bytes": 10,
+    "jp": "       HP2",
+    "en": "       HP2"
+  },
+  {
+    "offset": "0x0FEC15",
+    "max_bytes": 5,
+    "jp": "<PLAYER>のHPは",
+    "en": "<PLAYER>'sHP"
+  },
+  {
+    "offset": "0x0FEF99",
+    "max_bytes": 12,
+    "jp": "HPが 4Pしかないよ!",
+    "en": "Only 4P HP!"
+  },
+  {
+    "offset": "0x0FF068",
+    "max_bytes": 12,
+    "jp": "HPが 4Pしかないよ!",
+    "en": "Only 4P HP!"
+  },
+  {
+    "offset": "0x0FF277",
+    "max_bytes": 10,
+    "jp": "あいてのHP10には",
+    "en": "vs 10 HP,"
+  },
+  {
+    "offset": "0x0FF7DF",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x1013EB",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x102AF2",
+    "max_bytes": 3,
+    "jp": "OSヲ",
+    "en": "OS"
+  },
+  {
+    "offset": "0x102D59",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x104697",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x105D9E",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x106932",
+    "max_bytes": 3,
+    "jp": "HPが",
+    "en": "HP"
+  },
+  {
+    "offset": "0x107756",
+    "max_bytes": 3,
+    "jp": "あDY",
+    "en": ""
+  },
+  {
+    "offset": "0x107BDC",
+    "max_bytes": 6,
+    "jp": "HPが1だホ",
+    "en": "1 HP!"
+  }
+]

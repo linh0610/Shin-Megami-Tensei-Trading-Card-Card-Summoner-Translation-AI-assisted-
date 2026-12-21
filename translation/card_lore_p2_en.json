@@ -1,0 +1,962 @@
+[
+  {
+    "id": 121,
+    "name_jp": "バロン",
+    "offset": "0x1BB920",
+    "max_bytes": 152,
+    "jp": "バリ[8955]のぃαがｌめる〈【。ｉΑの＾ｊともｐばれる。　）】は▼いΠいｆにおおわれている。＃のシンボルで　　ある。⌒∴のシンボルである：．ランダとぁ[8991]する。",
+    "en": "Bali's sacred beast,\nLion King. Symbol\nof good, it opposes\nthe evil Rangda."
+  },
+  {
+    "id": 122,
+    "name_jp": "ケツアルカトル",
+    "offset": "0x1BBA20",
+    "max_bytes": 120,
+    "jp": "アステカに[8954]わるＺ、。　　〒の、でありー〉°の、でもある。　　　　　　　　　　アステカ＾はーこの、とｗじであるとされた。",
+    "en": "Aztec snake god of\nwind & sun. Kings\nwere deemed his\nequal."
+  },
+  {
+    "id": 123,
+    "name_jp": "プリンシパリティ",
+    "offset": "0x1BBB20",
+    "max_bytes": 126,
+    "jp": "！〃の／ーА７ゑの！〃。　，´ゞの＾やー‖[89A0]などを　かんしする！〃。　　　　　ニスロクもーこのА７ゑの　！〃であったとされる。",
+    "en": "7th-rank angel.\nWatches kings &\nleaders. Nisroch\nwas also one."
+  },
+  {
+    "id": 124,
+    "name_jp": "ランダ",
+    "offset": "0x1BBC20",
+    "max_bytes": 116,
+    "jp": "¨の[8977]を[8B8D]った：．が：ゝに[8BF4]を％えたもの。　　　　　バリ[8955]における¨のシンボルとされる。〈【であるバロンとぁ[8991]する。",
+    "en": "Evil witch in\ndeath. Bali's evil\nsymbol, rival to\nBarong."
+  },
+  {
+    "id": 125,
+    "name_jp": "モー・ショボー",
+    "offset": "0x1BBD20",
+    "max_bytes": 144,
+    "jp": "モ★・ショボ★とは　　　　ｉ¨しき[8953]ｊのＵм。　　　′をΞらずに゛んだ■．の　；が％（するといわれる。　“しい[898F]に（けてÅ，を　　ゆうわくする。",
+    "en": "Means 'evil bird.'\nGhost of an unloved\ngirl. Her voice\nlures travelers."
+  },
+  {
+    "id": 126,
+    "name_jp": "オーガ",
+    "offset": "0x1BBE20",
+    "max_bytes": 136,
+    "jp": "⊃○ペロ★がーヨ★ロッパの⇔としてー］，につけた×。[8978]Ыの，[8AFC]い⇔のｐび×。　ぷく“しい．を◇んでは　　[8AFC]べる。〜は[8A96]いがー｜は　¨い。",
+    "en": "Giant man-eater\nnamed by Perrault.\nEats fair women.\nStrong, yet dim."
+  },
+  {
+    "id": 127,
+    "name_jp": "ゾンビコップ",
+    "offset": "0x1BBF20",
+    "max_bytes": 92,
+    "jp": "ゾンビになったーけいかんの[8BF4]。パトロ★ルのように　　⊥きまわりーえものを　　　さがしている。",
+    "en": "Undead cop. Walks\npatrols, hunting\nfor prey."
+  },
+  {
+    "id": 128,
+    "name_jp": "マカーブル",
+    "offset": "0x1BC020",
+    "max_bytes": 128,
+    "jp": "ｉ゛、ｊとｗじＵмの×を　[8B8D]つ¨；。／‥ヨ★ロッパ　ではーいわゆる゛、と　　　されていた。　　　　　　　ｉ゛のおどりｊをおどる。",
+    "en": "Fiend named Death.\nEurope's Reaper,\ndancing the Danse\nMacabre."
+  },
+  {
+    "id": 129,
+    "name_jp": "ダフネ",
+    "offset": "0x1BC120",
+    "max_bytes": 178,
+    "jp": "∬の、を∨∩に[8B8D]つー“しい．、。アポロンが∈／に　　なったためー∨∩の〜で　　∽ｎＷとなる。アポロンは　かなしみー∽ｎＷを》£のＷとしてｌめて÷＞に　　　　かんするようになった。",
+    "en": "River god's fair\ndaughter. Became a\nlaurel fleeing\nApollo, who used it\nto crown heroes."
+  },
+  {
+    "id": 130,
+    "name_jp": "トウテツ",
+    "offset": "0x1BC220",
+    "max_bytes": 130,
+    "jp": "／々[8978][8958]にぃむとされる。　｛’の←、。　　　　　　　♂[8A95]の★つに∫えられる。　，の[8950]にヒツジの】を[8B8D]ちーヒツジのようなツノがある。",
+    "en": "SW Chinese fiend,\na Four Peril. Human\nface & sheep body."
+  },
+  {
+    "id": 131,
+    "name_jp": "ケモシ",
+    "offset": "0x1BC320",
+    "max_bytes": 128,
+    "jp": "｛’バビロニアの〉°、。　キリスト‖の、ヤハウェと　ぁ[8991]しー¨：とされた。　　¨：ベルフェゴ★ルと　　　ｗじ¨：という[8961]がある。",
+    "en": "Babylonian sun god\ndemonized by\nYahweh. Said to be\nBelphegor."
+  },
+  {
+    "id": 132,
+    "name_jp": "ビルヴィス",
+    "offset": "0x1BC420",
+    "max_bytes": 100,
+    "jp": "ドイツに[8954]わる¨：。ヴァルプルギスの［やー￣；の[8AF5]の‐の∪[8962]に[8BF4]を∃せるといわれる。はたけをあらす。",
+    "en": "German demon seen\nWalpurgis Night.\nRuins fields."
+  },
+  {
+    "id": 133,
+    "name_jp": "マンドレイク",
+    "offset": "0x1BC520",
+    "max_bytes": 118,
+    "jp": "[8A9D]が，´の[8BF4]をしたｋゝ。　[898B]てのｏに[8BCE]く；[89BD]となる。ξきぬくとーおそろしいΕを♀げる。そのΕをきいた゜は゛んでしまう。",
+    "en": "Man-shaped root.\nPanacea, yet its\nscream when pulled\nkills."
+  },
+  {
+    "id": 134,
+    "name_jp": "トウコツ",
+    "offset": "0x1BC620",
+    "max_bytes": 102,
+    "jp": "／々の[8978][8958]にぃむ〇【。　　♂[8A95]の★つ。，の[8950]に　　　トラのような[8BF4]でー[898B]）が　Πいｆでおおわれている。",
+    "en": "China's Four Peril.\nHuman face & furry\ntiger body."
+  },
+  {
+    "id": 135,
+    "name_jp": "ワイラ",
+    "offset": "0x1BC720",
+    "max_bytes": 92,
+    "jp": "｝／にぃむ。］｀なωか　　サイのような〆ゝ。ガマが　；〜をえて％（したものと　いわれている。",
+    "en": "Mountain ox-beast\nborn from a magic\ntoad."
+  },
+  {
+    "id": 136,
+    "name_jp": "アゴニー",
+    "offset": "0x1BC820",
+    "max_bytes": 144,
+    "jp": "、のためにー》…をして　　、の々にーヾまれ％わろうとしたがー¨：にヾまれて　　しまった゜。　　　　　　　》£の[8A9C][8B5C]をーもとめる　　あさましい‘。",
+    "en": "Died for God, yet\nreborn a demon.\nA wretched soul\nseeking its wish."
+  },
+  {
+    "id": 137,
+    "name_jp": "テスカトリポカ",
+    "offset": "0x1BC920",
+    "max_bytes": 118,
+    "jp": "アステカの[8963]『とΧ[89FB]の、。[898B][897A]の、である。　　　　　また［ー∽ーΓの、でもあり↑□の[8B90][8B85]゜としても　　　Ξられていた。",
+    "en": "Aztec god of dark,\ndeath, night, moon.\nPatron of magic."
+  },
+  {
+    "id": 138,
+    "name_jp": "エリゴール",
+    "offset": "0x1BCA20",
+    "max_bytes": 140,
+    "jp": "ソロモン＾にеじられた　　７２＊の：、の★，。　　　∴いヨロイに）をかためた　∴Ψをあやつる。　　　　　[8BFB][8BFA]゜にー′と＿いと[8964]いをもたらす。",
+    "en": "One of Solomon's 72\ndemons. Commands\ndark knights. Aids\nlove & war."
+  },
+  {
+    "id": 139,
+    "name_jp": "ビリケン",
+    "offset": "0x1BCB20",
+    "max_bytes": 102,
+    "jp": "トンガリ｜の[8B5C]の、。　　　１９００▽’にアメリカの　．Я『[8A9A]⊃○の[8952]によって　デザインされヾまれた、。",
+    "en": "Pointy-headed luck\ngod designed in\n1900s America."
+  },
+  {
+    "id": 140,
+    "name_jp": "イッポンダタラ",
+    "offset": "0x1BCC20",
+    "max_bytes": 94,
+    "jp": "[8B7A]Чの｝おくにぃむと[8954]え　られる〇〆。★つ”ー★―〔で｝に[894E]がつもるとー〔あとをのこすという。",
+    "en": "One-eyed, one-leg\nKumano yokai. Leaves\ntracks."
+  },
+  {
+    "id": 141,
+    "name_jp": "ナルキッソス",
+    "offset": "0x1BCD20",
+    "max_bytes": 156,
+    "jp": "ギリシア、？において　　　[8B93]のｋゝの[89A6]Πを　　　　　つかさどる、とされる。　　“しい[8BF4]をした、でー≧に　うつった》£の[8950]に∋しー　そのまま≧Ηに[8BF4]を％えた。",
+    "en": "Greek plant god.\nLoved his reflection\nin water and turned\ninto a narcissus."
+  },
+  {
+    "id": 142,
+    "name_jp": "トラロック",
+    "offset": "0x1BCE20",
+    "max_bytes": 104,
+    "jp": "｛’アステカ[8957]βの∂とぉ￥の、。、仝の＿いを[8954]える　、？ではーА[8951]の〉°の　　◆’を＄¢した、とされる。",
+    "en": "Aztec rain & thunder\ngod. Ruled the 3rd\nSun age."
+  },
+  {
+    "id": 143,
+    "name_jp": "ゲンブ",
+    "offset": "0x1BCF20",
+    "max_bytes": 124,
+    "jp": "〕[8958]を[8B90][8B85]するｉ♂、ｊの　ひとり。　　　　　　　　　[8BF7]йにおいてのｉ∴ｊに　　あたる。　　　　　　　　　≧のゾクセイを[8B8D]つ。",
+    "en": "One of the Four\nGods, North's\nguardian. Rules\nwinter & water."
+  },
+  {
+    "id": 144,
+    "name_jp": "カマプアア",
+    "offset": "0x1BD020",
+    "max_bytes": 146,
+    "jp": "ハワイ、？で，≫のある　　ブタの[8BF4]をした、。　　　　』の．、ペレをー′した。　ペレはブタの[8BF4]をきらい　　＿[8964]になったがー[89A1][8B83]には　ペレを￥とした。",
+    "en": "Wise Hawaiian pig\ngod. Wooed fire\ngoddess Pele. After\nwar, she wed him."
+  },
+  {
+    "id": 145,
+    "name_jp": "ヘケト",
+    "offset": "0x1BD120",
+    "max_bytes": 116,
+    "jp": "エジプト、？の≧の．、。　カエルの｜を[8B8D]った．の[8BF4]　をしている。　　　　　　　＼[8B5E]にめぐまれる∪ヾの、とされていた。",
+    "en": "Egyptian frog-head\nwater goddess of\nfertility & birth."
+  },
+  {
+    "id": 146,
+    "name_jp": "ロルウイ",
+    "offset": "0x1BD220",
+    "max_bytes": 114,
+    "jp": "オ★ストラリアのアボリジニに[8954]わる￣；。　　　　　　、と〇〆の´のそんざい。　，´のぷ゜とｗじ[8BF4]を　　　している。",
+    "en": "Aboriginal spirit\nbetween god & fiend\nin youthful form."
+  },
+  {
+    "id": 147,
+    "name_jp": "オルトロス",
+    "offset": "0x1BD320",
+    "max_bytes": 182,
+    "jp": "ギリシア、？にＯ[8AFB]する　　ヽｅの[8968]◯ケルベロスの[8966]。２つの｜の：【。　　　　　エジプトのスフィンクスや　ネメアのライオンの∨。　　ギリシアの÷＞ヘラクレスによってгされたといわれる。",
+    "en": "Two-headed brother\nof Cerberus. Sired\nSphinx & Nemean\nLion. Slain by\nHeracles."
+  },
+  {
+    "id": 148,
+    "name_jp": "テンシ2ガタ",
+    "offset": "0x1BD420",
+    "max_bytes": 98,
+    "jp": "ドリ★・カドモンと¨：を　∞】させることによって　　ヾまれる，『の¨：。　　　！〃タイプの[89A1][8B8A][8A9A]。",
+    "en": "Synthetic Angel\ncreated via Kadomon\nfusion."
+  },
+  {
+    "id": 149,
+    "name_jp": "サンショウ",
+    "offset": "0x1BD520",
+    "max_bytes": 126,
+    "jp": "／々の｝／にぃむＷ＜の￣。⇔ともいわれー［になると　，Юまで[894F]りてきては，´　をおそうという。　　　　　かなりの〆〜の[8B8D]ち[8973]。",
+    "en": "Chinese wood demon.\nRaids towns nightly\nwith vast strength."
+  },
+  {
+    "id": 150,
+    "name_jp": "ドミニオン",
+    "offset": "0x1BD620",
+    "max_bytes": 90,
+    "jp": "！〃の／ーА４ゑの！〃。　、のＵｕを[8B8F]Ｂするため　　！ゞにおいてー！〃のй[8BC9]をまとめるд。",
+    "en": "4th-rank angel who\nleads angel hosts\nfor God."
+  },
+  {
+    "id": 151,
+    "name_jp": "ティール",
+    "offset": "0x1BD720",
+    "max_bytes": 124,
+    "jp": "〕″の｛き◎、。ト★ルをもしのぐー[89A1]もδかんな[8B5D][8952]の、とされる。　　　　　　　ラグナロクの＿いでガルムと＿いーнｂちとなる。",
+    "en": "Norse war god,\nbraver than Thor.\nFalls with Garm at\nRagnarok."
+  },
+  {
+    "id": 152,
+    "name_jp": "オベロン",
+    "offset": "0x1BD820",
+    "max_bytes": 200,
+    "jp": "⊃○シェイクスピアの　　　ｉΒ†の［の∈ｊにＯ[8AFB]する〇￣の＾。　　　　　　　　∽の＃と∈をつかさどると　いわれる。その×は〇￣＾をＵмするｉアルベリッヒｊ　またはｉエルベリッヒｊに　ゆらいするという。",
+    "en": "Fairy King from\nShakespeare. Rules\nmoonlight & love.\nHis name comes from\nAlberich."
+  },
+  {
+    "id": 153,
+    "name_jp": "アプスー",
+    "offset": "0x1BD920",
+    "max_bytes": 130,
+    "jp": "シュメ★ルに[8954]えられる、。[89DB]Οの[8B8C]まりからいるとされる、。たん≧をつかさどる　、でありーしお≧をつかさどる、ティアマトを￥に[8B8D]つ。",
+    "en": "Sumerian primeval\nfreshwater god.\nWed salt-water\ngoddess Tiamat."
+  },
+  {
+    "id": 154,
+    "name_jp": "カンバリ",
+    "offset": "0x1BDA20",
+    "max_bytes": 46,
+    "jp": "トイレにおける∧κときけんから[8B85]ってくれる、。",
+    "en": "God protecting\ntoilets."
+  },
+  {
+    "id": 155,
+    "name_jp": "インキュバス",
+    "offset": "0x1BDB20",
+    "max_bytes": 114,
+    "jp": "サキュバスは＋の∈にＢれーインキュバスは“＋の[8BF4]で　ｓっている．の∈の／に　　Ｂれる。Μｘへとゆうわく　する¨；。",
+    "en": "Visits sleeping\nwomen as a fair man\nto lure into lust."
+  },
+  {
+    "id": 156,
+    "name_jp": "アマゾーン",
+    "offset": "0x1BDC20",
+    "max_bytes": 138,
+    "jp": "ギリシア、？に[8954]わるー　　＿、アレスと．、アルテミスを[89A5]Ｙしー[89B8]±に．しか　　みとめない．＿《たち。　　〕[8958]の[89FC]けていないヽにぃむという。",
+    "en": "All-female warrior\ntribe of the north.\nThey worship Ares\nand Artemis."
+  },
+  {
+    "id": 157,
+    "name_jp": "ケルヌンノス",
+    "offset": "0x1BDD20",
+    "max_bytes": 124,
+    "jp": "ケルト、？に[8954]わる゛、。　ツノのある＋の[8BF4]で　　　　えがかれる。　　　　　　　ヾと゛の´にあるドアを[89FC]く゜であるといわれる。",
+    "en": "Horned Celtic death\ngod. Opens the door\nbetween life &\ndeath."
+  },
+  {
+    "id": 158,
+    "name_jp": "マメダヌキ",
+    "offset": "0x1BDE20",
+    "max_bytes": 90,
+    "jp": "，をだますーオスダヌキ。　％[8B80]》ざいに（けてー，を　だます。[8974][8B9C]では[8B90]り、と　されている。",
+    "en": "Morphing tanuki.\nTricks folks, a\ngod to some."
+  },
+  {
+    "id": 159,
+    "name_jp": "チャグリン",
+    "offset": "0x1BDF20",
+    "max_bytes": 90,
+    "jp": "ヨ★ロッパτヽをÅする　　ジプシ★たちに[8954]わる¨；。[89A1]もΞられた[8BF4]がハリネズミの[8BF4]である。",
+    "en": "European Romani\nspirit, known as\na hedgehog."
+  },
+  {
+    "id": 160,
+    "name_jp": "ドッペルゲンガー",
+    "offset": "0x1BE020",
+    "max_bytes": 102,
+    "jp": "ヾ゜の[8B80]；。もう★，の　　》£》）である。　　　　　ドッペルゲンガ★を∃た゜はちかいうちに゛ぬという。",
+    "en": "Living person's\ndouble. Seeing yours\nbrings death."
+  },
+  {
+    "id": 161,
+    "name_jp": "かみおとこ",
+    "offset": "0x1BE120",
+    "max_bytes": 116,
+    "jp": "，´にかみつくーアメリカの−；。かみつかれたあとは　ひどくにおうという。Л】を[8B8D]たないためー[8BF4]を∃ることはできない。",
+    "en": "Biting US ghost.\nBites reek. Has no\nbody and is unseen."
+  },
+  {
+    "id": 162,
+    "name_jp": "タクヒ",
+    "offset": "0x1BE220",
+    "max_bytes": 174,
+    "jp": "／々の｝にぃむ[8953]。，´の[8950]を[8B8D]ちー〔が★―ある。　　フクロウのような[8953]であり　[89AB][8AFB]にその[8BF4]を∃ることが　できる。　　　　　　　　　タクヒの[8BF5]を[8B8D]つとー→を　さけられるという。",
+    "en": "Chinese owl-bird.\nHuman face, one\nleg. Seen day &\nnight. Its feather\nwards lightning."
+  },
+  {
+    "id": 163,
+    "name_jp": "サキュバス",
+    "offset": "0x1BE320",
+    "max_bytes": 86,
+    "jp": "“しい．の[8BF4]をした∈：。　＋の∈の／にＢれては　　　Μｘさせてーヾ≫を∀いとるという。",
+    "en": "Dream demoness.\nDrains sleeping\nmen's life."
+  },
+  {
+    "id": 164,
+    "name_jp": "パレス",
+    "offset": "0x1BE420",
+    "max_bytes": 124,
+    "jp": "イスラエルの｛’のロバ、。パレスチナ々×はーパレス　から×づけられている。　　｛’ロ★マではー[8B8F]りの、として[89A5]Ｙされていた。",
+    "en": "Ancient donkey god\nwho named Palestine.\nRoman shepherd\ndeity."
+  },
+  {
+    "id": 165,
+    "name_jp": "ムシュフシュ",
+    "offset": "0x1BE520",
+    "max_bytes": 168,
+    "jp": "シュメ★ル、？にＯ[8AFB]する　〆【。[8973]、マクドゥ★ルと　ぁ[8991]する。シュメ★ル[8970]で　ｉｒれるＺｊのＵмを[8B8D]つ。ｉエヌマ・エリシュｊに　　おいてー÷＞、マルドゥ★クにгされる。",
+    "en": "Sumerian monster,\nrival of Makdur.\nMeans furious\nsnake. Slain by the\nhero Marduk."
+  },
+  {
+    "id": 166,
+    "name_jp": "メルキセデク",
+    "offset": "0x1BE620",
+    "max_bytes": 142,
+    "jp": "〈↓ｉ[8963]‥¬ｊにＯ[8AFB]する。キリスト‖のグノ★シスに　おいてーｌｍされた！〃。　もともと，´でありー　　　エルサレムの＾であると　　[8954]えられる。",
+    "en": "In Genesis. Angel\nrevered by Gnostics,\nonce Jerusalem's\nking."
+  },
+  {
+    "id": 167,
+    "name_jp": "ヤタガラス",
+    "offset": "0x1BE720",
+    "max_bytes": 102,
+    "jp": "、※！[89A0][8956]ゐ、？にＯ[8AFB]するみさき、。　　　　　　　　ｉ｛[8972]¬ｊｉ‐―↓[899B]ｊではともに〃、とされている。",
+    "en": "Herald deity in\nKojiki & Nihonshoki\nas a crow god."
+  },
+  {
+    "id": 168,
+    "name_jp": "ハオマ",
+    "offset": "0x1BE820",
+    "max_bytes": 142,
+    "jp": "ゾロアスタ★‖において　　、〈なるｋゝの、とされー　ヒンドゥ★‖においては　　ソ★マという∧゛の；[89BD]と　される。あらゆるｏ≫をぅすといわれた。",
+    "en": "Sacred Zoroastrian\nplant god. Called\nSoma in Hinduism,\ncures all ills."
+  },
+  {
+    "id": 169,
+    "name_jp": "セイリュウ",
+    "offset": "0x1BE920",
+    "max_bytes": 124,
+    "jp": "[8956][8958]を[8B90][8B85]するｉ♂、ｊの　ひとり。Ζ[8BC0]。　　　　　　[8BF7]йにおいてーΖは[8956]を　　あらわす。　　　　　　　　＜のゾクセイを[8B8D]つ。",
+    "en": "One of the Four\nGods, East's\ndragon. Rules\nspring & wood."
+  },
+  {
+    "id": 170,
+    "name_jp": "ケルプ",
+    "offset": "0x1BEA20",
+    "max_bytes": 146,
+    "jp": "！〃の／ーА２ゑの！〃。　カトリック‖では　　　　　ｉ〈なる[8B7B]σｊをなしとげる゜としてー〈↓では　　　　エデンの[89DC]のみはりを　　　まかされている。",
+    "en": "2nd-rank angel.\nCarries out sacred\nmissions, guards\nEden in Scripture."
+  },
+  {
+    "id": 171,
+    "name_jp": "ヴァルキリー",
+    "offset": "0x1BEB20",
+    "max_bytes": 178,
+    "jp": "〕″、？の[8973]、オ★ディンにつかえる．、。　　　　　　＿[8AFB]でヴァルキリ★に　　　…された＿《はー、と］，±との[89A1][8B83]の＿[8964]において　　、の＿《として＿うことを　♯[8990]づけられるという。",
+    "en": "Odin's Norse\ngoddess. Warriors\nshe picks in battle\nare fated to fight\nin the final war."
+  },
+  {
+    "id": 172,
+    "name_jp": "サトゥルヌス",
+    "offset": "0x1BEC20",
+    "max_bytes": 122,
+    "jp": "◆の、クロノスとｗじに　　みられたこともある。　　　[89AB]は☆ゞに[894F]っているため　☆ゞーあるいは゛の、と　　されることもａい。",
+    "en": "Equated to time god\nCronus. Often seen\nas night or death."
+  },
+  {
+    "id": 173,
+    "name_jp": "フレスベルグ",
+    "offset": "0x1BED20",
+    "max_bytes": 172,
+    "jp": "〕″、？にＯ[8AFB]するー　　　‥ゞＷイグドラシルのこずえにとまっているとされる　　］｀なワシ。゛゜のЛを　　[8AFC]べては‘を♯ぶ。　　　　‥ゞの〒をＬこすдわりを　[8B8D]つといわれる。",
+    "en": "Giant eagle atop\nYggdrasil. Eats the\ndead, bears souls,\nand stirs the\nworld's winds."
+  },
+  {
+    "id": 174,
+    "name_jp": "アールキング",
+    "offset": "0x1BEE20",
+    "max_bytes": 44,
+    "jp": "ドイツのシュワルツワルトにＢれる¨しきＷ；。",
+    "en": "Black Forest\nevil elf."
+  },
+  {
+    "id": 175,
+    "name_jp": "カシマレイコ",
+    "offset": "0x1BEF20",
+    "max_bytes": 166,
+    "jp": "[8976]¶[8B88]のトイレにＢれる　　[8BC1]〔のない．の−；。　　　[8B96]［のトイレにМってきた　，´にｉわたしの〔はどこにありますかｊときくという。こたえないと〔をξきぬくといわれる。",
+    "en": "Legless school\ntoilet ghost. Asks\nwhere her legs are\nat night, or takes\nyours."
+  },
+  {
+    "id": 176,
+    "name_jp": "プロメテウス",
+    "offset": "0x1BF020",
+    "max_bytes": 198,
+    "jp": "ギリシア、？において　　　，´を⊃り∪した、。　　　、仝の』をぬすみー，´に　あたえたことからーゼウスのｒりをかいーカウカソス｝にしばりつけられた。　　　　その[8B83]ーヘラクレスに　　　たすけだされる。",
+    "en": "Creator of mankind.\nStole fire for them.\nZeus chained him to\na peak until freed\nby Heracles."
+  },
+  {
+    "id": 177,
+    "name_jp": "サラマンダー",
+    "offset": "0x1BF120",
+    "max_bytes": 102,
+    "jp": "』の￣；である』トカゲ。　パラケルススによって　　　♂｀￣；の★つとされた。　⊆を[8AFC]べー】をヲヾする。",
+    "en": "Fire lizard named\na Four Elemental by\nParacelsus."
+  },
+  {
+    "id": 178,
+    "name_jp": "ガルガンチュアX",
+    "offset": "0x1BF220",
+    "max_bytes": 68,
+    "jp": "Кつの】をΚみ∞わせたー　／‥の⇒《〒の　　　　　　ガルガンチュア。",
+    "en": "Gargantua fused\nfrom two bodies."
+  },
+  {
+    "id": 179,
+    "name_jp": "パトリムパス",
+    "offset": "0x1BF320",
+    "max_bytes": 44,
+    "jp": "リトアニアの[8951]｀、の★，。，の｜を[8B8D]つＺ、。",
+    "en": "Lithuanian\nsnake god."
+  },
+  {
+    "id": 180,
+    "name_jp": "カタキラウワ",
+    "offset": "0x1BF420",
+    "max_bytes": 122,
+    "jp": "[8B5D][8AF7]のブタ。あま“｀[8955]に　[8954]わる＼ブタの〇〆でー　　×[8962][89AA]り[8B5D][8AF7]のない[8BF4]を　　[8B8D]つ。，´のマタをくぐり　[8990]をうばうという。",
+    "en": "One-eared Amami pig\nyokai. Runs under\nlegs to steal a\nsoul."
+  },
+  {
+    "id": 181,
+    "name_jp": "ドワーフ",
+    "offset": "0x1BF520",
+    "max_bytes": 120,
+    "jp": "〕″、？にＯ[8AFB]するー、仝のかじ♪。〕″ではドヴェルグとｐばれる。∫仝の×⊇ー　ヤリを⊃り♀げてはー、仝にささげたという。",
+    "en": "Norse smiths called\nDvergr. Forged gold\narms for the gods."
+  },
+  {
+    "id": 182,
+    "name_jp": "ユキジョロウ",
+    "offset": "0x1BF620",
+    "max_bytes": 92,
+    "jp": "[894E]．[8BC4]。[894E]［にＢれる[894E]．。ユキジョロウのだく▲＼を　うけとるとーこごえ゛ぬと　いわれている。",
+    "en": "Snowy-night woman.\nTake her baby and\nfreeze."
+  },
+  {
+    "id": 183,
+    "name_jp": "バロール",
+    "offset": "0x1BF720",
+    "max_bytes": 114,
+    "jp": "ケルト、？にＯ[8AFB]する］，±のボス。にらんで，の[8990]を　うばう”を[8B8D]つ。］，±と　ともにアイルランドの＄¢をたくらむ。",
+    "en": "Celtic giant boss.\nGaze steals souls.\nVied for Ireland."
+  },
+  {
+    "id": 184,
+    "name_jp": "ピュートーン",
+    "offset": "0x1BF820",
+    "max_bytes": 96,
+    "jp": "ギリシア、？の｀ヽ§、で　あるガイアからヾまれたー　∴く］｀なＺ、。　　　　　ｑＣの[897A]〜を[8B8D]つ。",
+    "en": "Huge black serpent\nborn of Gaia. Has\nprophecy."
+  },
+  {
+    "id": 185,
+    "name_jp": "ストリゴイイ",
+    "offset": "0x1BF920",
+    "max_bytes": 122,
+    "jp": "ル★マニアで[89A1]もΞられた　∀≦⇔。▲ｆでΖい”ー２つのしんぞうを[8B8D]つとされる。ストリゴイイはｉ゛んだ　　∀≦⇔ｊとされる。",
+    "en": "Romanian vampire\nwith red hair, blue\neyes, & 2 hearts."
+  },
+  {
+    "id": 186,
+    "name_jp": "パールヴァティ",
+    "offset": "0x1BFA20",
+    "max_bytes": 96,
+    "jp": "ヒンドゥ★‖で[89A1]もｌｍ　　される、であるシヴァの　　、[8B58]。．、の／でもー[89A1]も　“しいといわれる。",
+    "en": "Shiva's bride. Said\nto be the fairest\ngoddess."
+  },
+  {
+    "id": 187,
+    "name_jp": "ナンディ",
+    "offset": "0x1BFB20",
+    "max_bytes": 152,
+    "jp": "インドにおいて[89A1]も，≫が　[8971]いー∩しみのある、【。　シヴァ、の＆ゝであるωと　してΞられー♂〔の【の　　[8B90][8B85]゜でもある。シヴァの　ために≒≪をかなでる。",
+    "en": "Beloved Indian bull\nwho serves Shiva.\nGuards all beasts &\nplays the flute."
+  },
+  {
+    "id": 188,
+    "name_jp": "ヒトコトヌシ",
+    "offset": "0x1BFC20",
+    "max_bytes": 88,
+    "jp": "★Ｃ[8973]、。‐―↓[899B]では　　★[8972][8973]、。よい[8972]も¨い[8972]も★ＣでいいあてるｑＣ゜の、とされる。",
+    "en": "Oracle god telling\ngood or ill in\none word."
+  },
+  {
+    "id": 189,
+    "name_jp": "モリーアン",
+    "offset": "0x1BFD20",
+    "max_bytes": 96,
+    "jp": "ケルト、？における＿いの　３．、のΠ。｀いなる．＾とｐばれる。ク★・フ★リンに゛の↑いをかけた。",
+    "en": "Celtic war-goddess\nchief. Cursed\nCu Chulainn."
+  },
+  {
+    "id": 190,
+    "name_jp": "ヤマチチ",
+    "offset": "0x1BFE20",
+    "max_bytes": 142,
+    "jp": "コウモリが▽をとるとー　　ノブスマになりーさらに▽をとるとヤマチチになる。　　ねている，´の[89A9]を∀う。　その，´はβ‐には[8990]を　　[8BF8]うという。",
+    "en": "Old bat's final\nform. Sucks breath\nfrom sleepers, who\ndie the next day."
+  },
+  {
+    "id": 191,
+    "name_jp": "ナジャ",
+    "offset": "0x1BFF20",
+    "max_bytes": 104,
+    "jp": "ナジャとはーバンシ★の　　Λ．◆’のｐび×である。　バンシ★はアイルランド[8970]で．の〇￣というＵмがある。",
+    "en": "Fae-world name for\nBanshee, Irish for\nfemale fairy."
+  },
+  {
+    "id": 192,
+    "name_jp": "アリス",
+    "offset": "0x1C0020",
+    "max_bytes": 64,
+    "jp": "ベリアルとネビュロスに　　いつわりの[8990]をあたえられた∇≡の■．。",
+    "en": "Immortal girl\ngiven false life."
+  },
+  {
+    "id": 193,
+    "name_jp": "ジャグラー",
+    "offset": "0x1C0120",
+    "max_bytes": 102,
+    "jp": "コンピュ★タネットワ★クのヴァ★チャル‥ゞである　　パラダイムＸのＶＲパ★クにＢれたーナゾの｀＠[8B7C]，。",
+    "en": "Mysterious jester\nin Paradigm X's VR\nPark."
+  },
+  {
+    "id": 194,
+    "name_jp": "くびなしライダー",
+    "offset": "0x1C0220",
+    "max_bytes": 126,
+    "jp": "［になると[89A7]り∪すー[89A4]の　ないライダ★の−；。[8956][899C]И[8978][89B8]によくＢれるという。　この−；においぬかれると　Тず[8972][8A9B]にあうという。",
+    "en": "Headless night\nrider of Tohoku.\nBeing passed brings\nmisfortune."
+  },
+  {
+    "id": 195,
+    "name_jp": "パワー",
+    "offset": "0x1C0320",
+    "max_bytes": 156,
+    "jp": "！〃の／ーА６ゑの！〃。　Μ！〃との＿いでは[89A1][8962]で　＿う。　　　　　　　　　　¨：と∪ｇうことがａいためΜ！〃となる！〃のａくは　このゑのものたちであった。",
+    "en": "6th-rank frontline\nangel vs. demons.\nMany fallen angels\ncame from this\nrank."
+  },
+  {
+    "id": 196,
+    "name_jp": "ハルパス",
+    "offset": "0x1C0420",
+    "max_bytes": 142,
+    "jp": "ソロモン＾にеじられた　　７２＊の：、の★，。　　　∴いハトーまたはコウノトリの[8BF4]でＢれるという。　　　，仝に＿いのワザをさずけるといわれる。",
+    "en": "One of Solomon's 72\ndemons. Appears as\na black dove/stork,\nteaches war."
+  },
+  {
+    "id": 197,
+    "name_jp": "パピルサグ",
+    "offset": "0x1C0520",
+    "max_bytes": 142,
+    "jp": "，´がサソリと∞】した　　バビロニアの【，。　　　　：ゞと，´ゞをむすぶ[89BC]の　[8968]，。その[8BF4]を∃た゜は　　きょうふに）をふるわせる　といわれる。",
+    "en": "Babylonian scorpion\ngod. Guards heaven's\ngate, strikes fear\nin all."
+  },
+  {
+    "id": 198,
+    "name_jp": "ユルング",
+    "offset": "0x1C0620",
+    "max_bytes": 118,
+    "jp": "オ★ストラリアのアボリジニに[8954]わる[8AF8]△の】を[8B8D]つ　　Ｚ、。いずみにぃみー≧を　よごすとｒりーこう≧を　　ξきＬこした。",
+    "en": "Rainbow snake god.\nFloods land if its\nspring is fouled."
+  },
+  {
+    "id": 199,
+    "name_jp": "ジャンヌダルク",
+    "offset": "0x1C0720",
+    "max_bytes": 118,
+    "jp": "У▽＿[8964]の[89A1][8B83]にＢれて　　フランスをすくった■．。　＿[8964]がおわるとー：．としてしょけいされるがー[8B83]に　　〈．とされた。",
+    "en": "Saved France in\nwar. Slain as a\nwitch, later made a\nsaint."
+  },
+  {
+    "id": 200,
+    "name_jp": "ハヌマーン",
+    "offset": "0x1C0820",
+    "max_bytes": 114,
+    "jp": "[8971]い×Εとー，≫をほこる　インド、？のサルの、。　　ｉラ★マ★ヤナｊで　　　　ラ★マ＾＼をたすけたことでΞられる。",
+    "en": "Wise Hindu monkey\ngod. Aided Prince\nRama in the\nRamayana."
+  },
+  {
+    "id": 201,
+    "name_jp": "ユリア",
+    "offset": "0x1C0920",
+    "max_bytes": 102,
+    "jp": "もと，≫アイドル。　　　　，≫がｘちたショックで　　〉りーその[8BF4]を∃てさらに　ショックをうけて゛んだ。",
+    "en": "Ex-idol. Rotted as\nfame fell, then\ndied of shock."
+  },
+  {
+    "id": 202,
+    "name_jp": "サキミタマ",
+    "offset": "0x1C0A20",
+    "max_bytes": 62,
+    "jp": "、＠の★；♂‘のうちの　　★つ。，´にエモノを　　　もたらす。",
+    "en": "4 Shinto souls:\nbrings bounty."
+  },
+  {
+    "id": 203,
+    "name_jp": "クシミタマ",
+    "offset": "0x1C0B20",
+    "max_bytes": 62,
+    "jp": "、＠の★；♂‘のうちの　　★つ。，´にけんこうを　　もたらす。",
+    "en": "4 Shinto souls:\nbrings health."
+  },
+  {
+    "id": 204,
+    "name_jp": "アラミタマ",
+    "offset": "0x1C0C20",
+    "max_bytes": 52,
+    "jp": "、＠の★；♂‘のうちの　　★つ。あれくるう‘をさす。",
+    "en": "4 Shinto souls:\nwildness."
+  },
+  {
+    "id": 205,
+    "name_jp": "ニギミタマ",
+    "offset": "0x1C0D20",
+    "max_bytes": 52,
+    "jp": "、＠の★；♂‘のうちの　　★つ。おだやかな‘をさす。",
+    "en": "4 Shinto souls:\nserenity."
+  },
+  {
+    "id": 206,
+    "name_jp": "ショウキ",
+    "offset": "0x1C0E20",
+    "max_bytes": 110,
+    "jp": "＠‖で¨；を[8BCA]ぅする、。　д，になれずー》…した゜の；がショウキとなりー[8971][8B9B]　[89A0]Жのために¨；を[8BCA]ぅ　　する。",
+    "en": "Taoist fiend-slayer\ngod. Ghost aiding\nEmperor Xuanzong."
+  },
+  {
+    "id": 207,
+    "name_jp": "オオヤマツミ",
+    "offset": "0x1C0F20",
+    "max_bytes": 120,
+    "jp": "イザナギーイザナミの＼で　τヽの｝をとりしきる。　　はじめてぉから[8974]を『った、であることからー[8974]『りの　[8B9B]、ともされる。",
+    "en": "Son of Izanagi.\nRules all mountains\nand patron god of\nsake."
+  },
+  {
+    "id": 208,
+    "name_jp": "ヘルハウンド",
+    "offset": "0x1C1020",
+    "max_bytes": 136,
+    "jp": "ヨ★ロッパτヽに∪てくる　◯の−；。[8BF4]を∃た゜に　　゛をあたえるという。　　　≡ぼえをきいた゜にも　　　゛のｑＣがふりかかると　　いう。",
+    "en": "European ghost dog.\nSeeing it brings\ndeath. Its howl\nforetells doom."
+  },
+  {
+    "id": 209,
+    "name_jp": "オオマガツヒ",
+    "offset": "0x1C1120",
+    "max_bytes": 94,
+    "jp": "わざわいをＬこす、の×を　[8B8D]つ，『¨：。[8971]い：〜を　[8B8D]ちーイナルナ[8B5A]の‘の　　ｓるはかを[8B85]る。",
+    "en": "Man-made disaster\ndemon. Guards\nInaruna's tomb."
+  },
+  {
+    "id": 210,
+    "name_jp": "オバリヨン",
+    "offset": "0x1C1220",
+    "max_bytes": 102,
+    "jp": "，の[899F]におぶさってくる　　おんぶオバケ。この¨：に　とりつかれるとー[899F]が　　　[89DA]цにおもくなるという。",
+    "en": "Piggyback ghost.\nRides your back,\ngrowing heavy."
+  },
+  {
+    "id": 211,
+    "name_jp": "ケモノ1ガタ",
+    "offset": "0x1C1320",
+    "max_bytes": 98,
+    "jp": "〜の｀きいー【の[8BF4]をした　『：。そのさけびΕは℃を　иぶものをキゼツさせー　　ヽにｘとしたという。",
+    "en": "Mighty synthetic\nbeast. Its roar\ndrops flyers."
+  },
+  {
+    "id": 212,
+    "name_jp": "モコイ",
+    "offset": "0x1C1420",
+    "max_bytes": 140,
+    "jp": "オ★ストラリアのアボリジニフクロウとジャングルに　　ぃむといわれる。　　　　　，´のようだが｜が[89DA]цに　｀きくーＣＥを？すことが　できない。",
+    "en": "Aboriginal jungle\ndemon. Human-like\nwith a huge head,\ncannot speak."
+  },
+  {
+    "id": 213,
+    "name_jp": "アズミ",
+    "offset": "0x1C1520",
+    "max_bytes": 92,
+    "jp": "‐―にЯれДいたとされる　Υの●Ыα±アズミ±の　　≧、。≧をあやつる[897A]〜を　[8B8D]つとされる。",
+    "en": "Water god of the\nseafaring Azumi\nclan."
+  },
+  {
+    "id": 214,
+    "name_jp": "チョンチョン",
+    "offset": "0x1C1620",
+    "max_bytes": 148,
+    "jp": "｜[89B8]の[89DA]цに｀きな[8AF7]を　　ツバサにしてー∽のない［にиぶ（ゝ。[8A96]〜な：〜を[8B8D]ち，仝をまどわす。　　　　　↑□゜が゛[8B83]に¨；になった[8BF4]といわれている。",
+    "en": "Head flying on huge\nears at night.\nUses dark magic.\nGhost of a dead\nmage."
+  },
+  {
+    "id": 215,
+    "name_jp": "オードリー",
+    "offset": "0x1C1720",
+    "max_bytes": 112,
+    "jp": "¨[8AFC]の¨：がｋゝに＆り　　うつりヾまれた〆ゝ。　　　[8979]を[8B8D]つトゲを〃ってー　　[8952]あたり[8B8E]Аにヾきゝを　　[8AFC]べる。",
+    "en": "Gluttonous plant\nfiend. Devours prey\nwith toxic thorns."
+  },
+  {
+    "id": 216,
+    "name_jp": "ラダマンティス",
+    "offset": "0x1C1820",
+    "max_bytes": 94,
+    "jp": "ゼウスとエウロパの＼。　　クレタ[8955]の＾ミノスの√[8966]。クレタ[8955]を∪てーエ★ゲ●　Υ[89B8]を＄¢する。",
+    "en": "Son of Zeus, Minos'\nbrother. Ruled the\nAegean."
+  },
+  {
+    "id": 217,
+    "name_jp": "ドラッグクィーン",
+    "offset": "0x1C1920",
+    "max_bytes": 96,
+    "jp": "ヾ[8962]ー．そうを◇んだ　　　＋のオカマゾンビ。　　　　ゾンビになってもー％わらず．そうをしている。",
+    "en": "Cross-dressing\nzombie who still\ndresses up."
+  },
+  {
+    "id": 218,
+    "name_jp": "ニーズホッグ",
+    "offset": "0x1C1A20",
+    "max_bytes": 92,
+    "jp": "ゲルマン、？においてー[89A1]も←¨とされる[8BC0]。　　　　　‥ゞＷイグドラシルの[8A9D]を　かじるという。",
+    "en": "Vicious Norse\ndragon. Gnaws\nYggdrasil's roots."
+  },
+  {
+    "id": 219,
+    "name_jp": "キラーチョッパー",
+    "offset": "0x1C1B20",
+    "max_bytes": 94,
+    "jp": "トミ★ガンを[8B8D]つー　　　　ｉ！どうΚｊの…し♪。　　シシリアンマフィアを　　　Ｕしきしている。",
+    "en": "Tommy-gun hitman of\nTendo Gang. Leads\nthe mob."
+  },
+  {
+    "id": 220,
+    "name_jp": "ヴェスタ",
+    "offset": "0x1C1C20",
+    "max_bytes": 66,
+    "jp": "ロ★マのかまどの．、。　　けっこんの[8B90][8B85]、とも　　　いわれている。",
+    "en": "Roman hearth &\nmarriage goddess."
+  },
+  {
+    "id": 221,
+    "name_jp": "ニャルモット",
+    "offset": "0x1C1D20",
+    "max_bytes": 144,
+    "jp": "ネパ★ルにぃむー）Πが４Ｍλ♀もある］，。[894E]＋の　　イエティとｗじヾゝとされ　ている。］｀η，えんの　　ギガントプテクスが[8B9B][8B99]ともいわれている。",
+    "en": "4m Nepalese giant,\nkin to Yeti. Linked\nto Gigantopithecus."
+  },
+  {
+    "id": 222,
+    "name_jp": "サタナエル",
+    "offset": "0x1C1E20",
+    "max_bytes": 102,
+    "jp": "サタン★エルともｐばれる。サタンとｗじとされる！〃。キリスト‖のボゴミルでは　キリストの√[8966]とされる。",
+    "en": "Tied to Satan.\nBogomils call him\nChrist's brother."
+  },
+  {
+    "id": 223,
+    "name_jp": "ハクジョウシ",
+    "offset": "0x1C1F20",
+    "max_bytes": 136,
+    "jp": "，´の．の[8BF4]でＢれるー　　▼Ｚの￣；。／々の[8954][8961]では，[8AFC]い〇〆とされている。　[8957]¶の？の／では，´に　　∋をする．としてえがかれている。",
+    "en": "White snake spirit\nas a woman. Folk\nman-eater, yet\nloves a human."
+  },
+  {
+    "id": 224,
+    "name_jp": "ヤカー",
+    "offset": "0x1C2020",
+    "max_bytes": 126,
+    "jp": "スリランカの¨⇔でーインドのヤクシャの×がЗじたものとされる。ｏ：の＾である　マハ★コ★ラ・サンニ・　　ヤカ★につかえている。",
+    "en": "Sri Lankan fiend\nfrom Yaksha. Serves\ndisease king Sanni\nYaka."
+  },
+  {
+    "id": 225,
+    "name_jp": "ライラ",
+    "offset": "0x1C2120",
+    "max_bytes": 44,
+    "jp": "ユダヤ‖の！〃。▲＼の‘を§】へといざなう。",
+    "en": "Jewish angel\nof souls."
+  },
+  {
+    "id": 226,
+    "name_jp": "イツマデ",
+    "offset": "0x1C2220",
+    "max_bytes": 90,
+    "jp": "はかのない゛゜の；‘が　　〇〆（した〆[8953]。　　　　　ｏ≫のЯйした▽にＢれる　といわれる。",
+    "en": "Bird born of\nunburied dead.\nSeen in plagues."
+  },
+  {
+    "id": 227,
+    "name_jp": "ハーピー",
+    "offset": "0x1C2320",
+    "max_bytes": 148,
+    "jp": "ギリシア、？の〒の￣；。　．と[8953]の）】を[8B8D]つーツバサのある．。[8953]や〒よりも　　[8B9D]くиぶというハ★ピ★は　かつてはクレタにおける　　〒の．、であった。",
+    "en": "Greek winged\nbird-woman. Faster\nthan wind, once a\nCretan wind\ngoddess."
+  },
+  {
+    "id": 228,
+    "name_jp": "ガン 4P",
+    "offset": "0x1C2420",
+    "max_bytes": 118,
+    "jp": "[8967]サマナ★ーまたは　　　　[8967]ナカマ１】に４Ｐの　　　ダメ★ジをあたえる。　　　ｉプロトニウムのьを　　　　〃ったガンｊ",
+    "en": "4P dmg to 1 foe\nDemon or Summoner.\n(Plutonium-ammo\ngun.)"
+  },
+  {
+    "id": 229,
+    "name_jp": "マシンガン 2P",
+    "offset": "0x1C2520",
+    "max_bytes": 92,
+    "jp": "[898B]ての[8967]ナカマに２Ｐの　　ダメ★ジをあたえる。　　　ｉ[89AA]цьを〃った　　　　　　マシンガンｊ",
+    "en": "2P dmg to all foe\nDemons.\n(Armor-piercing\nMG.)"
+  },
+  {
+    "id": 230,
+    "name_jp": "マシンガン 3P",
+    "offset": "0x1C2620",
+    "max_bytes": 98,
+    "jp": "[898B]ての[8967]ナカマに３Ｐの　　ダメ★ジをあたえる。　　　ｉьにハ★ドシェルを　　　　〃ったマシンガンｊ",
+    "en": "3P dmg to all foe\nDemons.\n(Hard-shell round\nMG.)"
+  },
+  {
+    "id": 231,
+    "name_jp": "エネミーソナー",
+    "offset": "0x1C2720",
+    "max_bytes": 114,
+    "jp": "[8967]サマナ★の　　　　　　　[8952][8BC8]を２[8BCB]すてる。　　　　ｉ[8967]のコンピュ★タを　　　　←：してーこんらんさせる　ソフトｊ",
+    "en": "Foe discards 2\nhand cards.\n(Software jamming\nfoe's COMP.)"
+  },
+  {
+    "id": 232,
+    "name_jp": "GUMP",
+    "offset": "0x1C2820",
+    "max_bytes": 150,
+    "jp": "[8967]サマナ★の　　　　　　　｝[8BC8]からカ★ドを３[8BCB]　　　すてる。　　　　　　　　　ｉ[8967]のコンピュ★タの　　　　プログラムをデリ★ト　　　することができるｊ",
+    "en": "Foe mills 3 cards\nfrom deck.\n(Can delete\nprograms on foe's\nCOMP.)"
+  },
+  {
+    "id": 233,
+    "name_jp": "イカロスのつばさ",
+    "offset": "0x1C2920",
+    "max_bytes": 180,
+    "jp": "[8B8E]タ★ン　　　　　　　　　プリペア★フェイズから　　エンドフェイズまで　　　　м[8958]ナカマ１】にий[897A]〜をあたえる。　　　　　　　　ｉ[8BF5]の１[8BCB]ずつに　　　　　　：〜がこめられているｊ",
+    "en": "Your turn, Prep to\nEnd Phase: give 1\nally Demon Flying.\n(Each feather holds\nmagic power.)"
+  },
+  {
+    "id": 234,
+    "name_jp": "サプライズ B",
+    "offset": "0x1C2A20",
+    "max_bytes": 178,
+    "jp": "[8B8E]タ★ン　　　　　　　　　プリペア★フェイズから　　エンドフェイズまで　　　　м[8958]ナカマ１】に　　　　　Ｆ・ブレイクの[897A]〜を　　　あたえる。　　　　　　　　ｉ[8B99][8BF0]лげきのソフトｊ",
+    "en": "Your turn, Prep to\nEnd Phase: give 1\nally Demon F.Break.\n(Surprise attack\nsoftware.)"
+  },
+  {
+    "id": 235,
+    "name_jp": "イテンのけん",
+    "offset": "0x1C2B20",
+    "max_bytes": 124,
+    "jp": "[8967]ナカマ１】をгす。　　　[89A6]бв３０[8BC7]　　　　　　　ｉ[8951]々[8AF6]で[8970]られる×⊇　　　どのような[8A97]ぞくでも　　　уったといわれるｊ",
+    "en": "KO 1 foe Demon.\n30% hit.\n(Famed Chinese\nblade, cuts any\nrace.)"
+  },
+  {
+    "id": 236,
+    "name_jp": "セイコウのけん",
+    "offset": "0x1C2C20",
+    "max_bytes": 124,
+    "jp": "[8967]ナカマ１】をгす。　　　[89A6]бв６０[8BC7]　　　　　　　ｉ[8951]々[8AF6]で[8970]られる×⊇　　　！をもつらぬくほどの　　　уれмといわれるｊ",
+    "en": "KO 1 foe Demon.\n60% hit.\n(Famed Chinese\nsword, pierces\ngods.)"
+  },
+  {
+    "id": 237,
+    "name_jp": "ぐしゃのいし",
+    "offset": "0x1C2D20",
+    "max_bytes": 98,
+    "jp": "[8967]ナカマ１】を｝[8BC8]にёす。[89A6]бв５０[8BC7]　　　　　　　ｉけん゜の[8B98]の[8BF8]ｈ⊃　　　　まれに〜をＬこすｊ",
+    "en": "Bounce 1 foe to\ndeck. 50% hit.\n(Fake Sage Stone.)"
+  },
+  {
+    "id": 238,
+    "name_jp": "きずぐすり 7P",
+    "offset": "0x1C2E20",
+    "max_bytes": 98,
+    "jp": "サマナ★の　　　　　　　　ＨＰを７Ｐ[8BF1][8BF3]する。　　　ｉ[89BD][8965]をＩ∽の＃で　　　　　Ｋ（したーきず[89BD]ｊ",
+    "en": "Heal Summoner +7P\nHP.\n(Refined herbal\nmedicine.)"
+  },
+  {
+    "id": 239,
+    "name_jp": "HIープログラム",
+    "offset": "0x1C2F20",
+    "max_bytes": 156,
+    "jp": "サマナ★の　　　　　　　　｝[8BC8]からカ★ドを２[8BCB]ξく　ただしー[8952][8BC8]は８[8BCB]を　　　[8BCC]えない。　　　　　　　　ｉコンピュ★タの　　　　　　スピ★ドアップзソフトｊ",
+    "en": "Draw 2 cards from\nyour deck. Max hand\nis 8.\n(COMP speed-up\nsoftware.)"
+  },
+  {
+    "id": 240,
+    "name_jp": "イヌイ",
+    "offset": "0x1C3020",
+    "max_bytes": 72,
+    "jp": "ｈ＿◆に[89B8][894F]たちとともに　》…したー[89BE]‐―◎｀[8B8B]。　゛[8B83]ー[89DD]；になった。",
+    "en": "Died at war's end.\nGuardian spirit."
+  }
+]

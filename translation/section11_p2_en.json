@@ -177,7 +177,7 @@
     "offset": "0x0BEDAE",
     "max_bytes": 12,
     "jp": "<D3>こうげき<D4>と<D3>まもり<D4>",
-    "en": "Atk and Def"
+    "en": "Atk and"
   },
   {
     "offset": "0x0BEDBC",
@@ -237,7 +237,7 @@
     "offset": "0x0BEE1D",
     "max_bytes": 10,
     "jp": "こうこうは<D3>まもり<D4>",
-    "en": "2nd's Def."
+    "en": "2nd's ."
   },
   {
     "offset": "0x0BEE2D",
@@ -255,7 +255,7 @@
     "offset": "0x0BEE41",
     "max_bytes": 12,
     "jp": "せんこうは<D3>まもり<D4>デフ",
-    "en": "1st's Def!"
+    "en": "1st's !"
   },
   {
     "offset": "0x0BEE53",
@@ -273,7 +273,7 @@
     "offset": "0x0BEE68",
     "max_bytes": 12,
     "jp": "<D3>こうげき<D4>と<D3>まもり<D4>",
-    "en": "Atk & Def"
+    "en": "Atk &"
   },
   {
     "offset": "0x0BEE76",
@@ -321,7 +321,7 @@
     "offset": "0x0BEED2",
     "max_bytes": 8,
     "jp": "<D3>まもり<D4>がわは",
-    "en": "Def side"
+    "en": "side"
   },
   {
     "offset": "0x0BEEDC",
