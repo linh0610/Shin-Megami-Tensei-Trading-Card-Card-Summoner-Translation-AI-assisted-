@@ -15,6 +15,7 @@ FONT_5X7: dict[str, list[str]] = {
     "G": [".####", "#....", "#....", "#..##", "#...#", "#...#", ".###."],
     "H": ["#...#", "#...#", "#...#", "#####", "#...#", "#...#", "#...#"],
     "I": ["###", ".#.", ".#.", ".#.", ".#.", ".#.", "###"],
+    "J": ["..###", "....#", "....#", "....#", "#...#", "#...#", ".###."],
     "K": ["#...#", "#..#.", "#.#..", "##...", "#.#..", "#..#.", "#...#"],
     "L": ["#....", "#....", "#....", "#....", "#....", "#....", "#####"],
     "M": ["#...#", "##.##", "#.#.#", "#...#", "#...#", "#...#", "#...#"],
@@ -227,5 +228,35 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
         draw_text(canvas, "BLOCK", 84, 160, fg=0, outline=None, spacing=1)
         _commit_ns(rom_bytes, hdr, bname, canvas_to_bytes(canvas, len(raw) // 16))
         count += 1
+
+    # 6. deckbank.fnt @ 0x0650D7 (EDIT / MYDECK / COPY / ADJUST / NAME / ATTR / OK / YES / NO)
+    hdr = 0x0650D7
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    for lx, ly, w, txt in (
+        (0, 0, 48, "EDIT"),
+        (48, 0, 48, "MYDECK"),
+        (96, 0, 32, "COPY"),
+        (0, 8, 48, "ADJUST"),
+        (48, 8, 40, "NAME"),
+        (88, 8, 40, "ATTR"),
+        (0, 24, 48, "OK"),
+        (48, 24, 32, "YES"),
+        (80, 24, 32, "NO"),
+    ):
+        clear_rect(canvas, lx, ly, w, 8, bg=0)
+        tw = text_width(txt, spacing=1)
+        draw_text(canvas, txt, lx + max(0, (w - tw) // 2), ly, fg=3, outline=None, spacing=1)
+    _commit_ns(rom_bytes, hdr, "deckbank.fnt", canvas_to_bytes(canvas, len(raw) // 16))
+    count += 1
+
+    # 7. shop.fnt @ 0x068F8E (SHOP header only; preserve 0123456789 price digits on row 8!)
+    hdr = 0x068F8E
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    clear_rect(canvas, 0, 8, 56, 8, bg=2)
+    draw_text(canvas, "SHOP", 15, 8, fg=3, outline=None, spacing=1)
+    _commit_ns(rom_bytes, hdr, "shop.fnt", canvas_to_bytes(canvas, len(raw) // 16))
+    count += 1
 
     return count

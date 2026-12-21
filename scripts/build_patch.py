@@ -222,6 +222,11 @@ def main() -> int:
                 continue
             off = int(item["offset"], 16)
             max_bytes = int(item["max_bytes"])
+            if patched[off + max_bytes] != 0x00:
+                raise ValueError(
+                    f"Expected 0x00 terminator at 0x{off + max_bytes:06X} for {sk_path.name} @ 0x{off:06X}, "
+                    f"got 0x{patched[off + max_bytes]:02X}"
+                )
             buf = bytearray()
             for ch in item["en"]:
                 if ch not in enc_2b:
