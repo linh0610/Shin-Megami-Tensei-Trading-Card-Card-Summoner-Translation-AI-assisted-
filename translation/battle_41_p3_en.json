@@ -309,7 +309,7 @@
     "offset": "0x10622F",
     "max_bytes": 11,
     "jp": "オレさまが じきじきに",
-    "en": "crush u"
+    "en": "crush you"
   },
   {
     "offset": "0x10623C",
@@ -615,7 +615,7 @@
     "offset": "0x106580",
     "max_bytes": 10,
     "jp": "バトルの しんずいを",
-    "en": "Show u a"
+    "en": "Show you a"
   },
   {
     "offset": "0x10658C",
@@ -645,7 +645,7 @@
     "offset": "0x1065C3",
     "max_bytes": 8,
     "jp": "いまのうちだぞぇ",
-    "en": "u can!"
+    "en": "you can!"
   },
   {
     "offset": "0x1065D5",

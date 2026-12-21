@@ -69,18 +69,18 @@
     "offset": "0x0B416F",
     "max_bytes": 10,
     "jp": "さあ カードバトルを",
-    "en": "Academy!So"
+    "en": "Academy!"
   },
   {
     "offset": "0x0B417B",
     "max_bytes": 8,
     "jp": "おしえてあげるわ",
-    "en": "let's go"
+    "en": "Let's go"
   },
   {
     "offset": "0x0B4185",
     "max_bytes": 8,
     "jp": "ついてきて・・・",
-    "en": "follow.."
+    "en": "Follow.."
   }
 ]

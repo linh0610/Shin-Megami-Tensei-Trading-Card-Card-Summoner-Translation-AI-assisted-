@@ -447,7 +447,7 @@
     "offset": "0x0E5D28",
     "max_bytes": 9,
     "jp": "まけてた でしょ[F0]",
-    "en": "U lost?"
+    "en": "You lost?"
   },
   {
     "offset": "0x0E5D6A",
@@ -459,7 +459,7 @@
     "offset": "0x0E5D80",
     "max_bytes": 9,
     "jp": "かってた でしょ[F0]",
-    "en": "U won?"
+    "en": "You won?"
   },
   {
     "offset": "0x0E5ED8",

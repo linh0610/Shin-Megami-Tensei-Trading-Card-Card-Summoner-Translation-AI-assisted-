@@ -243,7 +243,7 @@
     "offset": "0x0DD822",
     "max_bytes": 9,
     "jp": "さばいて やるぜ!",
-    "en": "u down!"
+    "en": "you down!"
   },
   {
     "offset": "0x0DD831",
@@ -435,7 +435,7 @@
     "offset": "0x0DDCB7",
     "max_bytes": 10,
     "jp": "もっと つよいのかと",
-    "en": "u seemed"
+    "en": "you seemed"
   },
   {
     "offset": "0x0DDCC3",

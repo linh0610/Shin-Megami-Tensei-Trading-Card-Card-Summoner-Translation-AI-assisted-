@@ -1,112 +1,662 @@
 [
-  {"offset": "0x0B4D64", "max_bytes": 6, "jp": " はいらない", "en": " No"},
-  {"offset": "0x0B4DC2", "max_bytes": 11, "jp": "(だんし はいるな!!", "en": "(No Boys!!"},
-  {"offset": "0x0B4DCF", "max_bytes": 12, "jp": " と かいてある・・・)", "en": " says sign.)"},
-  {"offset": "0x0B4DE1", "max_bytes": 4, "jp": " はいる", "en": " Yes"},
-  {"offset": "0x0B4DE7", "max_bytes": 6, "jp": " はいらない", "en": " No"},
-  {"offset": "0x0B4E0E", "max_bytes": 4, "jp": "<PLAYER>くん!", "en": "<PLAYER>!"},
-  {"offset": "0x0B4E35", "max_bytes": 3, "jp": "そこは", "en": "Hey"},
-  {"offset": "0x0B4E3A", "max_bytes": 12, "jp": "じょせいようトイレですよ", "en": "Girls' room!"},
-  {"offset": "0x0B4E4E", "max_bytes": 8, "jp": "いま リカさんが", "en": "Rika is"},
-  {"offset": "0x0B4E58", "max_bytes": 7, "jp": "はいっています", "en": "inside!"},
-  {"offset": "0x0B4E62", "max_bytes": 10, "jp": "だんせいようトイレは", "en": "Boys' room"},
-  {"offset": "0x0B4E6E", "max_bytes": 6, "jp": "となりですよ", "en": "is nxt"},
-  {"offset": "0x0B4E76", "max_bytes": 8, "jp": "まちがわないでね", "en": "door ok?"},
-  {"offset": "0x0B4EAE", "max_bytes": 4, "jp": "<PLAYER>くん!", "en": "<PLAYER>!"},
-  {"offset": "0x0B4ED5", "max_bytes": 3, "jp": "そこは", "en": "I"},
-  {"offset": "0x0B4EDA", "max_bytes": 9, "jp": "じょしトイレだって", "en": "told you"},
-  {"offset": "0x0B4EE5", "max_bytes": 8, "jp": "おしえたはずです", "en": "that's"},
-  {"offset": "0x0B4EF0", "max_bytes": 5, "jp": "どうしても", "en": "girls"},
-  {"offset": "0x0B4EF7", "max_bytes": 7, "jp": "はいりたいの?", "en": "only!"},
-  {"offset": "0x0B4F04", "max_bytes": 9, "jp": " なにが なんでも", "en": " Go in!"},
-  {"offset": "0x0B4F0F", "max_bytes": 10, "jp": " いや べつに・・・", "en": " Nevermind"},
-  {"offset": "0x0B4F2A", "max_bytes": 3, "jp": "<PLAYER>くん", "en": "<PLAYER>.."},
-  {"offset": "0x0B4F2F", "max_bytes": 11, "jp": "ほんきで いってるの?", "en": "are u real?"},
-  {"offset": "0x0B4F40", "max_bytes": 9, "jp": " ほんきも ほんき", "en": " Dead set"},
-  {"offset": "0x0B4F4B", "max_bytes": 9, "jp": " いや じょうだん", "en": " Joking"},
-  {"offset": "0x0B4F65", "max_bytes": 7, "jp": "おんなのこから", "en": "Girls"},
-  {"offset": "0x0B4F6E", "max_bytes": 9, "jp": "きらわれちゃっても", "en": "will hate"},
-  {"offset": "0x0B4F79", "max_bytes": 3, "jp": "いいの", "en": "u!"},
-  {"offset": "0x0B4F82", "max_bytes": 7, "jp": " かまわない!", "en": " Fine!"},
-  {"offset": "0x0B4F8B", "max_bytes": 7, "jp": " それは・・・", "en": " Wait.."},
-  {"offset": "0x0B4FA3", "max_bytes": 5, "jp": "そう・・・", "en": "Fine."},
-  {"offset": "0x0B4FAA", "max_bytes": 7, "jp": "わたし なにも", "en": "I saw"},
-  {"offset": "0x0B4FB3", "max_bytes": 10, "jp": "みてないから・・・・", "en": "nothing..."},
-  {"offset": "0x0B4FF0", "max_bytes": 9, "jp": "ね いや でしょう", "en": "No,right?"},
-  {"offset": "0x0B4FFB", "max_bytes": 7, "jp": "いや でしょう", "en": "No way!"},
-  {"offset": "0x0B5016", "max_bytes": 4, "jp": "よかった", "en": "Phew"},
-  {"offset": "0x0B501C", "max_bytes": 12, "jp": "やっぱり じょうだんよね", "en": "Just joking!"},
-  {"offset": "0x0B503C", "max_bytes": 7, "jp": "そんなところで", "en": "Don't"},
-  {"offset": "0x0B5045", "max_bytes": 8, "jp": "ウロウロしてると", "en": "loiter"},
-  {"offset": "0x0B504F", "max_bytes": 8, "jp": "へんな ひとだと", "en": "here or"},
-  {"offset": "0x0B5059", "max_bytes": 7, "jp": "おもわれますよ", "en": "weird!"},
-  {"offset": "0x0B51CA", "max_bytes": 11, "jp": "(ここにも けっかいが", "en": "(A barrier"},
-  {"offset": "0x0B51D7", "max_bytes": 10, "jp": " あるようだ・・・)", "en": " is here.)"},
-  {"offset": "0x0B5205", "max_bytes": 11, "jp": "(だんし はいるな!!", "en": "(No Boys!!"},
-  {"offset": "0x0B5212", "max_bytes": 12, "jp": " と かいてある・・・)", "en": " says sign.)"},
-  {"offset": "0x0B5224", "max_bytes": 4, "jp": " はいる", "en": " Yes"},
-  {"offset": "0x0B522A", "max_bytes": 6, "jp": " はいらない", "en": " No"},
-  {"offset": "0x0B5409", "max_bytes": 7, "jp": "<PLAYER>くん そとは", "en": "<PLAYER>,it"},
-  {"offset": "0x0B5412", "max_bytes": 9, "jp": "かぜが つよいから", "en": "is windy"},
-  {"offset": "0x0B541D", "max_bytes": 9, "jp": "ドア あけないでね", "en": "outside!"},
-  {"offset": "0x0B5452", "max_bytes": 11, "jp": "(だんし はいるな!!", "en": "(No Boys!!"},
-  {"offset": "0x0B545F", "max_bytes": 12, "jp": " と かいてある・・・)", "en": " says sign.)"},
-  {"offset": "0x0B5471", "max_bytes": 4, "jp": " はいる", "en": " Yes"},
-  {"offset": "0x0B5477", "max_bytes": 6, "jp": " はいらない", "en": " No"},
-  {"offset": "0x0B5544", "max_bytes": 8, "jp": "あら こんにちは", "en": "Oh,hello"},
-  {"offset": "0x0B554E", "max_bytes": 7, "jp": "たしか <PLAYER>くん", "en": "<PLAYER>,"},
-  {"offset": "0x0B5557", "max_bytes": 4, "jp": "でしたね", "en": "yes?"},
-  {"offset": "0x0B555E", "max_bytes": 4, "jp": "<PLAYER>くんは", "en": "Are"},
-  {"offset": "0x0B5564", "max_bytes": 9, "jp": "ビギナーバトルには", "en": "you in"},
-  {"offset": "0x0B556F", "max_bytes": 8, "jp": "でないんですか?", "en": "Novice?"},
-  {"offset": "0x0B558D", "max_bytes": 8, "jp": "・・・・・・・・", "en": "........"},
-  {"offset": "0x0B5597", "max_bytes": 5, "jp": "いいんです", "en": "Fine."},
-  {"offset": "0x0B559E", "max_bytes": 12, "jp": "ひと それぞれですからね", "en": "To each own"},
-  {"offset": "0x0B55B9", "max_bytes": 6, "jp": "ツトムくんが", "en": "Tsutom"},
-  {"offset": "0x0B55C1", "max_bytes": 8, "jp": "あなたの ことを", "en": "was just"},
-  {"offset": "0x0B55CB", "max_bytes": 10, "jp": "さがして いましたよ", "en": "seeking u."},
-  {"offset": "0x0B55D8", "max_bytes": 11, "jp": "にんきが あるんですね", "en": "Popular!"},
-  {"offset": "0x0B55F1", "max_bytes": 6, "jp": "ツトムくんは", "en": "What"},
-  {"offset": "0x0B55F9", "max_bytes": 11, "jp": "どんな ようじでした?", "en": "did he say?"},
-  {"offset": "0x0B5607", "max_bytes": 4, "jp": "<PLAYER>くんは", "en": "U're"},
-  {"offset": "0x0B560D", "max_bytes": 11, "jp": "にんきが あるんですね", "en": "so popular!"},
-  {"offset": "0x0B5626", "max_bytes": 2, "jp": "まだ", "en": "My"},
-  {"offset": "0x0B562A", "max_bytes": 7, "jp": "ドラオマッチの", "en": "Draoh"},
-  {"offset": "0x0B5633", "max_bytes": 6, "jp": "さんかしょう", "en": "Match"},
-  {"offset": "0x0B563B", "max_bytes": 11, "jp": "わたして なかったわね", "en": "prize pack!"},
-  {"offset": "0x0B5649", "max_bytes": 6, "jp": "はい どうぞ", "en": "Here!"},
-  {"offset": "0x0B5652", "max_bytes": 12, "jp": "えっと なかみは・・・・", "en": "Inside is.."},
-  {"offset": "0x0B5661", "max_bytes": 12, "jp": "<D3>スライム<D4>    <DD>2", "en": "\"Slime\"   x2"},
-  {"offset": "0x0B566F", "max_bytes": 12, "jp": "<D3>オシラサマ<D4>   <DD>2", "en": "\"Oshira\"  x2"},
-  {"offset": "0x0B567D", "max_bytes": 12, "jp": "<D3>ブラーク<D4>    <DD>2", "en": "\"Buraq\"   x2"},
-  {"offset": "0x0B568C", "max_bytes": 12, "jp": "<D3>ワイルドハント<D4> <DD>2", "en": "\"WildHnt\" x2"},
-  {"offset": "0x0B569A", "max_bytes": 12, "jp": "<D3>コンス<D4>     <DD>2", "en": "\"Khonsu\"  x2"},
-  {"offset": "0x0B56A8", "max_bytes": 12, "jp": "<D3>エロス<D4>     <DD>2", "en": "\"Eros\"    x2"},
-  {"offset": "0x0B56B6", "max_bytes": 10, "jp": "ぜんぶで 12まいね", "en": "12 cards!"},
-  {"offset": "0x0B573C", "max_bytes": 6, "jp": "ミタマカード", "en": "Mitama"},
-  {"offset": "0x0B5744", "max_bytes": 9, "jp": "あつめおわったの?", "en": "cards?"},
-  {"offset": "0x0B574F", "max_bytes": 6, "jp": "よかったわね", "en": "Great!"},
-  {"offset": "0x0B5764", "max_bytes": 3, "jp": "あら?", "en": "Oh?"},
-  {"offset": "0x0B5769", "max_bytes": 6, "jp": "オダコーチに", "en": "Beat"},
-  {"offset": "0x0B5771", "max_bytes": 5, "jp": "かてたのね", "en": "Oda?"},
-  {"offset": "0x0B5779", "max_bytes": 10, "jp": "もう ドラオさんには", "en": "Tell Draoh"},
-  {"offset": "0x0B5785", "max_bytes": 7, "jp": "ほうこくした?", "en": "yet?"},
-  {"offset": "0x0B57A8", "max_bytes": 10, "jp": "ミタマカードですか?", "en": "Mitama?"},
-  {"offset": "0x0B57B5", "max_bytes": 4, "jp": "それなら", "en": "Ask"},
-  {"offset": "0x0B57BB", "max_bytes": 5, "jp": "オダコーチ", "en": "Oda,"},
-  {"offset": "0x0B57C2", "max_bytes": 6, "jp": "レイカコーチ", "en": "Reika,"},
-  {"offset": "0x0B57CA", "max_bytes": 7, "jp": "クロサワコーチ", "en": "Kurosw,"},
-  {"offset": "0x0B57D4", "max_bytes": 9, "jp": "サカモトコーチ に", "en": "or Sakamt"},
-  {"offset": "0x0B57DF", "max_bytes": 10, "jp": "はなしを してみると", "en": "about"},
-  {"offset": "0x0B57EB", "max_bytes": 9, "jp": "いいとおもいますよ", "en": "those!"},
-  {"offset": "0x0B57FC", "max_bytes": 8, "jp": "そとにでたいの?", "en": "Go out?"},
-  {"offset": "0x0B5806", "max_bytes": 9, "jp": "まだ カードバトル", "en": "Learn"},
-  {"offset": "0x0B5811", "max_bytes": 9, "jp": "おぼえてないでしょ", "en": "battles"},
-  {"offset": "0x0B581C", "max_bytes": 7, "jp": "がまんしようよ", "en": "first!"},
-  {"offset": "0x0B5833", "max_bytes": 8, "jp": "そうそう いまね", "en": "Oh, just"},
-  {"offset": "0x0B583D", "max_bytes": 5, "jp": "リカさんが", "en": "now,"},
-  {"offset": "0x0B5844", "max_bytes": 9, "jp": "すごい いきおいで", "en": "Rika ran"},
-  {"offset": "0x0B584F", "max_bytes": 7, "jp": "はしってきたの", "en": "in fast"},
-  {"offset": "0x0B5859", "max_bytes": 6, "jp": "えっとですね", "en": "Um..."},
-  {"offset": "0x0B5861", "max_bytes": 12, "jp": "トイレに はいったんじゃ", "en": "the restroom"}
+  {
+    "offset": "0x0B4D64",
+    "max_bytes": 6,
+    "jp": " はいらない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0B4DC2",
+    "max_bytes": 11,
+    "jp": "(だんし はいるな!!",
+    "en": "(No Boys!!"
+  },
+  {
+    "offset": "0x0B4DCF",
+    "max_bytes": 12,
+    "jp": " と かいてある・・・)",
+    "en": " says sign.)"
+  },
+  {
+    "offset": "0x0B4DE1",
+    "max_bytes": 4,
+    "jp": " はいる",
+    "en": " Yes"
+  },
+  {
+    "offset": "0x0B4DE7",
+    "max_bytes": 6,
+    "jp": " はいらない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0B4E0E",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くん!",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B4E35",
+    "max_bytes": 3,
+    "jp": "そこは",
+    "en": "Hey"
+  },
+  {
+    "offset": "0x0B4E3A",
+    "max_bytes": 12,
+    "jp": "じょせいようトイレですよ",
+    "en": "Girls' room!"
+  },
+  {
+    "offset": "0x0B4E4E",
+    "max_bytes": 8,
+    "jp": "いま リカさんが",
+    "en": "Rika is"
+  },
+  {
+    "offset": "0x0B4E58",
+    "max_bytes": 7,
+    "jp": "はいっています",
+    "en": "inside!"
+  },
+  {
+    "offset": "0x0B4E62",
+    "max_bytes": 10,
+    "jp": "だんせいようトイレは",
+    "en": "Boys' room"
+  },
+  {
+    "offset": "0x0B4E6E",
+    "max_bytes": 6,
+    "jp": "となりですよ",
+    "en": "is nxt"
+  },
+  {
+    "offset": "0x0B4E76",
+    "max_bytes": 8,
+    "jp": "まちがわないでね",
+    "en": "door ok?"
+  },
+  {
+    "offset": "0x0B4EAE",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くん!",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B4ED5",
+    "max_bytes": 3,
+    "jp": "そこは",
+    "en": "I"
+  },
+  {
+    "offset": "0x0B4EDA",
+    "max_bytes": 9,
+    "jp": "じょしトイレだって",
+    "en": "told you"
+  },
+  {
+    "offset": "0x0B4EE5",
+    "max_bytes": 8,
+    "jp": "おしえたはずです",
+    "en": "that's"
+  },
+  {
+    "offset": "0x0B4EF0",
+    "max_bytes": 5,
+    "jp": "どうしても",
+    "en": "girls"
+  },
+  {
+    "offset": "0x0B4EF7",
+    "max_bytes": 7,
+    "jp": "はいりたいの?",
+    "en": "only!"
+  },
+  {
+    "offset": "0x0B4F04",
+    "max_bytes": 9,
+    "jp": " なにが なんでも",
+    "en": " Go in!"
+  },
+  {
+    "offset": "0x0B4F0F",
+    "max_bytes": 10,
+    "jp": " いや べつに・・・",
+    "en": " Nevermind"
+  },
+  {
+    "offset": "0x0B4F2A",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>.."
+  },
+  {
+    "offset": "0x0B4F2F",
+    "max_bytes": 11,
+    "jp": "ほんきで いってるの?",
+    "en": "are u real?"
+  },
+  {
+    "offset": "0x0B4F40",
+    "max_bytes": 9,
+    "jp": " ほんきも ほんき",
+    "en": " Dead set"
+  },
+  {
+    "offset": "0x0B4F4B",
+    "max_bytes": 9,
+    "jp": " いや じょうだん",
+    "en": " Joking"
+  },
+  {
+    "offset": "0x0B4F65",
+    "max_bytes": 7,
+    "jp": "おんなのこから",
+    "en": "Girls"
+  },
+  {
+    "offset": "0x0B4F6E",
+    "max_bytes": 9,
+    "jp": "きらわれちゃっても",
+    "en": "will hate"
+  },
+  {
+    "offset": "0x0B4F79",
+    "max_bytes": 3,
+    "jp": "いいの",
+    "en": "u!"
+  },
+  {
+    "offset": "0x0B4F82",
+    "max_bytes": 7,
+    "jp": " かまわない!",
+    "en": " Fine!"
+  },
+  {
+    "offset": "0x0B4F8B",
+    "max_bytes": 7,
+    "jp": " それは・・・",
+    "en": " Wait.."
+  },
+  {
+    "offset": "0x0B4FA3",
+    "max_bytes": 5,
+    "jp": "そう・・・",
+    "en": "Fine."
+  },
+  {
+    "offset": "0x0B4FAA",
+    "max_bytes": 7,
+    "jp": "わたし なにも",
+    "en": "I saw"
+  },
+  {
+    "offset": "0x0B4FB3",
+    "max_bytes": 10,
+    "jp": "みてないから・・・・",
+    "en": "nothing..."
+  },
+  {
+    "offset": "0x0B4FF0",
+    "max_bytes": 9,
+    "jp": "ね いや でしょう",
+    "en": "No,right?"
+  },
+  {
+    "offset": "0x0B4FFB",
+    "max_bytes": 7,
+    "jp": "いや でしょう",
+    "en": "No way!"
+  },
+  {
+    "offset": "0x0B5016",
+    "max_bytes": 4,
+    "jp": "よかった",
+    "en": "Phew"
+  },
+  {
+    "offset": "0x0B501C",
+    "max_bytes": 12,
+    "jp": "やっぱり じょうだんよね",
+    "en": "Just joking!"
+  },
+  {
+    "offset": "0x0B503C",
+    "max_bytes": 7,
+    "jp": "そんなところで",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0B5045",
+    "max_bytes": 8,
+    "jp": "ウロウロしてると",
+    "en": "loiter"
+  },
+  {
+    "offset": "0x0B504F",
+    "max_bytes": 8,
+    "jp": "へんな ひとだと",
+    "en": "here or"
+  },
+  {
+    "offset": "0x0B5059",
+    "max_bytes": 7,
+    "jp": "おもわれますよ",
+    "en": "weird!"
+  },
+  {
+    "offset": "0x0B51CA",
+    "max_bytes": 11,
+    "jp": "(ここにも けっかいが",
+    "en": "(A barrier"
+  },
+  {
+    "offset": "0x0B51D7",
+    "max_bytes": 10,
+    "jp": " あるようだ・・・)",
+    "en": " is here.)"
+  },
+  {
+    "offset": "0x0B5205",
+    "max_bytes": 11,
+    "jp": "(だんし はいるな!!",
+    "en": "(No Boys!!"
+  },
+  {
+    "offset": "0x0B5212",
+    "max_bytes": 12,
+    "jp": " と かいてある・・・)",
+    "en": " says sign.)"
+  },
+  {
+    "offset": "0x0B5224",
+    "max_bytes": 4,
+    "jp": " はいる",
+    "en": " Yes"
+  },
+  {
+    "offset": "0x0B522A",
+    "max_bytes": 6,
+    "jp": " はいらない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0B5409",
+    "max_bytes": 7,
+    "jp": "<PLAYER>くん そとは",
+    "en": "<PLAYER>, it"
+  },
+  {
+    "offset": "0x0B5412",
+    "max_bytes": 9,
+    "jp": "かぜが つよいから",
+    "en": "is windy"
+  },
+  {
+    "offset": "0x0B541D",
+    "max_bytes": 9,
+    "jp": "ドア あけないでね",
+    "en": "outside!"
+  },
+  {
+    "offset": "0x0B5452",
+    "max_bytes": 11,
+    "jp": "(だんし はいるな!!",
+    "en": "(No Boys!!"
+  },
+  {
+    "offset": "0x0B545F",
+    "max_bytes": 12,
+    "jp": " と かいてある・・・)",
+    "en": " says sign.)"
+  },
+  {
+    "offset": "0x0B5471",
+    "max_bytes": 4,
+    "jp": " はいる",
+    "en": " Yes"
+  },
+  {
+    "offset": "0x0B5477",
+    "max_bytes": 6,
+    "jp": " はいらない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0B5544",
+    "max_bytes": 8,
+    "jp": "あら こんにちは",
+    "en": "Oh,hello"
+  },
+  {
+    "offset": "0x0B554E",
+    "max_bytes": 7,
+    "jp": "たしか <PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0B5557",
+    "max_bytes": 4,
+    "jp": "でしたね",
+    "en": "yes?"
+  },
+  {
+    "offset": "0x0B555E",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "Are"
+  },
+  {
+    "offset": "0x0B5564",
+    "max_bytes": 9,
+    "jp": "ビギナーバトルには",
+    "en": "you in"
+  },
+  {
+    "offset": "0x0B556F",
+    "max_bytes": 8,
+    "jp": "でないんですか?",
+    "en": "Novice?"
+  },
+  {
+    "offset": "0x0B558D",
+    "max_bytes": 8,
+    "jp": "・・・・・・・・",
+    "en": "........"
+  },
+  {
+    "offset": "0x0B5597",
+    "max_bytes": 5,
+    "jp": "いいんです",
+    "en": "Fine."
+  },
+  {
+    "offset": "0x0B559E",
+    "max_bytes": 12,
+    "jp": "ひと それぞれですからね",
+    "en": "To each own"
+  },
+  {
+    "offset": "0x0B55B9",
+    "max_bytes": 6,
+    "jp": "ツトムくんが",
+    "en": "Tsutom"
+  },
+  {
+    "offset": "0x0B55C1",
+    "max_bytes": 8,
+    "jp": "あなたの ことを",
+    "en": "was just"
+  },
+  {
+    "offset": "0x0B55CB",
+    "max_bytes": 10,
+    "jp": "さがして いましたよ",
+    "en": "seeking u."
+  },
+  {
+    "offset": "0x0B55D8",
+    "max_bytes": 11,
+    "jp": "にんきが あるんですね",
+    "en": "Popular!"
+  },
+  {
+    "offset": "0x0B55F1",
+    "max_bytes": 6,
+    "jp": "ツトムくんは",
+    "en": "What"
+  },
+  {
+    "offset": "0x0B55F9",
+    "max_bytes": 11,
+    "jp": "どんな ようじでした?",
+    "en": "did he say?"
+  },
+  {
+    "offset": "0x0B5607",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "U're"
+  },
+  {
+    "offset": "0x0B560D",
+    "max_bytes": 11,
+    "jp": "にんきが あるんですね",
+    "en": "so popular!"
+  },
+  {
+    "offset": "0x0B5626",
+    "max_bytes": 2,
+    "jp": "まだ",
+    "en": "My"
+  },
+  {
+    "offset": "0x0B562A",
+    "max_bytes": 7,
+    "jp": "ドラオマッチの",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0B5633",
+    "max_bytes": 6,
+    "jp": "さんかしょう",
+    "en": "Match"
+  },
+  {
+    "offset": "0x0B563B",
+    "max_bytes": 11,
+    "jp": "わたして なかったわね",
+    "en": "prize pack!"
+  },
+  {
+    "offset": "0x0B5649",
+    "max_bytes": 6,
+    "jp": "はい どうぞ",
+    "en": "Here!"
+  },
+  {
+    "offset": "0x0B5652",
+    "max_bytes": 12,
+    "jp": "えっと なかみは・・・・",
+    "en": "Inside is.."
+  },
+  {
+    "offset": "0x0B5661",
+    "max_bytes": 12,
+    "jp": "<D3>スライム<D4>    <DD>2",
+    "en": "\"Slime\"   x2"
+  },
+  {
+    "offset": "0x0B566F",
+    "max_bytes": 12,
+    "jp": "<D3>オシラサマ<D4>   <DD>2",
+    "en": "\"Oshira\"  x2"
+  },
+  {
+    "offset": "0x0B567D",
+    "max_bytes": 12,
+    "jp": "<D3>ブラーク<D4>    <DD>2",
+    "en": "\"Buraq\"   x2"
+  },
+  {
+    "offset": "0x0B568C",
+    "max_bytes": 12,
+    "jp": "<D3>ワイルドハント<D4> <DD>2",
+    "en": "\"WildHnt\" x2"
+  },
+  {
+    "offset": "0x0B569A",
+    "max_bytes": 12,
+    "jp": "<D3>コンス<D4>     <DD>2",
+    "en": "\"Khonsu\"  x2"
+  },
+  {
+    "offset": "0x0B56A8",
+    "max_bytes": 12,
+    "jp": "<D3>エロス<D4>     <DD>2",
+    "en": "\"Eros\"    x2"
+  },
+  {
+    "offset": "0x0B56B6",
+    "max_bytes": 10,
+    "jp": "ぜんぶで 12まいね",
+    "en": "12 cards!"
+  },
+  {
+    "offset": "0x0B573C",
+    "max_bytes": 6,
+    "jp": "ミタマカード",
+    "en": "Mitama"
+  },
+  {
+    "offset": "0x0B5744",
+    "max_bytes": 9,
+    "jp": "あつめおわったの?",
+    "en": "cards?"
+  },
+  {
+    "offset": "0x0B574F",
+    "max_bytes": 6,
+    "jp": "よかったわね",
+    "en": "Great!"
+  },
+  {
+    "offset": "0x0B5764",
+    "max_bytes": 3,
+    "jp": "あら?",
+    "en": "Oh?"
+  },
+  {
+    "offset": "0x0B5769",
+    "max_bytes": 6,
+    "jp": "オダコーチに",
+    "en": "Beat"
+  },
+  {
+    "offset": "0x0B5771",
+    "max_bytes": 5,
+    "jp": "かてたのね",
+    "en": "Oda?"
+  },
+  {
+    "offset": "0x0B5779",
+    "max_bytes": 10,
+    "jp": "もう ドラオさんには",
+    "en": "Tell Draoh"
+  },
+  {
+    "offset": "0x0B5785",
+    "max_bytes": 7,
+    "jp": "ほうこくした?",
+    "en": "yet?"
+  },
+  {
+    "offset": "0x0B57A8",
+    "max_bytes": 10,
+    "jp": "ミタマカードですか?",
+    "en": "Mitama?"
+  },
+  {
+    "offset": "0x0B57B5",
+    "max_bytes": 4,
+    "jp": "それなら",
+    "en": "Ask"
+  },
+  {
+    "offset": "0x0B57BB",
+    "max_bytes": 5,
+    "jp": "オダコーチ",
+    "en": "Oda,"
+  },
+  {
+    "offset": "0x0B57C2",
+    "max_bytes": 6,
+    "jp": "レイカコーチ",
+    "en": "Reika,"
+  },
+  {
+    "offset": "0x0B57CA",
+    "max_bytes": 7,
+    "jp": "クロサワコーチ",
+    "en": "Kurosw,"
+  },
+  {
+    "offset": "0x0B57D4",
+    "max_bytes": 9,
+    "jp": "サカモトコーチ に",
+    "en": "or Sakamt"
+  },
+  {
+    "offset": "0x0B57DF",
+    "max_bytes": 10,
+    "jp": "はなしを してみると",
+    "en": "about"
+  },
+  {
+    "offset": "0x0B57EB",
+    "max_bytes": 9,
+    "jp": "いいとおもいますよ",
+    "en": "those!"
+  },
+  {
+    "offset": "0x0B57FC",
+    "max_bytes": 8,
+    "jp": "そとにでたいの?",
+    "en": "Go out?"
+  },
+  {
+    "offset": "0x0B5806",
+    "max_bytes": 9,
+    "jp": "まだ カードバトル",
+    "en": "Learn"
+  },
+  {
+    "offset": "0x0B5811",
+    "max_bytes": 9,
+    "jp": "おぼえてないでしょ",
+    "en": "battles"
+  },
+  {
+    "offset": "0x0B581C",
+    "max_bytes": 7,
+    "jp": "がまんしようよ",
+    "en": "first!"
+  },
+  {
+    "offset": "0x0B5833",
+    "max_bytes": 8,
+    "jp": "そうそう いまね",
+    "en": "Oh, just"
+  },
+  {
+    "offset": "0x0B583D",
+    "max_bytes": 5,
+    "jp": "リカさんが",
+    "en": "now,"
+  },
+  {
+    "offset": "0x0B5844",
+    "max_bytes": 9,
+    "jp": "すごい いきおいで",
+    "en": "Rika ran"
+  },
+  {
+    "offset": "0x0B584F",
+    "max_bytes": 7,
+    "jp": "はしってきたの",
+    "en": "in fast"
+  },
+  {
+    "offset": "0x0B5859",
+    "max_bytes": 6,
+    "jp": "えっとですね",
+    "en": "Um..."
+  },
+  {
+    "offset": "0x0B5861",
+    "max_bytes": 12,
+    "jp": "トイレに はいったんじゃ",
+    "en": "the restroom"
+  }
 ]
