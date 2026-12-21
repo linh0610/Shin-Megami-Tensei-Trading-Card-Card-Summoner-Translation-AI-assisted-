@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0D47C9",
+    "max_bytes": 11,
+    "jp": "ここは バトルアリーナ",
+    "en": "BattleArena"
+  },
+  {
+    "offset": "0x0D47D6",
+    "max_bytes": 9,
+    "jp": "じつりょくの ある",
+    "en": "Only true"
+  },
+  {
+    "offset": "0x0D47E1",
+    "max_bytes": 8,
+    "jp": "サマナー だけが",
+    "en": "Summonrs"
+  },
+  {
+    "offset": "0x0D47EB",
+    "max_bytes": 11,
+    "jp": "バトルできーる ばしょ",
+    "en": "can battle."
+  },
+  {
+    "offset": "0x0D47F9",
+    "max_bytes": 6,
+    "jp": "ドラオさまの",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0D4801",
+    "max_bytes": 4,
+    "jp": "しきんで",
+    "en": "paid"
+  },
+  {
+    "offset": "0x0D4807",
+    "max_bytes": 11,
+    "jp": "かいそうちゅう デース",
+    "en": "to remodel!"
+  },
+  {
+    "offset": "0x0D4814",
+    "max_bytes": 9,
+    "jp": "おかえりくだサーイ",
+    "en": "Go home!"
+  },
+  {
+    "offset": "0x0D4831",
+    "max_bytes": 11,
+    "jp": "そっちには いかないで",
+    "en": "Don't go in"
+  },
+  {
+    "offset": "0x0D483E",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "there"
+  },
+  {
+    "offset": "0x0D4846",
+    "max_bytes": 11,
+    "jp": "まだ バトルアリーナは",
+    "en": "The Arena"
+  },
+  {
+    "offset": "0x0D4853",
+    "max_bytes": 6,
+    "jp": "かんせいして",
+    "en": "is not"
+  },
+  {
+    "offset": "0x0D485B",
+    "max_bytes": 6,
+    "jp": "なーいデース",
+    "en": "ready!"
+  },
+  {
+    "offset": "0x0D4931",
+    "max_bytes": 6,
+    "jp": "もうすこしで",
+    "en": "Soon,"
+  },
+  {
+    "offset": "0x0D4939",
+    "max_bytes": 13,
+    "jp": "アリーナも かんせいデース",
+    "en": "Arena's done!"
+  },
+  {
+    "offset": "0x0D4949",
+    "max_bytes": 2,
+    "jp": "でも",
+    "en": "Bt"
+  },
+  {
+    "offset": "0x0D494D",
+    "max_bytes": 13,
+    "jp": "アリーナで バトルするには",
+    "en": "to duel here,"
+  },
+  {
+    "offset": "0x0D495C",
+    "max_bytes": 8,
+    "jp": "4にんのコーチの",
+    "en": "4 Coachs"
+  },
+  {
+    "offset": "0x0D4966",
+    "max_bytes": 12,
+    "jp": "きょかが ひつようデース",
+    "en": "must OK you!"
+  },
+  {
+    "offset": "0x0D4975",
+    "max_bytes": 8,
+    "jp": "と ドラオさまが",
+    "en": "So Draoh"
+  },
+  {
+    "offset": "0x0D497F",
+    "max_bytes": 6,
+    "jp": "きめまーした",
+    "en": "ruled!"
+  },
+  {
+    "offset": "0x0D4988",
+    "max_bytes": 9,
+    "jp": "4にんのコーチから",
+    "en": "4 Coaches"
+  },
+  {
+    "offset": "0x0D4993",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "give"
+  },
+  {
+    "offset": "0x0D499C",
+    "max_bytes": 9,
+    "jp": "もらってきなサーイ",
+    "en": "Mitamas!"
+  },
+  {
+    "offset": "0x0D49A8",
+    "max_bytes": 11,
+    "jp": "あつめ おわるころには",
+    "en": "When done,"
+  },
+  {
+    "offset": "0x0D49B5",
+    "max_bytes": 8,
+    "jp": "バトルアリーナの",
+    "en": "Arena's"
+  },
+  {
+    "offset": "0x0D49BF",
+    "max_bytes": 12,
+    "jp": "かいそうも おわっている",
+    "en": "remodeling"
+  },
+  {
+    "offset": "0x0D49CD",
+    "max_bytes": 9,
+    "jp": "かーもしれませーん",
+    "en": "may end."
+  },
+  {
+    "offset": "0x0D49D9",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "Collect"
+  },
+  {
+    "offset": "0x0D49E2",
+    "max_bytes": 5,
+    "jp": "あつめたら",
+    "en": "all 4"
+  },
+  {
+    "offset": "0x0D49E9",
+    "max_bytes": 8,
+    "jp": "こえを かーけて",
+    "en": "then see"
+  },
+  {
+    "offset": "0x0D49F3",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "me!"
+  },
+  {
+    "offset": "0x0D49FB",
+    "max_bytes": 5,
+    "jp": "もういちど",
+    "en": "Hear"
+  },
+  {
+    "offset": "0x0D4A02",
+    "max_bytes": 7,
+    "jp": "ききまーすか?",
+    "en": "again?"
+  },
+  {
+    "offset": "0x0D4A0F",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0D4A19",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " OK"
+  },
+  {
+    "offset": "0x0D4A3D",
+    "max_bytes": 4,
+    "jp": "ではでは",
+    "en": "Well"
+  },
+  {
+    "offset": "0x0D4A43",
+    "max_bytes": 11,
+    "jp": "がんばって くださーい",
+    "en": "good luck!"
+  },
+  {
+    "offset": "0x0D4A60",
+    "max_bytes": 5,
+    "jp": "あ <PLAYER>くん",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0D4A67",
+    "max_bytes": 4,
+    "jp": "いたデフ",
+    "en": "Hey!"
+  },
+  {
+    "offset": "0x0D4A9A",
+    "max_bytes": 6,
+    "jp": "タクヤくんは",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0D4AA2",
+    "max_bytes": 6,
+    "jp": "ミタマカード",
+    "en": "almost"
+  },
+  {
+    "offset": "0x0D4AAA",
+    "max_bytes": 11,
+    "jp": "あつめおわり そうデフ",
+    "en": "got Mitama!"
+  },
+  {
+    "offset": "0x0D4AB7",
+    "max_bytes": 10,
+    "jp": "まけられない デフね",
+    "en": "Can't lose"
+  },
+  {
+    "offset": "0x0D4B7F",
+    "max_bytes": 11,
+    "jp": "そっちには いかないで",
+    "en": "Don't go in"
+  },
+  {
+    "offset": "0x0D4B8C",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "there"
+  },
+  {
+    "offset": "0x0D4B94",
+    "max_bytes": 11,
+    "jp": "まだ バトルアリーナは",
+    "en": "The Arena"
+  },
+  {
+    "offset": "0x0D4BA1",
+    "max_bytes": 6,
+    "jp": "かんせいして",
+    "en": "is not"
+  },
+  {
+    "offset": "0x0D4BA9",
+    "max_bytes": 6,
+    "jp": "なーいデース",
+    "en": "ready!"
+  },
+  {
+    "offset": "0x0D4C40",
+    "max_bytes": 8,
+    "jp": "あぶないですから",
+    "en": "Danger!"
+  },
+  {
+    "offset": "0x0D4C4A",
+    "max_bytes": 10,
+    "jp": "さがっててくださーい",
+    "en": "Stay back!"
+  },
+  {
+    "offset": "0x0D4CBE",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x0D4CC4",
+    "max_bytes": 7,
+    "jp": "よく じゃまな",
+    "en": "You"
+  },
+  {
+    "offset": "0x0D4CCD",
+    "max_bytes": 9,
+    "jp": "アクマを たおして",
+    "en": "beat the"
+  },
+  {
+    "offset": "0x0D4CD8",
+    "max_bytes": 5,
+    "jp": "くれました",
+    "en": "foes!"
+  },
+  {
+    "offset": "0x0D4CE0",
+    "max_bytes": 4,
+    "jp": "おかげで",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0D4CE6",
+    "max_bytes": 6,
+    "jp": "あんしんして",
+    "en": "we can"
+  },
+  {
+    "offset": "0x0D4CEE",
+    "max_bytes": 13,
+    "jp": "カードバトルが できますな",
+    "en": "duel safely!"
+  },
+  {
+    "offset": "0x0D4CFD",
+    "max_bytes": 6,
+    "jp": "ホッホッホー",
+    "en": "Hohoho"
+  },
+  {
+    "offset": "0x0D4D06",
+    "max_bytes": 2,
+    "jp": "では",
+    "en": "So"
+  },
+  {
+    "offset": "0x0D4D0A",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D4D0F",
+    "max_bytes": 12,
+    "jp": "いつか バトルしましょう",
+    "en": "let's duel!"
+  },
+  {
+    "offset": "0x0D4D1D",
+    "max_bytes": 6,
+    "jp": "ホッホッホー",
+    "en": "Hohoho"
+  },
+  {
+    "offset": "0x0D4EBA",
+    "max_bytes": 3,
+    "jp": "またの",
+    "en": "Do"
+  },
+  {
+    "offset": "0x0D4EBF",
+    "max_bytes": 5,
+    "jp": "ごりようを",
+    "en": "come"
+  },
+  {
+    "offset": "0x0D4EC6",
+    "max_bytes": 10,
+    "jp": "おまちしておりまーす",
+    "en": "again!"
+  },
+  {
+    "offset": "0x0D4F0B",
+    "max_bytes": 6,
+    "jp": "ゆうしょうは",
+    "en": "Winner"
+  },
+  {
+    "offset": "0x0D4F1B",
+    "max_bytes": 6,
+    "jp": "タイゾーさん",
+    "en": "Taizo"
+  },
+  {
+    "offset": "0x0D4F2B",
+    "max_bytes": 5,
+    "jp": "ツトムさん",
+    "en": "Tsutm"
+  },
+  {
+    "offset": "0x0D4F3A",
+    "max_bytes": 4,
+    "jp": "アキさん",
+    "en": "Aki"
+  },
+  {
+    "offset": "0x0D4F48",
+    "max_bytes": 5,
+    "jp": "ドラオさん",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0D4F57",
+    "max_bytes": 4,
+    "jp": "リカさん",
+    "en": "Rika"
+  },
+  {
+    "offset": "0x0D4F65",
+    "max_bytes": 6,
+    "jp": "マイケルさん",
+    "en": "Mike"
+  },
+  {
+    "offset": "0x0D4F75",
+    "max_bytes": 4,
+    "jp": "ミホさん",
+    "en": "Miho"
+  },
+  {
+    "offset": "0x0D4F83",
+    "max_bytes": 5,
+    "jp": "タケシさん",
+    "en": "Tkshi"
+  },
+  {
+    "offset": "0x0D4F92",
+    "max_bytes": 5,
+    "jp": "サトシさん",
+    "en": "Satsh"
+  },
+  {
+    "offset": "0x0D4FA1",
+    "max_bytes": 5,
+    "jp": "ミドリさん",
+    "en": "Midri"
+  },
+  {
+    "offset": "0x0D4FB0",
+    "max_bytes": 6,
+    "jp": "ユキヒコさん",
+    "en": "Yukihk"
+  },
+  {
+    "offset": "0x0D4FC0",
+    "max_bytes": 5,
+    "jp": "シズカさん",
+    "en": "Shizk"
+  },
+  {
+    "offset": "0x0D4FCF",
+    "max_bytes": 5,
+    "jp": "タクヤさん",
+    "en": "Takya"
+  },
+  {
+    "offset": "0x0D4FDE",
+    "max_bytes": 5,
+    "jp": "サクラさん",
+    "en": "Sakra"
+  },
+  {
+    "offset": "0x0D4FED",
+    "max_bytes": 5,
+    "jp": "マユミさん",
+    "en": "Mayum"
+  },
+  {
+    "offset": "0x0D4FFC",
+    "max_bytes": 4,
+    "jp": "オダさん",
+    "en": "Oda"
+  },
+  {
+    "offset": "0x0D500A",
+    "max_bytes": 6,
+    "jp": "サカモトさん",
+    "en": "Sakamt"
+  },
+  {
+    "offset": "0x0D501A",
+    "max_bytes": 6,
+    "jp": "クロサワさん",
+    "en": "Kurosw"
+  },
+  {
+    "offset": "0x0D502A",
+    "max_bytes": 6,
+    "jp": "イガラシさん",
+    "en": "Igarsh"
+  },
+  {
+    "offset": "0x0D503A",
+    "max_bytes": 5,
+    "jp": "レイカさん",
+    "en": "Reika"
+  },
+  {
+    "offset": "0x0D5049",
+    "max_bytes": 8,
+    "jp": "ジャックランタン",
+    "en": "PyroJack"
+  },
+  {
+    "offset": "0x0D505B",
+    "max_bytes": 8,
+    "jp": "ジャックフロスト",
+    "en": "J.Frost"
+  },
+  {
+    "offset": "0x0D506D",
+    "max_bytes": 5,
+    "jp": "ザントマン",
+    "en": "Sndmn"
+  },
+  {
+    "offset": "0x0D507C",
+    "max_bytes": 3,
+    "jp": "ヘケト",
+    "en": "Hkt"
+  },
+  {
+    "offset": "0x0D5089",
+    "max_bytes": 5,
+    "jp": "ジャグラー",
+    "en": "Juglr"
+  },
+  {
+    "offset": "0x0D5098",
+    "max_bytes": 8,
+    "jp": "ドッペルゲンガー",
+    "en": "Doppelg"
+  },
+  {
+    "offset": "0x0D50AA",
+    "max_bytes": 4,
+    "jp": "ネコマタ",
+    "en": "Neko"
+  },
+  {
+    "offset": "0x0D50B8",
+    "max_bytes": 5,
+    "jp": "ヤタガラス",
+    "en": "Yatgr"
+  },
+  {
+    "offset": "0x0D50C7",
+    "max_bytes": 7,
+    "jp": "キングフロスト",
+    "en": "K.Frost"
+  },
+  {
+    "offset": "0x0D50D8",
+    "max_bytes": 5,
+    "jp": "スナッピー",
+    "en": "Snapy"
+  },
+  {
+    "offset": "0x0D50E7",
+    "max_bytes": 4,
+    "jp": "ニスロク",
+    "en": "Nisr"
+  },
+  {
+    "offset": "0x0D50F5",
+    "max_bytes": 7,
+    "jp": "ドリルハンニャ",
+    "en": "DHannya"
+  },
+  {
+    "offset": "0x0D5106",
+    "max_bytes": 3,
+    "jp": "<PLAYER>さん",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0D510B",
+    "max_bytes": 3,
+    "jp": "でーす",
+    "en": "!"
+  },
+  {
+    "offset": "0x0D511C",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんは",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D5122",
+    "max_bytes": 8,
+    "jp": "1かいせん まけ",
+    "en": "lost R1"
+  },
+  {
+    "offset": "0x0D512C",
+    "max_bytes": 3,
+    "jp": "ですね",
+    "en": "..."
+  },
+  {
+    "offset": "0x0D5141",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんは",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D5147",
+    "max_bytes": 8,
+    "jp": "2かいせん まけ",
+    "en": "lost R2"
+  },
+  {
+    "offset": "0x0D5151",
+    "max_bytes": 3,
+    "jp": "ですね",
+    "en": "..."
+  },
+  {
+    "offset": "0x0D515F",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんは",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D5165",
+    "max_bytes": 10,
+    "jp": "けっしょうせん まけ",
+    "en": "lost Final"
+  },
+  {
+    "offset": "0x0D5171",
+    "max_bytes": 3,
+    "jp": "ですね",
+    "en": "..."
+  },
+  {
+    "offset": "0x0D5192",
+    "max_bytes": 5,
+    "jp": "<PLAYER>さんには",
+    "en": "To <PLAYER>"
+  },
+  {
+    "offset": "0x0D5199",
+    "max_bytes": 11,
+    "jp": "ゆうしょう しょうきん",
+    "en": "1st prize:"
+  },
+  {
+    "offset": "0x0D51AE",
+    "max_bytes": 8,
+    "jp": "2500マッカが",
+    "en": "2500 Mc"
+  },
+  {
+    "offset": "0x0D51C6",
+    "max_bytes": 8,
+    "jp": "5000マッカが",
+    "en": "5000 Mc"
+  },
+  {
+    "offset": "0x0D51D6",
+    "max_bytes": 6,
+    "jp": "おくられます",
+    "en": "given!"
+  },
+  {
+    "offset": "0x0D51E6",
+    "max_bytes": 6,
+    "jp": "(しょうきん",
+    "en": "(Prize"
+  },
+  {
+    "offset": "0x0D5210",
+    "max_bytes": 7,
+    "jp": " てにいれた)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0D5259",
+    "max_bytes": 9,
+    "jp": "さらに こんかいは",
+    "en": "And now,"
+  },
+  {
+    "offset": "0x0D5264",
+    "max_bytes": 6,
+    "jp": "レアカードも",
+    "en": "a rare"
+  },
+  {
+    "offset": "0x0D526C",
+    "max_bytes": 5,
+    "jp": "あげまーす",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0D5347",
+    "max_bytes": 7,
+    "jp": "また ごりよう",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0D5350",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "back!"
+  },
+  {
+    "offset": "0x0D5374",
+    "max_bytes": 2,
+    "jp": "おや",
+    "en": "Oh"
+  },
+  {
+    "offset": "0x0D5378",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんは",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D537E",
+    "max_bytes": 11,
+    "jp": "これで 6れんぱいだね",
+    "en": "6 in a row!"
+  },
+  {
+    "offset": "0x0D538C",
+    "max_bytes": 3,
+    "jp": "あーあ",
+    "en": "Aww"
+  },
+  {
+    "offset": "0x0D5391",
+    "max_bytes": 13,
+    "jp": "ちょっと とっくんしてきた",
+    "en": "I'd better go"
+  },
+  {
+    "offset": "0x0D53A0",
+    "max_bytes": 7,
+    "jp": "ほうが いいね",
+    "en": "train!"
+  },
+  {
+    "offset": "0x0D53F6",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんの",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0D53FC",
+    "max_bytes": 4,
+    "jp": "かちです",
+    "en": "wins"
+  },
+  {
+    "offset": "0x0D5403",
+    "max_bytes": 6,
+    "jp": "しょうきんの",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D540B",
+    "max_bytes": 8,
+    "jp": "700マッカです",
+    "en": "700 Mc!"
+  },
+  {
+    "offset": "0x0D5423",
+    "max_bytes": 6,
+    "jp": "(しょうきん",
+    "en": "(Prize"
+  },
+  {
+    "offset": "0x0D544E",
+    "max_bytes": 8,
+    "jp": "ひきわけでしたね",
+    "en": "A draw!"
+  },
+  {
+    "offset": "0x0D545C",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんの",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0D5462",
+    "max_bytes": 4,
+    "jp": "まけです",
+    "en": "lost"
+  },
+  {
+    "offset": "0x0D546C",
+    "max_bytes": 7,
+    "jp": "また ごりよう",
+    "en": "Come"
+  },
+  {
+    "offset": "0x0D5475",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "back!"
+  },
+  {
+    "offset": "0x0D54CC",
+    "max_bytes": 7,
+    "jp": "まだ バトルは",
+    "en": "Can't"
+  },
+  {
+    "offset": "0x0D54D5",
+    "max_bytes": 6,
+    "jp": "できませーん",
+    "en": "duel!"
+  },
+  {
+    "offset": "0x0D54EE",
+    "max_bytes": 9,
+    "jp": "バトルを するには",
+    "en": "To duel,"
+  },
+  {
+    "offset": "0x0D54F9",
+    "max_bytes": 10,
+    "jp": "うけつけを すませて",
+    "en": "register"
+  },
+  {
+    "offset": "0x0D5505",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "first"
+  },
+  {
+    "offset": "0x0D5567",
+    "max_bytes": 7,
+    "jp": " アカデミーに",
+    "en": " Arena"
+  },
+  {
+    "offset": "0x0D5570",
+    "max_bytes": 9,
+    "jp": " バトルアリーナが",
+    "en": " opens at"
+  },
+  {
+    "offset": "0x0D557B",
+    "max_bytes": 9,
+    "jp": " たんじょうする!",
+    "en": " Academy!"
+  },
+  {
+    "offset": "0x0D5587",
+    "max_bytes": 8,
+    "jp": " このアリーナは",
+    "en": " It is"
+  },
+  {
+    "offset": "0x0D5591",
+    "max_bytes": 11,
+    "jp": " ドラオさんのしきんで",
+    "en": " funded by"
+  },
+  {
+    "offset": "0x0D559E",
+    "max_bytes": 8,
+    "jp": " つくられている",
+    "en": " Draoh."
+  },
+  {
+    "offset": "0x0D55A9",
+    "max_bytes": 10,
+    "jp": " <D3>バトルアリーナは",
+    "en": " \"B.Arena"
+  }
+]

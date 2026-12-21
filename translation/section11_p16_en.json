@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0C89A1",
+    "max_bytes": 11,
+    "jp": "もうすこし かかるから",
+    "en": "Wait, come"
+  },
+  {
+    "offset": "0x0C89AE",
+    "max_bytes": 7,
+    "jp": "あとで きてよ",
+    "en": "later!"
+  },
+  {
+    "offset": "0x0C89B8",
+    "max_bytes": 3,
+    "jp": "いまは",
+    "en": "Go"
+  },
+  {
+    "offset": "0x0C89BD",
+    "max_bytes": 11,
+    "jp": "ほかの ミタマカードに",
+    "en": "try other"
+  },
+  {
+    "offset": "0x0C89CA",
+    "max_bytes": 11,
+    "jp": "チャレンジ してこいよ",
+    "en": "Mitamas!"
+  },
+  {
+    "offset": "0x0C89ED",
+    "max_bytes": 6,
+    "jp": "タクヤくんは",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0C89F5",
+    "max_bytes": 11,
+    "jp": "なかなか つよかったね",
+    "en": "was tough!"
+  },
+  {
+    "offset": "0x0C8A03",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんも",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0C8A09",
+    "max_bytes": 8,
+    "jp": "まけてられないな",
+    "en": "keep up!"
+  },
+  {
+    "offset": "0x0C8A14",
+    "max_bytes": 9,
+    "jp": "クシミタマカードは",
+    "en": "KushiMit:"
+  },
+  {
+    "offset": "0x0C8A1F",
+    "max_bytes": 9,
+    "jp": "オレに かたないと",
+    "en": "beat me"
+  },
+  {
+    "offset": "0x0C8A2A",
+    "max_bytes": 5,
+    "jp": "あげないよ",
+    "en": "1st!"
+  },
+  {
+    "offset": "0x0C8A32",
+    "max_bytes": 10,
+    "jp": "じゅんびが できたら",
+    "en": "When ready"
+  },
+  {
+    "offset": "0x0C8A3E",
+    "max_bytes": 12,
+    "jp": "むかいがわに すわんなよ",
+    "en": "sit across!"
+  },
+  {
+    "offset": "0x0C8A66",
+    "max_bytes": 10,
+    "jp": "じゅんびが できたら",
+    "en": "When ready"
+  },
+  {
+    "offset": "0x0C8A72",
+    "max_bytes": 12,
+    "jp": "むかいがわに すわんなよ",
+    "en": "sit across!"
+  },
+  {
+    "offset": "0x0C8A96",
+    "max_bytes": 6,
+    "jp": "タクヤくんも",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0C8A9E",
+    "max_bytes": 8,
+    "jp": "オレに かつのは",
+    "en": "barely"
+  },
+  {
+    "offset": "0x0C8AA8",
+    "max_bytes": 7,
+    "jp": "くろうしてたね",
+    "en": "beat me"
+  },
+  {
+    "offset": "0x0C8AB1",
+    "max_bytes": 10,
+    "jp": "まっ とうぜんだけど",
+    "en": "Of course!"
+  },
+  {
+    "offset": "0x0C8AC8",
+    "max_bytes": 7,
+    "jp": "4より おおく",
+    "en": "Before"
+  },
+  {
+    "offset": "0x0C8AD1",
+    "max_bytes": 6,
+    "jp": "だせるように",
+    "en": "over 4"
+  },
+  {
+    "offset": "0x0C8AD9",
+    "max_bytes": 5,
+    "jp": "なるまえに",
+    "en": "play,"
+  },
+  {
+    "offset": "0x0C8AE1",
+    "max_bytes": 7,
+    "jp": "ばに ナカマを",
+    "en": "deploy"
+  },
+  {
+    "offset": "0x0C8AEA",
+    "max_bytes": 11,
+    "jp": "はやく てんかいすれば",
+    "en": "demons fast"
+  },
+  {
+    "offset": "0x0C8AF7",
+    "max_bytes": 11,
+    "jp": "かちめは あるはずだよ",
+    "en": "for a shot!"
+  },
+  {
+    "offset": "0x0C8B05",
+    "max_bytes": 10,
+    "jp": "ヒントは ここまでだ",
+    "en": "Hints end!"
+  },
+  {
+    "offset": "0x0C8B11",
+    "max_bytes": 9,
+    "jp": "どんな ナカマかは",
+    "en": "Demons?"
+  },
+  {
+    "offset": "0x0C8B1C",
+    "max_bytes": 13,
+    "jp": "じぶんで かんがえてごらん",
+    "en": "Think it out!"
+  },
+  {
+    "offset": "0x0C8B41",
+    "max_bytes": 3,
+    "jp": "みんな",
+    "en": "You"
+  },
+  {
+    "offset": "0x0C8B46",
+    "max_bytes": 9,
+    "jp": "つよくなってきたね",
+    "en": "all grew!"
+  },
+  {
+    "offset": "0x0C8B51",
+    "max_bytes": 10,
+    "jp": "ふふふ たのしみだよ",
+    "en": "Hehe, fun!"
+  },
+  {
+    "offset": "0x0C8B6D",
+    "max_bytes": 11,
+    "jp": "さすが オダコーチだよ",
+    "en": "Coach Oda"
+  },
+  {
+    "offset": "0x0C8B7A",
+    "max_bytes": 9,
+    "jp": "ぜんぜん かたせて",
+    "en": "won't let"
+  },
+  {
+    "offset": "0x0C8B85",
+    "max_bytes": 8,
+    "jp": "もらえない・・・",
+    "en": "me win.."
+  },
+  {
+    "offset": "0x0C8B90",
+    "max_bytes": 9,
+    "jp": "あと オダコーチの",
+    "en": "Oda's"
+  },
+  {
+    "offset": "0x0C8B9B",
+    "max_bytes": 10,
+    "jp": "もつ クシミタマだけ",
+    "en": "KushiMit"
+  },
+  {
+    "offset": "0x0C8BA7",
+    "max_bytes": 7,
+    "jp": "なのに・・・・",
+    "en": "is left"
+  },
+  {
+    "offset": "0x0C8BFC",
+    "max_bytes": 5,
+    "jp": "(カードが",
+    "en": "(Card"
+  },
+  {
+    "offset": "0x0C8C03",
+    "max_bytes": 7,
+    "jp": " ロッカーから",
+    "en": " out of"
+  },
+  {
+    "offset": "0x0C8C0C",
+    "max_bytes": 9,
+    "jp": " でてきた・・・)",
+    "en": " locker.)"
+  },
+  {
+    "offset": "0x0C8C83",
+    "max_bytes": 13,
+    "jp": "(カードを ゲットした!)",
+    "en": "(Got a card!)"
+  },
+  {
+    "offset": "0x0C8C9E",
+    "max_bytes": 10,
+    "jp": "(ほんが ある・・・",
+    "en": "(A book..."
+  },
+  {
+    "offset": "0x0C8CAA",
+    "max_bytes": 10,
+    "jp": " <D3>バトルのススメ<D4>",
+    "en": " \"BtlTips\""
+  },
+  {
+    "offset": "0x0C8CC1",
+    "max_bytes": 11,
+    "jp": " よんでみよう・・・)",
+    "en": " Read it..)"
+  },
+  {
+    "offset": "0x0C8CDD",
+    "max_bytes": 10,
+    "jp": "ニガテなカードなどは",
+    "en": "For tough"
+  },
+  {
+    "offset": "0x0C8CE9",
+    "max_bytes": 6,
+    "jp": "そのゾクセイ",
+    "en": "cards,"
+  },
+  {
+    "offset": "0x0C8CF1",
+    "max_bytes": 11,
+    "jp": "カードのMAGコストを",
+    "en": "note Align"
+  },
+  {
+    "offset": "0x0C8CFE",
+    "max_bytes": 9,
+    "jp": "おぼえておくべきだ",
+    "en": "& cost."
+  },
+  {
+    "offset": "0x0C8D14",
+    "max_bytes": 9,
+    "jp": "かんがえてバトルを",
+    "en": "Think &"
+  },
+  {
+    "offset": "0x0C8D1F",
+    "max_bytes": 7,
+    "jp": "すれば きっと",
+    "en": "battle;"
+  },
+  {
+    "offset": "0x0C8D28",
+    "max_bytes": 8,
+    "jp": "やくにたつはずだ",
+    "en": "it helps"
+  },
+  {
+    "offset": "0x0C8D41",
+    "max_bytes": 9,
+    "jp": "ひつようなカードで",
+    "en": "Unless a"
+  },
+  {
+    "offset": "0x0C8D4C",
+    "max_bytes": 12,
+    "jp": "なければ おなじカードは",
+    "en": "card's key,"
+  },
+  {
+    "offset": "0x0C8D5A",
+    "max_bytes": 10,
+    "jp": "1まいで いいだろう",
+    "en": "1 is fine."
+  },
+  {
+    "offset": "0x0C8D67",
+    "max_bytes": 11,
+    "jp": "いろんな じょうたいに",
+    "en": "For many"
+  },
+  {
+    "offset": "0x0C8D74",
+    "max_bytes": 8,
+    "jp": "たいおうするには",
+    "en": "cases,"
+  },
+  {
+    "offset": "0x0C8D7E",
+    "max_bytes": 7,
+    "jp": "ちがうカードを",
+    "en": "carry"
+  },
+  {
+    "offset": "0x0C8D87",
+    "max_bytes": 12,
+    "jp": "もっているほうがいいのだ",
+    "en": "varied cards"
+  },
+  {
+    "offset": "0x0C8DA4",
+    "max_bytes": 11,
+    "jp": "あいうちの ブロックは",
+    "en": "KO-blocks:"
+  },
+  {
+    "offset": "0x0C8DB1",
+    "max_bytes": 9,
+    "jp": "<D3>ブロックしないと",
+    "en": "\"No block"
+  },
+  {
+    "offset": "0x0C8DBC",
+    "max_bytes": 11,
+    "jp": "サマナーのHPがへる<D4>",
+    "en": "costs HP.\""
+  },
+  {
+    "offset": "0x0C8DC9",
+    "max_bytes": 6,
+    "jp": "ということを",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0C8DD2",
+    "max_bytes": 8,
+    "jp": "わすれないことだ",
+    "en": "forget!"
+  },
+  {
+    "offset": "0x0C8DDC",
+    "max_bytes": 12,
+    "jp": "ナカマよりも サマナーの",
+    "en": "Summoner HP"
+  },
+  {
+    "offset": "0x0C8DEA",
+    "max_bytes": 9,
+    "jp": "HPが なによりも",
+    "en": "outranks"
+  },
+  {
+    "offset": "0x0C8DF5",
+    "max_bytes": 7,
+    "jp": "たいせつなのだ",
+    "en": "demons!"
+  },
+  {
+    "offset": "0x0C8E16",
+    "max_bytes": 8,
+    "jp": "ガッタイナカマは",
+    "en": "Fusions"
+  },
+  {
+    "offset": "0x0C8E20",
+    "max_bytes": 10,
+    "jp": "ガン3Pで やられて",
+    "en": "die to Gun"
+  },
+  {
+    "offset": "0x0C8E2C",
+    "max_bytes": 3,
+    "jp": "しまう",
+    "en": "3P."
+  },
+  {
+    "offset": "0x0C8E32",
+    "max_bytes": 6,
+    "jp": "メインとなる",
+    "en": "A main"
+  },
+  {
+    "offset": "0x0C8E3A",
+    "max_bytes": 9,
+    "jp": "ガッタイナカマには",
+    "en": "Fusion:"
+  },
+  {
+    "offset": "0x0C8E4E",
+    "max_bytes": 5,
+    "jp": "ひつようだ",
+    "en": "vital"
+  },
+  {
+    "offset": "0x0C8E69",
+    "max_bytes": 9,
+    "jp": "(TVのでんげんが",
+    "en": "(TV power"
+  },
+  {
+    "offset": "0x0C8E74",
+    "max_bytes": 11,
+    "jp": " はいってない・・・)",
+    "en": " is off..)"
+  },
+  {
+    "offset": "0x0C8EAB",
+    "max_bytes": 11,
+    "jp": "これは バトルちゅうに",
+    "en": "This shows"
+  },
+  {
+    "offset": "0x0C8EB8",
+    "max_bytes": 12,
+    "jp": "でてくる マークなんかを",
+    "en": "battle marks"
+  },
+  {
+    "offset": "0x0C8EC6",
+    "max_bytes": 6,
+    "jp": "せつめいする",
+    "en": "on"
+  },
+  {
+    "offset": "0x0C8ECE",
+    "max_bytes": 11,
+    "jp": "インタラクティブTVだ",
+    "en": "InteractTV!"
+  },
+  {
+    "offset": "0x0C8EDC",
+    "max_bytes": 5,
+    "jp": "メニューを",
+    "en": "Pick"
+  },
+  {
+    "offset": "0x0C8EE3",
+    "max_bytes": 11,
+    "jp": "えらんで すすめてくれ",
+    "en": "a menu item"
+  },
+  {
+    "offset": "0x0C8EF9",
+    "max_bytes": 13,
+    "jp": " <D3>マークと ステータス<D4>",
+    "en": " Marks&Stats"
+  },
+  {
+    "offset": "0x0C8F08",
+    "max_bytes": 11,
+    "jp": " <D3>マークと こうか<D4>",
+    "en": " Marks&Eff"
+  },
+  {
+    "offset": "0x0C8F3C",
+    "max_bytes": 10,
+    "jp": "サマナービデオその1",
+    "en": "SummonVid1"
+  },
+  {
+    "offset": "0x0C8F48",
+    "max_bytes": 12,
+    "jp": "<D3>マークと ステータス<D4>",
+    "en": "Marks&Stats"
+  },
+  {
+    "offset": "0x0C8F57",
+    "max_bytes": 10,
+    "jp": "ステータスをいみする",
+    "en": "Explaining"
+  },
+  {
+    "offset": "0x0C8F63",
+    "max_bytes": 4,
+    "jp": "マークを",
+    "en": "stat"
+  },
+  {
+    "offset": "0x0C8F69",
+    "max_bytes": 7,
+    "jp": "せつめいしよう",
+    "en": "marks!"
+  },
+  {
+    "offset": "0x0C8F73",
+    "max_bytes": 12,
+    "jp": "いみを しりたいマークの",
+    "en": "On any mark,"
+  },
+  {
+    "offset": "0x0C8F81",
+    "max_bytes": 12,
+    "jp": "ところで <D3>せつめい<D4>を",
+    "en": "pick \"Info\""
+  },
+  {
+    "offset": "0x0C8F8F",
+    "max_bytes": 6,
+    "jp": "えらんでくれ",
+    "en": "there!"
+  },
+  {
+    "offset": "0x0C8F98",
+    "max_bytes": 8,
+    "jp": "いろいろあるけど",
+    "en": "Many,"
+  },
+  {
+    "offset": "0x0C8FA2",
+    "max_bytes": 5,
+    "jp": "がんばって",
+    "en": "try &"
+  },
+  {
+    "offset": "0x0C8FA9",
+    "max_bytes": 7,
+    "jp": "おぼえてくれよ",
+    "en": "learn!"
+  },
+  {
+    "offset": "0x0C8FDB",
+    "max_bytes": 7,
+    "jp": " <D3>すすめる<D4>",
+    "en": " Next"
+  },
+  {
+    "offset": "0x0C8FE4",
+    "max_bytes": 7,
+    "jp": " <D3>せつめい<D4>",
+    "en": " Info"
+  },
+  {
+    "offset": "0x0C8FED",
+    "max_bytes": 9,
+    "jp": " <D3>しゅうりょう<D4>",
+    "en": " Quit"
+  },
+  {
+    "offset": "0x0C905B",
+    "max_bytes": 7,
+    "jp": " <D3>すすめる<D4>",
+    "en": " Next"
+  },
+  {
+    "offset": "0x0C9064",
+    "max_bytes": 6,
+    "jp": " <D3>もどる<D4>",
+    "en": " Back"
+  },
+  {
+    "offset": "0x0C906C",
+    "max_bytes": 7,
+    "jp": " <D3>せつめい<D4>",
+    "en": " Info"
+  },
+  {
+    "offset": "0x0C9075",
+    "max_bytes": 9,
+    "jp": " <D3>しゅうりょう<D4>",
+    "en": " Quit"
+  },
+  {
+    "offset": "0x0C92A9",
+    "max_bytes": 6,
+    "jp": " <D3>もどる<D4>",
+    "en": " Back"
+  },
+  {
+    "offset": "0x0C92B1",
+    "max_bytes": 7,
+    "jp": " <D3>せつめい<D4>",
+    "en": " Info"
+  },
+  {
+    "offset": "0x0C92BA",
+    "max_bytes": 9,
+    "jp": " <D3>しゅうりょう<D4>",
+    "en": " Quit"
+  },
+  {
+    "offset": "0x0C932E",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This:"
+  },
+  {
+    "offset": "0x0C9336",
+    "max_bytes": 9,
+    "jp": "<D3>アタックマーク<D4>",
+    "en": "Atk Mark"
+  },
+  {
+    "offset": "0x0C9341",
+    "max_bytes": 10,
+    "jp": "ナカマの アタックを",
+    "en": "Shows a"
+  },
+  {
+    "offset": "0x0C934D",
+    "max_bytes": 9,
+    "jp": "あらわす マークだ",
+    "en": "demon Atk"
+  },
+  {
+    "offset": "0x0C9364",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This:"
+  },
+  {
+    "offset": "0x0C936C",
+    "max_bytes": 9,
+    "jp": "<D3>ブロックマーク<D4>",
+    "en": "Blk Mark"
+  },
+  {
+    "offset": "0x0C9377",
+    "max_bytes": 10,
+    "jp": "ナカマの ブロックを",
+    "en": "Shows a"
+  },
+  {
+    "offset": "0x0C9383",
+    "max_bytes": 9,
+    "jp": "あらわす マークだ",
+    "en": "demon Blk"
+  },
+  {
+    "offset": "0x0C939A",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This:"
+  },
+  {
+    "offset": "0x0C93A2",
+    "max_bytes": 8,
+    "jp": "<D3>てふだマーク<D4>",
+    "en": "HandMark"
+  },
+  {
+    "offset": "0x0C93AD",
+    "max_bytes": 9,
+    "jp": "このマークのよこに",
+    "en": "Number"
+  },
+  {
+    "offset": "0x0C93B8",
+    "max_bytes": 11,
+    "jp": "かかれている すうじは",
+    "en": "next to it"
+  },
+  {
+    "offset": "0x0C93C5",
+    "max_bytes": 10,
+    "jp": "もっている てふだの",
+    "en": "shows hand"
+  },
+  {
+    "offset": "0x0C93D1",
+    "max_bytes": 11,
+    "jp": "まいすうの ことなんだ",
+    "en": "card count!"
+  },
+  {
+    "offset": "0x0C93EA",
+    "max_bytes": 9,
+    "jp": "この2つのマークは",
+    "en": "These 2"
+  },
+  {
+    "offset": "0x0C93F5",
+    "max_bytes": 4,
+    "jp": "それぞれ",
+    "en": "are:"
+  },
+  {
+    "offset": "0x0C93FB",
+    "max_bytes": 12,
+    "jp": "<D3>2しんガッタイマーク<D4>",
+    "en": "2-Fuse Mark"
+  },
+  {
+    "offset": "0x0C9409",
+    "max_bytes": 12,
+    "jp": "<D3>3しんガッタイマーク<D4>",
+    "en": "3-Fuse Mark"
+  },
+  {
+    "offset": "0x0C9418",
+    "max_bytes": 9,
+    "jp": "ガッタイナカマには",
+    "en": "Fusions"
+  },
+  {
+    "offset": "0x0C9423",
+    "max_bytes": 10,
+    "jp": "どちらかの マークが",
+    "en": "have one"
+  },
+  {
+    "offset": "0x0C942F",
+    "max_bytes": 6,
+    "jp": "ついているぞ",
+    "en": "mark."
+  },
+  {
+    "offset": "0x0C9438",
+    "max_bytes": 13,
+    "jp": "このマークのない ナカマは",
+    "en": "No mark means"
+  },
+  {
+    "offset": "0x0C9447",
+    "max_bytes": 13,
+    "jp": "ガッタイナカマでは ないと",
+    "en": "not a Fusion"
+  },
+  {
+    "offset": "0x0C9456",
+    "max_bytes": 5,
+    "jp": "いうことだ",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0C9469",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This:"
+  },
+  {
+    "offset": "0x0C9471",
+    "max_bytes": 8,
+    "jp": "<D3>ひこうマーク<D4>",
+    "en": "Fly Mark"
+  },
+  {
+    "offset": "0x0C947C",
+    "max_bytes": 9,
+    "jp": "このマークのついた",
+    "en": "Marked"
+  },
+  {
+    "offset": "0x0C9487",
+    "max_bytes": 12,
+    "jp": "ナカマは ひこうナカマだ",
+    "en": "are Flying!"
+  },
+  {
+    "offset": "0x0C9495",
+    "max_bytes": 12,
+    "jp": "このマークのないナカマは",
+    "en": "Unmarked are"
+  },
+  {
+    "offset": "0x0C94A3",
+    "max_bytes": 13,
+    "jp": "ほこうナカマと いうことだ",
+    "en": "Walking ones!"
+  },
+  {
+    "offset": "0x0C94BE",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This:"
+  },
+  {
+    "offset": "0x0C94C6",
+    "max_bytes": 8,
+    "jp": "<D3>タップマーク<D4>",
+    "en": "Tap Mark"
+  },
+  {
+    "offset": "0x0C94D1",
+    "max_bytes": 10,
+    "jp": "SPを つかったあと",
+    "en": "After SP,"
+  },
+  {
+    "offset": "0x0C94DD",
+    "max_bytes": 6,
+    "jp": "そのナカマは",
+    "en": "demon"
+  },
+  {
+    "offset": "0x0C94E5",
+    "max_bytes": 12,
+    "jp": "タップするという いみだ",
+    "en": "gets Tapped."
+  },
+  {
+    "offset": "0x0C94F4",
+    "max_bytes": 4,
+    "jp": "ぎゃくに",
+    "en": "Or,"
+  },
+  {
+    "offset": "0x0C94FA",
+    "max_bytes": 11,
+    "jp": "このマークのないSPは",
+    "en": "unmarked SP"
+  },
+  {
+    "offset": "0x0C9507",
+    "max_bytes": 13,
+    "jp": "つかっても タップしないと",
+    "en": "doesn't Tap"
+  },
+  {
+    "offset": "0x0C9516",
+    "max_bytes": 6,
+    "jp": "いうことだぞ",
+    "en": "then!"
+  },
+  {
+    "offset": "0x0C952A",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This:"
+  },
+  {
+    "offset": "0x0C9532",
+    "max_bytes": 10,
+    "jp": "<D3>ヨミおくりマーク<D4>",
+    "en": "Yomi Mark"
+  },
+  {
+    "offset": "0x0C953F",
+    "max_bytes": 10,
+    "jp": "SPを つかったあと",
+    "en": "After SP,"
+  },
+  {
+    "offset": "0x0C954B",
+    "max_bytes": 6,
+    "jp": "そのナカマは",
+    "en": "demon"
+  },
+  {
+    "offset": "0x0C9553",
+    "max_bytes": 9,
+    "jp": "ヨミへおくられると",
+    "en": "goes to"
+  },
+  {
+    "offset": "0x0C955E",
+    "max_bytes": 6,
+    "jp": "いうことだぞ",
+    "en": "Yomi!"
+  },
+  {
+    "offset": "0x0C9567",
+    "max_bytes": 10,
+    "jp": "ヨミへおくられるとは",
+    "en": "\"To Yomi\""
+  }
+]

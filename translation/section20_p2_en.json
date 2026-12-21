@@ -1,0 +1,230 @@
+[
+  {
+    "offset": "0x0D8886",
+    "max_bytes": 11,
+    "jp": "つぎの きかいにやろう",
+    "en": "Next time."
+  },
+  {
+    "offset": "0x0D889F",
+    "max_bytes": 8,
+    "jp": "また くるがいい",
+    "en": "Return."
+  },
+  {
+    "offset": "0x0D88D6",
+    "max_bytes": 7,
+    "jp": "あら なかなか",
+    "en": "You're"
+  },
+  {
+    "offset": "0x0D88DF",
+    "max_bytes": 5,
+    "jp": "つよいのね",
+    "en": "good!"
+  },
+  {
+    "offset": "0x0D88E7",
+    "max_bytes": 13,
+    "jp": "カードを プレゼントするわ",
+    "en": "A card gift!"
+  },
+  {
+    "offset": "0x0D891E",
+    "max_bytes": 9,
+    "jp": "<D3>パールヴァティ<D4>",
+    "en": "Parvati"
+  },
+  {
+    "offset": "0x0D8944",
+    "max_bytes": 8,
+    "jp": "<D3>デミウルゴス<D4>",
+    "en": "Demiurge"
+  },
+  {
+    "offset": "0x0D8969",
+    "max_bytes": 7,
+    "jp": "<D3>シェムハザ<D4>",
+    "en": "Shemhaz"
+  },
+  {
+    "offset": "0x0D898D",
+    "max_bytes": 9,
+    "jp": "<D3>ヘカトンケイル<D4>",
+    "en": "Hecatonc"
+  },
+  {
+    "offset": "0x0D89B3",
+    "max_bytes": 9,
+    "jp": "<D3>フロストずきん<D4>",
+    "en": "FrostHd"
+  },
+  {
+    "offset": "0x0D89D9",
+    "max_bytes": 5,
+    "jp": "<D3>アピス<D4>",
+    "en": "Apis"
+  },
+  {
+    "offset": "0x0D89FB",
+    "max_bytes": 6,
+    "jp": "<D3>ハルパス<D4>",
+    "en": "Halpas"
+  },
+  {
+    "offset": "0x0D8A1E",
+    "max_bytes": 6,
+    "jp": "<D3>メルコム<D4>",
+    "en": "Melcom"
+  },
+  {
+    "offset": "0x0D8A5A",
+    "max_bytes": 4,
+    "jp": "ごうけい",
+    "en": "Sum:"
+  },
+  {
+    "offset": "0x0D8A68",
+    "max_bytes": 3,
+    "jp": "4まい",
+    "en": "x4"
+  },
+  {
+    "offset": "0x0D8A75",
+    "max_bytes": 3,
+    "jp": "3まい",
+    "en": "x3"
+  },
+  {
+    "offset": "0x0D8A82",
+    "max_bytes": 3,
+    "jp": "2まい",
+    "en": "x2"
+  },
+  {
+    "offset": "0x0D8A8F",
+    "max_bytes": 3,
+    "jp": "1まい",
+    "en": "x1"
+  },
+  {
+    "offset": "0x0D8A94",
+    "max_bytes": 10,
+    "jp": "の カードをあげるわ",
+    "en": "for you!"
+  },
+  {
+    "offset": "0x0D8AA1",
+    "max_bytes": 9,
+    "jp": "たいせつに してね",
+    "en": "Use well!"
+  },
+  {
+    "offset": "0x0D8AB5",
+    "max_bytes": 9,
+    "jp": "あら あまっている",
+    "en": "Oh, none"
+  },
+  {
+    "offset": "0x0D8AC0",
+    "max_bytes": 11,
+    "jp": "カードが ないわ・・・",
+    "en": "to spare..."
+  },
+  {
+    "offset": "0x0D8AD9",
+    "max_bytes": 9,
+    "jp": "また たたかってね",
+    "en": "Duel agn!"
+  },
+  {
+    "offset": "0x0D8B11",
+    "max_bytes": 12,
+    "jp": "くそっ ニンゲンつよいな",
+    "en": "Gah, strong!"
+  },
+  {
+    "offset": "0x0D8B20",
+    "max_bytes": 7,
+    "jp": "おまえなんかに",
+    "en": "To lose"
+  },
+  {
+    "offset": "0x0D8B29",
+    "max_bytes": 10,
+    "jp": "まけるとはな・・・・",
+    "en": "to you...."
+  },
+  {
+    "offset": "0x0D8B48",
+    "max_bytes": 4,
+    "jp": "きねんに",
+    "en": "Take"
+  },
+  {
+    "offset": "0x0D8B4E",
+    "max_bytes": 11,
+    "jp": "<D3>ヤタガラス<D4>カードを",
+    "en": "a Yatagara"
+  },
+  {
+    "offset": "0x0D8B5B",
+    "max_bytes": 8,
+    "jp": "もっていくがいい",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0D8B7B",
+    "max_bytes": 7,
+    "jp": "し しまった!",
+    "en": "D-darn!"
+  },
+  {
+    "offset": "0x0D8B84",
+    "max_bytes": 4,
+    "jp": "いまのは",
+    "en": "That"
+  },
+  {
+    "offset": "0x0D8B8A",
+    "max_bytes": 13,
+    "jp": "<D3>アスタロト<D4>じゃないか!",
+    "en": "was Astaroth!"
+  },
+  {
+    "offset": "0x0D8BBA",
+    "max_bytes": 5,
+    "jp": "ニンゲンに",
+    "en": "Human"
+  },
+  {
+    "offset": "0x0D8BC1",
+    "max_bytes": 9,
+    "jp": "わたせるカードなど",
+    "en": "gets no"
+  },
+  {
+    "offset": "0x0D8BCC",
+    "max_bytes": 8,
+    "jp": "ないな・・・・・",
+    "en": "cards..."
+  },
+  {
+    "offset": "0x0D8BE2",
+    "max_bytes": 11,
+    "jp": "ふんっ! いつでもこい",
+    "en": "Hmph! Come!"
+  },
+  {
+    "offset": "0x0D8C3C",
+    "max_bytes": 11,
+    "jp": "<D3>スナッピー<D4>カードを",
+    "en": "Snappy card"
+  },
+  {
+    "offset": "0x0D8C69",
+    "max_bytes": 9,
+    "jp": "あげられるカードが",
+    "en": "Cards 4 u"
+  }
+]

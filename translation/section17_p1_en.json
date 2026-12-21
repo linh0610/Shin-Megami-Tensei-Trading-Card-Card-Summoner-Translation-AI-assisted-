@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0D2995",
+    "max_bytes": 6,
+    "jp": "ワタシタチハ",
+    "en": "We are"
+  },
+  {
+    "offset": "0x0D299D",
+    "max_bytes": 7,
+    "jp": "コンピュータノ",
+    "en": "a CPU's"
+  },
+  {
+    "offset": "0x0D29A6",
+    "max_bytes": 8,
+    "jp": "ホログラム・・・",
+    "en": "holos..."
+  },
+  {
+    "offset": "0x0D29B1",
+    "max_bytes": 11,
+    "jp": "ココデ カードバトルガ",
+    "en": "Duel cards"
+  },
+  {
+    "offset": "0x0D29BE",
+    "max_bytes": 9,
+    "jp": "デキルンデス・・・",
+    "en": "here..."
+  },
+  {
+    "offset": "0x0D29CA",
+    "max_bytes": 6,
+    "jp": "カードバトル",
+    "en": "Duel?"
+  },
+  {
+    "offset": "0x0D29D2",
+    "max_bytes": 11,
+    "jp": "ヤッテ ミタイデスカ?",
+    "en": "Wanna try?"
+  },
+  {
+    "offset": "0x0D29E7",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0D29EF",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0D2A07",
+    "max_bytes": 9,
+    "jp": "バトル スルデスカ",
+    "en": "So, duel?"
+  },
+  {
+    "offset": "0x0D2A12",
+    "max_bytes": 8,
+    "jp": "カカッテキナサイ",
+    "en": "Bring it"
+  },
+  {
+    "offset": "0x0D2A32",
+    "max_bytes": 5,
+    "jp": "ソンナコト",
+    "en": "Oh,"
+  },
+  {
+    "offset": "0x0D2A39",
+    "max_bytes": 5,
+    "jp": "イワナイデ",
+    "en": "c'mon"
+  },
+  {
+    "offset": "0x0D2A40",
+    "max_bytes": 10,
+    "jp": "バトルヲ シマショー",
+    "en": "Let's duel"
+  },
+  {
+    "offset": "0x0D2A64",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D2A71",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D2A9D",
+    "max_bytes": 10,
+    "jp": "バトルヲ シマショー",
+    "en": "Let's duel"
+  },
+  {
+    "offset": "0x0D2AE0",
+    "max_bytes": 10,
+    "jp": "アナタ ツヨイデスネ",
+    "en": "So strong!"
+  },
+  {
+    "offset": "0x0D2AEC",
+    "max_bytes": 9,
+    "jp": "ヨソク フノーデス",
+    "en": "Beyond AI"
+  },
+  {
+    "offset": "0x0D2B08",
+    "max_bytes": 9,
+    "jp": "チョット ヨワイネ",
+    "en": "Bit weak."
+  },
+  {
+    "offset": "0x0D2B13",
+    "max_bytes": 8,
+    "jp": "モウイチド デス",
+    "en": "Again!"
+  },
+  {
+    "offset": "0x0D2B1D",
+    "max_bytes": 9,
+    "jp": "アナタガ カツマデ",
+    "en": "Until you"
+  },
+  {
+    "offset": "0x0D2B28",
+    "max_bytes": 6,
+    "jp": "ヤリマショウ",
+    "en": "win!"
+  },
+  {
+    "offset": "0x0D2BD7",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D2BE4",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D2DB4",
+    "max_bytes": 9,
+    "jp": "ジュンビハ イイカ",
+    "en": "All set?"
+  },
+  {
+    "offset": "0x0D2DC3",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D2DD0",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D2DFC",
+    "max_bytes": 9,
+    "jp": "ショウブ ショウブ",
+    "en": "Showdown!"
+  },
+  {
+    "offset": "0x0D2E3E",
+    "max_bytes": 7,
+    "jp": "マケタ ツヨイ",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x0D2E58",
+    "max_bytes": 9,
+    "jp": "カッタ モウイチド",
+    "en": "Won! More"
+  },
+  {
+    "offset": "0x0D2EF0",
+    "max_bytes": 7,
+    "jp": "ニンゲンナノニ",
+    "en": "Human,"
+  },
+  {
+    "offset": "0x0D2EF9",
+    "max_bytes": 6,
+    "jp": "スゴイ・・・",
+    "en": "wow..."
+  },
+  {
+    "offset": "0x0D2F01",
+    "max_bytes": 10,
+    "jp": "ワタシタチ タイクツ",
+    "en": "So bored.."
+  },
+  {
+    "offset": "0x0D2F0D",
+    "max_bytes": 11,
+    "jp": "イツデモ アソビニキテ",
+    "en": "Come visit!"
+  },
+  {
+    "offset": "0x0D2F1B",
+    "max_bytes": 4,
+    "jp": "コンドハ",
+    "en": "Do a"
+  },
+  {
+    "offset": "0x0D2F2D",
+    "max_bytes": 8,
+    "jp": "レンゾクバトルヲ",
+    "en": "streak"
+  },
+  {
+    "offset": "0x0D2F37",
+    "max_bytes": 3,
+    "jp": "ヤロウ",
+    "en": "now"
+  },
+  {
+    "offset": "0x0D2F3D",
+    "max_bytes": 9,
+    "jp": "タクサン カテタラ",
+    "en": "Win many,"
+  },
+  {
+    "offset": "0x0D2F48",
+    "max_bytes": 12,
+    "jp": "タクサン イイモノアゲル",
+    "en": "get prizes!"
+  },
+  {
+    "offset": "0x0D2F57",
+    "max_bytes": 8,
+    "jp": "ヨウガ アルナラ",
+    "en": "Need us?"
+  },
+  {
+    "offset": "0x0D2F61",
+    "max_bytes": 10,
+    "jp": "ピンクノ スイッチヲ",
+    "en": "Press pink"
+  },
+  {
+    "offset": "0x0D2F6D",
+    "max_bytes": 4,
+    "jp": "オシテヨ",
+    "en": "btn!"
+  },
+  {
+    "offset": "0x0D300C",
+    "max_bytes": 10,
+    "jp": "(スイッチがあります",
+    "en": "(A switch."
+  },
+  {
+    "offset": "0x0D3018",
+    "max_bytes": 7,
+    "jp": "おしますか?)",
+    "en": "Press?)"
+  },
+  {
+    "offset": "0x0D3022",
+    "max_bytes": 3,
+    "jp": " おす",
+    "en": " Ok"
+  },
+  {
+    "offset": "0x0D3027",
+    "max_bytes": 5,
+    "jp": " おさない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0D3154",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D3161",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D318D",
+    "max_bytes": 10,
+    "jp": "コンカイノ バトルノ",
+    "en": "Now, your"
+  },
+  {
+    "offset": "0x0D3199",
+    "max_bytes": 9,
+    "jp": "アイテハ・・・・・",
+    "en": "foe is..."
+  },
+  {
+    "offset": "0x0D339C",
+    "max_bytes": 10,
+    "jp": "ワタシガ アイテデス",
+    "en": "I'm next!"
+  },
+  {
+    "offset": "0x0D3419",
+    "max_bytes": 6,
+    "jp": "ショウブデス",
+    "en": "Duel!"
+  },
+  {
+    "offset": "0x0D3489",
+    "max_bytes": 6,
+    "jp": "ツヨイデスネ",
+    "en": "Tough!"
+  },
+  {
+    "offset": "0x0D349E",
+    "max_bytes": 6,
+    "jp": "コレデ・・・",
+    "en": "Now..."
+  },
+  {
+    "offset": "0x0D34B6",
+    "max_bytes": 9,
+    "jp": "ザンネン ダッタネ",
+    "en": "Too bad!"
+  },
+  {
+    "offset": "0x0D34CE",
+    "max_bytes": 6,
+    "jp": "コレデ・・・",
+    "en": "Now..."
+  },
+  {
+    "offset": "0x0D364E",
+    "max_bytes": 7,
+    "jp": "30 イジョウ",
+    "en": "Over 30"
+  },
+  {
+    "offset": "0x0D3671",
+    "max_bytes": 7,
+    "jp": "50 イジョウ",
+    "en": "Over 50"
+  },
+  {
+    "offset": "0x0D368F",
+    "max_bytes": 8,
+    "jp": "100 イジョウ",
+    "en": "Over 100"
+  },
+  {
+    "offset": "0x0D36AF",
+    "max_bytes": 6,
+    "jp": "ショウメダネ",
+    "en": "wins!"
+  },
+  {
+    "offset": "0x0D36C0",
+    "max_bytes": 10,
+    "jp": "レンショウチュウダネ",
+    "en": "win streak"
+  },
+  {
+    "offset": "0x0D3731",
+    "max_bytes": 5,
+    "jp": "サイコーノ",
+    "en": "Best:"
+  },
+  {
+    "offset": "0x0D377F",
+    "max_bytes": 7,
+    "jp": "ショウ・・・・",
+    "en": "wins..."
+  },
+  {
+    "offset": "0x0D3791",
+    "max_bytes": 12,
+    "jp": "レンショウ キロク・・・",
+    "en": "streak rec.."
+  },
+  {
+    "offset": "0x0D37A0",
+    "max_bytes": 10,
+    "jp": "コノキロク・・・・・",
+    "en": "This"
+  },
+  {
+    "offset": "0x0D37B4",
+    "max_bytes": 8,
+    "jp": "シンキロク デハ",
+    "en": "is not a"
+  },
+  {
+    "offset": "0x0D37BE",
+    "max_bytes": 9,
+    "jp": "アリマセン・・・・",
+    "en": "new rec.."
+  },
+  {
+    "offset": "0x0D37D3",
+    "max_bytes": 10,
+    "jp": "マエト オナジキロク",
+    "en": "Same score"
+  },
+  {
+    "offset": "0x0D37DF",
+    "max_bytes": 6,
+    "jp": "ダネ・・・・",
+    "en": "again."
+  },
+  {
+    "offset": "0x0D37F1",
+    "max_bytes": 6,
+    "jp": "オー スゴイ",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0D37F9",
+    "max_bytes": 7,
+    "jp": "シン キロクダ",
+    "en": "New rec"
+  },
+  {
+    "offset": "0x0D3802",
+    "max_bytes": 5,
+    "jp": "オメデトウ",
+    "en": "Grats"
+  },
+  {
+    "offset": "0x0D3822",
+    "max_bytes": 9,
+    "jp": "ショウキンモ ナイ",
+    "en": "No prize,"
+  },
+  {
+    "offset": "0x0D382D",
+    "max_bytes": 8,
+    "jp": "カードモ ナイヨ",
+    "en": "no card."
+  },
+  {
+    "offset": "0x0D3849",
+    "max_bytes": 6,
+    "jp": "ショウキンハ",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D3859",
+    "max_bytes": 6,
+    "jp": "500マッカ",
+    "en": "500 Mc"
+  },
+  {
+    "offset": "0x0D386F",
+    "max_bytes": 7,
+    "jp": "1000マッカ",
+    "en": "1000 Mc"
+  },
+  {
+    "offset": "0x0D3886",
+    "max_bytes": 7,
+    "jp": "1500マッカ",
+    "en": "1500 Mc"
+  },
+  {
+    "offset": "0x0D389D",
+    "max_bytes": 7,
+    "jp": "2000マッカ",
+    "en": "2000 Mc"
+  },
+  {
+    "offset": "0x0D38AC",
+    "max_bytes": 11,
+    "jp": "カードヲ 1マイヤロウ",
+    "en": "and 1 card!"
+  },
+  {
+    "offset": "0x0D3913",
+    "max_bytes": 6,
+    "jp": "ショウキンハ",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D3923",
+    "max_bytes": 7,
+    "jp": "2600マッカ",
+    "en": "2600 Mc"
+  },
+  {
+    "offset": "0x0D393A",
+    "max_bytes": 7,
+    "jp": "3200マッカ",
+    "en": "3200 Mc"
+  },
+  {
+    "offset": "0x0D3951",
+    "max_bytes": 7,
+    "jp": "3800マッカ",
+    "en": "3800 Mc"
+  },
+  {
+    "offset": "0x0D3968",
+    "max_bytes": 7,
+    "jp": "4400マッカ",
+    "en": "4400 Mc"
+  },
+  {
+    "offset": "0x0D397F",
+    "max_bytes": 7,
+    "jp": "5000マッカ",
+    "en": "5000 Mc"
+  },
+  {
+    "offset": "0x0D398E",
+    "max_bytes": 11,
+    "jp": "カードヲ 1マイヤロウ",
+    "en": "and 1 card!"
+  },
+  {
+    "offset": "0x0D39F5",
+    "max_bytes": 6,
+    "jp": "ショウキンハ",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D3A05",
+    "max_bytes": 7,
+    "jp": "5700マッカ",
+    "en": "5700 Mc"
+  },
+  {
+    "offset": "0x0D3A1C",
+    "max_bytes": 7,
+    "jp": "6400マッカ",
+    "en": "6400 Mc"
+  },
+  {
+    "offset": "0x0D3A33",
+    "max_bytes": 7,
+    "jp": "7100マッカ",
+    "en": "7100 Mc"
+  },
+  {
+    "offset": "0x0D3A4A",
+    "max_bytes": 7,
+    "jp": "7800マッカ",
+    "en": "7800 Mc"
+  },
+  {
+    "offset": "0x0D3A61",
+    "max_bytes": 7,
+    "jp": "8500マッカ",
+    "en": "8500 Mc"
+  },
+  {
+    "offset": "0x0D3A70",
+    "max_bytes": 11,
+    "jp": "カードヲ 1マイヤロウ",
+    "en": "and 1 card!"
+  },
+  {
+    "offset": "0x0D3B03",
+    "max_bytes": 6,
+    "jp": "サラニ・・・",
+    "en": "Plus.."
+  },
+  {
+    "offset": "0x0D3B0C",
+    "max_bytes": 7,
+    "jp": "10レンショウ",
+    "en": "10 wins"
+  },
+  {
+    "offset": "0x0D3B15",
+    "max_bytes": 6,
+    "jp": "トッパ・・・",
+    "en": "clear!"
+  },
+  {
+    "offset": "0x0D3B1D",
+    "max_bytes": 9,
+    "jp": "1000マッカ ヲ",
+    "en": "1000 Mc"
+  },
+  {
+    "offset": "0x0D3B28",
+    "max_bytes": 6,
+    "jp": "アゲル・・・",
+    "en": "bonus!"
+  },
+  {
+    "offset": "0x0D3B48",
+    "max_bytes": 6,
+    "jp": "ショウキンハ",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D3B58",
+    "max_bytes": 7,
+    "jp": "9300マッカ",
+    "en": "9300 Mc"
+  },
+  {
+    "offset": "0x0D3B6F",
+    "max_bytes": 8,
+    "jp": "10100マッカ",
+    "en": "10100 Mc"
+  },
+  {
+    "offset": "0x0D3B87",
+    "max_bytes": 8,
+    "jp": "10900マッカ",
+    "en": "10900 Mc"
+  },
+  {
+    "offset": "0x0D3B9F",
+    "max_bytes": 8,
+    "jp": "11700マッカ",
+    "en": "11700 Mc"
+  },
+  {
+    "offset": "0x0D3BB7",
+    "max_bytes": 8,
+    "jp": "12500マッカ",
+    "en": "12500 Mc"
+  },
+  {
+    "offset": "0x0D3BC7",
+    "max_bytes": 11,
+    "jp": "カードヲ 1マイヤロウ",
+    "en": "and 1 card!"
+  },
+  {
+    "offset": "0x0D3C43",
+    "max_bytes": 6,
+    "jp": "サラニ・・・",
+    "en": "Plus.."
+  },
+  {
+    "offset": "0x0D3C4C",
+    "max_bytes": 7,
+    "jp": "15レンショウ",
+    "en": "15 wins"
+  },
+  {
+    "offset": "0x0D3C55",
+    "max_bytes": 6,
+    "jp": "トッパ・・・",
+    "en": "clear!"
+  },
+  {
+    "offset": "0x0D3C5D",
+    "max_bytes": 9,
+    "jp": "1500マッカ ト",
+    "en": "1500 Mc,"
+  },
+  {
+    "offset": "0x0D3C6F",
+    "max_bytes": 7,
+    "jp": "コノ カードヲ",
+    "en": "this"
+  },
+  {
+    "offset": "0x0D3C78",
+    "max_bytes": 6,
+    "jp": "アゲル・・・",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0D3CBE",
+    "max_bytes": 6,
+    "jp": "ショウキンハ",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D3CCE",
+    "max_bytes": 8,
+    "jp": "13400マッカ",
+    "en": "13400 Mc"
+  },
+  {
+    "offset": "0x0D3CE6",
+    "max_bytes": 8,
+    "jp": "14300マッカ",
+    "en": "14300 Mc"
+  },
+  {
+    "offset": "0x0D3CFE",
+    "max_bytes": 8,
+    "jp": "15200マッカ",
+    "en": "15200 Mc"
+  },
+  {
+    "offset": "0x0D3D16",
+    "max_bytes": 8,
+    "jp": "16100マッカ",
+    "en": "16100 Mc"
+  },
+  {
+    "offset": "0x0D3D2E",
+    "max_bytes": 8,
+    "jp": "17000マッカ",
+    "en": "17000 Mc"
+  },
+  {
+    "offset": "0x0D3D3E",
+    "max_bytes": 11,
+    "jp": "カードヲ 1マイヤロウ",
+    "en": "and 1 card!"
+  },
+  {
+    "offset": "0x0D3DA9",
+    "max_bytes": 6,
+    "jp": "サラニ・・・",
+    "en": "Plus.."
+  },
+  {
+    "offset": "0x0D3DB2",
+    "max_bytes": 7,
+    "jp": "20レンショウ",
+    "en": "20 wins"
+  },
+  {
+    "offset": "0x0D3DBB",
+    "max_bytes": 6,
+    "jp": "トッパ・・・",
+    "en": "clear!"
+  },
+  {
+    "offset": "0x0D3DC3",
+    "max_bytes": 9,
+    "jp": "2000マッカ ト",
+    "en": "2000 Mc,"
+  },
+  {
+    "offset": "0x0D3DD5",
+    "max_bytes": 7,
+    "jp": "コノ カードヲ",
+    "en": "this"
+  },
+  {
+    "offset": "0x0D3DDE",
+    "max_bytes": 6,
+    "jp": "アゲル・・・",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0D3E24",
+    "max_bytes": 6,
+    "jp": "ショウキンハ",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D3E34",
+    "max_bytes": 8,
+    "jp": "18000マッカ",
+    "en": "18000 Mc"
+  },
+  {
+    "offset": "0x0D3E4C",
+    "max_bytes": 8,
+    "jp": "19000マッカ",
+    "en": "19000 Mc"
+  },
+  {
+    "offset": "0x0D3E64",
+    "max_bytes": 8,
+    "jp": "20000マッカ",
+    "en": "20000 Mc"
+  },
+  {
+    "offset": "0x0D3E7C",
+    "max_bytes": 8,
+    "jp": "21000マッカ",
+    "en": "21000 Mc"
+  },
+  {
+    "offset": "0x0D3E94",
+    "max_bytes": 8,
+    "jp": "22000マッカ",
+    "en": "22000 Mc"
+  },
+  {
+    "offset": "0x0D3EA4",
+    "max_bytes": 7,
+    "jp": "スゴイカードモ",
+    "en": "+ great"
+  },
+  {
+    "offset": "0x0D3EAD",
+    "max_bytes": 10,
+    "jp": "1マイ アゲル・・・",
+    "en": "card too!"
+  },
+  {
+    "offset": "0x0D3EFD",
+    "max_bytes": 6,
+    "jp": "サラニ・・・",
+    "en": "Plus.."
+  },
+  {
+    "offset": "0x0D3F06",
+    "max_bytes": 7,
+    "jp": "25レンショウ",
+    "en": "25 wins"
+  },
+  {
+    "offset": "0x0D3F0F",
+    "max_bytes": 6,
+    "jp": "トッパ・・・",
+    "en": "clear!"
+  },
+  {
+    "offset": "0x0D3F17",
+    "max_bytes": 9,
+    "jp": "2500マッカ ト",
+    "en": "2500 Mc,"
+  },
+  {
+    "offset": "0x0D3F29",
+    "max_bytes": 7,
+    "jp": "コノ カードヲ",
+    "en": "this"
+  },
+  {
+    "offset": "0x0D3F32",
+    "max_bytes": 6,
+    "jp": "アゲル・・・",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0D3F72",
+    "max_bytes": 6,
+    "jp": "ショウキンハ",
+    "en": "Prize:"
+  },
+  {
+    "offset": "0x0D3F7A",
+    "max_bytes": 8,
+    "jp": "23000マッカ",
+    "en": "23000 Mc"
+  },
+  {
+    "offset": "0x0D3F84",
+    "max_bytes": 7,
+    "jp": "スゴイカードモ",
+    "en": "+ great"
+  },
+  {
+    "offset": "0x0D3F8D",
+    "max_bytes": 10,
+    "jp": "1マイ アゲル・・・",
+    "en": "card too!"
+  },
+  {
+    "offset": "0x0D3FCF",
+    "max_bytes": 6,
+    "jp": "サラニ・・・",
+    "en": "Plus.."
+  },
+  {
+    "offset": "0x0D3FD8",
+    "max_bytes": 7,
+    "jp": "30レンショウ",
+    "en": "30 wins"
+  },
+  {
+    "offset": "0x0D3FE1",
+    "max_bytes": 6,
+    "jp": "トッパ・・・",
+    "en": "clear!"
+  },
+  {
+    "offset": "0x0D3FE9",
+    "max_bytes": 9,
+    "jp": "3000マッカ ト",
+    "en": "3000 Mc,"
+  },
+  {
+    "offset": "0x0D3FFB",
+    "max_bytes": 7,
+    "jp": "コノ カードヲ",
+    "en": "this"
+  },
+  {
+    "offset": "0x0D4004",
+    "max_bytes": 6,
+    "jp": "アゲル・・・",
+    "en": "card!"
+  }
+]

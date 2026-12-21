@@ -1,0 +1,194 @@
+[
+  {
+    "offset": "0x0D6C66",
+    "max_bytes": 12,
+    "jp": "では <D3>ノーマルバトル<D4>",
+    "en": "\"Normal Btl\""
+  },
+  {
+    "offset": "0x0D6C7C",
+    "max_bytes": 12,
+    "jp": "では <D3>グレートバトル<D4>",
+    "en": "\"Great Btl\""
+  },
+  {
+    "offset": "0x0D6C92",
+    "max_bytes": 6,
+    "jp": "1せんめです",
+    "en": "Rd. 1!"
+  },
+  {
+    "offset": "0x0D6CA6",
+    "max_bytes": 6,
+    "jp": "2せんめです",
+    "en": "Rd. 2!"
+  },
+  {
+    "offset": "0x0D6CBA",
+    "max_bytes": 9,
+    "jp": "けっしょうせんです",
+    "en": "Final Rd!"
+  },
+  {
+    "offset": "0x0D6CD1",
+    "max_bytes": 2,
+    "jp": "では",
+    "en": "So"
+  },
+  {
+    "offset": "0x0D6CD5",
+    "max_bytes": 12,
+    "jp": "<D3>ランダムデッキバトル<D4>",
+    "en": "Random Deck"
+  },
+  {
+    "offset": "0x0D6CE3",
+    "max_bytes": 8,
+    "jp": " を はじめます",
+    "en": " begins!"
+  },
+  {
+    "offset": "0x0D6D39",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D6D46",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D6DAE",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D6DBB",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D741D",
+    "max_bytes": 9,
+    "jp": "ぞZあはYLのひは",
+    "en": ""
+  },
+  {
+    "offset": "0x0D7752",
+    "max_bytes": 3,
+    "jp": "<PLAYER>さん",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0D7757",
+    "max_bytes": 8,
+    "jp": "おめでとうでーす",
+    "en": "Congrats"
+  },
+  {
+    "offset": "0x0D7769",
+    "max_bytes": 5,
+    "jp": "1かいせん",
+    "en": "Rd. 1"
+  },
+  {
+    "offset": "0x0D7770",
+    "max_bytes": 6,
+    "jp": "とっぱでーす",
+    "en": "clear!"
+  },
+  {
+    "offset": "0x0D778A",
+    "max_bytes": 5,
+    "jp": "2かいせん",
+    "en": "Rd. 2"
+  },
+  {
+    "offset": "0x0D7791",
+    "max_bytes": 6,
+    "jp": "とっぱでーす",
+    "en": "clear!"
+  },
+  {
+    "offset": "0x0D77AB",
+    "max_bytes": 8,
+    "jp": "ゆうしょうでーす",
+    "en": "You won!"
+  },
+  {
+    "offset": "0x0D77CA",
+    "max_bytes": 3,
+    "jp": "<PLAYER>さん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D77CF",
+    "max_bytes": 8,
+    "jp": "ざんねんでーした",
+    "en": "too bad."
+  },
+  {
+    "offset": "0x0D77E1",
+    "max_bytes": 5,
+    "jp": "1かいせん",
+    "en": "Rd. 1"
+  },
+  {
+    "offset": "0x0D77E8",
+    "max_bytes": 7,
+    "jp": "はいたいでーす",
+    "en": "loss..."
+  },
+  {
+    "offset": "0x0D7803",
+    "max_bytes": 5,
+    "jp": "2かいせん",
+    "en": "Rd. 2"
+  },
+  {
+    "offset": "0x0D780A",
+    "max_bytes": 7,
+    "jp": "はいたいでーす",
+    "en": "loss..."
+  },
+  {
+    "offset": "0x0D7825",
+    "max_bytes": 8,
+    "jp": "じゅんゆうしょう",
+    "en": "Runner-"
+  },
+  {
+    "offset": "0x0D782F",
+    "max_bytes": 3,
+    "jp": "でーす",
+    "en": "up!"
+  },
+  {
+    "offset": "0x0D7857",
+    "max_bytes": 3,
+    "jp": "<PLAYER>さん",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0D785C",
+    "max_bytes": 8,
+    "jp": "おめでとうでーす",
+    "en": "Congrats"
+  },
+  {
+    "offset": "0x0D7871",
+    "max_bytes": 3,
+    "jp": "<PLAYER>さん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D7876",
+    "max_bytes": 8,
+    "jp": "ざんねんでーした",
+    "en": "too bad."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0CD63F",
+    "max_bytes": 11,
+    "jp": "デッキへんしゅうしつは",
+    "en": "Edit Room's"
+  },
+  {
+    "offset": "0x0CD64C",
+    "max_bytes": 9,
+    "jp": "じゅんびちゅうだよ",
+    "en": "not ready"
+  },
+  {
+    "offset": "0x0CD657",
+    "max_bytes": 11,
+    "jp": "あとで またきてくれよ",
+    "en": "Come later!"
+  },
+  {
+    "offset": "0x0CD672",
+    "max_bytes": 11,
+    "jp": "やあ デッキをつくって",
+    "en": "Hey! Want a"
+  },
+  {
+    "offset": "0x0CD67F",
+    "max_bytes": 7,
+    "jp": "ほしいのかな?",
+    "en": "deck?"
+  },
+  {
+    "offset": "0x0CD688",
+    "max_bytes": 12,
+    "jp": "おじさんのつくるデッキは",
+    "en": "My decks are"
+  },
+  {
+    "offset": "0x0CD696",
+    "max_bytes": 12,
+    "jp": "ロウゾクセイのデッキだよ",
+    "en": "Law-aligned!"
+  },
+  {
+    "offset": "0x0CD6A8",
+    "max_bytes": 12,
+    "jp": " デッキをつくってもらう",
+    "en": " Make a deck"
+  },
+  {
+    "offset": "0x0CD6B6",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CD6CB",
+    "max_bytes": 12,
+    "jp": "どのデッキをつくろうか?",
+    "en": "Which deck?"
+  },
+  {
+    "offset": "0x0CD6F1",
+    "max_bytes": 12,
+    "jp": " <D3>ヒゲ きほん<D4>デッキ",
+    "en": " Hige Basic"
+  },
+  {
+    "offset": "0x0CD6FF",
+    "max_bytes": 12,
+    "jp": " <D3>ヒゲ ひこう<D4>デッキ",
+    "en": " Hige Flying"
+  },
+  {
+    "offset": "0x0CD70D",
+    "max_bytes": 13,
+    "jp": " <D3>ヒゲ ガッタイ<D4>デッキ",
+    "en": " Hige Fusion"
+  },
+  {
+    "offset": "0x0CD724",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CD736",
+    "max_bytes": 4,
+    "jp": " つぎへ",
+    "en": " Nxt"
+  },
+  {
+    "offset": "0x0CD7CF",
+    "max_bytes": 10,
+    "jp": " <D3>ヒゲ ブレイク<D4>",
+    "en": " HigeBreak"
+  },
+  {
+    "offset": "0x0CD7DB",
+    "max_bytes": 10,
+    "jp": " <D3>ヒゲ カイフク<D4>",
+    "en": " Hige Heal"
+  },
+  {
+    "offset": "0x0CD7E7",
+    "max_bytes": 11,
+    "jp": " <D3>ヒゲ スペシャル<D4>",
+    "en": " Hige Spcl"
+  },
+  {
+    "offset": "0x0CD7F4",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CD84B",
+    "max_bytes": 5,
+    "jp": "おじさんの",
+    "en": "My"
+  },
+  {
+    "offset": "0x0CD85A",
+    "max_bytes": 8,
+    "jp": "きほんデッキだね",
+    "en": "Basic?"
+  },
+  {
+    "offset": "0x0CD865",
+    "max_bytes": 7,
+    "jp": "ロウゾクセイの",
+    "en": "A basic"
+  },
+  {
+    "offset": "0x0CD86E",
+    "max_bytes": 12,
+    "jp": "きほんてきな デッキだよ",
+    "en": "Law deck."
+  },
+  {
+    "offset": "0x0CD885",
+    "max_bytes": 8,
+    "jp": "ひこうデッキだね",
+    "en": "Flying?"
+  },
+  {
+    "offset": "0x0CD890",
+    "max_bytes": 7,
+    "jp": "ロウゾクセイで",
+    "en": "A Law"
+  },
+  {
+    "offset": "0x0CD899",
+    "max_bytes": 11,
+    "jp": "ひこうナカマの おおい",
+    "en": "Flying-type"
+  },
+  {
+    "offset": "0x0CD8A6",
+    "max_bytes": 5,
+    "jp": "デッキだよ",
+    "en": "deck."
+  },
+  {
+    "offset": "0x0CD8B6",
+    "max_bytes": 9,
+    "jp": "ガッタイデッキだね",
+    "en": "Fusion?"
+  },
+  {
+    "offset": "0x0CD8C2",
+    "max_bytes": 8,
+    "jp": "ガッタイナカマを",
+    "en": "Built"
+  },
+  {
+    "offset": "0x0CD8CC",
+    "max_bytes": 13,
+    "jp": "メインで つかうようにした",
+    "en": "around Fusion"
+  },
+  {
+    "offset": "0x0CD8DB",
+    "max_bytes": 13,
+    "jp": "ロウゾクセイの デッキだよ",
+    "en": "Law Demons."
+  },
+  {
+    "offset": "0x0CD8F3",
+    "max_bytes": 9,
+    "jp": "ブレイクデッキだね",
+    "en": "Break?"
+  },
+  {
+    "offset": "0x0CD8FF",
+    "max_bytes": 7,
+    "jp": "ロウゾクセイの",
+    "en": "Packed"
+  },
+  {
+    "offset": "0x0CD908",
+    "max_bytes": 8,
+    "jp": "ブレイクナカマを",
+    "en": "with Law"
+  },
+  {
+    "offset": "0x0CD912",
+    "max_bytes": 12,
+    "jp": "おおく いれたデッキだよ",
+    "en": "Break cards."
+  },
+  {
+    "offset": "0x0CD929",
+    "max_bytes": 9,
+    "jp": "カイフクデッキだね",
+    "en": "Heal?"
+  },
+  {
+    "offset": "0x0CD935",
+    "max_bytes": 6,
+    "jp": "カイフクする",
+    "en": "Packed"
+  },
+  {
+    "offset": "0x0CD93D",
+    "max_bytes": 9,
+    "jp": "SPや アイテムを",
+    "en": "with heal"
+  },
+  {
+    "offset": "0x0CD948",
+    "max_bytes": 12,
+    "jp": "おおく いれたデッキだよ",
+    "en": "SP & items."
+  },
+  {
+    "offset": "0x0CD962",
+    "max_bytes": 10,
+    "jp": "スペシャルデッキだね",
+    "en": "Special?"
+  },
+  {
+    "offset": "0x0CD96F",
+    "max_bytes": 10,
+    "jp": "どんなデッキなのかは",
+    "en": "Try it,"
+  },
+  {
+    "offset": "0x0CD97B",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんが",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0CD981",
+    "max_bytes": 9,
+    "jp": "ためしておくれよぉ",
+    "en": "and see!"
+  },
+  {
+    "offset": "0x0CD990",
+    "max_bytes": 10,
+    "jp": " このデッキをつくる",
+    "en": " Make this"
+  },
+  {
+    "offset": "0x0CD99C",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CD9B1",
+    "max_bytes": 10,
+    "jp": "いれかえる デッキを",
+    "en": "Pick deck"
+  },
+  {
+    "offset": "0x0CD9BD",
+    "max_bytes": 7,
+    "jp": "えらんでくれよ",
+    "en": "to swap"
+  },
+  {
+    "offset": "0x0CDA1B",
+    "max_bytes": 10,
+    "jp": "また きておくれよぉ",
+    "en": "Come back!"
+  },
+  {
+    "offset": "0x0CDA2C",
+    "max_bytes": 10,
+    "jp": "これで できあがりだ",
+    "en": "All done!"
+  },
+  {
+    "offset": "0x0CDA38",
+    "max_bytes": 9,
+    "jp": "バトル ガンバレよ",
+    "en": "Good luck"
+  },
+  {
+    "offset": "0x0CDA62",
+    "max_bytes": 10,
+    "jp": "また きておくれよぉ",
+    "en": "Come back!"
+  },
+  {
+    "offset": "0x0CDA7E",
+    "max_bytes": 10,
+    "jp": "また きておくれよぉ",
+    "en": "Come back!"
+  },
+  {
+    "offset": "0x0CDA9F",
+    "max_bytes": 8,
+    "jp": "デッキをつくって",
+    "en": "Want a"
+  },
+  {
+    "offset": "0x0CDAA9",
+    "max_bytes": 6,
+    "jp": "ほしいのね?",
+    "en": "deck?"
+  },
+  {
+    "offset": "0x0CDAB1",
+    "max_bytes": 11,
+    "jp": "わたしのつくるデッキは",
+    "en": "My decks"
+  },
+  {
+    "offset": "0x0CDABE",
+    "max_bytes": 12,
+    "jp": "カオスゾクセイのデッキよ",
+    "en": "are Chaos!"
+  },
+  {
+    "offset": "0x0CDAD0",
+    "max_bytes": 12,
+    "jp": " デッキをつくってもらう",
+    "en": " Make a deck"
+  },
+  {
+    "offset": "0x0CDADE",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CDAF3",
+    "max_bytes": 10,
+    "jp": "どのデッキをつくる?",
+    "en": "Which one?"
+  },
+  {
+    "offset": "0x0CDB17",
+    "max_bytes": 12,
+    "jp": " <D3>ヒロ きほん<D4>デッキ",
+    "en": " Hiro Basic"
+  },
+  {
+    "offset": "0x0CDB25",
+    "max_bytes": 12,
+    "jp": " <D3>ヒロ ひこう<D4>デッキ",
+    "en": " Hiro Flying"
+  },
+  {
+    "offset": "0x0CDB33",
+    "max_bytes": 13,
+    "jp": " <D3>ヒロ ガッタイ<D4>デッキ",
+    "en": " Hiro Fusion"
+  },
+  {
+    "offset": "0x0CDB4A",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CDB5C",
+    "max_bytes": 4,
+    "jp": " つぎへ",
+    "en": " Nxt"
+  },
+  {
+    "offset": "0x0CDBC9",
+    "max_bytes": 12,
+    "jp": " <D3>ヒロ ギャンブラー<D4>",
+    "en": " Hiro Gamble"
+  },
+  {
+    "offset": "0x0CDBD7",
+    "max_bytes": 9,
+    "jp": " <D3>ヒロ タップ<D4>",
+    "en": " Hiro Tap"
+  },
+  {
+    "offset": "0x0CDBE2",
+    "max_bytes": 11,
+    "jp": " <D3>ヒロ スペシャル<D4>",
+    "en": " Hiro Spcl"
+  },
+  {
+    "offset": "0x0CDBEF",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CDC66",
+    "max_bytes": 4,
+    "jp": "わたしの",
+    "en": "My"
+  },
+  {
+    "offset": "0x0CDC74",
+    "max_bytes": 7,
+    "jp": "きほんデッキね",
+    "en": "Basic?"
+  },
+  {
+    "offset": "0x0CDC7E",
+    "max_bytes": 8,
+    "jp": "カオスゾクセイの",
+    "en": "A basic"
+  },
+  {
+    "offset": "0x0CDC88",
+    "max_bytes": 13,
+    "jp": "きほんてきな デッキなのよ",
+    "en": "Chaos deck."
+  },
+  {
+    "offset": "0x0CDCA0",
+    "max_bytes": 7,
+    "jp": "ひこうデッキね",
+    "en": "Flying?"
+  },
+  {
+    "offset": "0x0CDCAA",
+    "max_bytes": 8,
+    "jp": "カオスゾクセイの",
+    "en": "A Chaos"
+  },
+  {
+    "offset": "0x0CDCB4",
+    "max_bytes": 7,
+    "jp": "ひこうナカマを",
+    "en": "Flying"
+  },
+  {
+    "offset": "0x0CDCBD",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキよ",
+    "en": "ally deck."
+  },
+  {
+    "offset": "0x0CDCD3",
+    "max_bytes": 8,
+    "jp": "ガッタイデッキね",
+    "en": "Fusion?"
+  },
+  {
+    "offset": "0x0CDCDE",
+    "max_bytes": 8,
+    "jp": "ガッタイナカマを",
+    "en": "Built"
+  },
+  {
+    "offset": "0x0CDCE8",
+    "max_bytes": 13,
+    "jp": "メインで つかうようにした",
+    "en": "around Fusion"
+  },
+  {
+    "offset": "0x0CDCF7",
+    "max_bytes": 13,
+    "jp": "カオスゾクセイの デッキよ",
+    "en": "Chaos Demons."
+  },
+  {
+    "offset": "0x0CDD0F",
+    "max_bytes": 9,
+    "jp": "ギャンブルデッキね",
+    "en": "Gamble?"
+  },
+  {
+    "offset": "0x0CDD1B",
+    "max_bytes": 7,
+    "jp": "かくりつのある",
+    "en": "Packed"
+  },
+  {
+    "offset": "0x0CDD24",
+    "max_bytes": 8,
+    "jp": "SPやアイテムを",
+    "en": "w/ luck"
+  },
+  {
+    "offset": "0x0CDD2E",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキよ",
+    "en": "SP & items."
+  },
+  {
+    "offset": "0x0CDD44",
+    "max_bytes": 7,
+    "jp": "タップデッキね",
+    "en": "Tap?"
+  },
+  {
+    "offset": "0x0CDD4E",
+    "max_bytes": 6,
+    "jp": "タップさせる",
+    "en": "Packed"
+  },
+  {
+    "offset": "0x0CDD56",
+    "max_bytes": 9,
+    "jp": "SPや アイテムを",
+    "en": "with Tap"
+  },
+  {
+    "offset": "0x0CDD61",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキよ",
+    "en": "SP & items."
+  },
+  {
+    "offset": "0x0CDD77",
+    "max_bytes": 9,
+    "jp": "スペシャルデッキね",
+    "en": "Special?"
+  },
+  {
+    "offset": "0x0CDD83",
+    "max_bytes": 10,
+    "jp": "どんなデッキなのかは",
+    "en": "What it is"
+  },
+  {
+    "offset": "0x0CDD8F",
+    "max_bytes": 7,
+    "jp": "つくってからの",
+    "en": "is a"
+  },
+  {
+    "offset": "0x0CDD98",
+    "max_bytes": 6,
+    "jp": "おたのしみよ",
+    "en": "secret"
+  },
+  {
+    "offset": "0x0CDDA4",
+    "max_bytes": 10,
+    "jp": " このデッキをつくる",
+    "en": " Make this"
+  },
+  {
+    "offset": "0x0CDDB0",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CDDC5",
+    "max_bytes": 10,
+    "jp": "いれかえる デッキを",
+    "en": "Pick deck"
+  },
+  {
+    "offset": "0x0CDDD1",
+    "max_bytes": 8,
+    "jp": "えらんでくれる?",
+    "en": "to swap?"
+  },
+  {
+    "offset": "0x0CDE30",
+    "max_bytes": 6,
+    "jp": "また きてね",
+    "en": "Later!"
+  },
+  {
+    "offset": "0x0CDE3D",
+    "max_bytes": 10,
+    "jp": "これで できあがりよ",
+    "en": "All done!"
+  },
+  {
+    "offset": "0x0CDE49",
+    "max_bytes": 10,
+    "jp": "バトル ガンバッテ!",
+    "en": "Good luck!"
+  },
+  {
+    "offset": "0x0CDE74",
+    "max_bytes": 6,
+    "jp": "また きてね",
+    "en": "Later!"
+  },
+  {
+    "offset": "0x0CDE8C",
+    "max_bytes": 6,
+    "jp": "また きてね",
+    "en": "Later!"
+  },
+  {
+    "offset": "0x0CDEB1",
+    "max_bytes": 7,
+    "jp": "やあ ボクらの",
+    "en": "Hi! Our"
+  },
+  {
+    "offset": "0x0CDEBA",
+    "max_bytes": 6,
+    "jp": "ほんぎょうは",
+    "en": "job is"
+  },
+  {
+    "offset": "0x0CDEC2",
+    "max_bytes": 11,
+    "jp": "デッキへんしゅうなんだ",
+    "en": "deck edits."
+  },
+  {
+    "offset": "0x0CDED0",
+    "max_bytes": 8,
+    "jp": "アクマに かてる",
+    "en": "Decks to"
+  },
+  {
+    "offset": "0x0CDEDA",
+    "max_bytes": 12,
+    "jp": "デッキを つくってやるよ",
+    "en": "beat demons!"
+  },
+  {
+    "offset": "0x0CDEE9",
+    "max_bytes": 11,
+    "jp": "ボクの つくるデッキは",
+    "en": "My decks"
+  },
+  {
+    "offset": "0x0CDEF6",
+    "max_bytes": 13,
+    "jp": "ライトゾクセイのデッキだよ",
+    "en": "are Light!"
+  },
+  {
+    "offset": "0x0CDF11",
+    "max_bytes": 6,
+    "jp": "やあ <PLAYER>くん",
+    "en": "Hi <PLAYER>!"
+  },
+  {
+    "offset": "0x0CDF19",
+    "max_bytes": 11,
+    "jp": "ボクの つくるデッキは",
+    "en": "My decks"
+  },
+  {
+    "offset": "0x0CDF26",
+    "max_bytes": 13,
+    "jp": "ライトゾクセイのデッキだよ",
+    "en": "are Light!"
+  },
+  {
+    "offset": "0x0CDF39",
+    "max_bytes": 12,
+    "jp": " デッキをつくってもらう",
+    "en": " Make a deck"
+  },
+  {
+    "offset": "0x0CDF47",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CDF5C",
+    "max_bytes": 10,
+    "jp": "どのデッキをつくる?",
+    "en": "Which one?"
+  },
+  {
+    "offset": "0x0CDF86",
+    "max_bytes": 11,
+    "jp": " <D3>キャレコ きほん<D4>",
+    "en": " CarlecoBsc"
+  },
+  {
+    "offset": "0x0CDF93",
+    "max_bytes": 11,
+    "jp": " <D3>キャレコ ひこう<D4>",
+    "en": " CarlecoFly"
+  },
+  {
+    "offset": "0x0CDFA0",
+    "max_bytes": 12,
+    "jp": " <D3>キャレコ ガッタイ<D4>",
+    "en": " CarlecoFus"
+  },
+  {
+    "offset": "0x0CDFB6",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CDFC8",
+    "max_bytes": 4,
+    "jp": " つぎへ",
+    "en": " Nxt"
+  },
+  {
+    "offset": "0x0CE035",
+    "max_bytes": 11,
+    "jp": " <D3>キャレコ ドロー<D4>",
+    "en": " CarlecoDrw"
+  },
+  {
+    "offset": "0x0CE042",
+    "max_bytes": 13,
+    "jp": " <D3>キャレコ ガッタイ2<D4>",
+    "en": " CarlecoFus2"
+  },
+  {
+    "offset": "0x0CE051",
+    "max_bytes": 13,
+    "jp": " <D3>キャレコ スペシャル<D4>",
+    "en": " CarlecoSpcl"
+  },
+  {
+    "offset": "0x0CE060",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CE0B7",
+    "max_bytes": 3,
+    "jp": "ボクの",
+    "en": "My"
+  },
+  {
+    "offset": "0x0CE0C4",
+    "max_bytes": 8,
+    "jp": "きほんデッキかい",
+    "en": "Basic?"
+  },
+  {
+    "offset": "0x0CE0CF",
+    "max_bytes": 8,
+    "jp": "ライトゾクセイの",
+    "en": "A basic"
+  },
+  {
+    "offset": "0x0CE0D9",
+    "max_bytes": 13,
+    "jp": "きほんてきな デッキなのさ",
+    "en": "Light deck."
+  },
+  {
+    "offset": "0x0CE0F1",
+    "max_bytes": 8,
+    "jp": "ひこうデッキかい",
+    "en": "Flying?"
+  },
+  {
+    "offset": "0x0CE0FC",
+    "max_bytes": 8,
+    "jp": "ライトゾクセイの",
+    "en": "A Light"
+  },
+  {
+    "offset": "0x0CE106",
+    "max_bytes": 7,
+    "jp": "ひこうナカマを",
+    "en": "Flying"
+  },
+  {
+    "offset": "0x0CE10F",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキさ",
+    "en": "ally deck."
+  },
+  {
+    "offset": "0x0CE125",
+    "max_bytes": 9,
+    "jp": "ガッタイデッキかい",
+    "en": "Fusion?"
+  },
+  {
+    "offset": "0x0CE131",
+    "max_bytes": 8,
+    "jp": "ガッタイナカマを",
+    "en": "Built"
+  },
+  {
+    "offset": "0x0CE13B",
+    "max_bytes": 13,
+    "jp": "メインで つかうようにした",
+    "en": "around Fusion"
+  },
+  {
+    "offset": "0x0CE14A",
+    "max_bytes": 13,
+    "jp": "ライトゾクセイの デッキさ",
+    "en": "Light Demons."
+  },
+  {
+    "offset": "0x0CE162",
+    "max_bytes": 8,
+    "jp": "ドローデッキかい",
+    "en": "Draw?"
+  },
+  {
+    "offset": "0x0CE16D",
+    "max_bytes": 8,
+    "jp": "ライトゾクセイの",
+    "en": "A Light"
+  },
+  {
+    "offset": "0x0CE177",
+    "max_bytes": 9,
+    "jp": "ドローするナカマを",
+    "en": "Draw ally"
+  },
+  {
+    "offset": "0x0CE182",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキさ",
+    "en": "heavy deck."
+  },
+  {
+    "offset": "0x0CE198",
+    "max_bytes": 10,
+    "jp": "ガッタイ2デッキかい",
+    "en": "Fusion 2?"
+  },
+  {
+    "offset": "0x0CE1A5",
+    "max_bytes": 8,
+    "jp": "ガッタイナカマを",
+    "en": "Built"
+  },
+  {
+    "offset": "0x0CE1AF",
+    "max_bytes": 13,
+    "jp": "メインで つかうようにした",
+    "en": "around Fusion"
+  },
+  {
+    "offset": "0x0CE1BE",
+    "max_bytes": 13,
+    "jp": "ライトゾクセイの デッキさ",
+    "en": "Light Demons."
+  },
+  {
+    "offset": "0x0CE1D6",
+    "max_bytes": 10,
+    "jp": "スペシャルデッキかい",
+    "en": "Special?"
+  },
+  {
+    "offset": "0x0CE1E3",
+    "max_bytes": 10,
+    "jp": "どんなデッキなのかは",
+    "en": "What it is"
+  },
+  {
+    "offset": "0x0CE1EF",
+    "max_bytes": 7,
+    "jp": "つくってからの",
+    "en": "is a"
+  },
+  {
+    "offset": "0x0CE1F8",
+    "max_bytes": 7,
+    "jp": "おたのしみだね",
+    "en": "secret!"
+  },
+  {
+    "offset": "0x0CE205",
+    "max_bytes": 10,
+    "jp": " このデッキをつくる",
+    "en": " Make this"
+  },
+  {
+    "offset": "0x0CE211",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CE226",
+    "max_bytes": 10,
+    "jp": "いれかえる デッキを",
+    "en": "Pick deck"
+  }
+]

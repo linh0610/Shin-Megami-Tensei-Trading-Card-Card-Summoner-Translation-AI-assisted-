@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0C5AA9",
+    "max_bytes": 7,
+    "jp": "にげないのかい",
+    "en": "no run?"
+  },
+  {
+    "offset": "0x0C5AB3",
+    "max_bytes": 8,
+    "jp": "フェッフェッフェ",
+    "en": "Feh feh!"
+  },
+  {
+    "offset": "0x0C5ABD",
+    "max_bytes": 6,
+    "jp": "いいだろう!",
+    "en": "Fine!"
+  },
+  {
+    "offset": "0x0C5AC5",
+    "max_bytes": 9,
+    "jp": "バトルしてやるぞぇ",
+    "en": "I'll duel"
+  },
+  {
+    "offset": "0x0C5AD0",
+    "max_bytes": 10,
+    "jp": "かかってくるがいいぞ",
+    "en": "you! Come!"
+  },
+  {
+    "offset": "0x0C5AF0",
+    "max_bytes": 9,
+    "jp": "パラスアテナさまに",
+    "en": "Challenge"
+  },
+  {
+    "offset": "0x0C5AFB",
+    "max_bytes": 9,
+    "jp": "いどむと いうのか",
+    "en": "P.Athena?"
+  },
+  {
+    "offset": "0x0C5B06",
+    "max_bytes": 5,
+    "jp": "ニンゲン!",
+    "en": "Human"
+  },
+  {
+    "offset": "0x0C5B0E",
+    "max_bytes": 8,
+    "jp": "ニンゲンふぜいが",
+    "en": "A human"
+  },
+  {
+    "offset": "0x0C5B18",
+    "max_bytes": 4,
+    "jp": "かてると",
+    "en": "can"
+  },
+  {
+    "offset": "0x0C5B1E",
+    "max_bytes": 9,
+    "jp": "おもっているのか!",
+    "en": "beat us?!"
+  },
+  {
+    "offset": "0x0C5B58",
+    "max_bytes": 8,
+    "jp": "フェッフェッフェ",
+    "en": "Feh feh!"
+  },
+  {
+    "offset": "0x0C5B62",
+    "max_bytes": 11,
+    "jp": "たのしませて くれぞぇ",
+    "en": "Amuse me!"
+  },
+  {
+    "offset": "0x0C5B7B",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0C5B83",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0C5B9C",
+    "max_bytes": 8,
+    "jp": "フェッフェッフェ",
+    "en": "Feh feh!"
+  },
+  {
+    "offset": "0x0C5BA6",
+    "max_bytes": 10,
+    "jp": "ほんとにやるきかい?",
+    "en": "For real?"
+  },
+  {
+    "offset": "0x0C5BB2",
+    "max_bytes": 12,
+    "jp": "きにいったぞえ ニンゲン",
+    "en": "Nice, human!"
+  },
+  {
+    "offset": "0x0C5BC1",
+    "max_bytes": 11,
+    "jp": "あいてになってやるぞぇ",
+    "en": "Let's duel!"
+  },
+  {
+    "offset": "0x0C5BE5",
+    "max_bytes": 8,
+    "jp": "やはりニンゲンは",
+    "en": "Humans"
+  },
+  {
+    "offset": "0x0C5BEF",
+    "max_bytes": 11,
+    "jp": "いくじがないな・・・・",
+    "en": "are cowards"
+  },
+  {
+    "offset": "0x0C5BFC",
+    "max_bytes": 7,
+    "jp": "ようがないなら",
+    "en": "If not,"
+  },
+  {
+    "offset": "0x0C5C05",
+    "max_bytes": 6,
+    "jp": "きえちまいな",
+    "en": "scram!"
+  },
+  {
+    "offset": "0x0C5C29",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0C5C36",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No edit"
+  },
+  {
+    "offset": "0x0C5C62",
+    "max_bytes": 8,
+    "jp": "かかってくるぞぇ",
+    "en": "Come on!"
+  },
+  {
+    "offset": "0x0C5CA7",
+    "max_bytes": 10,
+    "jp": "なんだ おまえは!!",
+    "en": "What the?!"
+  },
+  {
+    "offset": "0x0C5CB3",
+    "max_bytes": 12,
+    "jp": "なんでそんなにつよいんだ",
+    "en": "So strong?!"
+  },
+  {
+    "offset": "0x0C5CC1",
+    "max_bytes": 11,
+    "jp": "ニンゲンのくせして!!",
+    "en": "A human?!!"
+  },
+  {
+    "offset": "0x0C5CCF",
+    "max_bytes": 10,
+    "jp": "あのおかたをよぶしか",
+    "en": "I must"
+  },
+  {
+    "offset": "0x0C5CDB",
+    "max_bytes": 5,
+    "jp": "あるまいっ",
+    "en": "call!"
+  },
+  {
+    "offset": "0x0C5CE3",
+    "max_bytes": 9,
+    "jp": "パラスアテナさまっ",
+    "en": "P.Athena!"
+  },
+  {
+    "offset": "0x0C5CEE",
+    "max_bytes": 9,
+    "jp": "パラスアテナさまっ",
+    "en": "P.Athena!"
+  },
+  {
+    "offset": "0x0C5D82",
+    "max_bytes": 8,
+    "jp": "パラスアテナさま",
+    "en": "P.Athena"
+  },
+  {
+    "offset": "0x0C5D8C",
+    "max_bytes": 9,
+    "jp": "おねがい するぞぇ",
+    "en": "Help me!"
+  },
+  {
+    "offset": "0x0C5DA4",
+    "max_bytes": 12,
+    "jp": "われのなは パラスアテナ",
+    "en": "I am Athena,"
+  },
+  {
+    "offset": "0x0C5DB2",
+    "max_bytes": 9,
+    "jp": "たたかいの めがみ",
+    "en": "Goddess."
+  },
+  {
+    "offset": "0x0C5DBD",
+    "max_bytes": 8,
+    "jp": "ん・・・おまえは",
+    "en": "Hm.. You"
+  },
+  {
+    "offset": "0x0C5DC7",
+    "max_bytes": 9,
+    "jp": "ニンゲンか・・・・",
+    "en": "human..?"
+  },
+  {
+    "offset": "0x0C5DE6",
+    "max_bytes": 8,
+    "jp": "ニンゲンふぜいは",
+    "en": "Humans"
+  },
+  {
+    "offset": "0x0C5DF0",
+    "max_bytes": 10,
+    "jp": "そのていどだな・・・",
+    "en": "are weak.."
+  },
+  {
+    "offset": "0x0C5DFD",
+    "max_bytes": 8,
+    "jp": "もっと てごわく",
+    "en": "Be tough"
+  },
+  {
+    "offset": "0x0C5E07",
+    "max_bytes": 4,
+    "jp": "なければ",
+    "en": "or I"
+  },
+  {
+    "offset": "0x0C5E0D",
+    "max_bytes": 10,
+    "jp": "たいくつ しのぎにも",
+    "en": "will get"
+  },
+  {
+    "offset": "0x0C5E19",
+    "max_bytes": 5,
+    "jp": "ならんわ!",
+    "en": "bored"
+  },
+  {
+    "offset": "0x0C5E21",
+    "max_bytes": 5,
+    "jp": "どうする?",
+    "en": "Well?"
+  },
+  {
+    "offset": "0x0C5E28",
+    "max_bytes": 7,
+    "jp": "まだ やるきか",
+    "en": "Fight,"
+  },
+  {
+    "offset": "0x0C5E31",
+    "max_bytes": 4,
+    "jp": "ニンゲン",
+    "en": "man?"
+  },
+  {
+    "offset": "0x0C5E64",
+    "max_bytes": 9,
+    "jp": "ニンゲンの ちから",
+    "en": "Show a"
+  },
+  {
+    "offset": "0x0C5E6F",
+    "max_bytes": 7,
+    "jp": "みせてもらおう",
+    "en": "human's"
+  },
+  {
+    "offset": "0x0C5E78",
+    "max_bytes": 6,
+    "jp": "ぜんりょくで",
+    "en": "might!"
+  },
+  {
+    "offset": "0x0C5E80",
+    "max_bytes": 8,
+    "jp": "たたかってみせよ",
+    "en": "All out!"
+  },
+  {
+    "offset": "0x0C5E96",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0C5E9E",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0C5EB3",
+    "max_bytes": 10,
+    "jp": "じゅんびは いいか?",
+    "en": "You ready?"
+  },
+  {
+    "offset": "0x0C5ED5",
+    "max_bytes": 12,
+    "jp": "いくじのない ニンゲンに",
+    "en": "No time for"
+  },
+  {
+    "offset": "0x0C5EE3",
+    "max_bytes": 5,
+    "jp": "ようはない",
+    "en": "wimps"
+  },
+  {
+    "offset": "0x0C5EEA",
+    "max_bytes": 7,
+    "jp": "たちされいっ!",
+    "en": "Begone!"
+  },
+  {
+    "offset": "0x0C5F0F",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0C5F1C",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No edit"
+  },
+  {
+    "offset": "0x0C5F48",
+    "max_bytes": 9,
+    "jp": "ゆうきあるニンゲン",
+    "en": "Brave one"
+  },
+  {
+    "offset": "0x0C5F53",
+    "max_bytes": 12,
+    "jp": "だが おろかなるニンゲン",
+    "en": "but foolish!"
+  },
+  {
+    "offset": "0x0C5F61",
+    "max_bytes": 9,
+    "jp": "かかってくるがいい",
+    "en": "Face me!"
+  },
+  {
+    "offset": "0x0C5FA7",
+    "max_bytes": 5,
+    "jp": "おまえなら",
+    "en": "Maybe"
+  },
+  {
+    "offset": "0x0C5FAE",
+    "max_bytes": 11,
+    "jp": "あやつにも かてるかも",
+    "en": "you'll beat"
+  },
+  {
+    "offset": "0x0C5FBB",
+    "max_bytes": 7,
+    "jp": "しれぬ・・・・",
+    "en": "him..."
+  },
+  {
+    "offset": "0x0C5FC5",
+    "max_bytes": 9,
+    "jp": "あやつは ワレらを",
+    "en": "He locked"
+  },
+  {
+    "offset": "0x0C5FD0",
+    "max_bytes": 11,
+    "jp": "とじこめて いる・・・",
+    "en": "us away..."
+  },
+  {
+    "offset": "0x0C5FDE",
+    "max_bytes": 8,
+    "jp": "ワレを たおした",
+    "en": "You beat"
+  },
+  {
+    "offset": "0x0C5FE8",
+    "max_bytes": 9,
+    "jp": "つよき ニンゲンよ",
+    "en": "me, human"
+  },
+  {
+    "offset": "0x0C5FF3",
+    "max_bytes": 12,
+    "jp": "あやつをたおすのだ・・・",
+    "en": "Defeat him.."
+  },
+  {
+    "offset": "0x0C6002",
+    "max_bytes": 10,
+    "jp": "では たのむぞ・・・",
+    "en": "Please..."
+  },
+  {
+    "offset": "0x0C607A",
+    "max_bytes": 5,
+    "jp": "く・・・・",
+    "en": "Guh.."
+  },
+  {
+    "offset": "0x0C6081",
+    "max_bytes": 10,
+    "jp": "ニンゲンめ・・・・・",
+    "en": "Human..."
+  },
+  {
+    "offset": "0x0C610C",
+    "max_bytes": 11,
+    "jp": "ちからのないニンゲンよ",
+    "en": "Weak human,"
+  },
+  {
+    "offset": "0x0C6119",
+    "max_bytes": 7,
+    "jp": "まだ それでは",
+    "en": "you are"
+  },
+  {
+    "offset": "0x0C6122",
+    "max_bytes": 9,
+    "jp": "ワレには かてぬぞ",
+    "en": "no match!"
+  },
+  {
+    "offset": "0x0C6131",
+    "max_bytes": 9,
+    "jp": "パラスアテナさまに",
+    "en": "P.Athena"
+  },
+  {
+    "offset": "0x0C613C",
+    "max_bytes": 11,
+    "jp": "かてるわけは ないぞぇ",
+    "en": "can't lose!"
+  },
+  {
+    "offset": "0x0C6149",
+    "max_bytes": 8,
+    "jp": "フェッフェッフェ",
+    "en": "Feh feh!"
+  },
+  {
+    "offset": "0x0C6328",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0C6335",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No edit"
+  },
+  {
+    "offset": "0x0C6361",
+    "max_bytes": 2,
+    "jp": "デハ",
+    "en": "OK"
+  },
+  {
+    "offset": "0x0C6365",
+    "max_bytes": 5,
+    "jp": "イキマース",
+    "en": "I go!"
+  },
+  {
+    "offset": "0x0C63CD",
+    "max_bytes": 8,
+    "jp": "ユーアー チョー",
+    "en": "You are"
+  },
+  {
+    "offset": "0x0C63D7",
+    "max_bytes": 7,
+    "jp": "ストローング!",
+    "en": "strong!"
+  },
+  {
+    "offset": "0x0C63E0",
+    "max_bytes": 6,
+    "jp": "ビリーバボー",
+    "en": "Unreal"
+  },
+  {
+    "offset": "0x0C63E9",
+    "max_bytes": 4,
+    "jp": "オーケー",
+    "en": "OK!"
+  },
+  {
+    "offset": "0x0C63EF",
+    "max_bytes": 11,
+    "jp": "キブユー マイカード!",
+    "en": "Take cards!"
+  },
+  {
+    "offset": "0x0C6424",
+    "max_bytes": 7,
+    "jp": "<D3>トウビョウ<D4>",
+    "en": "Toubyou"
+  },
+  {
+    "offset": "0x0C6448",
+    "max_bytes": 7,
+    "jp": "<D3>エメラルド<D4>",
+    "en": "Emerald"
+  },
+  {
+    "offset": "0x0C646C",
+    "max_bytes": 8,
+    "jp": "<D3>タケミナカタ<D4>",
+    "en": "Minakata"
+  },
+  {
+    "offset": "0x0C6491",
+    "max_bytes": 10,
+    "jp": "<D3>くろやぎのあたま<D4>",
+    "en": "BlkGoat"
+  },
+  {
+    "offset": "0x0C64B8",
+    "max_bytes": 5,
+    "jp": "<D3>パワー<D4>",
+    "en": "Power"
+  },
+  {
+    "offset": "0x0C64F3",
+    "max_bytes": 4,
+    "jp": "ゴウケイ",
+    "en": "All"
+  },
+  {
+    "offset": "0x0C6501",
+    "max_bytes": 3,
+    "jp": "4マイ",
+    "en": "x4"
+  },
+  {
+    "offset": "0x0C650E",
+    "max_bytes": 3,
+    "jp": "3マイ",
+    "en": "x3"
+  },
+  {
+    "offset": "0x0C651B",
+    "max_bytes": 3,
+    "jp": "2マイ",
+    "en": "x2"
+  },
+  {
+    "offset": "0x0C6528",
+    "max_bytes": 3,
+    "jp": "1マイ",
+    "en": "x1"
+  },
+  {
+    "offset": "0x0C652D",
+    "max_bytes": 5,
+    "jp": "アゲマース",
+    "en": "yours"
+  },
+  {
+    "offset": "0x0C6535",
+    "max_bytes": 9,
+    "jp": "ツカッテクダサーイ",
+    "en": "Use them!"
+  },
+  {
+    "offset": "0x0C6549",
+    "max_bytes": 4,
+    "jp": "・・・・",
+    "en": "...."
+  },
+  {
+    "offset": "0x0C654F",
+    "max_bytes": 8,
+    "jp": "オー アゲラレル",
+    "en": "Oh! None"
+  },
+  {
+    "offset": "0x0C6559",
+    "max_bytes": 11,
+    "jp": "カード ナカッタデース",
+    "en": "I can give!"
+  },
+  {
+    "offset": "0x0C6572",
+    "max_bytes": 5,
+    "jp": "ジーザス!",
+    "en": "Jeez!"
+  },
+  {
+    "offset": "0x0C6579",
+    "max_bytes": 9,
+    "jp": "カッチャイマシター",
+    "en": "I've won!"
+  },
+  {
+    "offset": "0x0C6584",
+    "max_bytes": 7,
+    "jp": "ミー スゴーイ",
+    "en": "Me pro!"
+  },
+  {
+    "offset": "0x0C65E9",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0C65F6",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No edit"
+  },
+  {
+    "offset": "0x0C6622",
+    "max_bytes": 2,
+    "jp": "よし",
+    "en": "OK"
+  },
+  {
+    "offset": "0x0C6626",
+    "max_bytes": 7,
+    "jp": "やってやるぜぇ",
+    "en": "I'm in!"
+  },
+  {
+    "offset": "0x0C6690",
+    "max_bytes": 6,
+    "jp": "ウグググ・・",
+    "en": "Urgh.."
+  },
+  {
+    "offset": "0x0C6698",
+    "max_bytes": 3,
+    "jp": "くそー",
+    "en": "Gah"
+  },
+  {
+    "offset": "0x0C669D",
+    "max_bytes": 10,
+    "jp": "やっぱり つよいなー",
+    "en": "So strong!"
+  },
+  {
+    "offset": "0x0C66AA",
+    "max_bytes": 8,
+    "jp": "しょーがねーなー",
+    "en": "Oh well."
+  },
+  {
+    "offset": "0x0C66B4",
+    "max_bytes": 8,
+    "jp": "カードを やるぜ",
+    "en": "Here's a"
+  },
+  {
+    "offset": "0x0C66D1",
+    "max_bytes": 9,
+    "jp": "<D3>あまのみつるぎ<D4>",
+    "en": "Murakumo"
+  },
+  {
+    "offset": "0x0C66DC",
+    "max_bytes": 8,
+    "jp": "を くれてやるぜ",
+    "en": "for you."
+  },
+  {
+    "offset": "0x0C66E6",
+    "max_bytes": 10,
+    "jp": "だいじに つかえよな",
+    "en": "Use wisely"
+  },
+  {
+    "offset": "0x0C6705",
+    "max_bytes": 7,
+    "jp": "・・・・・・・",
+    "en": "......."
+  },
+  {
+    "offset": "0x0C6711",
+    "max_bytes": 7,
+    "jp": "・・・・・・・",
+    "en": "......."
+  },
+  {
+    "offset": "0x0C671D",
+    "max_bytes": 11,
+    "jp": "やっぱり もったいない",
+    "en": "Too good to"
+  },
+  {
+    "offset": "0x0C672A",
+    "max_bytes": 5,
+    "jp": "やめるぜー",
+    "en": "give!"
+  },
+  {
+    "offset": "0x0C673D",
+    "max_bytes": 5,
+    "jp": "ウケケケケ",
+    "en": "Keheh"
+  },
+  {
+    "offset": "0x0C6744",
+    "max_bytes": 10,
+    "jp": "オレさま さいこー!",
+    "en": "I'm great!"
+  },
+  {
+    "offset": "0x0C6788",
+    "max_bytes": 5,
+    "jp": "いいことを",
+    "en": "A tip"
+  },
+  {
+    "offset": "0x0C679B",
+    "max_bytes": 9,
+    "jp": "ドラオは バトルは",
+    "en": "Draoh is"
+  },
+  {
+    "offset": "0x0C67A6",
+    "max_bytes": 9,
+    "jp": "あまりつよくないぜ",
+    "en": "not tough"
+  },
+  {
+    "offset": "0x0C67B1",
+    "max_bytes": 8,
+    "jp": "レアカードばかり",
+    "en": "Only has"
+  },
+  {
+    "offset": "0x0C67BB",
+    "max_bytes": 8,
+    "jp": "もってやがるんだ",
+    "en": "rares!"
+  },
+  {
+    "offset": "0x0C67C6",
+    "max_bytes": 4,
+    "jp": "ぎゃくに",
+    "en": "But"
+  },
+  {
+    "offset": "0x0C67CC",
+    "max_bytes": 10,
+    "jp": "レアのひくいカードを",
+    "en": "he loves"
+  },
+  {
+    "offset": "0x0C67D8",
+    "max_bytes": 10,
+    "jp": "ありがたがるんだぜぇ",
+    "en": "low rares!"
+  },
+  {
+    "offset": "0x0C6810",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0C681D",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No edit"
+  },
+  {
+    "offset": "0x0C68B4",
+    "max_bytes": 5,
+    "jp": "やるデフね",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0C68BB",
+    "max_bytes": 6,
+    "jp": "さすが デフ",
+    "en": "Bravo!"
+  },
+  {
+    "offset": "0x0C68D6",
+    "max_bytes": 6,
+    "jp": "<D3>バロール<D4>",
+    "en": "Balor"
+  },
+  {
+    "offset": "0x0C68DE",
+    "max_bytes": 9,
+    "jp": "を あげちゃうデフ",
+    "en": "is yours!"
+  },
+  {
+    "offset": "0x0C68E9",
+    "max_bytes": 12,
+    "jp": "ありがたく うけとるデフ",
+    "en": "Take it and"
+  },
+  {
+    "offset": "0x0C68F7",
+    "max_bytes": 7,
+    "jp": "よろこぶ デフ",
+    "en": "be glad"
+  },
+  {
+    "offset": "0x0C6913",
+    "max_bytes": 9,
+    "jp": "うーん あげられる",
+    "en": "Um, no"
+  },
+  {
+    "offset": "0x0C691E",
+    "max_bytes": 12,
+    "jp": "カードが ないデフ・・・",
+    "en": "cards left.."
+  },
+  {
+    "offset": "0x0C692C",
+    "max_bytes": 10,
+    "jp": "カンベンしてくれデフ",
+    "en": "Spare me!"
+  },
+  {
+    "offset": "0x0C6944",
+    "max_bytes": 10,
+    "jp": "かっちゃったデフ!!",
+    "en": "I won!!"
+  },
+  {
+    "offset": "0x0C697A",
+    "max_bytes": 8,
+    "jp": "じつは <PLAYER>くんは",
+    "en": "Um, <PLAYER>"
+  },
+  {
+    "offset": "0x0C6984",
+    "max_bytes": 12,
+    "jp": "とっても よわいんデフね",
+    "en": "is so weak!"
+  },
+  {
+    "offset": "0x0C6992",
+    "max_bytes": 10,
+    "jp": "すっごく みじめデフ",
+    "en": "Pathetic!"
+  },
+  {
+    "offset": "0x0C699F",
+    "max_bytes": 8,
+    "jp": "かわいそうだから",
+    "en": "Poor guy"
+  },
+  {
+    "offset": "0x0C69A9",
+    "max_bytes": 13,
+    "jp": "ボクのカードを あげるデフ",
+    "en": "take my card!"
+  }
+]

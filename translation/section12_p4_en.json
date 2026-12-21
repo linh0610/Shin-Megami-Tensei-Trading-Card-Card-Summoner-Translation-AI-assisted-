@@ -1,0 +1,170 @@
+[
+  {
+    "offset": "0x0CD298",
+    "max_bytes": 9,
+    "jp": "きっと おどろくぞ",
+    "en": "Be amazed"
+  },
+  {
+    "offset": "0x0CD2A3",
+    "max_bytes": 8,
+    "jp": "フォッフォッフォ",
+    "en": "Ho ho ho"
+  },
+  {
+    "offset": "0x0CD2AE",
+    "max_bytes": 7,
+    "jp": "エレベーターで",
+    "en": "Use the"
+  },
+  {
+    "offset": "0x0CD2B7",
+    "max_bytes": 4,
+    "jp": "いけるぞ",
+    "en": "lift"
+  },
+  {
+    "offset": "0x0CD2BD",
+    "max_bytes": 7,
+    "jp": "では あとでな",
+    "en": "See ya!"
+  },
+  {
+    "offset": "0x0CD2FD",
+    "max_bytes": 4,
+    "jp": "わたしは",
+    "en": "Deck"
+  },
+  {
+    "offset": "0x0CD303",
+    "max_bytes": 7,
+    "jp": "デッキマスター",
+    "en": "Master"
+  },
+  {
+    "offset": "0x0CD30C",
+    "max_bytes": 8,
+    "jp": "<D3>ハマムー<D4>だよ",
+    "en": "Hamamuu!"
+  },
+  {
+    "offset": "0x0CD317",
+    "max_bytes": 6,
+    "jp": "タクヤくんと",
+    "en": "Finals"
+  },
+  {
+    "offset": "0x0CD31F",
+    "max_bytes": 9,
+    "jp": "けっしょうせんだね",
+    "en": "vs Takuya"
+  },
+  {
+    "offset": "0x0CD32A",
+    "max_bytes": 7,
+    "jp": "かてるデッキを",
+    "en": "Build a"
+  },
+  {
+    "offset": "0x0CD333",
+    "max_bytes": 9,
+    "jp": "くんであげようか?",
+    "en": "win deck?"
+  },
+  {
+    "offset": "0x0CD342",
+    "max_bytes": 8,
+    "jp": " おねがいします",
+    "en": " Please!"
+  },
+  {
+    "offset": "0x0CD34C",
+    "max_bytes": 5,
+    "jp": " いいです",
+    "en": " Nope"
+  },
+  {
+    "offset": "0x0CD36A",
+    "max_bytes": 9,
+    "jp": "ふむふむ <PLAYER>くんの",
+    "en": "Let's see"
+  },
+  {
+    "offset": "0x0CD375",
+    "max_bytes": 11,
+    "jp": "カードを みせてごらん",
+    "en": "<PLAYER>'s cards."
+  },
+  {
+    "offset": "0x0CD383",
+    "max_bytes": 7,
+    "jp": "うーん あまり",
+    "en": "Hmm, so"
+  },
+  {
+    "offset": "0x0CD38C",
+    "max_bytes": 9,
+    "jp": "カードもってないね",
+    "en": "few cards"
+  },
+  {
+    "offset": "0x0CD397",
+    "max_bytes": 6,
+    "jp": "しかたないな",
+    "en": "Well.."
+  },
+  {
+    "offset": "0x0CD39F",
+    "max_bytes": 12,
+    "jp": "カードを すこしあげよう",
+    "en": "take a few!"
+  },
+  {
+    "offset": "0x0CD3C9",
+    "max_bytes": 8,
+    "jp": "これで デッキを",
+    "en": "Now for"
+  },
+  {
+    "offset": "0x0CD3D3",
+    "max_bytes": 8,
+    "jp": "くんで あげよう",
+    "en": "a deck!"
+  },
+  {
+    "offset": "0x0CD3E5",
+    "max_bytes": 10,
+    "jp": "じゃあ へんこうする",
+    "en": "Now pick a"
+  },
+  {
+    "offset": "0x0CD3F1",
+    "max_bytes": 12,
+    "jp": "デッキを えらんでくれよ",
+    "en": "deck to swap"
+  },
+  {
+    "offset": "0x0CD40F",
+    "max_bytes": 5,
+    "jp": "こまったら",
+    "en": "Need"
+  },
+  {
+    "offset": "0x0CD416",
+    "max_bytes": 11,
+    "jp": "デッキつくってあげるよ",
+    "en": "deck help?"
+  },
+  {
+    "offset": "0x0CD446",
+    "max_bytes": 5,
+    "jp": "こまったら",
+    "en": "Need"
+  },
+  {
+    "offset": "0x0CD44D",
+    "max_bytes": 11,
+    "jp": "デッキつくってあげるよ",
+    "en": "deck help?"
+  }
+]

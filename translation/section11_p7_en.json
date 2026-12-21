@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0C209D",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C20AF",
+    "max_bytes": 4,
+    "jp": "ぼだした",
+    "en": ""
+  },
+  {
+    "offset": "0x0C20C6",
+    "max_bytes": 4,
+    "jp": "すてるの",
+    "en": "Toss"
+  },
+  {
+    "offset": "0x0C20CC",
+    "max_bytes": 8,
+    "jp": "もったいないデフ",
+    "en": "a card?!"
+  },
+  {
+    "offset": "0x0C20D6",
+    "max_bytes": 10,
+    "jp": "かくして もってちゃ",
+    "en": "Keep one"
+  },
+  {
+    "offset": "0x0C20E2",
+    "max_bytes": 7,
+    "jp": "ダメ デフか?",
+    "en": "hidden?"
+  },
+  {
+    "offset": "0x0C20EF",
+    "max_bytes": 10,
+    "jp": "まさか タイゾーくん",
+    "en": "Taizo, you"
+  },
+  {
+    "offset": "0x0C20FB",
+    "max_bytes": 12,
+    "jp": "ホンキで いってるんじゃ",
+    "en": "can't mean"
+  },
+  {
+    "offset": "0x0C2109",
+    "max_bytes": 5,
+    "jp": "ないわよね",
+    "en": "that!"
+  },
+  {
+    "offset": "0x0C2110",
+    "max_bytes": 10,
+    "jp": "それじゃ イカサマよ",
+    "en": "Cheating!"
+  },
+  {
+    "offset": "0x0C211D",
+    "max_bytes": 10,
+    "jp": "せいしきなルールでは",
+    "en": "Rules say"
+  },
+  {
+    "offset": "0x0C2129",
+    "max_bytes": 9,
+    "jp": "てふだは 7まいで",
+    "en": "you start"
+  },
+  {
+    "offset": "0x0C2134",
+    "max_bytes": 5,
+    "jp": "はじめるの",
+    "en": "at 7."
+  },
+  {
+    "offset": "0x0C213C",
+    "max_bytes": 10,
+    "jp": "そして ターンごとに",
+    "en": "Each turn,"
+  },
+  {
+    "offset": "0x0C2148",
+    "max_bytes": 11,
+    "jp": "1まいずつ ひくでしょ",
+    "en": "you draw 1."
+  },
+  {
+    "offset": "0x0C2156",
+    "max_bytes": 13,
+    "jp": "<D3>ディスカードフェイズ<D4>に",
+    "en": "Discard Phase"
+  },
+  {
+    "offset": "0x0C2165",
+    "max_bytes": 13,
+    "jp": "てふだが 8まい あるとき",
+    "en": "if you hold 8"
+  },
+  {
+    "offset": "0x0C2174",
+    "max_bytes": 11,
+    "jp": "かならず 1まいすてて",
+    "en": "you must"
+  },
+  {
+    "offset": "0x0C2182",
+    "max_bytes": 9,
+    "jp": "てふだは 7まいに",
+    "en": "drop 1 to"
+  },
+  {
+    "offset": "0x0C218D",
+    "max_bytes": 11,
+    "jp": "しなくちゃ いけないの",
+    "en": "stay at 7."
+  },
+  {
+    "offset": "0x0C219E",
+    "max_bytes": 3,
+    "jp": "ふーん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0C21A3",
+    "max_bytes": 5,
+    "jp": "そうデフか",
+    "en": "I see"
+  },
+  {
+    "offset": "0x0C21AB",
+    "max_bytes": 4,
+    "jp": "それなら",
+    "en": "Then"
+  },
+  {
+    "offset": "0x0C21B1",
+    "max_bytes": 12,
+    "jp": "てふだが 8まいのときは",
+    "en": "if I have 8,"
+  },
+  {
+    "offset": "0x0C21BF",
+    "max_bytes": 8,
+    "jp": "てふだのカードを",
+    "en": "I should"
+  },
+  {
+    "offset": "0x0C21C9",
+    "max_bytes": 13,
+    "jp": "つかったほうが いいデフね",
+    "en": "use my cards!"
+  },
+  {
+    "offset": "0x0C21DC",
+    "max_bytes": 4,
+    "jp": "さいごに",
+    "en": "Last"
+  },
+  {
+    "offset": "0x0C21E2",
+    "max_bytes": 9,
+    "jp": "<D3>エンドフェイズ<D4>",
+    "en": "End Phase"
+  },
+  {
+    "offset": "0x0C2202",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C2214",
+    "max_bytes": 4,
+    "jp": "ぼだしち",
+    "en": ""
+  },
+  {
+    "offset": "0x0C2228",
+    "max_bytes": 12,
+    "jp": "しょうかんした ナカマが",
+    "en": "New demons"
+  },
+  {
+    "offset": "0x0C2236",
+    "max_bytes": 11,
+    "jp": "カードじょうたい から",
+    "en": "emerge from"
+  },
+  {
+    "offset": "0x0C2243",
+    "max_bytes": 6,
+    "jp": "あらわれる!",
+    "en": "cards!"
+  },
+  {
+    "offset": "0x0C224C",
+    "max_bytes": 8,
+    "jp": "ダメージをうけた",
+    "en": "Damaged"
+  },
+  {
+    "offset": "0x0C2256",
+    "max_bytes": 7,
+    "jp": "ナカマのHPが",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0C225F",
+    "max_bytes": 8,
+    "jp": "もとに もどる!",
+    "en": "heal HP!"
+  },
+  {
+    "offset": "0x0C2277",
+    "max_bytes": 6,
+    "jp": "0にもどる!",
+    "en": "to 0!"
+  },
+  {
+    "offset": "0x0C2280",
+    "max_bytes": 6,
+    "jp": "っていうのが",
+    "en": "That's"
+  },
+  {
+    "offset": "0x0C2288",
+    "max_bytes": 6,
+    "jp": "じどうてきに",
+    "en": "all"
+  },
+  {
+    "offset": "0x0C2290",
+    "max_bytes": 8,
+    "jp": "しょり されるの",
+    "en": "auto-run"
+  },
+  {
+    "offset": "0x0C229E",
+    "max_bytes": 4,
+    "jp": "ふむふむ",
+    "en": "Hmm!"
+  },
+  {
+    "offset": "0x0C22A4",
+    "max_bytes": 4,
+    "jp": "そんなに",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0C22AA",
+    "max_bytes": 10,
+    "jp": "むずかしくない デフ",
+    "en": "too hard!"
+  },
+  {
+    "offset": "0x0C22B7",
+    "max_bytes": 9,
+    "jp": "こんなの はじめに",
+    "en": "Should've"
+  },
+  {
+    "offset": "0x0C22C2",
+    "max_bytes": 8,
+    "jp": "おしえてくれれば",
+    "en": "told me"
+  },
+  {
+    "offset": "0x0C22CC",
+    "max_bytes": 7,
+    "jp": "よかった デフ",
+    "en": "sooner!"
+  },
+  {
+    "offset": "0x0C22D9",
+    "max_bytes": 12,
+    "jp": "カードバトルの ながれの",
+    "en": "Phases are"
+  },
+  {
+    "offset": "0x0C22E7",
+    "max_bytes": 4,
+    "jp": "きほんは",
+    "en": "the"
+  },
+  {
+    "offset": "0x0C22ED",
+    "max_bytes": 9,
+    "jp": "フェイズなんだけど",
+    "en": "base, but"
+  },
+  {
+    "offset": "0x0C22F9",
+    "max_bytes": 12,
+    "jp": "そのまえに カードバトル",
+    "en": "you had to"
+  },
+  {
+    "offset": "0x0C2307",
+    "max_bytes": 13,
+    "jp": "そのものを りかいしないと",
+    "en": "learn battles"
+  },
+  {
+    "offset": "0x0C2316",
+    "max_bytes": 8,
+    "jp": "フェイズのいみは",
+    "en": "first to"
+  },
+  {
+    "offset": "0x0C2320",
+    "max_bytes": 8,
+    "jp": "わからないものよ",
+    "en": "get it."
+  },
+  {
+    "offset": "0x0C232B",
+    "max_bytes": 9,
+    "jp": "とおまわりしたけど",
+    "en": "Long way,"
+  },
+  {
+    "offset": "0x0C2336",
+    "max_bytes": 11,
+    "jp": "これで カードゲームの",
+    "en": "but got the"
+  },
+  {
+    "offset": "0x0C2343",
+    "max_bytes": 4,
+    "jp": "ながれは",
+    "en": "card"
+  },
+  {
+    "offset": "0x0C2349",
+    "max_bytes": 12,
+    "jp": "わかって もらえたかな?",
+    "en": "game flow?"
+  },
+  {
+    "offset": "0x0C235B",
+    "max_bytes": 8,
+    "jp": " もういちどきく",
+    "en": " Repeat"
+  },
+  {
+    "offset": "0x0C2365",
+    "max_bytes": 5,
+    "jp": " わかった",
+    "en": " Got!"
+  },
+  {
+    "offset": "0x0C237F",
+    "max_bytes": 7,
+    "jp": "ではもういちど",
+    "en": "Once"
+  },
+  {
+    "offset": "0x0C2388",
+    "max_bytes": 10,
+    "jp": "<D3>フェイズ<D4>について",
+    "en": "more on"
+  },
+  {
+    "offset": "0x0C2394",
+    "max_bytes": 8,
+    "jp": "せつめいするわね",
+    "en": "Phases!"
+  },
+  {
+    "offset": "0x0C23AB",
+    "max_bytes": 4,
+    "jp": "ぼだびぇ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C23BD",
+    "max_bytes": 4,
+    "jp": "ぼだしそ",
+    "en": ""
+  },
+  {
+    "offset": "0x0C23DC",
+    "max_bytes": 5,
+    "jp": "このへんで",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0C23E3",
+    "max_bytes": 13,
+    "jp": "ちょっときゅうけいしたら?",
+    "en": "take a break?"
+  },
+  {
+    "offset": "0x0C23F9",
+    "max_bytes": 5,
+    "jp": "そうデフね",
+    "en": "Yeah,"
+  },
+  {
+    "offset": "0x0C2400",
+    "max_bytes": 9,
+    "jp": "なんだか いっぱい",
+    "en": "so much"
+  },
+  {
+    "offset": "0x0C240B",
+    "max_bytes": 10,
+    "jp": "おぼえることがあって",
+    "en": "to learn.."
+  },
+  {
+    "offset": "0x0C2417",
+    "max_bytes": 6,
+    "jp": "つかれたデフ",
+    "en": "Tired!"
+  },
+  {
+    "offset": "0x0C2420",
+    "max_bytes": 6,
+    "jp": "ジュースでも",
+    "en": "Buying"
+  },
+  {
+    "offset": "0x0C2428",
+    "max_bytes": 7,
+    "jp": "かってくるデフ",
+    "en": "drinks!"
+  },
+  {
+    "offset": "0x0C244F",
+    "max_bytes": 4,
+    "jp": "ついでに",
+    "en": "Also"
+  },
+  {
+    "offset": "0x0C2455",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん を",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0C245C",
+    "max_bytes": 10,
+    "jp": "トイレへあんないして",
+    "en": "follow me"
+  },
+  {
+    "offset": "0x0C2468",
+    "max_bytes": 5,
+    "jp": "あげるデフ",
+    "en": "to WC"
+  },
+  {
+    "offset": "0x0C2508",
+    "max_bytes": 12,
+    "jp": "ずいぶん ながかったわね",
+    "en": "Took a while"
+  },
+  {
+    "offset": "0x0C2516",
+    "max_bytes": 10,
+    "jp": "おなかでもいたいの?",
+    "en": "Tummyache?"
+  },
+  {
+    "offset": "0x0C252A",
+    "max_bytes": 10,
+    "jp": "ハナコさんにあった?",
+    "en": "Hanako?!"
+  },
+  {
+    "offset": "0x0C2536",
+    "max_bytes": 13,
+    "jp": "トイレにいる ようかい??",
+    "en": "Toilet yokai?"
+  },
+  {
+    "offset": "0x0C2549",
+    "max_bytes": 8,
+    "jp": "え? <PLAYER>くんって",
+    "en": "Huh? <PLAYER>"
+  },
+  {
+    "offset": "0x0C2553",
+    "max_bytes": 6,
+    "jp": "ゆうれいとか",
+    "en": "trusts"
+  },
+  {
+    "offset": "0x0C255B",
+    "max_bytes": 10,
+    "jp": "しんじてるヒトなの?",
+    "en": "in ghosts?"
+  },
+  {
+    "offset": "0x0C2568",
+    "max_bytes": 4,
+    "jp": "わたしは",
+    "en": "Too"
+  },
+  {
+    "offset": "0x0C256E",
+    "max_bytes": 12,
+    "jp": "そーんな ひかがくてきな",
+    "en": "unscientific"
+  },
+  {
+    "offset": "0x0C257C",
+    "max_bytes": 11,
+    "jp": "もの しんじてないわよ",
+    "en": "for me!"
+  },
+  {
+    "offset": "0x0C258D",
+    "max_bytes": 8,
+    "jp": "あら そのカード",
+    "en": "Oh, that"
+  },
+  {
+    "offset": "0x0C2597",
+    "max_bytes": 6,
+    "jp": "どうしたの?",
+    "en": "card?!"
+  },
+  {
+    "offset": "0x0C259F",
+    "max_bytes": 8,
+    "jp": "あれ? それって",
+    "en": "Hey, a"
+  },
+  {
+    "offset": "0x0C25A9",
+    "max_bytes": 12,
+    "jp": "<D3>ひこうナカマ<D4>じゃない",
+    "en": "Flying Demon"
+  },
+  {
+    "offset": "0x0C25BB",
+    "max_bytes": 5,
+    "jp": "そういえば",
+    "en": "Oh, I"
+  },
+  {
+    "offset": "0x0C25C2",
+    "max_bytes": 11,
+    "jp": "まだ<D3>ひこうナカマ<D4>は",
+    "en": "forgot"
+  },
+  {
+    "offset": "0x0C25CF",
+    "max_bytes": 10,
+    "jp": "おしえて なかったね",
+    "en": "Flying!"
+  },
+  {
+    "offset": "0x0C25DF",
+    "max_bytes": 7,
+    "jp": "タイゾーくんは",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0C25E8",
+    "max_bytes": 5,
+    "jp": "いないけど",
+    "en": "out,"
+  },
+  {
+    "offset": "0x0C25EF",
+    "max_bytes": 9,
+    "jp": "<D3>ひこうナカマ<D4>を",
+    "en": "time for"
+  },
+  {
+    "offset": "0x0C25FA",
+    "max_bytes": 7,
+    "jp": "おしえてあげる",
+    "en": "Flying!"
+  },
+  {
+    "offset": "0x0C263C",
+    "max_bytes": 13,
+    "jp": "<D3>ひこうナカマ<D4>というのは",
+    "en": "Flying Demons"
+  },
+  {
+    "offset": "0x0C264B",
+    "max_bytes": 9,
+    "jp": "そらを とんでいる",
+    "en": "fly the"
+  },
+  {
+    "offset": "0x0C2656",
+    "max_bytes": 5,
+    "jp": "ナカマなの",
+    "en": "skies"
+  },
+  {
+    "offset": "0x0C266A",
+    "max_bytes": 8,
+    "jp": "ときに とっても",
+    "en": "They're"
+  },
+  {
+    "offset": "0x0C2674",
+    "max_bytes": 7,
+    "jp": "じゅうようなの",
+    "en": "vital!"
+  },
+  {
+    "offset": "0x0C267E",
+    "max_bytes": 4,
+    "jp": "とにかく",
+    "en": "So,"
+  },
+  {
+    "offset": "0x0C2684",
+    "max_bytes": 7,
+    "jp": "やってみようね",
+    "en": "try it!"
+  },
+  {
+    "offset": "0x0C26DD",
+    "max_bytes": 5,
+    "jp": "もういちど",
+    "en": "Check"
+  },
+  {
+    "offset": "0x0C26E4",
+    "max_bytes": 7,
+    "jp": "ひこうナカマを",
+    "en": "Flying"
+  },
+  {
+    "offset": "0x0C26ED",
+    "max_bytes": 6,
+    "jp": "みておいてね",
+    "en": "again!"
+  },
+  {
+    "offset": "0x0C26F6",
+    "max_bytes": 9,
+    "jp": "あと<D3>レギオン<D4>と",
+    "en": "Legion &"
+  },
+  {
+    "offset": "0x0C2701",
+    "max_bytes": 11,
+    "jp": "<D3>アーマーン<D4>のSPに",
+    "en": "Ahriman SP:"
+  },
+  {
+    "offset": "0x0C270E",
+    "max_bytes": 11,
+    "jp": "ちゅうい しておいてね",
+    "en": "watch them!"
+  },
+  {
+    "offset": "0x0C2756",
+    "max_bytes": 7,
+    "jp": " <D3>レギオン<D4>",
+    "en": " Legion"
+  },
+  {
+    "offset": "0x0C275F",
+    "max_bytes": 8,
+    "jp": " <D3>アーマーン<D4>",
+    "en": " Ahriman"
+  },
+  {
+    "offset": "0x0C2769",
+    "max_bytes": 4,
+    "jp": " つぎへ",
+    "en": " Nxt"
+  },
+  {
+    "offset": "0x0C27BE",
+    "max_bytes": 5,
+    "jp": " <D3>バー<D4>",
+    "en": " Ba"
+  },
+  {
+    "offset": "0x0C27C5",
+    "max_bytes": 5,
+    "jp": " <D3>ルフ<D4>",
+    "en": " Rukh"
+  },
+  {
+    "offset": "0x0C27CC",
+    "max_bytes": 4,
+    "jp": " もどる",
+    "en": " Bck"
+  },
+  {
+    "offset": "0x0C27D2",
+    "max_bytes": 12,
+    "jp": " カードかくにん おわる",
+    "en": " End Check"
+  },
+  {
+    "offset": "0x0C2853",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER> is"
+  },
+  {
+    "offset": "0x0C285A",
+    "max_bytes": 9,
+    "jp": "おぼえがはやいわね",
+    "en": "so quick!"
+  },
+  {
+    "offset": "0x0C2866",
+    "max_bytes": 10,
+    "jp": "あとで オダコーチが",
+    "en": "When Oda"
+  },
+  {
+    "offset": "0x0C2872",
+    "max_bytes": 7,
+    "jp": "もどってきたら",
+    "en": "is back"
+  },
+  {
+    "offset": "0x0C287B",
+    "max_bytes": 11,
+    "jp": "<D3>デッキのくみかた<D4>を",
+    "en": "learn Deck"
+  },
+  {
+    "offset": "0x0C2888",
+    "max_bytes": 10,
+    "jp": "おしえて もらってね",
+    "en": "building!"
+  },
+  {
+    "offset": "0x0C2895",
+    "max_bytes": 7,
+    "jp": "・・・にしても",
+    "en": "..Where"
+  },
+  {
+    "offset": "0x0C289E",
+    "max_bytes": 7,
+    "jp": "タイゾーくんは",
+    "en": "is"
+  },
+  {
+    "offset": "0x0C28A7",
+    "max_bytes": 3,
+    "jp": "どこに",
+    "en": "our"
+  },
+  {
+    "offset": "0x0C28AC",
+    "max_bytes": 7,
+    "jp": "いったのかな?",
+    "en": "Taizo?"
+  },
+  {
+    "offset": "0x0C294C",
+    "max_bytes": 6,
+    "jp": "オダコーチ!",
+    "en": "Coach!"
+  },
+  {
+    "offset": "0x0C2954",
+    "max_bytes": 11,
+    "jp": "<D3>デッキのくみかた<D4>を",
+    "en": "Teach Deck"
+  },
+  {
+    "offset": "0x0C2961",
+    "max_bytes": 9,
+    "jp": "おしえてほしいデフ",
+    "en": "building!"
+  },
+  {
+    "offset": "0x0C2970",
+    "max_bytes": 4,
+    "jp": "ようっ!",
+    "en": "Yo!"
+  },
+  {
+    "offset": "0x0C2976",
+    "max_bytes": 6,
+    "jp": "タイゾーくん",
+    "en": "Taizo!"
+  },
+  {
+    "offset": "0x0C297E",
+    "max_bytes": 5,
+    "jp": "ひさしぶり",
+    "en": "Sup!"
+  },
+  {
+    "offset": "0x0C2985",
+    "max_bytes": 12,
+    "jp": "それと となりにいるのは",
+    "en": "And with you"
+  },
+  {
+    "offset": "0x0C2994",
+    "max_bytes": 7,
+    "jp": "たしか <PLAYER>くん",
+    "en": "is <PLAYER>,"
+  },
+  {
+    "offset": "0x0C299D",
+    "max_bytes": 5,
+    "jp": "だったかな",
+    "en": "huh?"
+  },
+  {
+    "offset": "0x0C29A4",
+    "max_bytes": 7,
+    "jp": "まっ これから",
+    "en": "Nice to"
+  },
+  {
+    "offset": "0x0C29AD",
+    "max_bytes": 5,
+    "jp": "よろしくな",
+    "en": "meet!"
+  },
+  {
+    "offset": "0x0C29B8",
+    "max_bytes": 5,
+    "jp": "このひとは",
+    "en": "He is"
+  },
+  {
+    "offset": "0x0C29BF",
+    "max_bytes": 9,
+    "jp": "5にんの コーチの",
+    "en": "1 of 5"
+  },
+  {
+    "offset": "0x0C29CA",
+    "max_bytes": 7,
+    "jp": "うちの ひとり",
+    "en": "Coaches"
+  },
+  {
+    "offset": "0x0C29D3",
+    "max_bytes": 8,
+    "jp": "オダコーチ デフ",
+    "en": "- Oda!"
+  },
+  {
+    "offset": "0x0C29DE",
+    "max_bytes": 6,
+    "jp": "オダコーチは",
+    "en": "Oda's"
+  },
+  {
+    "offset": "0x0C29E6",
+    "max_bytes": 8,
+    "jp": "とってもつよーい",
+    "en": "a mighty"
+  },
+  {
+    "offset": "0x0C29F0",
+    "max_bytes": 9,
+    "jp": "サマナーみたいデフ",
+    "en": "Summoner!"
+  },
+  {
+    "offset": "0x0C29FF",
+    "max_bytes": 11,
+    "jp": "まあ それほどのことは",
+    "en": "Well, yes,"
+  },
+  {
+    "offset": "0x0C2A0C",
+    "max_bytes": 6,
+    "jp": "あるんだがね",
+    "en": "I am!"
+  },
+  {
+    "offset": "0x0C2A1D",
+    "max_bytes": 10,
+    "jp": "・・・と いうように",
+    "en": "..Flatter"
+  },
+  {
+    "offset": "0x0C2A29",
+    "max_bytes": 11,
+    "jp": "おだてると ごきげんに",
+    "en": "him, he's"
+  },
+  {
+    "offset": "0x0C2A36",
+    "max_bytes": 9,
+    "jp": "なる たんじゅんな",
+    "en": "a simple"
+  }
+]

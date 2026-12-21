@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0D5E88",
+    "max_bytes": 7,
+    "jp": "さんか できる",
+    "en": "join a"
+  },
+  {
+    "offset": "0x0D5E91",
+    "max_bytes": 9,
+    "jp": "トーナメントですよ",
+    "en": "tourney!"
+  },
+  {
+    "offset": "0x0D5E9D",
+    "max_bytes": 10,
+    "jp": "エントリーしますか?",
+    "en": "Enter now?"
+  },
+  {
+    "offset": "0x0D5EAD",
+    "max_bytes": 3,
+    "jp": " はい",
+    "en": " Y"
+  },
+  {
+    "offset": "0x0D5EB2",
+    "max_bytes": 9,
+    "jp": " やっぱり やめる",
+    "en": " Cancel"
+  },
+  {
+    "offset": "0x0D5ED0",
+    "max_bytes": 10,
+    "jp": "<D3>グレートバトル<D4>に",
+    "en": "Great Btl"
+  },
+  {
+    "offset": "0x0D5EDC",
+    "max_bytes": 9,
+    "jp": "エントリーしました",
+    "en": "entered!"
+  },
+  {
+    "offset": "0x0D5EEB",
+    "max_bytes": 10,
+    "jp": "では ひだりのドアへ",
+    "en": "Left door,"
+  },
+  {
+    "offset": "0x0D5EF7",
+    "max_bytes": 9,
+    "jp": "おすすみ ください",
+    "en": "please."
+  },
+  {
+    "offset": "0x0D5F03",
+    "max_bytes": 5,
+    "jp": "がんばって",
+    "en": "Good"
+  },
+  {
+    "offset": "0x0D5F0A",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "luck!"
+  },
+  {
+    "offset": "0x0D5F3F",
+    "max_bytes": 3,
+    "jp": "またの",
+    "en": "See"
+  },
+  {
+    "offset": "0x0D5F44",
+    "max_bytes": 5,
+    "jp": "ごりようを",
+    "en": "you"
+  },
+  {
+    "offset": "0x0D5F4B",
+    "max_bytes": 10,
+    "jp": "おまちしておりまーす",
+    "en": "next time!"
+  },
+  {
+    "offset": "0x0D5F87",
+    "max_bytes": 9,
+    "jp": "ライト ゾクセイの",
+    "en": "A Light"
+  },
+  {
+    "offset": "0x0D5F92",
+    "max_bytes": 4,
+    "jp": "デッキを",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0D5F98",
+    "max_bytes": 6,
+    "jp": "くんでやろう",
+    "en": "for ya"
+  },
+  {
+    "offset": "0x0D5FA1",
+    "max_bytes": 8,
+    "jp": "こんかいは・・・",
+    "en": "Now for"
+  },
+  {
+    "offset": "0x0D5FB6",
+    "max_bytes": 11,
+    "jp": " <D3>キャレコ きほん<D4>",
+    "en": " CarlecoBsc"
+  },
+  {
+    "offset": "0x0D5FCB",
+    "max_bytes": 11,
+    "jp": " <D3>キャレコ ひこう<D4>",
+    "en": " CarlecoFly"
+  },
+  {
+    "offset": "0x0D5FE0",
+    "max_bytes": 12,
+    "jp": " <D3>キャレコ ガッタイ<D4>",
+    "en": " CarlecoFus"
+  },
+  {
+    "offset": "0x0D5FF6",
+    "max_bytes": 11,
+    "jp": " <D3>キャレコ ドロー<D4>",
+    "en": " CarlecoDrw"
+  },
+  {
+    "offset": "0x0D600B",
+    "max_bytes": 13,
+    "jp": " <D3>キャレコ ガッタイ2<D4>",
+    "en": " CarlecoFus2"
+  },
+  {
+    "offset": "0x0D6022",
+    "max_bytes": 13,
+    "jp": " <D3>キャレコ スペシャル<D4>",
+    "en": " CarlecoSpcl"
+  },
+  {
+    "offset": "0x0D6031",
+    "max_bytes": 5,
+    "jp": "を くむよ",
+    "en": "deck!"
+  },
+  {
+    "offset": "0x0D6045",
+    "max_bytes": 9,
+    "jp": "ダーク ゾクセイの",
+    "en": "A Dark"
+  },
+  {
+    "offset": "0x0D6050",
+    "max_bytes": 4,
+    "jp": "デッキを",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0D6056",
+    "max_bytes": 6,
+    "jp": "くんでやろう",
+    "en": "for ya"
+  },
+  {
+    "offset": "0x0D605F",
+    "max_bytes": 8,
+    "jp": "こんかいは・・・",
+    "en": "Now for"
+  },
+  {
+    "offset": "0x0D6074",
+    "max_bytes": 11,
+    "jp": " <D3>コージィ きほん<D4>",
+    "en": " Kojii Base"
+  },
+  {
+    "offset": "0x0D6089",
+    "max_bytes": 11,
+    "jp": " <D3>コージィ ひこう<D4>",
+    "en": " Kojii Fly"
+  },
+  {
+    "offset": "0x0D609E",
+    "max_bytes": 12,
+    "jp": " <D3>コージィ ガッタイ<D4>",
+    "en": " Kojii Fuse"
+  },
+  {
+    "offset": "0x0D60B4",
+    "max_bytes": 12,
+    "jp": " <D3>コージィ ボウガイ<D4>",
+    "en": " Kojii Jam"
+  },
+  {
+    "offset": "0x0D60CA",
+    "max_bytes": 11,
+    "jp": " <D3>コージィ ジバク<D4>",
+    "en": " Kojii Bomb"
+  },
+  {
+    "offset": "0x0D60DF",
+    "max_bytes": 13,
+    "jp": " <D3>コージィ スペシャル<D4>",
+    "en": " Kojii Spcl"
+  },
+  {
+    "offset": "0x0D60EE",
+    "max_bytes": 5,
+    "jp": "を くむぞ",
+    "en": "deck!"
+  },
+  {
+    "offset": "0x0D6109",
+    "max_bytes": 8,
+    "jp": "ロウ ゾクセイの",
+    "en": "A Law"
+  },
+  {
+    "offset": "0x0D6113",
+    "max_bytes": 4,
+    "jp": "デッキを",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0D6119",
+    "max_bytes": 7,
+    "jp": "くんであげよう",
+    "en": "for you"
+  },
+  {
+    "offset": "0x0D6123",
+    "max_bytes": 8,
+    "jp": "こんかいは・・・",
+    "en": "Now for"
+  },
+  {
+    "offset": "0x0D6138",
+    "max_bytes": 9,
+    "jp": " <D3>ヒゲ きほん<D4>",
+    "en": " Hige Bsc"
+  },
+  {
+    "offset": "0x0D614B",
+    "max_bytes": 9,
+    "jp": " <D3>ヒゲ ひこう<D4>",
+    "en": " Hige Fly"
+  },
+  {
+    "offset": "0x0D615E",
+    "max_bytes": 10,
+    "jp": " <D3>ヒゲ ガッタイ<D4>",
+    "en": " Hige Fuse"
+  },
+  {
+    "offset": "0x0D6172",
+    "max_bytes": 10,
+    "jp": " <D3>ヒゲ ブレイク<D4>",
+    "en": " HigeBreak"
+  },
+  {
+    "offset": "0x0D6186",
+    "max_bytes": 10,
+    "jp": " <D3>ヒゲ カイフク<D4>",
+    "en": " Hige Heal"
+  },
+  {
+    "offset": "0x0D619A",
+    "max_bytes": 11,
+    "jp": " <D3>ヒゲ スペシャル<D4>",
+    "en": " Hige Spcl"
+  },
+  {
+    "offset": "0x0D61A7",
+    "max_bytes": 5,
+    "jp": "を くむよ",
+    "en": "deck!"
+  },
+  {
+    "offset": "0x0D61C2",
+    "max_bytes": 9,
+    "jp": "カオス ゾクセイの",
+    "en": "A Chaos"
+  },
+  {
+    "offset": "0x0D61CD",
+    "max_bytes": 4,
+    "jp": "デッキを",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0D61D3",
+    "max_bytes": 7,
+    "jp": "くんであげるわ",
+    "en": "for you"
+  },
+  {
+    "offset": "0x0D61DD",
+    "max_bytes": 8,
+    "jp": "こんかいは・・・",
+    "en": "Now for"
+  },
+  {
+    "offset": "0x0D61F2",
+    "max_bytes": 9,
+    "jp": " <D3>ヒロ きほん<D4>",
+    "en": " Hiro Bsc"
+  },
+  {
+    "offset": "0x0D6205",
+    "max_bytes": 9,
+    "jp": " <D3>ヒロ ひこう<D4>",
+    "en": " Hiro Fly"
+  },
+  {
+    "offset": "0x0D6218",
+    "max_bytes": 10,
+    "jp": " <D3>ヒロ ガッタイ<D4>",
+    "en": " Hiro Fuse"
+  },
+  {
+    "offset": "0x0D622C",
+    "max_bytes": 12,
+    "jp": " <D3>ヒロ ギャンブラー<D4>",
+    "en": " Hiro Gamble"
+  },
+  {
+    "offset": "0x0D6242",
+    "max_bytes": 9,
+    "jp": " <D3>ヒロ タップ<D4>",
+    "en": " Hiro Tap"
+  },
+  {
+    "offset": "0x0D6255",
+    "max_bytes": 11,
+    "jp": " <D3>ヒロ スペシャル<D4>",
+    "en": " Hiro Spcl"
+  },
+  {
+    "offset": "0x0D6262",
+    "max_bytes": 6,
+    "jp": "を くむわよ",
+    "en": "deck!"
+  },
+  {
+    "offset": "0x0D62AE",
+    "max_bytes": 9,
+    "jp": "デッキをくまないと",
+    "en": "No deck,"
+  },
+  {
+    "offset": "0x0D62B9",
+    "max_bytes": 11,
+    "jp": "ランダムデッキバトルは",
+    "en": "no Random"
+  },
+  {
+    "offset": "0x0D62CE",
+    "max_bytes": 5,
+    "jp": "できないよ",
+    "en": "duel!"
+  },
+  {
+    "offset": "0x0D62DD",
+    "max_bytes": 5,
+    "jp": "できないな",
+    "en": "duel."
+  },
+  {
+    "offset": "0x0D62EC",
+    "max_bytes": 5,
+    "jp": "できないぞ",
+    "en": "duel!"
+  },
+  {
+    "offset": "0x0D62FB",
+    "max_bytes": 6,
+    "jp": "できないわよ",
+    "en": "duel!"
+  },
+  {
+    "offset": "0x0D631C",
+    "max_bytes": 5,
+    "jp": "がんばれよ",
+    "en": "Luck!"
+  },
+  {
+    "offset": "0x0D632F",
+    "max_bytes": 5,
+    "jp": "がんばれよ",
+    "en": "Luck!"
+  },
+  {
+    "offset": "0x0D6342",
+    "max_bytes": 6,
+    "jp": "がんばれよぉ",
+    "en": "Fight!"
+  },
+  {
+    "offset": "0x0D6356",
+    "max_bytes": 6,
+    "jp": "がんばってね",
+    "en": "Do it!"
+  },
+  {
+    "offset": "0x0D63AD",
+    "max_bytes": 6,
+    "jp": "やあ <PLAYER>くん",
+    "en": "Hi <PLAYER>!"
+  },
+  {
+    "offset": "0x0D63B5",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "Got all"
+  },
+  {
+    "offset": "0x0D63BE",
+    "max_bytes": 11,
+    "jp": "ぜんぶ あつめたんだね",
+    "en": "the Mitama!"
+  },
+  {
+    "offset": "0x0D63CC",
+    "max_bytes": 8,
+    "jp": "バトルアリーナが",
+    "en": "When the"
+  },
+  {
+    "offset": "0x0D63D6",
+    "max_bytes": 7,
+    "jp": "かんせいしたら",
+    "en": "Arena's"
+  },
+  {
+    "offset": "0x0D63DF",
+    "max_bytes": 10,
+    "jp": "じゆうに バトルして",
+    "en": "done, duel"
+  },
+  {
+    "offset": "0x0D63EB",
+    "max_bytes": 6,
+    "jp": "かまわないよ",
+    "en": "away!"
+  },
+  {
+    "offset": "0x0D6418",
+    "max_bytes": 8,
+    "jp": "バトルアリーナは",
+    "en": "Arena's"
+  },
+  {
+    "offset": "0x0D6422",
+    "max_bytes": 5,
+    "jp": "ボクチンの",
+    "en": "fixed"
+  },
+  {
+    "offset": "0x0D6429",
+    "max_bytes": 8,
+    "jp": "ポケットマネーで",
+    "en": "with my"
+  },
+  {
+    "offset": "0x0D6433",
+    "max_bytes": 11,
+    "jp": "つくり なおしてるのさ",
+    "en": "pocket cash"
+  },
+  {
+    "offset": "0x0D6441",
+    "max_bytes": 9,
+    "jp": "これも かねもちの",
+    "en": "Rich kid"
+  },
+  {
+    "offset": "0x0D644C",
+    "max_bytes": 5,
+    "jp": "つとめだね",
+    "en": "duty!"
+  },
+  {
+    "offset": "0x0D647F",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0D6485",
+    "max_bytes": 3,
+    "jp": "のこり",
+    "en": "got"
+  },
+  {
+    "offset": "0x0D64A1",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0D64A7",
+    "max_bytes": 3,
+    "jp": "のこり",
+    "en": "got"
+  },
+  {
+    "offset": "0x0D64AC",
+    "max_bytes": 9,
+    "jp": "1まいデフか・・・",
+    "en": "1 left..."
+  },
+  {
+    "offset": "0x0D64CC",
+    "max_bytes": 9,
+    "jp": "2まいデフか・・・",
+    "en": "2 left..."
+  },
+  {
+    "offset": "0x0D64EC",
+    "max_bytes": 9,
+    "jp": "2まいデフか・・・",
+    "en": "2 left..."
+  },
+  {
+    "offset": "0x0D650C",
+    "max_bytes": 9,
+    "jp": "3まいデフか・・・",
+    "en": "3 left..."
+  },
+  {
+    "offset": "0x0D652C",
+    "max_bytes": 9,
+    "jp": "2まいデフか・・・",
+    "en": "2 left..."
+  },
+  {
+    "offset": "0x0D654C",
+    "max_bytes": 9,
+    "jp": "3まいデフか・・・",
+    "en": "3 left..."
+  },
+  {
+    "offset": "0x0D656C",
+    "max_bytes": 9,
+    "jp": "3まいデフか・・・",
+    "en": "3 left..."
+  },
+  {
+    "offset": "0x0D658C",
+    "max_bytes": 9,
+    "jp": "4まいデフか・・・",
+    "en": "4 left..."
+  },
+  {
+    "offset": "0x0D6598",
+    "max_bytes": 10,
+    "jp": "ボクと おんなじデフ",
+    "en": "Same as me"
+  },
+  {
+    "offset": "0x0D65C4",
+    "max_bytes": 8,
+    "jp": "うらやましいデフ",
+    "en": "Jealous!"
+  },
+  {
+    "offset": "0x0D65CE",
+    "max_bytes": 7,
+    "jp": "まだ 1まいも",
+    "en": "Still"
+  },
+  {
+    "offset": "0x0D65D7",
+    "max_bytes": 7,
+    "jp": "もらえないデフ",
+    "en": "got 0!"
+  },
+  {
+    "offset": "0x0D65F3",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0D65F9",
+    "max_bytes": 5,
+    "jp": "もうぜんぶ",
+    "en": "got"
+  },
+  {
+    "offset": "0x0D6600",
+    "max_bytes": 9,
+    "jp": "そろったデフか?!",
+    "en": "all 4?!"
+  },
+  {
+    "offset": "0x0D6618",
+    "max_bytes": 11,
+    "jp": "ボクは まだ 1まいも",
+    "en": "I don't"
+  },
+  {
+    "offset": "0x0D6625",
+    "max_bytes": 7,
+    "jp": "もらえないデフ",
+    "en": "have 1!"
+  },
+  {
+    "offset": "0x0D6645",
+    "max_bytes": 10,
+    "jp": "なんか いいはなしが",
+    "en": "Any good"
+  },
+  {
+    "offset": "0x0D6651",
+    "max_bytes": 6,
+    "jp": "あるデフか?",
+    "en": "news?"
+  },
+  {
+    "offset": "0x0D665A",
+    "max_bytes": 4,
+    "jp": "ふむふむ",
+    "en": "Hmm."
+  },
+  {
+    "offset": "0x0D6660",
+    "max_bytes": 8,
+    "jp": "クロサワコーチが",
+    "en": "Kurosawa"
+  },
+  {
+    "offset": "0x0D666A",
+    "max_bytes": 12,
+    "jp": "カードバトルの きほんを",
+    "en": "teaches card"
+  },
+  {
+    "offset": "0x0D6678",
+    "max_bytes": 9,
+    "jp": "おしえてるデフか?",
+    "en": "basics?"
+  },
+  {
+    "offset": "0x0D6684",
+    "max_bytes": 8,
+    "jp": "じゃあ ちょっと",
+    "en": "So I'll"
+  },
+  {
+    "offset": "0x0D668E",
+    "max_bytes": 7,
+    "jp": "いってみるデフ",
+    "en": "go see!"
+  },
+  {
+    "offset": "0x0D66FF",
+    "max_bytes": 8,
+    "jp": "バトルアリーナは",
+    "en": "Arena's"
+  },
+  {
+    "offset": "0x0D6709",
+    "max_bytes": 10,
+    "jp": "かんせい したのだが",
+    "en": "done, but"
+  },
+  {
+    "offset": "0x0D6715",
+    "max_bytes": 9,
+    "jp": "とびらが あかなく",
+    "en": "the doors"
+  },
+  {
+    "offset": "0x0D6720",
+    "max_bytes": 10,
+    "jp": "なって しまいました",
+    "en": "won't open"
+  },
+  {
+    "offset": "0x0D672D",
+    "max_bytes": 9,
+    "jp": "アクマが でたのと",
+    "en": "Is this"
+  },
+  {
+    "offset": "0x0D6738",
+    "max_bytes": 5,
+    "jp": "かんけいが",
+    "en": "demon"
+  },
+  {
+    "offset": "0x0D673F",
+    "max_bytes": 12,
+    "jp": "あるの でしょうか・・・",
+    "en": "related...?"
+  },
+  {
+    "offset": "0x0D6759",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんが",
+    "en": "If <PLAYER>"
+  },
+  {
+    "offset": "0x0D675F",
+    "max_bytes": 10,
+    "jp": "アクマを たおしたら",
+    "en": "defeats a"
+  },
+  {
+    "offset": "0x0D676B",
+    "max_bytes": 11,
+    "jp": "とびらが ひらくように",
+    "en": "demon, door"
+  },
+  {
+    "offset": "0x0D6778",
+    "max_bytes": 8,
+    "jp": "なりました・・・",
+    "en": "opens..."
+  },
+  {
+    "offset": "0x0D6783",
+    "max_bytes": 7,
+    "jp": "もう バトルは",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x0D678C",
+    "max_bytes": 5,
+    "jp": "はじまって",
+    "en": "has"
+  },
+  {
+    "offset": "0x0D6793",
+    "max_bytes": 5,
+    "jp": "おりますよ",
+    "en": "begun"
+  },
+  {
+    "offset": "0x0D67AF",
+    "max_bytes": 11,
+    "jp": "ここは バトルアリーナ",
+    "en": "BattleArena"
+  },
+  {
+    "offset": "0x0D67BC",
+    "max_bytes": 9,
+    "jp": "じつりょくの ある",
+    "en": "Only good"
+  },
+  {
+    "offset": "0x0D67C7",
+    "max_bytes": 8,
+    "jp": "サマナー だけが",
+    "en": "Summoner"
+  },
+  {
+    "offset": "0x0D67D1",
+    "max_bytes": 11,
+    "jp": "バトルできーる ばしょ",
+    "en": "can bat-tle"
+  },
+  {
+    "offset": "0x0D67DF",
+    "max_bytes": 6,
+    "jp": "ドラオさまの",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0D67E7",
+    "max_bytes": 4,
+    "jp": "しきんで",
+    "en": "pays"
+  },
+  {
+    "offset": "0x0D67ED",
+    "max_bytes": 11,
+    "jp": "かいそうちゅう デース",
+    "en": "to remodel!"
+  },
+  {
+    "offset": "0x0D67FA",
+    "max_bytes": 9,
+    "jp": "おかえりくだサーイ",
+    "en": "Go ho-me!"
+  },
+  {
+    "offset": "0x0D6884",
+    "max_bytes": 9,
+    "jp": "おや <PLAYER>くん・・・",
+    "en": "Oh, <PLAYER>..."
+  },
+  {
+    "offset": "0x0D688F",
+    "max_bytes": 6,
+    "jp": "ともだちから",
+    "en": "A pal"
+  },
+  {
+    "offset": "0x0D6897",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "gave a"
+  },
+  {
+    "offset": "0x0D68A0",
+    "max_bytes": 7,
+    "jp": "もらいましたね",
+    "en": "Mitama!"
+  },
+  {
+    "offset": "0x0D68AA",
+    "max_bytes": 4,
+    "jp": "ちゃんと",
+    "en": "Earn"
+  },
+  {
+    "offset": "0x0D68B0",
+    "max_bytes": 6,
+    "jp": "あつめないと",
+    "en": "your"
+  },
+  {
+    "offset": "0x0D68B8",
+    "max_bytes": 6,
+    "jp": "ダメですよー",
+    "en": "own!"
+  },
+  {
+    "offset": "0x0D68C4",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんが",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0D68CA",
+    "max_bytes": 6,
+    "jp": "あつめてない",
+    "en": "needs"
+  },
+  {
+    "offset": "0x0D68D2",
+    "max_bytes": 11,
+    "jp": "ミタマカードは・・・・",
+    "en": "Mitama..."
+  },
+  {
+    "offset": "0x0D68EC",
+    "max_bytes": 5,
+    "jp": "サキミタマ",
+    "en": "Saki"
+  },
+  {
+    "offset": "0x0D6902",
+    "max_bytes": 5,
+    "jp": "アラミタマ",
+    "en": "Ara"
+  },
+  {
+    "offset": "0x0D6918",
+    "max_bytes": 5,
+    "jp": "ニギミタマ",
+    "en": "Nigi"
+  },
+  {
+    "offset": "0x0D692D",
+    "max_bytes": 5,
+    "jp": "クシミタマ",
+    "en": "Kushi"
+  },
+  {
+    "offset": "0x0D693D",
+    "max_bytes": 8,
+    "jp": "オー いちまいも",
+    "en": "Oh, not"
+  },
+  {
+    "offset": "0x0D6947",
+    "max_bytes": 8,
+    "jp": "あつめてませーん",
+    "en": "even 1!"
+  },
+  {
+    "offset": "0x0D6952",
+    "max_bytes": 3,
+    "jp": "のこり",
+    "en": "Get"
+  },
+  {
+    "offset": "0x0D695F",
+    "max_bytes": 5,
+    "jp": " 1まーい",
+    "en": " 1!!"
+  }
+]

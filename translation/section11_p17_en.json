@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0C9573",
+    "max_bytes": 3,
+    "jp": "つまり",
+    "en": "it"
+  },
+  {
+    "offset": "0x0C9578",
+    "max_bytes": 10,
+    "jp": "ばから いなくなると",
+    "en": "leaves the"
+  },
+  {
+    "offset": "0x0C9584",
+    "max_bytes": 5,
+    "jp": "いうことだ",
+    "en": "field"
+  },
+  {
+    "offset": "0x0C9597",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C959F",
+    "max_bytes": 10,
+    "jp": "<D3>プリペアーマーク<D4>",
+    "en": "Prep Mark."
+  },
+  {
+    "offset": "0x0C95AC",
+    "max_bytes": 12,
+    "jp": "このマークのついたSPは",
+    "en": "Marked SP"
+  },
+  {
+    "offset": "0x0C95BA",
+    "max_bytes": 10,
+    "jp": "プリペアーフェイズに",
+    "en": "auto-runs"
+  },
+  {
+    "offset": "0x0C95C6",
+    "max_bytes": 13,
+    "jp": "じどうてきに はつどうする",
+    "en": "in Prep Phase"
+  },
+  {
+    "offset": "0x0C95DD",
+    "max_bytes": 3,
+    "jp": "ただし",
+    "en": "But"
+  },
+  {
+    "offset": "0x0C95E2",
+    "max_bytes": 8,
+    "jp": "タップしていると",
+    "en": "tapped"
+  },
+  {
+    "offset": "0x0C95EC",
+    "max_bytes": 11,
+    "jp": "はつどうは しないから",
+    "en": "ones won't"
+  },
+  {
+    "offset": "0x0C95F9",
+    "max_bytes": 9,
+    "jp": "ちゅういしてくれよ",
+    "en": "trigger!"
+  },
+  {
+    "offset": "0x0C9610",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C9618",
+    "max_bytes": 11,
+    "jp": "<D3>マグネタイトマーク<D4>",
+    "en": "MAG Mark."
+  },
+  {
+    "offset": "0x0C9626",
+    "max_bytes": 8,
+    "jp": "ひだりのすうじが",
+    "en": "Left #"
+  },
+  {
+    "offset": "0x0C9630",
+    "max_bytes": 12,
+    "jp": "しょうかんに ひつような",
+    "en": "shows summon"
+  },
+  {
+    "offset": "0x0C963E",
+    "max_bytes": 10,
+    "jp": "マグネタイトで・・・",
+    "en": "MAG cost.."
+  },
+  {
+    "offset": "0x0C964B",
+    "max_bytes": 7,
+    "jp": "みぎのすうじが",
+    "en": "Right #"
+  },
+  {
+    "offset": "0x0C9654",
+    "max_bytes": 7,
+    "jp": "しょうかんした",
+    "en": "is MAG"
+  },
+  {
+    "offset": "0x0C965D",
+    "max_bytes": 8,
+    "jp": "つぎのターンから",
+    "en": "gained"
+  },
+  {
+    "offset": "0x0C9668",
+    "max_bytes": 7,
+    "jp": "ばに でてくる",
+    "en": "turn"
+  },
+  {
+    "offset": "0x0C9671",
+    "max_bytes": 7,
+    "jp": "マグネタイトを",
+    "en": "after"
+  },
+  {
+    "offset": "0x0C967A",
+    "max_bytes": 9,
+    "jp": "あらわしているんだ",
+    "en": "summon."
+  },
+  {
+    "offset": "0x0C96D8",
+    "max_bytes": 10,
+    "jp": "サマナービデオその2",
+    "en": "Sum. Vid 2"
+  },
+  {
+    "offset": "0x0C96E4",
+    "max_bytes": 10,
+    "jp": "<D3>マークと こうか<D4>",
+    "en": "Marks & Fx"
+  },
+  {
+    "offset": "0x0C96F1",
+    "max_bytes": 7,
+    "jp": "バトルちゅうに",
+    "en": "Effects"
+  },
+  {
+    "offset": "0x0C96FA",
+    "max_bytes": 10,
+    "jp": "サマナーや ナカマに",
+    "en": "on a Smner"
+  },
+  {
+    "offset": "0x0C9706",
+    "max_bytes": 10,
+    "jp": "つかわれた こうかは",
+    "en": "or Demon"
+  },
+  {
+    "offset": "0x0C9713",
+    "max_bytes": 7,
+    "jp": "マークになって",
+    "en": "show as"
+  },
+  {
+    "offset": "0x0C971C",
+    "max_bytes": 6,
+    "jp": "あらわされる",
+    "en": "marks."
+  },
+  {
+    "offset": "0x0C9725",
+    "max_bytes": 7,
+    "jp": "おぼえたほうが",
+    "en": "Learn"
+  },
+  {
+    "offset": "0x0C972E",
+    "max_bytes": 9,
+    "jp": "バトルを ゆうりに",
+    "en": "them for"
+  },
+  {
+    "offset": "0x0C9739",
+    "max_bytes": 7,
+    "jp": "すすめられるぞ",
+    "en": "an edge"
+  },
+  {
+    "offset": "0x0C976B",
+    "max_bytes": 7,
+    "jp": " <D3>すすめる<D4>",
+    "en": " Next"
+  },
+  {
+    "offset": "0x0C9774",
+    "max_bytes": 7,
+    "jp": " <D3>せつめい<D4>",
+    "en": " Info"
+  },
+  {
+    "offset": "0x0C977D",
+    "max_bytes": 9,
+    "jp": " <D3>しゅうりょう<D4>",
+    "en": " Exit"
+  },
+  {
+    "offset": "0x0C97EB",
+    "max_bytes": 7,
+    "jp": " <D3>すすめる<D4>",
+    "en": " Next"
+  },
+  {
+    "offset": "0x0C97F4",
+    "max_bytes": 6,
+    "jp": " <D3>もどる<D4>",
+    "en": " Back"
+  },
+  {
+    "offset": "0x0C97FC",
+    "max_bytes": 7,
+    "jp": " <D3>せつめい<D4>",
+    "en": " Info"
+  },
+  {
+    "offset": "0x0C9805",
+    "max_bytes": 9,
+    "jp": " <D3>しゅうりょう<D4>",
+    "en": " Exit"
+  },
+  {
+    "offset": "0x0C9B45",
+    "max_bytes": 6,
+    "jp": " <D3>もどる<D4>",
+    "en": " Back"
+  },
+  {
+    "offset": "0x0C9B4D",
+    "max_bytes": 7,
+    "jp": " <D3>せつめい<D4>",
+    "en": " Info"
+  },
+  {
+    "offset": "0x0C9B56",
+    "max_bytes": 9,
+    "jp": " <D3>しゅうりょう<D4>",
+    "en": " Exit"
+  },
+  {
+    "offset": "0x0C9BCA",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9BD9",
+    "max_bytes": 11,
+    "jp": "<D3>アタックに いっても",
+    "en": "has \"Attack"
+  },
+  {
+    "offset": "0x0C9BE6",
+    "max_bytes": 10,
+    "jp": " ブロックされない<D4>",
+    "en": "unblocked\""
+  },
+  {
+    "offset": "0x0C9BF3",
+    "max_bytes": 13,
+    "jp": "という アタックのこうかが",
+    "en": "- an Attack"
+  },
+  {
+    "offset": "0x0C9C02",
+    "max_bytes": 10,
+    "jp": "かけられているという",
+    "en": "effect is"
+  },
+  {
+    "offset": "0x0C9C0E",
+    "max_bytes": 6,
+    "jp": "いみ なんだ",
+    "en": "on it."
+  },
+  {
+    "offset": "0x0C9C22",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9C31",
+    "max_bytes": 6,
+    "jp": "<D3>ブレイクの",
+    "en": "has"
+  },
+  {
+    "offset": "0x0C9C39",
+    "max_bytes": 11,
+    "jp": " のうりょくを もつ<D4>",
+    "en": "Break power"
+  },
+  {
+    "offset": "0x0C9C47",
+    "max_bytes": 13,
+    "jp": "という ブレイクのこうかが",
+    "en": "- a Break"
+  },
+  {
+    "offset": "0x0C9C56",
+    "max_bytes": 10,
+    "jp": "かけられているという",
+    "en": "effect is"
+  },
+  {
+    "offset": "0x0C9C62",
+    "max_bytes": 6,
+    "jp": "いみ なんだ",
+    "en": "on it."
+  },
+  {
+    "offset": "0x0C9C76",
+    "max_bytes": 8,
+    "jp": "このマークのある",
+    "en": "Marked"
+  },
+  {
+    "offset": "0x0C9C80",
+    "max_bytes": 10,
+    "jp": "ナカマと サマナーは",
+    "en": "Smnr&Demon"
+  },
+  {
+    "offset": "0x0C9C8D",
+    "max_bytes": 10,
+    "jp": "<D3>アタックブロックで",
+    "en": "in Atk/Blk"
+  },
+  {
+    "offset": "0x0C9C99",
+    "max_bytes": 11,
+    "jp": " ダメージを うけない",
+    "en": "take no dmg"
+  },
+  {
+    "offset": "0x0C9CA6",
+    "max_bytes": 11,
+    "jp": " または はねかえす<D4>",
+    "en": "or reflect!"
+  },
+  {
+    "offset": "0x0C9CC3",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9CD2",
+    "max_bytes": 11,
+    "jp": "<D3>SPを つかうことが",
+    "en": "\"can't use"
+  },
+  {
+    "offset": "0x0C9CDF",
+    "max_bytes": 6,
+    "jp": " できない<D4>",
+    "en": "SP\""
+  },
+  {
+    "offset": "0x0C9CE8",
+    "max_bytes": 10,
+    "jp": "という SPふうじの",
+    "en": "- SP Seal"
+  },
+  {
+    "offset": "0x0C9CF4",
+    "max_bytes": 4,
+    "jp": "こうかが",
+    "en": "is"
+  },
+  {
+    "offset": "0x0C9CFA",
+    "max_bytes": 10,
+    "jp": "かけられているという",
+    "en": "active"
+  },
+  {
+    "offset": "0x0C9D06",
+    "max_bytes": 6,
+    "jp": "いみ なんだ",
+    "en": "on it."
+  },
+  {
+    "offset": "0x0C9D1A",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9D34",
+    "max_bytes": 7,
+    "jp": " タップするか",
+    "en": "taps or"
+  },
+  {
+    "offset": "0x0C9D3D",
+    "max_bytes": 13,
+    "jp": " ヨミや やまふだへいく<D4>",
+    "en": "to Yomi/Deck."
+  },
+  {
+    "offset": "0x0C9D5C",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9D6B",
+    "max_bytes": 9,
+    "jp": "<D3>きょうせいてきに",
+    "en": "is forced"
+  },
+  {
+    "offset": "0x0C9D76",
+    "max_bytes": 12,
+    "jp": " アタック してしまう<D4>",
+    "en": "to attack."
+  },
+  {
+    "offset": "0x0C9D94",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9DA3",
+    "max_bytes": 10,
+    "jp": "<D3>なにかの こうかが",
+    "en": "has some"
+  },
+  {
+    "offset": "0x0C9DAF",
+    "max_bytes": 8,
+    "jp": " かかっている<D4>",
+    "en": "effect"
+  },
+  {
+    "offset": "0x0C9DB9",
+    "max_bytes": 9,
+    "jp": "という いみなんだ",
+    "en": "on it."
+  },
+  {
+    "offset": "0x0C9DC5",
+    "max_bytes": 8,
+    "jp": "ほかの マークで",
+    "en": "Effects"
+  },
+  {
+    "offset": "0x0C9DCF",
+    "max_bytes": 8,
+    "jp": "あらわせられない",
+    "en": "with no"
+  },
+  {
+    "offset": "0x0C9DD9",
+    "max_bytes": 5,
+    "jp": "こうかには",
+    "en": "other"
+  },
+  {
+    "offset": "0x0C9DE0",
+    "max_bytes": 11,
+    "jp": "このマークが つくんだ",
+    "en": "mark get it"
+  },
+  {
+    "offset": "0x0C9DF9",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9E08",
+    "max_bytes": 12,
+    "jp": "<D3>ブロックで ブレイクの",
+    "en": "gains Break"
+  },
+  {
+    "offset": "0x0C9E16",
+    "max_bytes": 11,
+    "jp": " のうりょくを もつ<D4>",
+    "en": "if blocking"
+  },
+  {
+    "offset": "0x0C9E24",
+    "max_bytes": 13,
+    "jp": "という ブレイクのこうかが",
+    "en": "- a Break"
+  },
+  {
+    "offset": "0x0C9E33",
+    "max_bytes": 10,
+    "jp": "かけられているという",
+    "en": "effect is"
+  },
+  {
+    "offset": "0x0C9E3F",
+    "max_bytes": 6,
+    "jp": "いみ なんだ",
+    "en": "on it."
+  },
+  {
+    "offset": "0x0C9E53",
+    "max_bytes": 13,
+    "jp": "このマークの あるナカマは",
+    "en": "Marked demon"
+  },
+  {
+    "offset": "0x0C9E62",
+    "max_bytes": 6,
+    "jp": "<D3>ブロックで",
+    "en": "can"
+  },
+  {
+    "offset": "0x0C9E6A",
+    "max_bytes": 11,
+    "jp": " ひこうになることが<D4>",
+    "en": "block as a"
+  },
+  {
+    "offset": "0x0C9E77",
+    "max_bytes": 5,
+    "jp": " できる<D4>",
+    "en": "Flyer"
+  },
+  {
+    "offset": "0x0C9E8E",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C9E96",
+    "max_bytes": 11,
+    "jp": "サマナーにつくマークで",
+    "en": "Smner mark:"
+  },
+  {
+    "offset": "0x0C9EA3",
+    "max_bytes": 13,
+    "jp": "<D3>アイテムを つかえない<D4>",
+    "en": "\"No Items!\""
+  },
+  {
+    "offset": "0x0C9EB3",
+    "max_bytes": 12,
+    "jp": "という アイテムふうじの",
+    "en": "- Item Seal"
+  },
+  {
+    "offset": "0x0C9EC1",
+    "max_bytes": 4,
+    "jp": "こうかが",
+    "en": "is"
+  },
+  {
+    "offset": "0x0C9EC7",
+    "max_bytes": 10,
+    "jp": "かけられているという",
+    "en": "active"
+  },
+  {
+    "offset": "0x0C9ED3",
+    "max_bytes": 6,
+    "jp": "いみ なんだ",
+    "en": "now."
+  },
+  {
+    "offset": "0x0C9EE7",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C9EEF",
+    "max_bytes": 11,
+    "jp": "サマナーにつくマークで",
+    "en": "Smner mark:"
+  },
+  {
+    "offset": "0x0C9EFC",
+    "max_bytes": 11,
+    "jp": "<D3>アイテムを つかうと",
+    "en": "using Items"
+  },
+  {
+    "offset": "0x0C9F09",
+    "max_bytes": 5,
+    "jp": "ダメージ<D4>",
+    "en": "hurts"
+  },
+  {
+    "offset": "0x0C9F20",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C9F28",
+    "max_bytes": 11,
+    "jp": "サマナーにつくマークで",
+    "en": "Smner mark:"
+  },
+  {
+    "offset": "0x0C9F35",
+    "max_bytes": 10,
+    "jp": "<D3>かいふくすることが",
+    "en": "you can't"
+  },
+  {
+    "offset": "0x0C9F41",
+    "max_bytes": 6,
+    "jp": " できない<D4>",
+    "en": "heal."
+  },
+  {
+    "offset": "0x0C9F59",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C9F61",
+    "max_bytes": 11,
+    "jp": "サマナーにつくマークで",
+    "en": "Smner mark:"
+  },
+  {
+    "offset": "0x0C9F6E",
+    "max_bytes": 12,
+    "jp": "<D3>ディスカードフェイズで",
+    "en": "in Discard,"
+  },
+  {
+    "offset": "0x0C9F7C",
+    "max_bytes": 13,
+    "jp": " てふだを 3まいにする<D4>",
+    "en": "set hand to 3"
+  },
+  {
+    "offset": "0x0C9F9B",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C9FA3",
+    "max_bytes": 11,
+    "jp": "サマナーにつくマークで",
+    "en": "Smner mark:"
+  },
+  {
+    "offset": "0x0C9FB0",
+    "max_bytes": 11,
+    "jp": "<D3>マグネタイトは4マグ",
+    "en": "only 4 MAG"
+  },
+  {
+    "offset": "0x0C9FBD",
+    "max_bytes": 10,
+    "jp": " しか でてこない<D4>",
+    "en": "comes out."
+  },
+  {
+    "offset": "0x0C9FD9",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0C9FE1",
+    "max_bytes": 11,
+    "jp": "サマナーにつくマークで",
+    "en": "Smner mark:"
+  },
+  {
+    "offset": "0x0C9FEE",
+    "max_bytes": 11,
+    "jp": "<D3>マグネタイトは7マグ",
+    "en": "only 7 MAG"
+  },
+  {
+    "offset": "0x0C9FFB",
+    "max_bytes": 10,
+    "jp": " しか でてこない<D4>",
+    "en": "comes out."
+  },
+  {
+    "offset": "0x0CA017",
+    "max_bytes": 6,
+    "jp": "このマークは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0CA01F",
+    "max_bytes": 11,
+    "jp": "サマナーにつくマークで",
+    "en": "Smner mark:"
+  },
+  {
+    "offset": "0x0CA02C",
+    "max_bytes": 10,
+    "jp": "<D3>すべてのダメージを",
+    "en": "\"cuts all"
+  },
+  {
+    "offset": "0x0CA038",
+    "max_bytes": 11,
+    "jp": " すこしだけ ふせぐ<D4>",
+    "en": "dmg a bit\""
+  },
+  {
+    "offset": "0x0CA055",
+    "max_bytes": 8,
+    "jp": "という こうかが",
+    "en": "- effect"
+  },
+  {
+    "offset": "0x0CA05F",
+    "max_bytes": 10,
+    "jp": "かけられているという",
+    "en": "is active"
+  },
+  {
+    "offset": "0x0CA06B",
+    "max_bytes": 6,
+    "jp": "いみ なんだ",
+    "en": "now."
+  },
+  {
+    "offset": "0x0CA0BD",
+    "max_bytes": 10,
+    "jp": "サマナービデオその3",
+    "en": "Sum. Vid 3"
+  },
+  {
+    "offset": "0x0CA0D5",
+    "max_bytes": 9,
+    "jp": "コストっていうのは",
+    "en": "\"Cost\" is"
+  },
+  {
+    "offset": "0x0CA0E0",
+    "max_bytes": 10,
+    "jp": "SPを つかうために",
+    "en": "the action"
+  },
+  {
+    "offset": "0x0CA0EC",
+    "max_bytes": 11,
+    "jp": "ひつような こうどうの",
+    "en": "needed for"
+  },
+  {
+    "offset": "0x0CA0F9",
+    "max_bytes": 3,
+    "jp": "ことだ",
+    "en": "SP."
+  },
+  {
+    "offset": "0x0CA0FF",
+    "max_bytes": 4,
+    "jp": "たとえば",
+    "en": "Say,"
+  },
+  {
+    "offset": "0x0CA105",
+    "max_bytes": 11,
+    "jp": "<D3>アギ<D4>に ひつような",
+    "en": "for \"Agi\","
+  },
+  {
+    "offset": "0x0CA112",
+    "max_bytes": 9,
+    "jp": "コストは・・・・・",
+    "en": "cost is.."
+  },
+  {
+    "offset": "0x0CA11E",
+    "max_bytes": 4,
+    "jp": "<D3>アギ<D4>",
+    "en": "Agi"
+  },
+  {
+    "offset": "0x0CA124",
+    "max_bytes": 7,
+    "jp": "  タップする",
+    "en": "  Tap"
+  },
+  {
+    "offset": "0x0CA135",
+    "max_bytes": 6,
+    "jp": "と なるんだ",
+    "en": "it is."
+  },
+  {
+    "offset": "0x0CA13E",
+    "max_bytes": 7,
+    "jp": "SPによっては",
+    "en": "Some SP"
+  },
+  {
+    "offset": "0x0CA147",
+    "max_bytes": 8,
+    "jp": "<D3>ヨミおくり<D4>と",
+    "en": "have a"
+  },
+  {
+    "offset": "0x0CA151",
+    "max_bytes": 10,
+    "jp": "いうコストもあるんだ",
+    "en": "Yomi cost."
+  },
+  {
+    "offset": "0x0CA15E",
+    "max_bytes": 8,
+    "jp": "これは つかうと",
+    "en": "It's a"
+  },
+  {
+    "offset": "0x0CA168",
+    "max_bytes": 11,
+    "jp": "<D3>ヨミにいく<D4> つまり",
+    "en": "\"to Yomi\""
+  },
+  {
+    "offset": "0x0CA175",
+    "max_bytes": 12,
+    "jp": "ばから いなくなるという",
+    "en": "leave-field"
+  },
+  {
+    "offset": "0x0CA183",
+    "max_bytes": 6,
+    "jp": "コストなんだ",
+    "en": "cost."
+  },
+  {
+    "offset": "0x0CA18C",
+    "max_bytes": 4,
+    "jp": "マークは",
+    "en": "Mark"
+  },
+  {
+    "offset": "0x0CA1DF",
+    "max_bytes": 3,
+    "jp": "これだ",
+    "en": "is:"
+  },
+  {
+    "offset": "0x0CA1E5",
+    "max_bytes": 9,
+    "jp": "ナカマが いのちと",
+    "en": "A demon"
+  },
+  {
+    "offset": "0x0CA1F0",
+    "max_bytes": 12,
+    "jp": "ひきかえに つかうことが",
+    "en": "trades life"
+  },
+  {
+    "offset": "0x0CA1FE",
+    "max_bytes": 13,
+    "jp": "できるSP とかんがえると",
+    "en": "to use this"
+  },
+  {
+    "offset": "0x0CA20D",
+    "max_bytes": 8,
+    "jp": "わかりやすいかな",
+    "en": "SP, ok?"
+  },
+  {
+    "offset": "0x0CA218",
+    "max_bytes": 10,
+    "jp": "このマークのSPには",
+    "en": "Marked SP,"
+  }
+]

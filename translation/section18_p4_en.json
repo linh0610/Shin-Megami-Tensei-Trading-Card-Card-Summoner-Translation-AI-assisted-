@@ -1,0 +1,128 @@
+[
+  {
+    "offset": "0x0D696E",
+    "max_bytes": 5,
+    "jp": " 2まーい",
+    "en": " 2!"
+  },
+  {
+    "offset": "0x0D697D",
+    "max_bytes": 5,
+    "jp": " 3まーい",
+    "en": " 3!"
+  },
+  {
+    "offset": "0x0D698C",
+    "max_bytes": 5,
+    "jp": " 4まーい",
+    "en": " 4!"
+  },
+  {
+    "offset": "0x0D6993",
+    "max_bytes": 11,
+    "jp": "がんばって くださーい",
+    "en": "Good luck!"
+  },
+  {
+    "offset": "0x0D69B8",
+    "max_bytes": 4,
+    "jp": "<PLAYER>さんは",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0D69BE",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "got all"
+  },
+  {
+    "offset": "0x0D69C7",
+    "max_bytes": 7,
+    "jp": "あつめまーした",
+    "en": "Mitama!"
+  },
+  {
+    "offset": "0x0D69DC",
+    "max_bytes": 5,
+    "jp": "そーいえば",
+    "en": "Also,"
+  },
+  {
+    "offset": "0x0D69E3",
+    "max_bytes": 6,
+    "jp": "タクヤくんが",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0D69EB",
+    "max_bytes": 10,
+    "jp": "ロビーで まってると",
+    "en": "waits in"
+  },
+  {
+    "offset": "0x0D69F7",
+    "max_bytes": 7,
+    "jp": "いってましたー",
+    "en": "lobby!"
+  },
+  {
+    "offset": "0x0D6A19",
+    "max_bytes": 9,
+    "jp": "すべての とびらが",
+    "en": "Doors are"
+  },
+  {
+    "offset": "0x0D6A24",
+    "max_bytes": 6,
+    "jp": "あきませーん",
+    "en": "stuck!"
+  },
+  {
+    "offset": "0x0D6A2D",
+    "max_bytes": 8,
+    "jp": "みててくださーい",
+    "en": "Watch me"
+  },
+  {
+    "offset": "0x0D6AB1",
+    "max_bytes": 4,
+    "jp": "ぜんぜん",
+    "en": "Zero"
+  },
+  {
+    "offset": "0x0D6AB7",
+    "max_bytes": 5,
+    "jp": "ダメでーす",
+    "en": "luck!"
+  },
+  {
+    "offset": "0x0D6AD7",
+    "max_bytes": 9,
+    "jp": "さっそく バトルを",
+    "en": "Battles"
+  },
+  {
+    "offset": "0x0D6AE2",
+    "max_bytes": 7,
+    "jp": "はじめまーした",
+    "en": "began!"
+  },
+  {
+    "offset": "0x0D6AEC",
+    "max_bytes": 5,
+    "jp": "<PLAYER>さんもー",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D6AF3",
+    "max_bytes": 6,
+    "jp": "たのしーんで",
+    "en": "have"
+  },
+  {
+    "offset": "0x0D6AFB",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "fun!"
+  }
+]

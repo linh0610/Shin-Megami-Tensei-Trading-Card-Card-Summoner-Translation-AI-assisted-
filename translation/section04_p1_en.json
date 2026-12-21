@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0BA490",
+    "max_bytes": 4,
+    "jp": "なんだ!",
+    "en": "Wha!"
+  },
+  {
+    "offset": "0x0BA496",
+    "max_bytes": 9,
+    "jp": "このくらいそらは!",
+    "en": "Dark sky!"
+  },
+  {
+    "offset": "0x0BA4EC",
+    "max_bytes": 7,
+    "jp": "とりが 1わも",
+    "en": "No bird"
+  },
+  {
+    "offset": "0x0BA4F5",
+    "max_bytes": 7,
+    "jp": "いないわ・・・",
+    "en": "here..."
+  },
+  {
+    "offset": "0x0BA532",
+    "max_bytes": 7,
+    "jp": "これはいったい",
+    "en": "What is"
+  },
+  {
+    "offset": "0x0BA53B",
+    "max_bytes": 11,
+    "jp": "どういうことなんです!",
+    "en": "going on?!"
+  },
+  {
+    "offset": "0x0BA54C",
+    "max_bytes": 4,
+    "jp": "どうやら",
+    "en": "This"
+  },
+  {
+    "offset": "0x0BA552",
+    "max_bytes": 8,
+    "jp": "このアカデミーは",
+    "en": "academy"
+  },
+  {
+    "offset": "0x0BA55C",
+    "max_bytes": 11,
+    "jp": "<D3>いじげんくうかん<D4>に",
+    "en": "got pulled"
+  },
+  {
+    "offset": "0x0BA569",
+    "max_bytes": 12,
+    "jp": "ひきずり こまれたようね",
+    "en": "to alt realm"
+  },
+  {
+    "offset": "0x0BA58B",
+    "max_bytes": 12,
+    "jp": "<D3>いじげんくうかん<D4>?!",
+    "en": "Alt realm?!"
+  },
+  {
+    "offset": "0x0BA599",
+    "max_bytes": 10,
+    "jp": "なんで そんなことに",
+    "en": "How could"
+  },
+  {
+    "offset": "0x0BA5A5",
+    "max_bytes": 8,
+    "jp": "なっちゃうのよ!",
+    "en": "this be!"
+  },
+  {
+    "offset": "0x0BA5CA",
+    "max_bytes": 9,
+    "jp": "・・・・・・・・・",
+    "en": "........."
+  },
+  {
+    "offset": "0x0BA5D5",
+    "max_bytes": 10,
+    "jp": "・・・・ま まさか!",
+    "en": "...No way!"
+  },
+  {
+    "offset": "0x0BA5E2",
+    "max_bytes": 9,
+    "jp": "まさか ほんとうの",
+    "en": "Is this a"
+  },
+  {
+    "offset": "0x0BA5ED",
+    "max_bytes": 11,
+    "jp": "アクマのしわざか・・・",
+    "en": "demon's..."
+  },
+  {
+    "offset": "0x0BA60D",
+    "max_bytes": 9,
+    "jp": "そう そのとおりよ",
+    "en": "Exactly."
+  },
+  {
+    "offset": "0x0BA618",
+    "max_bytes": 11,
+    "jp": "これは アクマのしわざ",
+    "en": "It's demons"
+  },
+  {
+    "offset": "0x0BA626",
+    "max_bytes": 12,
+    "jp": "アクマが アームコンプの",
+    "en": "If ArmCOMP"
+  },
+  {
+    "offset": "0x0BA634",
+    "max_bytes": 7,
+    "jp": "マグネタイトに",
+    "en": "MAG"
+  },
+  {
+    "offset": "0x0BA63D",
+    "max_bytes": 9,
+    "jp": "ひきよせられたなら",
+    "en": "drew them"
+  },
+  {
+    "offset": "0x0BA648",
+    "max_bytes": 10,
+    "jp": "わからなくも ないわ",
+    "en": "I see why."
+  },
+  {
+    "offset": "0x0BA658",
+    "max_bytes": 6,
+    "jp": "わたしたちは",
+    "en": "What"
+  },
+  {
+    "offset": "0x0BA660",
+    "max_bytes": 9,
+    "jp": "どうすればいいの?",
+    "en": "do we do?"
+  },
+  {
+    "offset": "0x0BA66F",
+    "max_bytes": 12,
+    "jp": "あなたたちも うわさには",
+    "en": "You've heard"
+  },
+  {
+    "offset": "0x0BA67D",
+    "max_bytes": 12,
+    "jp": "きいていたと おもうけど",
+    "en": "the rumors,"
+  },
+  {
+    "offset": "0x0BA68C",
+    "max_bytes": 10,
+    "jp": "みんなが もっている",
+    "en": "ArmCOMPs"
+  },
+  {
+    "offset": "0x0BA698",
+    "max_bytes": 8,
+    "jp": "アームコンプには",
+    "en": "all hold"
+  },
+  {
+    "offset": "0x0BA6A2",
+    "max_bytes": 8,
+    "jp": "デビルサマナーの",
+    "en": "Summoner"
+  },
+  {
+    "offset": "0x0BA6AC",
+    "max_bytes": 8,
+    "jp": "ちからも あるの",
+    "en": "power."
+  },
+  {
+    "offset": "0x0BA6B7",
+    "max_bytes": 12,
+    "jp": "カードバトルをすることで",
+    "en": "Card battles"
+  },
+  {
+    "offset": "0x0BA6C5",
+    "max_bytes": 4,
+    "jp": "アクマを",
+    "en": "can"
+  },
+  {
+    "offset": "0x0BA6CB",
+    "max_bytes": 6,
+    "jp": "たおすことが",
+    "en": "defeat"
+  },
+  {
+    "offset": "0x0BA6D3",
+    "max_bytes": 5,
+    "jp": "できるわ!",
+    "en": "them!"
+  },
+  {
+    "offset": "0x0BA6DE",
+    "max_bytes": 7,
+    "jp": "カードバトルで",
+    "en": "Cards"
+  },
+  {
+    "offset": "0x0BA6E7",
+    "max_bytes": 10,
+    "jp": "アクマを たおせる?",
+    "en": "beat them?"
+  },
+  {
+    "offset": "0x0BA6F4",
+    "max_bytes": 10,
+    "jp": "じゃあ アクマだって",
+    "en": "Then I'm"
+  },
+  {
+    "offset": "0x0BA700",
+    "max_bytes": 4,
+    "jp": "ぜんぜん",
+    "en": "not"
+  },
+  {
+    "offset": "0x0BA706",
+    "max_bytes": 6,
+    "jp": "こわくないぜ",
+    "en": "scared"
+  },
+  {
+    "offset": "0x0BA712",
+    "max_bytes": 9,
+    "jp": "アカデミーのなかに",
+    "en": "Inside is"
+  },
+  {
+    "offset": "0x0BA71D",
+    "max_bytes": 11,
+    "jp": "このじけんを おこした",
+    "en": "the demon"
+  },
+  {
+    "offset": "0x0BA72A",
+    "max_bytes": 10,
+    "jp": "アクマが いるはず!",
+    "en": "behind it!"
+  },
+  {
+    "offset": "0x0BA737",
+    "max_bytes": 11,
+    "jp": "てわけして さがすのよ",
+    "en": "Split up!"
+  },
+  {
+    "offset": "0x0BA745",
+    "max_bytes": 4,
+    "jp": "わたしは",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0BA74B",
+    "max_bytes": 5,
+    "jp": "もうすこし",
+    "en": "check"
+  },
+  {
+    "offset": "0x0BA752",
+    "max_bytes": 7,
+    "jp": "しらべてみるわ",
+    "en": "around."
+  },
+  {
+    "offset": "0x0BA75C",
+    "max_bytes": 7,
+    "jp": "アクマたいじは",
+    "en": "I leave"
+  },
+  {
+    "offset": "0x0BA765",
+    "max_bytes": 5,
+    "jp": "タクヤくん",
+    "en": "Taku"
+  },
+  {
+    "offset": "0x0BA76C",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんに",
+    "en": "& <PLAYER>"
+  },
+  {
+    "offset": "0x0BA772",
+    "max_bytes": 6,
+    "jp": "まかせたわよ",
+    "en": "to it!"
+  },
+  {
+    "offset": "0x0BA77B",
+    "max_bytes": 6,
+    "jp": "あなたたちの",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0BA783",
+    "max_bytes": 7,
+    "jp": "アームコンプを",
+    "en": "tune"
+  },
+  {
+    "offset": "0x0BA78C",
+    "max_bytes": 12,
+    "jp": "チューンUP しておくわ",
+    "en": "your ArmCOMP"
+  },
+  {
+    "offset": "0x0BA7C0",
+    "max_bytes": 8,
+    "jp": "(アームコンプが",
+    "en": "(ArmCOMP"
+  },
+  {
+    "offset": "0x0BA7CA",
+    "max_bytes": 11,
+    "jp": " パワーアップした!)",
+    "en": " upgraded!)"
+  },
+  {
+    "offset": "0x0BA7F1",
+    "max_bytes": 3,
+    "jp": "これで",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0BA803",
+    "max_bytes": 4,
+    "jp": "なったわ",
+    "en": "set!"
+  },
+  {
+    "offset": "0x0BA80A",
+    "max_bytes": 6,
+    "jp": "だいじょうぶ",
+    "en": "Okay,"
+  },
+  {
+    "offset": "0x0BA812",
+    "max_bytes": 7,
+    "jp": "あなたたちなら",
+    "en": "you two"
+  },
+  {
+    "offset": "0x0BA81B",
+    "max_bytes": 8,
+    "jp": "やれるわ・・・・",
+    "en": "can win."
+  },
+  {
+    "offset": "0x0BA87A",
+    "max_bytes": 2,
+    "jp": "よし",
+    "en": "Ok"
+  },
+  {
+    "offset": "0x0BA87E",
+    "max_bytes": 5,
+    "jp": "とりあえず",
+    "en": "Let's"
+  },
+  {
+    "offset": "0x0BA885",
+    "max_bytes": 9,
+    "jp": "2Fへいってみるぜ",
+    "en": "go to 2F!"
+  },
+  {
+    "offset": "0x0BA8D6",
+    "max_bytes": 9,
+    "jp": "な なんなんだ!?",
+    "en": "W-What?!"
+  },
+  {
+    "offset": "0x0BA8FB",
+    "max_bytes": 10,
+    "jp": "みえない けっかいが",
+    "en": "An unseen"
+  },
+  {
+    "offset": "0x0BA907",
+    "max_bytes": 5,
+    "jp": "あるみたい",
+    "en": "seal"
+  },
+  {
+    "offset": "0x0BA90E",
+    "max_bytes": 12,
+    "jp": "かいだんは つかえないわ",
+    "en": "blocks steps"
+  },
+  {
+    "offset": "0x0BA925",
+    "max_bytes": 4,
+    "jp": "くそっ!",
+    "en": "Tch!"
+  },
+  {
+    "offset": "0x0BA936",
+    "max_bytes": 7,
+    "jp": "いくほうほうを",
+    "en": "a way"
+  },
+  {
+    "offset": "0x0BA93F",
+    "max_bytes": 8,
+    "jp": "かんがえてみるぜ",
+    "en": "to go!"
+  },
+  {
+    "offset": "0x0BA96C",
+    "max_bytes": 4,
+    "jp": "わたしは",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0BA972",
+    "max_bytes": 7,
+    "jp": "レイカコーチと",
+    "en": "be with"
+  },
+  {
+    "offset": "0x0BA97B",
+    "max_bytes": 8,
+    "jp": "いっしょにいるわ",
+    "en": "Reika."
+  },
+  {
+    "offset": "0x0BAA58",
+    "max_bytes": 9,
+    "jp": "みえないけっかいが",
+    "en": "A hidden"
+  },
+  {
+    "offset": "0x0BAA63",
+    "max_bytes": 5,
+    "jp": "あるみたい",
+    "en": "seal"
+  },
+  {
+    "offset": "0x0BAA6A",
+    "max_bytes": 12,
+    "jp": "かいだんは つかえないわ",
+    "en": "blocks steps"
+  },
+  {
+    "offset": "0x0BAAB6",
+    "max_bytes": 7,
+    "jp": "フロストたちは",
+    "en": "Frosts"
+  },
+  {
+    "offset": "0x0BAABF",
+    "max_bytes": 9,
+    "jp": "けっかいを けして",
+    "en": "broke the"
+  },
+  {
+    "offset": "0x0BAACA",
+    "max_bytes": 10,
+    "jp": "3Fへ いったようね",
+    "en": "seal to 3F"
+  },
+  {
+    "offset": "0x0BAAD7",
+    "max_bytes": 9,
+    "jp": "これからは もっと",
+    "en": "Stronger"
+  },
+  {
+    "offset": "0x0BAAE2",
+    "max_bytes": 12,
+    "jp": "つよいアクマが でてくる",
+    "en": "demons wait"
+  },
+  {
+    "offset": "0x0BAAF0",
+    "max_bytes": 3,
+    "jp": "はずよ",
+    "en": "on."
+  },
+  {
+    "offset": "0x0BAAF6",
+    "max_bytes": 6,
+    "jp": "あなたたちの",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0BAAFE",
+    "max_bytes": 7,
+    "jp": "アームコンプを",
+    "en": "tune"
+  },
+  {
+    "offset": "0x0BAB07",
+    "max_bytes": 9,
+    "jp": "さいだいげん まで",
+    "en": "ArmCOMPs"
+  },
+  {
+    "offset": "0x0BAB12",
+    "max_bytes": 10,
+    "jp": "チューン しておくわ",
+    "en": "to max!"
+  },
+  {
+    "offset": "0x0BAB49",
+    "max_bytes": 8,
+    "jp": "(アームコンプが",
+    "en": "(ArmCOMP"
+  },
+  {
+    "offset": "0x0BAB53",
+    "max_bytes": 11,
+    "jp": " パワーアップした!)",
+    "en": " upgraded!)"
+  },
+  {
+    "offset": "0x0BAB9C",
+    "max_bytes": 4,
+    "jp": "なったわ",
+    "en": "set!"
+  },
+  {
+    "offset": "0x0BABA3",
+    "max_bytes": 5,
+    "jp": "ふたりとも",
+    "en": "You 2"
+  },
+  {
+    "offset": "0x0BABAA",
+    "max_bytes": 10,
+    "jp": "あとは たのんだわよ",
+    "en": "handle it!"
+  },
+  {
+    "offset": "0x0BABBA",
+    "max_bytes": 9,
+    "jp": "まかせて くれよ!",
+    "en": "Trust us!"
+  },
+  {
+    "offset": "0x0BABED",
+    "max_bytes": 8,
+    "jp": "よし オレたちは",
+    "en": "We chase"
+  },
+  {
+    "offset": "0x0BABF7",
+    "max_bytes": 9,
+    "jp": "ジャックフロストを",
+    "en": "J.Frost"
+  },
+  {
+    "offset": "0x0BAC02",
+    "max_bytes": 3,
+    "jp": "おうぞ",
+    "en": "now"
+  },
+  {
+    "offset": "0x0BAC08",
+    "max_bytes": 11,
+    "jp": "よし 3Fへおりよう!",
+    "en": "Down to 3F!"
+  },
+  {
+    "offset": "0x0BACA2",
+    "max_bytes": 6,
+    "jp": "どうしたの?",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0BACAA",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0BACAF",
+    "max_bytes": 7,
+    "jp": "ボーっと して",
+    "en": "dazed?"
+  },
+  {
+    "offset": "0x0BACB9",
+    "max_bytes": 6,
+    "jp": "そっか・・・",
+    "en": "I see."
+  },
+  {
+    "offset": "0x0BACC1",
+    "max_bytes": 9,
+    "jp": "きのうまでの こと",
+    "en": "Thinking"
+  },
+  {
+    "offset": "0x0BACCC",
+    "max_bytes": 9,
+    "jp": "かんがえていたのね",
+    "en": "of past?"
+  },
+  {
+    "offset": "0x0BACD8",
+    "max_bytes": 5,
+    "jp": "こうやって",
+    "en": "With"
+  },
+  {
+    "offset": "0x0BACDF",
+    "max_bytes": 7,
+    "jp": "あおい そらが",
+    "en": "a blue"
+  },
+  {
+    "offset": "0x0BACE8",
+    "max_bytes": 6,
+    "jp": "みられるって",
+    "en": "sky,"
+  },
+  {
+    "offset": "0x0BACF0",
+    "max_bytes": 9,
+    "jp": "きもちが いいわね",
+    "en": "it's nice"
+  },
+  {
+    "offset": "0x0BACFC",
+    "max_bytes": 4,
+    "jp": "そうだ!",
+    "en": "Oh!"
+  },
+  {
+    "offset": "0x0BAD02",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0BAD07",
+    "max_bytes": 9,
+    "jp": "スペクターさん に",
+    "en": "Specter,"
+  },
+  {
+    "offset": "0x0BAD12",
+    "max_bytes": 7,
+    "jp": "あいにいった?",
+    "en": "visit?"
+  },
+  {
+    "offset": "0x0BAD1C",
+    "max_bytes": 7,
+    "jp": "そう まだなの",
+    "en": "Not yet"
+  },
+  {
+    "offset": "0x0BAD25",
+    "max_bytes": 10,
+    "jp": "あとで いってきなよ",
+    "en": "Go later!"
+  },
+  {
+    "offset": "0x0BAD32",
+    "max_bytes": 8,
+    "jp": "タクヤくん がね",
+    "en": "Takuya's"
+  },
+  {
+    "offset": "0x0BAD3C",
+    "max_bytes": 5,
+    "jp": "こんどこそ",
+    "en": "eager"
+  },
+  {
+    "offset": "0x0BAD43",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん と",
+    "en": "vs <PLAYER>"
+  },
+  {
+    "offset": "0x0BAD4A",
+    "max_bytes": 11,
+    "jp": "けっちゃく つけるって",
+    "en": "to settle"
+  },
+  {
+    "offset": "0x0BAD58",
+    "max_bytes": 9,
+    "jp": "はりきって いたわ",
+    "en": "it now!"
+  },
+  {
+    "offset": "0x0BAD64",
+    "max_bytes": 3,
+    "jp": "みんな",
+    "en": "All"
+  },
+  {
+    "offset": "0x0BAD69",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん に",
+    "en": "want"
+  },
+  {
+    "offset": "0x0BAD70",
+    "max_bytes": 9,
+    "jp": "あいたがってるわよ",
+    "en": "to see <PLAYER>."
+  },
+  {
+    "offset": "0x0BAD7B",
+    "max_bytes": 12,
+    "jp": "あいさつ してきなさいよ",
+    "en": "Go say hi!"
+  },
+  {
+    "offset": "0x0BAEB5",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0BAEBA",
+    "max_bytes": 8,
+    "jp": "スペクターさんに",
+    "en": "Specter,"
+  },
+  {
+    "offset": "0x0BAEC4",
+    "max_bytes": 7,
+    "jp": "あいにいった?",
+    "en": "visit?"
+  },
+  {
+    "offset": "0x0BAED6",
+    "max_bytes": 7,
+    "jp": "そう まだなの",
+    "en": "Not yet"
+  },
+  {
+    "offset": "0x0BAEDF",
+    "max_bytes": 10,
+    "jp": "あとで いってきなよ",
+    "en": "Go later!"
+  },
+  {
+    "offset": "0x0BAEF4",
+    "max_bytes": 7,
+    "jp": "そう あったの",
+    "en": "Met him"
+  },
+  {
+    "offset": "0x0BAEFD",
+    "max_bytes": 9,
+    "jp": "スペクターさんって",
+    "en": "Who is"
+  },
+  {
+    "offset": "0x0BAF08",
+    "max_bytes": 11,
+    "jp": "なにものなの かしらね",
+    "en": "Specter?"
+  },
+  {
+    "offset": "0x0BAF16",
+    "max_bytes": 7,
+    "jp": "タクヤくんがね",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0BAF1F",
+    "max_bytes": 9,
+    "jp": "こんどこそ<PLAYER>くんと",
+    "en": "wants <PLAYER>"
+  },
+  {
+    "offset": "0x0BAF2A",
+    "max_bytes": 10,
+    "jp": "けっちゃくつけるって",
+    "en": "to settle"
+  },
+  {
+    "offset": "0x0BAF36",
+    "max_bytes": 8,
+    "jp": "はりきっていたわ",
+    "en": "fired up"
+  },
+  {
+    "offset": "0x0BAF60",
+    "max_bytes": 11,
+    "jp": "ここで バトルしない?",
+    "en": "Duel here?"
+  },
+  {
+    "offset": "0x0BAF6D",
+    "max_bytes": 9,
+    "jp": "きもちが いいわよ",
+    "en": "It's nice"
+  },
+  {
+    "offset": "0x0BAF7C",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0BAF84",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0BAFAE",
+    "max_bytes": 3,
+    "jp": "そうね",
+    "en": "Ok."
+  },
+  {
+    "offset": "0x0BAFB3",
+    "max_bytes": 8,
+    "jp": "せっかく そとに",
+    "en": "We're"
+  },
+  {
+    "offset": "0x0BAFBD",
+    "max_bytes": 6,
+    "jp": "いるんだから",
+    "en": "out so"
+  },
+  {
+    "offset": "0x0BAFC5",
+    "max_bytes": 6,
+    "jp": "ゆっくりしよ",
+    "en": "relax."
+  },
+  {
+    "offset": "0x0BAFF3",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0BB000",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0BB02C",
+    "max_bytes": 8,
+    "jp": "じゃあ いくわよ",
+    "en": "Let's go"
+  },
+  {
+    "offset": "0x0BB0A7",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0BB0AC",
+    "max_bytes": 5,
+    "jp": "つよいわね",
+    "en": "good!"
+  },
+  {
+    "offset": "0x0BB0B4",
+    "max_bytes": 9,
+    "jp": "わたしの カードを",
+    "en": "Take my"
+  },
+  {
+    "offset": "0x0BB0BF",
+    "max_bytes": 8,
+    "jp": "1まい あげるわ",
+    "en": "1 card!"
+  },
+  {
+    "offset": "0x0BB0D6",
+    "max_bytes": 6,
+    "jp": "<D3>ダイアナ<D4>",
+    "en": "Diana"
+  }
+]

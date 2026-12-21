@@ -1,0 +1,326 @@
+[
+  {
+    "offset": "0x0D403C",
+    "max_bytes": 10,
+    "jp": "コレイジョウハ・・・",
+    "en": "Can't give"
+  },
+  {
+    "offset": "0x0D4048",
+    "max_bytes": 7,
+    "jp": "ダセマセン・・",
+    "en": "more..."
+  },
+  {
+    "offset": "0x0D4051",
+    "max_bytes": 8,
+    "jp": "スマナイナ・・・",
+    "en": "Sorry..."
+  },
+  {
+    "offset": "0x0D405F",
+    "max_bytes": 7,
+    "jp": "マタ バトルガ",
+    "en": "Want to"
+  },
+  {
+    "offset": "0x0D4068",
+    "max_bytes": 8,
+    "jp": "シタケレバ・・・",
+    "en": "duel..."
+  },
+  {
+    "offset": "0x0D4072",
+    "max_bytes": 10,
+    "jp": "ヨンデネ・・・・・・",
+    "en": "Call me..."
+  },
+  {
+    "offset": "0x0D40F2",
+    "max_bytes": 9,
+    "jp": "レンゾク バトルガ",
+    "en": "ChainDuel"
+  },
+  {
+    "offset": "0x0D413B",
+    "max_bytes": 9,
+    "jp": "レンゾク バトルガ",
+    "en": "ChainDuel"
+  },
+  {
+    "offset": "0x0D415E",
+    "max_bytes": 6,
+    "jp": "カードバトル",
+    "en": "Card"
+  },
+  {
+    "offset": "0x0D4166",
+    "max_bytes": 7,
+    "jp": "シタイデスカ?",
+    "en": "battle?"
+  },
+  {
+    "offset": "0x0D4173",
+    "max_bytes": 6,
+    "jp": " バトルする",
+    "en": " Duel"
+  },
+  {
+    "offset": "0x0D417B",
+    "max_bytes": 7,
+    "jp": " バトルしない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0D4193",
+    "max_bytes": 10,
+    "jp": "レンゾク バトルダゾ",
+    "en": "Chain duel"
+  },
+  {
+    "offset": "0x0D419F",
+    "max_bytes": 11,
+    "jp": "マケルマデ ツヅケルヨ",
+    "en": "Until loss!"
+  },
+  {
+    "offset": "0x0D41CB",
+    "max_bytes": 4,
+    "jp": "イツデモ",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0D41D1",
+    "max_bytes": 10,
+    "jp": "ショウブ シテアゲル",
+    "en": "duel you"
+  },
+  {
+    "offset": "0x0D41DD",
+    "max_bytes": 9,
+    "jp": "カカッテ キナサイ",
+    "en": "anytime!"
+  },
+  {
+    "offset": "0x0D4215",
+    "max_bytes": 11,
+    "jp": "タクヤ・・・シッテル?",
+    "en": "Know Taku?"
+  },
+  {
+    "offset": "0x0D4222",
+    "max_bytes": 10,
+    "jp": "タクヤノ レンショウ",
+    "en": "Takuya's"
+  },
+  {
+    "offset": "0x0D422E",
+    "max_bytes": 11,
+    "jp": "キロク・・・・・・・・",
+    "en": "win record."
+  },
+  {
+    "offset": "0x0D4243",
+    "max_bytes": 10,
+    "jp": "2レンショウ・・・・",
+    "en": "2 wins...."
+  },
+  {
+    "offset": "0x0D426F",
+    "max_bytes": 10,
+    "jp": "4レンショウ・・・・",
+    "en": "4 wins...."
+  },
+  {
+    "offset": "0x0D429B",
+    "max_bytes": 10,
+    "jp": "6レンショウ・・・・",
+    "en": "6 wins...."
+  },
+  {
+    "offset": "0x0D42CD",
+    "max_bytes": 10,
+    "jp": "8レンショウ・・・・",
+    "en": "8 wins...."
+  },
+  {
+    "offset": "0x0D42FA",
+    "max_bytes": 6,
+    "jp": "アナタ ヨリ",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0D4302",
+    "max_bytes": 11,
+    "jp": "タクヤ ツヨイ ツヨイ",
+    "en": "is stronger"
+  },
+  {
+    "offset": "0x0D4318",
+    "max_bytes": 3,
+    "jp": "アナタ",
+    "en": "You"
+  },
+  {
+    "offset": "0x0D431D",
+    "max_bytes": 10,
+    "jp": "ツヨイ ツヨイ・・・",
+    "en": "are strong"
+  },
+  {
+    "offset": "0x0D432D",
+    "max_bytes": 9,
+    "jp": "アナタ レンショウ",
+    "en": "Your win"
+  },
+  {
+    "offset": "0x0D4338",
+    "max_bytes": 10,
+    "jp": "キロク・・・・・・・",
+    "en": "record..."
+  },
+  {
+    "offset": "0x0D44FB",
+    "max_bytes": 8,
+    "jp": "ショウ・・・・・",
+    "en": " win...."
+  },
+  {
+    "offset": "0x0D450D",
+    "max_bytes": 10,
+    "jp": "レンショウ・・・・・",
+    "en": " wins....."
+  },
+  {
+    "offset": "0x0D4527",
+    "max_bytes": 11,
+    "jp": "コレカラモ ガンバレヨ",
+    "en": "Keep it up!"
+  },
+  {
+    "offset": "0x0D4542",
+    "max_bytes": 9,
+    "jp": "30 レンショウヲ",
+    "en": "Aim for"
+  },
+  {
+    "offset": "0x0D454D",
+    "max_bytes": 9,
+    "jp": "メザシテ ガンバレ",
+    "en": "30 wins!"
+  },
+  {
+    "offset": "0x0D4566",
+    "max_bytes": 10,
+    "jp": "レンショウ・・・・・",
+    "en": " wins....."
+  },
+  {
+    "offset": "0x0D4572",
+    "max_bytes": 9,
+    "jp": "スゴイヨ ホントニ",
+    "en": "Amazing!"
+  },
+  {
+    "offset": "0x0D457D",
+    "max_bytes": 4,
+    "jp": "スゴイヨ",
+    "en": "Wow!"
+  },
+  {
+    "offset": "0x0D4591",
+    "max_bytes": 10,
+    "jp": "<D3>30<D4> レンショウ",
+    "en": "Over 30"
+  },
+  {
+    "offset": "0x0D459D",
+    "max_bytes": 8,
+    "jp": "イジョウ・・・・",
+    "en": "wins...."
+  },
+  {
+    "offset": "0x0D45A7",
+    "max_bytes": 11,
+    "jp": "ココマデ ヤレルヒトガ",
+    "en": "Someone got"
+  },
+  {
+    "offset": "0x0D45B4",
+    "max_bytes": 7,
+    "jp": "イルナンテ!!",
+    "en": "so far!"
+  },
+  {
+    "offset": "0x0D45C5",
+    "max_bytes": 13,
+    "jp": "<D3>50<D4> レンショウ・・・",
+    "en": "50 wins..."
+  },
+  {
+    "offset": "0x0D45D4",
+    "max_bytes": 7,
+    "jp": "シンジラレナイ",
+    "en": "Unreal!"
+  },
+  {
+    "offset": "0x0D45DD",
+    "max_bytes": 8,
+    "jp": "アンタ ツヨスギ",
+    "en": "Too good"
+  },
+  {
+    "offset": "0x0D45F5",
+    "max_bytes": 10,
+    "jp": "<D3>50<D4> レンショウ",
+    "en": "Over 50"
+  },
+  {
+    "offset": "0x0D4601",
+    "max_bytes": 8,
+    "jp": "イジョウ・・・・",
+    "en": "wins...."
+  },
+  {
+    "offset": "0x0D460B",
+    "max_bytes": 10,
+    "jp": "アンタ テンサイダァ",
+    "en": "You genius"
+  },
+  {
+    "offset": "0x0D461F",
+    "max_bytes": 13,
+    "jp": "<D3>100<D4> レンショウ・・",
+    "en": "100 wins..."
+  },
+  {
+    "offset": "0x0D462E",
+    "max_bytes": 8,
+    "jp": "アンタ スゲーヨ",
+    "en": "Awesome!"
+  },
+  {
+    "offset": "0x0D4638",
+    "max_bytes": 6,
+    "jp": "サイコーダヨ",
+    "en": "Best!"
+  },
+  {
+    "offset": "0x0D4648",
+    "max_bytes": 13,
+    "jp": "<D3>101<D4> レンショウ・・",
+    "en": "Over 101"
+  },
+  {
+    "offset": "0x0D4657",
+    "max_bytes": 8,
+    "jp": "イジョウ・・・・",
+    "en": "wins...."
+  },
+  {
+    "offset": "0x0D4661",
+    "max_bytes": 11,
+    "jp": "モウ カッテニシテクレ",
+    "en": "Do whatever"
+  }
+]

@@ -1,0 +1,800 @@
+[
+  {
+    "offset": "0x0D2054",
+    "max_bytes": 12,
+    "jp": "あたえる SPのナカマが",
+    "en": "with dmg SPs"
+  },
+  {
+    "offset": "0x0D2062",
+    "max_bytes": 6,
+    "jp": "おおいんだよ",
+    "en": "abound"
+  },
+  {
+    "offset": "0x0D2080",
+    "max_bytes": 9,
+    "jp": "ライトゾクセイには",
+    "en": "Light has"
+  },
+  {
+    "offset": "0x0D208B",
+    "max_bytes": 9,
+    "jp": "こんなとくちょうが",
+    "en": "a few big"
+  },
+  {
+    "offset": "0x0D2096",
+    "max_bytes": 4,
+    "jp": "あるんだ",
+    "en": "pros"
+  },
+  {
+    "offset": "0x0D209D",
+    "max_bytes": 13,
+    "jp": "とにかく ガッタイナカマが",
+    "en": "Many Fusion"
+  },
+  {
+    "offset": "0x0D20AC",
+    "max_bytes": 5,
+    "jp": "おおいんだ",
+    "en": "cards"
+  },
+  {
+    "offset": "0x0D20B4",
+    "max_bytes": 12,
+    "jp": "アイテムふうじの SPや",
+    "en": "Item-seal SP"
+  },
+  {
+    "offset": "0x0D20C2",
+    "max_bytes": 12,
+    "jp": "カードを ドローするSP",
+    "en": "& card-draw"
+  },
+  {
+    "offset": "0x0D20D0",
+    "max_bytes": 12,
+    "jp": "なんかも たくさんあるよ",
+    "en": "SPs as well!"
+  },
+  {
+    "offset": "0x0D2101",
+    "max_bytes": 9,
+    "jp": "ミタマカードのこと",
+    "en": "New to"
+  },
+  {
+    "offset": "0x0D210C",
+    "max_bytes": 8,
+    "jp": "しらないのかい?",
+    "en": "Mitamas?"
+  },
+  {
+    "offset": "0x0D2117",
+    "max_bytes": 8,
+    "jp": "バトルアリーナに",
+    "en": "Visit"
+  },
+  {
+    "offset": "0x0D2121",
+    "max_bytes": 8,
+    "jp": "いけば わかるよ",
+    "en": "B.Arena"
+  },
+  {
+    "offset": "0x0D212B",
+    "max_bytes": 8,
+    "jp": "いってきてごらん",
+    "en": "to see!"
+  },
+  {
+    "offset": "0x0D213A",
+    "max_bytes": 9,
+    "jp": "ミタマカードかな?",
+    "en": "A Mitama?"
+  },
+  {
+    "offset": "0x0D2145",
+    "max_bytes": 11,
+    "jp": "サトシくんに かったら",
+    "en": "KO Satoshi:"
+  },
+  {
+    "offset": "0x0D2152",
+    "max_bytes": 9,
+    "jp": "ニギミタマカードを",
+    "en": "NigiMitm"
+  },
+  {
+    "offset": "0x0D215D",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "card"
+  },
+  {
+    "offset": "0x0D2164",
+    "max_bytes": 2,
+    "jp": "でも",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0D2168",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんが",
+    "en": "can"
+  },
+  {
+    "offset": "0x0D216E",
+    "max_bytes": 6,
+    "jp": "かてるかなあ",
+    "en": "<PLAYER> win?"
+  },
+  {
+    "offset": "0x0D2196",
+    "max_bytes": 10,
+    "jp": "サトシくんにかったら",
+    "en": "KO Satoshi"
+  },
+  {
+    "offset": "0x0D21A2",
+    "max_bytes": 10,
+    "jp": "ニギミタマをあげるよ",
+    "en": "= NigiMtm!"
+  },
+  {
+    "offset": "0x0D21AF",
+    "max_bytes": 2,
+    "jp": "でも",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0D21B3",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんに",
+    "en": "can"
+  },
+  {
+    "offset": "0x0D21B9",
+    "max_bytes": 6,
+    "jp": "かてるかなぁ",
+    "en": "<PLAYER> win?"
+  },
+  {
+    "offset": "0x0D21D7",
+    "max_bytes": 11,
+    "jp": "サトシくんに かつとは",
+    "en": "KO Satoshi!"
+  },
+  {
+    "offset": "0x0D21E4",
+    "max_bytes": 6,
+    "jp": "すごいですね",
+    "en": "Great!"
+  },
+  {
+    "offset": "0x0D21EC",
+    "max_bytes": 12,
+    "jp": "では ニギミタマカードを",
+    "en": "Take NigiMtm"
+  },
+  {
+    "offset": "0x0D21FA",
+    "max_bytes": 6,
+    "jp": "あげましょう",
+    "en": "card!"
+  },
+  {
+    "offset": "0x0D220A",
+    "max_bytes": 10,
+    "jp": "(ニギミタマカードを",
+    "en": "(Got Nigi"
+  },
+  {
+    "offset": "0x0D2216",
+    "max_bytes": 8,
+    "jp": " てにいれた!)",
+    "en": " Mitm!)"
+  },
+  {
+    "offset": "0x0D2242",
+    "max_bytes": 12,
+    "jp": "でてきたら めんどうでも",
+    "en": "shows, don't"
+  },
+  {
+    "offset": "0x0D2250",
+    "max_bytes": 12,
+    "jp": "きちんと しらべたほうが",
+    "en": "skip reading"
+  },
+  {
+    "offset": "0x0D225E",
+    "max_bytes": 3,
+    "jp": "いいよ",
+    "en": "it!"
+  },
+  {
+    "offset": "0x0D2298",
+    "max_bytes": 6,
+    "jp": "サトシくんは",
+    "en": "Strong"
+  },
+  {
+    "offset": "0x0D22A0",
+    "max_bytes": 4,
+    "jp": "つよいよ",
+    "en": "guy!"
+  },
+  {
+    "offset": "0x0D22A6",
+    "max_bytes": 6,
+    "jp": "かんたんには",
+    "en": "Won't"
+  },
+  {
+    "offset": "0x0D22AE",
+    "max_bytes": 9,
+    "jp": "かてない だろうね",
+    "en": "win easy."
+  },
+  {
+    "offset": "0x0D22BA",
+    "max_bytes": 12,
+    "jp": "サトシくんの デッキには",
+    "en": "Satoshi has"
+  },
+  {
+    "offset": "0x0D22C8",
+    "max_bytes": 11,
+    "jp": "HPの たかいナカマは",
+    "en": "no high-HP"
+  },
+  {
+    "offset": "0x0D22D5",
+    "max_bytes": 7,
+    "jp": "いないはずだよ",
+    "en": "allies."
+  },
+  {
+    "offset": "0x0D22DF",
+    "max_bytes": 8,
+    "jp": "がんばってごらん",
+    "en": "Go win!"
+  },
+  {
+    "offset": "0x0D22FD",
+    "max_bytes": 9,
+    "jp": "ライトゾクセイには",
+    "en": "Light has"
+  },
+  {
+    "offset": "0x0D2308",
+    "max_bytes": 9,
+    "jp": "こんなとくちょうが",
+    "en": "a few big"
+  },
+  {
+    "offset": "0x0D2313",
+    "max_bytes": 4,
+    "jp": "あるんだ",
+    "en": "pros"
+  },
+  {
+    "offset": "0x0D231A",
+    "max_bytes": 13,
+    "jp": "とにかく ガッタイナカマが",
+    "en": "Many Fusion"
+  },
+  {
+    "offset": "0x0D2329",
+    "max_bytes": 5,
+    "jp": "おおいんだ",
+    "en": "cards"
+  },
+  {
+    "offset": "0x0D2331",
+    "max_bytes": 12,
+    "jp": "アイテムふうじの SPや",
+    "en": "Item-seal SP"
+  },
+  {
+    "offset": "0x0D233F",
+    "max_bytes": 12,
+    "jp": "カードを ドローするSP",
+    "en": "& card-draw"
+  },
+  {
+    "offset": "0x0D234D",
+    "max_bytes": 12,
+    "jp": "なんかも たくさんあるよ",
+    "en": "SPs as well!"
+  },
+  {
+    "offset": "0x0D235C",
+    "max_bytes": 8,
+    "jp": "ダークゾクセイの",
+    "en": "For Dark"
+  },
+  {
+    "offset": "0x0D2366",
+    "max_bytes": 6,
+    "jp": "とくちょうは",
+    "en": "traits"
+  },
+  {
+    "offset": "0x0D236E",
+    "max_bytes": 12,
+    "jp": "じぶんで みつけてごらん",
+    "en": "go find out!"
+  },
+  {
+    "offset": "0x0D237D",
+    "max_bytes": 10,
+    "jp": "でも あえていうなら",
+    "en": "Well, many"
+  },
+  {
+    "offset": "0x0D2389",
+    "max_bytes": 9,
+    "jp": "ヨミおくりのSPが",
+    "en": "Yomi-send"
+  },
+  {
+    "offset": "0x0D2394",
+    "max_bytes": 6,
+    "jp": "おおいんだよ",
+    "en": "SPs!"
+  },
+  {
+    "offset": "0x0D23AA",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D23B0",
+    "max_bytes": 7,
+    "jp": "ミタマカードを",
+    "en": "got all"
+  },
+  {
+    "offset": "0x0D23B9",
+    "max_bytes": 10,
+    "jp": "あつめおわったんだね",
+    "en": "Mitamas!"
+  },
+  {
+    "offset": "0x0D23F1",
+    "max_bytes": 12,
+    "jp": "(カードが ロッカーから",
+    "en": "(Card from"
+  },
+  {
+    "offset": "0x0D23FF",
+    "max_bytes": 9,
+    "jp": " でてきた・・・)",
+    "en": " locker.)"
+  },
+  {
+    "offset": "0x0D2444",
+    "max_bytes": 13,
+    "jp": "(カードを ゲットした!)",
+    "en": "(Got a card!)"
+  },
+  {
+    "offset": "0x0D2484",
+    "max_bytes": 8,
+    "jp": "ボクと バトルを",
+    "en": "Want to"
+  },
+  {
+    "offset": "0x0D248E",
+    "max_bytes": 7,
+    "jp": "したいですか?",
+    "en": "battle?"
+  },
+  {
+    "offset": "0x0D249B",
+    "max_bytes": 7,
+    "jp": " バトルしたい",
+    "en": " Battle"
+  },
+  {
+    "offset": "0x0D24A4",
+    "max_bytes": 9,
+    "jp": " バトルしたくない",
+    "en": " Not now"
+  },
+  {
+    "offset": "0x0D24BE",
+    "max_bytes": 6,
+    "jp": "そんなことは",
+    "en": "I just"
+  },
+  {
+    "offset": "0x0D24C6",
+    "max_bytes": 5,
+    "jp": "できません",
+    "en": "can't"
+  },
+  {
+    "offset": "0x0D24CE",
+    "max_bytes": 3,
+    "jp": "ボクが",
+    "en": "If"
+  },
+  {
+    "offset": "0x0D24D3",
+    "max_bytes": 7,
+    "jp": "かってしまうと",
+    "en": "I win,"
+  },
+  {
+    "offset": "0x0D24DC",
+    "max_bytes": 12,
+    "jp": "あなたの かなしいかおを",
+    "en": "I'd see your"
+  },
+  {
+    "offset": "0x0D24EA",
+    "max_bytes": 12,
+    "jp": "みることに なりますから",
+    "en": "sad face."
+  },
+  {
+    "offset": "0x0D250B",
+    "max_bytes": 5,
+    "jp": "そうですか",
+    "en": "I see"
+  },
+  {
+    "offset": "0x0D2512",
+    "max_bytes": 10,
+    "jp": "けんめいな せんたく",
+    "en": "A smart"
+  },
+  {
+    "offset": "0x0D251E",
+    "max_bytes": 3,
+    "jp": "ですね",
+    "en": "bet"
+  },
+  {
+    "offset": "0x0D2530",
+    "max_bytes": 3,
+    "jp": "うでを",
+    "en": "You"
+  },
+  {
+    "offset": "0x0D2535",
+    "max_bytes": 8,
+    "jp": "あげたようですね",
+    "en": "improved"
+  },
+  {
+    "offset": "0x0D253F",
+    "max_bytes": 12,
+    "jp": "じしんが ついたでしょう",
+    "en": "Confident?"
+  },
+  {
+    "offset": "0x0D254E",
+    "max_bytes": 10,
+    "jp": "バトルは しませんよ",
+    "en": "No battle."
+  },
+  {
+    "offset": "0x0D255A",
+    "max_bytes": 8,
+    "jp": "キミの じしんを",
+    "en": "I'd hate"
+  },
+  {
+    "offset": "0x0D2564",
+    "max_bytes": 11,
+    "jp": "こわしたく ないんです",
+    "en": "to ruin it."
+  },
+  {
+    "offset": "0x0D2587",
+    "max_bytes": 7,
+    "jp": "バトルですか?",
+    "en": "Battle?"
+  },
+  {
+    "offset": "0x0D2590",
+    "max_bytes": 8,
+    "jp": "サカモトコーチの",
+    "en": "Sakamoto"
+  },
+  {
+    "offset": "0x0D259A",
+    "max_bytes": 6,
+    "jp": "めいれいなら",
+    "en": "says,"
+  },
+  {
+    "offset": "0x0D25A2",
+    "max_bytes": 7,
+    "jp": "しかたないです",
+    "en": "I must."
+  },
+  {
+    "offset": "0x0D25AC",
+    "max_bytes": 5,
+    "jp": "もしボクが",
+    "en": "If I"
+  },
+  {
+    "offset": "0x0D25B3",
+    "max_bytes": 4,
+    "jp": "かっても",
+    "en": "win,"
+  },
+  {
+    "offset": "0x0D25B9",
+    "max_bytes": 9,
+    "jp": "うらまれないことを",
+    "en": "please no"
+  },
+  {
+    "offset": "0x0D25C4",
+    "max_bytes": 8,
+    "jp": "いのるばかりです",
+    "en": "grudges."
+  },
+  {
+    "offset": "0x0D25DA",
+    "max_bytes": 2,
+    "jp": "また",
+    "en": "A"
+  },
+  {
+    "offset": "0x0D25DE",
+    "max_bytes": 9,
+    "jp": "ボクとバトルするの",
+    "en": "rematch"
+  },
+  {
+    "offset": "0x0D25E9",
+    "max_bytes": 4,
+    "jp": "ですか?",
+    "en": "now?"
+  },
+  {
+    "offset": "0x0D25F0",
+    "max_bytes": 9,
+    "jp": "ああ・・ボクはまた",
+    "en": "Oh.. I'll"
+  },
+  {
+    "offset": "0x0D25FB",
+    "max_bytes": 12,
+    "jp": "あなたの かなしいかおを",
+    "en": "see your sad"
+  },
+  {
+    "offset": "0x0D2609",
+    "max_bytes": 5,
+    "jp": "みなくては",
+    "en": "face"
+  },
+  {
+    "offset": "0x0D2610",
+    "max_bytes": 11,
+    "jp": "いけないなんて・・・・",
+    "en": "again..."
+  },
+  {
+    "offset": "0x0D262C",
+    "max_bytes": 9,
+    "jp": "じゅんびができたら",
+    "en": "If ready,"
+  },
+  {
+    "offset": "0x0D2637",
+    "max_bytes": 6,
+    "jp": "むかいがわに",
+    "en": "sit"
+  },
+  {
+    "offset": "0x0D263F",
+    "max_bytes": 8,
+    "jp": "すわってください",
+    "en": "across."
+  },
+  {
+    "offset": "0x0D2665",
+    "max_bytes": 7,
+    "jp": "まいりましたよ",
+    "en": "I lost."
+  },
+  {
+    "offset": "0x0D266E",
+    "max_bytes": 9,
+    "jp": "さあ おもいっきり",
+    "en": "Go ahead,"
+  },
+  {
+    "offset": "0x0D2679",
+    "max_bytes": 12,
+    "jp": "よろこんだら どうです?",
+    "en": "rejoice now?"
+  },
+  {
+    "offset": "0x0D269D",
+    "max_bytes": 11,
+    "jp": "あっとうてき たいさで",
+    "en": "Winning by"
+  },
+  {
+    "offset": "0x0D26AA",
+    "max_bytes": 6,
+    "jp": "しょうりする",
+    "en": "a huge"
+  },
+  {
+    "offset": "0x0D26B2",
+    "max_bytes": 8,
+    "jp": "これが もっとも",
+    "en": "lead is"
+  },
+  {
+    "offset": "0x0D26BC",
+    "max_bytes": 12,
+    "jp": "うつくしい バトルですね",
+    "en": "pure beauty."
+  },
+  {
+    "offset": "0x0D26EB",
+    "max_bytes": 4,
+    "jp": "わたしと",
+    "en": "Want"
+  },
+  {
+    "offset": "0x0D26F1",
+    "max_bytes": 12,
+    "jp": "バトル したいんでしょ?",
+    "en": "to duel me?"
+  },
+  {
+    "offset": "0x0D2700",
+    "max_bytes": 9,
+    "jp": "なら むかいがわに",
+    "en": "Then sit."
+  },
+  {
+    "offset": "0x0D2728",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D272D",
+    "max_bytes": 8,
+    "jp": "デュエルルームで",
+    "en": "Duel Rm:"
+  },
+  {
+    "offset": "0x0D2737",
+    "max_bytes": 7,
+    "jp": "ドラオマッチが",
+    "en": "Draoh"
+  },
+  {
+    "offset": "0x0D2740",
+    "max_bytes": 7,
+    "jp": "あるんでしょ?",
+    "en": "Match?"
+  },
+  {
+    "offset": "0x0D2774",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D2779",
+    "max_bytes": 10,
+    "jp": "れんぱい してるのね",
+    "en": "in a slump"
+  },
+  {
+    "offset": "0x0D2786",
+    "max_bytes": 6,
+    "jp": "そんなんじゃ",
+    "en": "Girls"
+  },
+  {
+    "offset": "0x0D278E",
+    "max_bytes": 6,
+    "jp": "オンナのコに",
+    "en": "won't"
+  },
+  {
+    "offset": "0x0D2796",
+    "max_bytes": 6,
+    "jp": "もてないわよ",
+    "en": "dig u!"
+  },
+  {
+    "offset": "0x0D27B0",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0D27B5",
+    "max_bytes": 5,
+    "jp": "ゆうしょう",
+    "en": "might"
+  },
+  {
+    "offset": "0x0D27BC",
+    "max_bytes": 7,
+    "jp": "できるかも!?",
+    "en": "win?!"
+  },
+  {
+    "offset": "0x0D27D1",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER> is"
+  },
+  {
+    "offset": "0x0D27D7",
+    "max_bytes": 11,
+    "jp": "やっぱり つよいのねー",
+    "en": "so strong!"
+  },
+  {
+    "offset": "0x0D2801",
+    "max_bytes": 6,
+    "jp": "ゆうしょうは",
+    "en": "No 1st"
+  },
+  {
+    "offset": "0x0D2809",
+    "max_bytes": 6,
+    "jp": "できないけど",
+    "en": "place,"
+  },
+  {
+    "offset": "0x0D2811",
+    "max_bytes": 5,
+    "jp": "さいごまで",
+    "en": "still"
+  },
+  {
+    "offset": "0x0D2839",
+    "max_bytes": 7,
+    "jp": "2000マッカ",
+    "en": "2000 Mc"
+  },
+  {
+    "offset": "0x0D2842",
+    "max_bytes": 5,
+    "jp": "もらったら",
+    "en": "if..."
+  },
+  {
+    "offset": "0x0D2872",
+    "max_bytes": 4,
+    "jp": "ちょっと",
+    "en": "Just"
+  },
+  {
+    "offset": "0x0D2878",
+    "max_bytes": 9,
+    "jp": "つかれた だけだよ",
+    "en": "tired,"
+  },
+  {
+    "offset": "0x0D2883",
+    "max_bytes": 11,
+    "jp": "しんぱい しないでくれ",
+    "en": "don't worry"
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0CC94F",
+    "max_bytes": 10,
+    "jp": "おかねが たりないわ",
+    "en": "not enough"
+  },
+  {
+    "offset": "0x0CC9BD",
+    "max_bytes": 2,
+    "jp": "そう",
+    "en": "Oh"
+  },
+  {
+    "offset": "0x0CC9C1",
+    "max_bytes": 8,
+    "jp": "きが かわったら",
+    "en": "Stop by"
+  },
+  {
+    "offset": "0x0CC9CB",
+    "max_bytes": 7,
+    "jp": "かっていってね",
+    "en": "anytime"
+  },
+  {
+    "offset": "0x0CC9FD",
+    "max_bytes": 7,
+    "jp": "(レアカードは",
+    "en": "(Rares"
+  },
+  {
+    "offset": "0x0CCA06",
+    "max_bytes": 13,
+    "jp": " うりきれみたいだ・・・)",
+    "en": " sold out..)"
+  },
+  {
+    "offset": "0x0CCA21",
+    "max_bytes": 7,
+    "jp": "(レアカードは",
+    "en": "(Rares"
+  },
+  {
+    "offset": "0x0CCA2A",
+    "max_bytes": 11,
+    "jp": " うっていない・・・)",
+    "en": " not sold)"
+  },
+  {
+    "offset": "0x0CCA51",
+    "max_bytes": 10,
+    "jp": "おまえを みていると",
+    "en": "Seeing you"
+  },
+  {
+    "offset": "0x0CCA5D",
+    "max_bytes": 10,
+    "jp": "オレの わかいころを",
+    "en": "reminds me"
+  },
+  {
+    "offset": "0x0CCA69",
+    "max_bytes": 6,
+    "jp": "おもいだすな",
+    "en": "of me."
+  },
+  {
+    "offset": "0x0CCA85",
+    "max_bytes": 7,
+    "jp": "おい おまえに",
+    "en": "Hey, I"
+  },
+  {
+    "offset": "0x0CCA8E",
+    "max_bytes": 10,
+    "jp": "いいカードを やろう",
+    "en": "got a good"
+  },
+  {
+    "offset": "0x0CCA9A",
+    "max_bytes": 9,
+    "jp": "すごく いいものだ",
+    "en": "card here"
+  },
+  {
+    "offset": "0x0CCAA6",
+    "max_bytes": 6,
+    "jp": "ただじゃない",
+    "en": "Costs"
+  },
+  {
+    "offset": "0x0CCAAE",
+    "max_bytes": 8,
+    "jp": "1000マッカだ",
+    "en": "1000 Mc!"
+  },
+  {
+    "offset": "0x0CCABC",
+    "max_bytes": 3,
+    "jp": " かう",
+    "en": " OK"
+  },
+  {
+    "offset": "0x0CCAC1",
+    "max_bytes": 5,
+    "jp": " いらない",
+    "en": " Pass"
+  },
+  {
+    "offset": "0x0CCAEB",
+    "max_bytes": 4,
+    "jp": "おいおい",
+    "en": "Hey!"
+  },
+  {
+    "offset": "0x0CCAF1",
+    "max_bytes": 9,
+    "jp": "カネが たりないぜ",
+    "en": "No cash!"
+  },
+  {
+    "offset": "0x0CCB3F",
+    "max_bytes": 3,
+    "jp": "じゃあ",
+    "en": "Ok,"
+  },
+  {
+    "offset": "0x0CCB44",
+    "max_bytes": 10,
+    "jp": "100マッカでいいや",
+    "en": "100 Macca!"
+  },
+  {
+    "offset": "0x0CCB58",
+    "max_bytes": 3,
+    "jp": " かう",
+    "en": " OK"
+  },
+  {
+    "offset": "0x0CCB5D",
+    "max_bytes": 5,
+    "jp": " いらない",
+    "en": " Pass"
+  },
+  {
+    "offset": "0x0CCB81",
+    "max_bytes": 4,
+    "jp": "おいおい",
+    "en": "Hey!"
+  },
+  {
+    "offset": "0x0CCB87",
+    "max_bytes": 9,
+    "jp": "カネが たりないぜ",
+    "en": "No cash!"
+  },
+  {
+    "offset": "0x0CCBE1",
+    "max_bytes": 8,
+    "jp": "ちっ わかったぜ",
+    "en": "Tch, ok!"
+  },
+  {
+    "offset": "0x0CCBEB",
+    "max_bytes": 9,
+    "jp": "タダで くれてやる",
+    "en": "Free! I"
+  },
+  {
+    "offset": "0x0CCBF6",
+    "max_bytes": 9,
+    "jp": "どうせ すてようと",
+    "en": "was gonna"
+  },
+  {
+    "offset": "0x0CCC01",
+    "max_bytes": 7,
+    "jp": "おもってたんだ",
+    "en": "toss it"
+  },
+  {
+    "offset": "0x0CCC38",
+    "max_bytes": 8,
+    "jp": "フォッフォッフォ",
+    "en": "Ho ho ho"
+  },
+  {
+    "offset": "0x0CCC46",
+    "max_bytes": 11,
+    "jp": "なにを おどろいておる",
+    "en": "Surprised?"
+  },
+  {
+    "offset": "0x0CCC54",
+    "max_bytes": 12,
+    "jp": "わしが アクマにみえた?",
+    "en": "A demon? Me?"
+  },
+  {
+    "offset": "0x0CCC62",
+    "max_bytes": 9,
+    "jp": "しつれいな やつだ",
+    "en": "How rude!"
+  },
+  {
+    "offset": "0x0CCC6D",
+    "max_bytes": 11,
+    "jp": "こんなに やさしいかお",
+    "en": "Any demon"
+  },
+  {
+    "offset": "0x0CCC7A",
+    "max_bytes": 12,
+    "jp": "した アクマなど いるか",
+    "en": "this gentle?"
+  },
+  {
+    "offset": "0x0CCC89",
+    "max_bytes": 8,
+    "jp": "しかし わしほど",
+    "en": "Yet none"
+  },
+  {
+    "offset": "0x0CCC93",
+    "max_bytes": 9,
+    "jp": "アクマに くわしい",
+    "en": "know more"
+  },
+  {
+    "offset": "0x0CCC9E",
+    "max_bytes": 10,
+    "jp": "にんげんも いないぞ",
+    "en": "of demons!"
+  },
+  {
+    "offset": "0x0CCCAB",
+    "max_bytes": 7,
+    "jp": "なにか あれば",
+    "en": "Ask me"
+  },
+  {
+    "offset": "0x0CCCB4",
+    "max_bytes": 9,
+    "jp": "わしに きくがよい",
+    "en": "anything!"
+  },
+  {
+    "offset": "0x0CCCD8",
+    "max_bytes": 8,
+    "jp": "フォッフォッフォ",
+    "en": "Ho ho ho"
+  },
+  {
+    "offset": "0x0CCCE2",
+    "max_bytes": 5,
+    "jp": "そのかおは",
+    "en": "That"
+  },
+  {
+    "offset": "0x0CCCE9",
+    "max_bytes": 12,
+    "jp": "アクマに やられてきたな",
+    "en": "look.. Lost?"
+  },
+  {
+    "offset": "0x0CCD0B",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CCD12",
+    "max_bytes": 10,
+    "jp": "・・・ジャグラーだな",
+    "en": "..Juggler."
+  },
+  {
+    "offset": "0x0CCD1F",
+    "max_bytes": 8,
+    "jp": "アレは けっこう",
+    "en": "That's a"
+  },
+  {
+    "offset": "0x0CCD32",
+    "max_bytes": 10,
+    "jp": "のうりょくの おおい",
+    "en": "skill-rich"
+  },
+  {
+    "offset": "0x0CCD3E",
+    "max_bytes": 4,
+    "jp": "デッキだ",
+    "en": "deck"
+  },
+  {
+    "offset": "0x0CCD51",
+    "max_bytes": 11,
+    "jp": "HPのたかい ナカマで",
+    "en": "High-HP"
+  },
+  {
+    "offset": "0x0CCD5E",
+    "max_bytes": 12,
+    "jp": "まもって バトルするのが",
+    "en": "guards work"
+  },
+  {
+    "offset": "0x0CCD6C",
+    "max_bytes": 6,
+    "jp": "いいじゃろう",
+    "en": "best!"
+  },
+  {
+    "offset": "0x0CCD80",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CCD87",
+    "max_bytes": 13,
+    "jp": "・・・ドッペルゲンガーだな",
+    "en": "Doppelganger."
+  },
+  {
+    "offset": "0x0CCD97",
+    "max_bytes": 10,
+    "jp": "アレは HPのよわい",
+    "en": "It can KO"
+  },
+  {
+    "offset": "0x0CCDA3",
+    "max_bytes": 9,
+    "jp": "ナカマは いっきに",
+    "en": "low-HP"
+  },
+  {
+    "offset": "0x0CCDAE",
+    "max_bytes": 13,
+    "jp": "たおされる おそれがあるぞ",
+    "en": "demons fast!"
+  },
+  {
+    "offset": "0x0CCDC9",
+    "max_bytes": 12,
+    "jp": "アイテムが あるといいぞ",
+    "en": "Bring items!"
+  },
+  {
+    "offset": "0x0CCDD7",
+    "max_bytes": 13,
+    "jp": "HPのたかい ひこうナカマ",
+    "en": "High-HP flier"
+  },
+  {
+    "offset": "0x0CCDE6",
+    "max_bytes": 10,
+    "jp": "も いたほうがよいな",
+    "en": "helps too!"
+  },
+  {
+    "offset": "0x0CCDFE",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CCE05",
+    "max_bytes": 12,
+    "jp": "・・・ドリルハンニャだな",
+    "en": "DrillHannya."
+  },
+  {
+    "offset": "0x0CCE14",
+    "max_bytes": 8,
+    "jp": "アレは なかなか",
+    "en": "It plays"
+  },
+  {
+    "offset": "0x0CCE1E",
+    "max_bytes": 9,
+    "jp": "てんかいが はやい",
+    "en": "a fast,"
+  },
+  {
+    "offset": "0x0CCE29",
+    "max_bytes": 11,
+    "jp": "いやな デッキをつかう",
+    "en": "nasty deck."
+  },
+  {
+    "offset": "0x0CCE37",
+    "max_bytes": 13,
+    "jp": "ナカマを しょうかんせねば",
+    "en": "Summon fast"
+  },
+  {
+    "offset": "0x0CCE46",
+    "max_bytes": 7,
+    "jp": "まに あうまい",
+    "en": "or lose"
+  },
+  {
+    "offset": "0x0CCE4F",
+    "max_bytes": 13,
+    "jp": "HP5よりおおい ナカマを",
+    "en": "Use 6+HP ones"
+  },
+  {
+    "offset": "0x0CCE5E",
+    "max_bytes": 9,
+    "jp": "うまく つかうのだ",
+    "en": "wisely!"
+  },
+  {
+    "offset": "0x0CCE7D",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CCE84",
+    "max_bytes": 10,
+    "jp": "・・・ヤタガラスだな",
+    "en": "Yatagarasu"
+  },
+  {
+    "offset": "0x0CCE9A",
+    "max_bytes": 11,
+    "jp": "かいふくする デッキだ",
+    "en": "A heal deck"
+  },
+  {
+    "offset": "0x0CCEA8",
+    "max_bytes": 9,
+    "jp": "あいてに あわせて",
+    "en": "Play slow"
+  },
+  {
+    "offset": "0x0CCEB3",
+    "max_bytes": 12,
+    "jp": "のんびり バトルをすると",
+    "en": "and dropping"
+  },
+  {
+    "offset": "0x0CCEC1",
+    "max_bytes": 10,
+    "jp": "HPを へらすことが",
+    "en": "its HP is"
+  },
+  {
+    "offset": "0x0CCECD",
+    "max_bytes": 6,
+    "jp": "むずかしいぞ",
+    "en": "hard!"
+  },
+  {
+    "offset": "0x0CCEE1",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CCEE8",
+    "max_bytes": 11,
+    "jp": "・・・パラスアテナだな",
+    "en": "..P.Athena."
+  },
+  {
+    "offset": "0x0CCEF6",
+    "max_bytes": 12,
+    "jp": "アレは アイテムカードを",
+    "en": "It uses item"
+  },
+  {
+    "offset": "0x0CCF04",
+    "max_bytes": 8,
+    "jp": "つかう デッキだ",
+    "en": "cards."
+  },
+  {
+    "offset": "0x0CCF0F",
+    "max_bytes": 11,
+    "jp": "あの アイテムカードを",
+    "en": "Seal those"
+  },
+  {
+    "offset": "0x0CCF1C",
+    "max_bytes": 11,
+    "jp": "ふうじれば おまえにも",
+    "en": "items & you"
+  },
+  {
+    "offset": "0x0CCF29",
+    "max_bytes": 8,
+    "jp": "かちめは あるぞ",
+    "en": "can win!"
+  },
+  {
+    "offset": "0x0CCF47",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CCF4E",
+    "max_bytes": 10,
+    "jp": "・・・ザントマンだな",
+    "en": "..Sandman."
+  },
+  {
+    "offset": "0x0CCF5B",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "Deck is"
+  },
+  {
+    "offset": "0x0CCF65",
+    "max_bytes": 8,
+    "jp": "バランスが いい",
+    "en": "balanced"
+  },
+  {
+    "offset": "0x0CCF78",
+    "max_bytes": 7,
+    "jp": "たかいナカマで",
+    "en": "Strong"
+  },
+  {
+    "offset": "0x0CCF81",
+    "max_bytes": 11,
+    "jp": "いどむしか あるまいな",
+    "en": "demons only"
+  },
+  {
+    "offset": "0x0CCF9A",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CCFA1",
+    "max_bytes": 13,
+    "jp": "・・・ジャックランタンだな",
+    "en": "..Pyro Jack."
+  },
+  {
+    "offset": "0x0CCFB1",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "Its deck"
+  },
+  {
+    "offset": "0x0CCFBB",
+    "max_bytes": 5,
+    "jp": "てんかいが",
+    "en": "moves"
+  },
+  {
+    "offset": "0x0CCFC2",
+    "max_bytes": 9,
+    "jp": "ひじょうに はやい",
+    "en": "very fast"
+  },
+  {
+    "offset": "0x0CCFCE",
+    "max_bytes": 8,
+    "jp": "だが しょうかん",
+    "en": "But easy"
+  },
+  {
+    "offset": "0x0CCFD8",
+    "max_bytes": 9,
+    "jp": "しやすい ナカマは",
+    "en": "summons"
+  },
+  {
+    "offset": "0x0CCFE3",
+    "max_bytes": 10,
+    "jp": "あまり つよくはない",
+    "en": "are weak."
+  },
+  {
+    "offset": "0x0CCFEF",
+    "max_bytes": 9,
+    "jp": "そこを つくのだな",
+    "en": "Hit that!"
+  },
+  {
+    "offset": "0x0CD00E",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CD015",
+    "max_bytes": 9,
+    "jp": "・・・ネコマタだな",
+    "en": "Nekomata."
+  },
+  {
+    "offset": "0x0CD021",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "Stronger"
+  },
+  {
+    "offset": "0x0CD02B",
+    "max_bytes": 6,
+    "jp": "みためよりも",
+    "en": "than"
+  },
+  {
+    "offset": "0x0CD033",
+    "max_bytes": 7,
+    "jp": "だいぶ つよい",
+    "en": "looks!"
+  },
+  {
+    "offset": "0x0CD03D",
+    "max_bytes": 12,
+    "jp": "ガッタイナカマが つよい",
+    "en": "Tough Fusion"
+  },
+  {
+    "offset": "0x0CD04B",
+    "max_bytes": 11,
+    "jp": "ガッタイさせないように",
+    "en": "Stop it"
+  },
+  {
+    "offset": "0x0CD058",
+    "max_bytes": 10,
+    "jp": "するしか あるまいな",
+    "en": "fusing!"
+  },
+  {
+    "offset": "0x0CD070",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CD077",
+    "max_bytes": 10,
+    "jp": "・・・ケルベロスだな",
+    "en": "..Cerberus"
+  },
+  {
+    "offset": "0x0CD084",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "That's a"
+  },
+  {
+    "offset": "0x0CD08E",
+    "max_bytes": 9,
+    "jp": "ドローが おおいな",
+    "en": "draw deck"
+  },
+  {
+    "offset": "0x0CD09A",
+    "max_bytes": 10,
+    "jp": "てんかいは はやいが",
+    "en": "Fast, but"
+  },
+  {
+    "offset": "0x0CD0A6",
+    "max_bytes": 10,
+    "jp": "きりふだの ナカマを",
+    "en": "KO its ace"
+  },
+  {
+    "offset": "0x0CD0B2",
+    "max_bytes": 13,
+    "jp": "たおせば かちめは あるぞ",
+    "en": "demon to win!"
+  },
+  {
+    "offset": "0x0CD0D5",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CD0DC",
+    "max_bytes": 8,
+    "jp": "・・・ヘケトだな",
+    "en": "..Heket."
+  },
+  {
+    "offset": "0x0CD0E7",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "Its deck"
+  },
+  {
+    "offset": "0x0CD0F1",
+    "max_bytes": 12,
+    "jp": "あまり つよくはないはず",
+    "en": "isn't strong"
+  },
+  {
+    "offset": "0x0CD100",
+    "max_bytes": 4,
+    "jp": "いままで",
+    "en": "Use"
+  },
+  {
+    "offset": "0x0CD106",
+    "max_bytes": 8,
+    "jp": "やってきたことを",
+    "en": "what you"
+  },
+  {
+    "offset": "0x0CD110",
+    "max_bytes": 6,
+    "jp": "おもいだせば",
+    "en": "know"
+  },
+  {
+    "offset": "0x0CD118",
+    "max_bytes": 7,
+    "jp": "かてるあいてだ",
+    "en": "to win!"
+  },
+  {
+    "offset": "0x0CD12D",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CD134",
+    "max_bytes": 13,
+    "jp": "・・・セイテンタイセイだな",
+    "en": "SeitenTaisei."
+  },
+  {
+    "offset": "0x0CD144",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "Its deck"
+  },
+  {
+    "offset": "0x0CD14E",
+    "max_bytes": 9,
+    "jp": "ギャンブルデッキだ",
+    "en": "gambles!"
+  },
+  {
+    "offset": "0x0CD15A",
+    "max_bytes": 7,
+    "jp": "うん ふうんに",
+    "en": "Luck"
+  },
+  {
+    "offset": "0x0CD163",
+    "max_bytes": 6,
+    "jp": "さゆうされる",
+    "en": "rules!"
+  },
+  {
+    "offset": "0x0CD16B",
+    "max_bytes": 8,
+    "jp": "じぶんの うんを",
+    "en": "Trust in"
+  },
+  {
+    "offset": "0x0CD175",
+    "max_bytes": 7,
+    "jp": "しんじるのだな",
+    "en": "luck!"
+  },
+  {
+    "offset": "0x0CD192",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CD199",
+    "max_bytes": 10,
+    "jp": "・・・アーマーンだな",
+    "en": "..Ahriman."
+  },
+  {
+    "offset": "0x0CD1A6",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "Its deck"
+  },
+  {
+    "offset": "0x0CD1B0",
+    "max_bytes": 10,
+    "jp": "SPが ふうじられる",
+    "en": "seals SP."
+  },
+  {
+    "offset": "0x0CD1BD",
+    "max_bytes": 11,
+    "jp": "SPに たよらなければ",
+    "en": "Do without"
+  },
+  {
+    "offset": "0x0CD1CA",
+    "max_bytes": 10,
+    "jp": "かちめは あるだろう",
+    "en": "SP & win!"
+  },
+  {
+    "offset": "0x0CD1E2",
+    "max_bytes": 5,
+    "jp": "ふむ・・・",
+    "en": "Hmm.."
+  },
+  {
+    "offset": "0x0CD1E9",
+    "max_bytes": 8,
+    "jp": "・・・パズスだな",
+    "en": "..Pazuzu"
+  },
+  {
+    "offset": "0x0CD1F4",
+    "max_bytes": 8,
+    "jp": "アレの デッキは",
+    "en": "Its deck"
+  },
+  {
+    "offset": "0x0CD1FE",
+    "max_bytes": 9,
+    "jp": "カードが どんどん",
+    "en": "trashes"
+  },
+  {
+    "offset": "0x0CD209",
+    "max_bytes": 8,
+    "jp": "すてられてしまう",
+    "en": "cards!"
+  },
+  {
+    "offset": "0x0CD214",
+    "max_bytes": 9,
+    "jp": "すてられる まえに",
+    "en": "Use them"
+  },
+  {
+    "offset": "0x0CD21F",
+    "max_bytes": 3,
+    "jp": "つかう",
+    "en": "1st"
+  },
+  {
+    "offset": "0x0CD224",
+    "max_bytes": 11,
+    "jp": "これが いちばんだろう",
+    "en": "That's best"
+  },
+  {
+    "offset": "0x0CD235",
+    "max_bytes": 7,
+    "jp": "なにか あれば",
+    "en": "Ask me"
+  },
+  {
+    "offset": "0x0CD23E",
+    "max_bytes": 9,
+    "jp": "わしに きくがよい",
+    "en": "anything!"
+  },
+  {
+    "offset": "0x0CD25D",
+    "max_bytes": 8,
+    "jp": "フォッフォッフォ",
+    "en": "Ho ho ho"
+  },
+  {
+    "offset": "0x0CD267",
+    "max_bytes": 5,
+    "jp": "<PLAYER>よ・・・",
+    "en": "<PLAYER>..."
+  },
+  {
+    "offset": "0x0CD26E",
+    "max_bytes": 13,
+    "jp": "きのうは よくたたかったな",
+    "en": "Well fought!"
+  },
+  {
+    "offset": "0x0CD27E",
+    "max_bytes": 3,
+    "jp": "あとで",
+    "en": "Try"
+  },
+  {
+    "offset": "0x0CD28E",
+    "max_bytes": 7,
+    "jp": "きてみるがよい",
+    "en": "later!"
+  }
+]

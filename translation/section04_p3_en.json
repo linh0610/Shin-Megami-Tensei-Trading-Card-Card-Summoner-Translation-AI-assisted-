@@ -1,0 +1,38 @@
+[
+  {
+    "offset": "0x0BB97B",
+    "max_bytes": 4,
+    "jp": "アクマが",
+    "en": "They"
+  },
+  {
+    "offset": "0x0BB981",
+    "max_bytes": 8,
+    "jp": "いなくなった と",
+    "en": "say the"
+  },
+  {
+    "offset": "0x0BB98B",
+    "max_bytes": 12,
+    "jp": "みんなは いうけど・・・",
+    "en": "demons left."
+  },
+  {
+    "offset": "0x0BB99A",
+    "max_bytes": 6,
+    "jp": "でも そらは",
+    "en": "But"
+  },
+  {
+    "offset": "0x0BB9A2",
+    "max_bytes": 10,
+    "jp": "くらいまま・・・・・",
+    "en": "sky's dark"
+  },
+  {
+    "offset": "0x0BB9AF",
+    "max_bytes": 11,
+    "jp": "なにか おかしいですよ",
+    "en": "Seems odd.."
+  }
+]

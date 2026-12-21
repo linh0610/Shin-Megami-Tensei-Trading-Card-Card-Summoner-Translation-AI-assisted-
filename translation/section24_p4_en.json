@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0DE59F",
+    "max_bytes": 6,
+    "jp": "ゆうしょうは",
+    "en": "No way"
+  },
+  {
+    "offset": "0x0DE5A7",
+    "max_bytes": 8,
+    "jp": "ありえないデフね",
+    "en": "you win!"
+  },
+  {
+    "offset": "0x0DE5BD",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0DE5C3",
+    "max_bytes": 11,
+    "jp": "ここまで 2れんしょう",
+    "en": "got 2 wins!"
+  },
+  {
+    "offset": "0x0DE5D5",
+    "max_bytes": 7,
+    "jp": "おきのどくデフ",
+    "en": "Too bad"
+  },
+  {
+    "offset": "0x0DE5DF",
+    "max_bytes": 6,
+    "jp": "このバトルで",
+    "en": "Here,"
+  },
+  {
+    "offset": "0x0DE5E7",
+    "max_bytes": 10,
+    "jp": "しんの じつりょくが",
+    "en": "true skill"
+  },
+  {
+    "offset": "0x0DE5F3",
+    "max_bytes": 11,
+    "jp": "みんなに ばれるデフね",
+    "en": "is exposed!"
+  },
+  {
+    "offset": "0x0DE604",
+    "max_bytes": 10,
+    "jp": "でも タイゾーくんは",
+    "en": "But Taizo:"
+  },
+  {
+    "offset": "0x0DE610",
+    "max_bytes": 9,
+    "jp": "てかげんしないデフ",
+    "en": "no mercy!"
+  },
+  {
+    "offset": "0x0DE61B",
+    "max_bytes": 11,
+    "jp": "うらまないで くれデフ",
+    "en": "No grudges!"
+  },
+  {
+    "offset": "0x0DE62C",
+    "max_bytes": 12,
+    "jp": " ドラオマッチ 3せんめ",
+    "en": " Draoh Rd. 3"
+  },
+  {
+    "offset": "0x0DE63A",
+    "max_bytes": 7,
+    "jp": " まだ しない",
+    "en": " Later"
+  },
+  {
+    "offset": "0x0DE664",
+    "max_bytes": 7,
+    "jp": "ビビらなくても",
+    "en": "No fear"
+  },
+  {
+    "offset": "0x0DE66D",
+    "max_bytes": 4,
+    "jp": "いいデフ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0DE6BB",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0DE6C8",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0DE6F4",
+    "max_bytes": 7,
+    "jp": "タイゾーくんは",
+    "en": "Taizo's"
+  },
+  {
+    "offset": "0x0DE6FD",
+    "max_bytes": 7,
+    "jp": "がんばるデフよ",
+    "en": "all in!"
+  },
+  {
+    "offset": "0x0DE773",
+    "max_bytes": 9,
+    "jp": "このタイゾーくんを",
+    "en": "You beat"
+  },
+  {
+    "offset": "0x0DE77E",
+    "max_bytes": 9,
+    "jp": "やぶるとは さすが",
+    "en": "Taizo..."
+  },
+  {
+    "offset": "0x0DE789",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くんデフ",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0DE79C",
+    "max_bytes": 9,
+    "jp": "う うれしいデフー",
+    "en": "So happy!"
+  },
+  {
+    "offset": "0x0DE7A7",
+    "max_bytes": 4,
+    "jp": "ほんとに",
+    "en": "I"
+  },
+  {
+    "offset": "0x0DE7AD",
+    "max_bytes": 8,
+    "jp": "かっちゃったデフ",
+    "en": "did win!"
+  },
+  {
+    "offset": "0x0DE7F5",
+    "max_bytes": 3,
+    "jp": "あれ?",
+    "en": "Eh?"
+  },
+  {
+    "offset": "0x0DE7FA",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんは",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0DE800",
+    "max_bytes": 10,
+    "jp": "3れんぱい デフか!",
+    "en": "3 losses?!"
+  },
+  {
+    "offset": "0x0DE80D",
+    "max_bytes": 7,
+    "jp": "きのどくデフが",
+    "en": "Too bad"
+  },
+  {
+    "offset": "0x0DE816",
+    "max_bytes": 10,
+    "jp": "しょうぶの せかいは",
+    "en": "dueling is"
+  },
+  {
+    "offset": "0x0DE822",
+    "max_bytes": 8,
+    "jp": "きびしいデフねー",
+    "en": "harsh..."
+  },
+  {
+    "offset": "0x0DE84A",
+    "max_bytes": 5,
+    "jp": "3れんぱい",
+    "en": "Lost"
+  },
+  {
+    "offset": "0x0DE851",
+    "max_bytes": 7,
+    "jp": "しちゃったデフ",
+    "en": "all 3!"
+  },
+  {
+    "offset": "0x0DE85B",
+    "max_bytes": 6,
+    "jp": "まあ サルも",
+    "en": "Even"
+  },
+  {
+    "offset": "0x0DE863",
+    "max_bytes": 9,
+    "jp": "きから おちるって",
+    "en": "monkeys"
+  },
+  {
+    "offset": "0x0DE86E",
+    "max_bytes": 4,
+    "jp": "やつデフ",
+    "en": "fall"
+  },
+  {
+    "offset": "0x0DE88C",
+    "max_bytes": 11,
+    "jp": "なんとか 3れんぱいは",
+    "en": "Dodged 3"
+  },
+  {
+    "offset": "0x0DE899",
+    "max_bytes": 7,
+    "jp": "まぬがれたデフ",
+    "en": "losses!"
+  },
+  {
+    "offset": "0x0DE8A2",
+    "max_bytes": 10,
+    "jp": "まあ とうぜんデフね",
+    "en": "Of course!"
+  },
+  {
+    "offset": "0x0DE8AF",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くんには",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0DE8B6",
+    "max_bytes": 7,
+    "jp": "きのどくデフが",
+    "en": "too bad"
+  },
+  {
+    "offset": "0x0DE8BF",
+    "max_bytes": 10,
+    "jp": "しょうぶの せかいは",
+    "en": "dueling is"
+  },
+  {
+    "offset": "0x0DE8CB",
+    "max_bytes": 6,
+    "jp": "きびしいデフ",
+    "en": "harsh!"
+  },
+  {
+    "offset": "0x0DE8DC",
+    "max_bytes": 4,
+    "jp": "となりの",
+    "en": "Next"
+  },
+  {
+    "offset": "0x0DE8E2",
+    "max_bytes": 12,
+    "jp": "ツトム VS ミドさんの",
+    "en": "Tsutomu/Mido"
+  },
+  {
+    "offset": "0x0DE8F0",
+    "max_bytes": 4,
+    "jp": "バトルで",
+    "en": "duel"
+  },
+  {
+    "offset": "0x0DE8F6",
+    "max_bytes": 12,
+    "jp": "ゆうしょうが きまるデフ",
+    "en": "decides 1st!"
+  },
+  {
+    "offset": "0x0DE905",
+    "max_bytes": 7,
+    "jp": "みにいく デフ",
+    "en": "Go see!"
+  },
+  {
+    "offset": "0x0DE960",
+    "max_bytes": 9,
+    "jp": "よーく オレさまの",
+    "en": "Watch my"
+  },
+  {
+    "offset": "0x0DE988",
+    "max_bytes": 6,
+    "jp": "アタック!!",
+    "en": "Atk!!"
+  },
+  {
+    "offset": "0x0DE994",
+    "max_bytes": 11,
+    "jp": "ミドさん がんばるデフ",
+    "en": "Go, Mido!"
+  },
+  {
+    "offset": "0x0DE9A5",
+    "max_bytes": 8,
+    "jp": "ううん もうだめ",
+    "en": "No, this"
+  },
+  {
+    "offset": "0x0DE9AF",
+    "max_bytes": 7,
+    "jp": "このアタックで",
+    "en": "attack"
+  },
+  {
+    "offset": "0x0DE9B8",
+    "max_bytes": 8,
+    "jp": "わたしの まけよ",
+    "en": "beats me"
+  },
+  {
+    "offset": "0x0DE9F4",
+    "max_bytes": 9,
+    "jp": "まけちゃった・・・",
+    "en": "I lost..."
+  },
+  {
+    "offset": "0x0DE9FF",
+    "max_bytes": 7,
+    "jp": "しょうがないわ",
+    "en": "Oh well"
+  },
+  {
+    "offset": "0x0DEA08",
+    "max_bytes": 5,
+    "jp": "ツトムくん",
+    "en": "He's"
+  },
+  {
+    "offset": "0x0DEA0F",
+    "max_bytes": 8,
+    "jp": "つよかったもんね",
+    "en": "too good"
+  },
+  {
+    "offset": "0x0DEA2D",
+    "max_bytes": 6,
+    "jp": "ゆうしょうが",
+    "en": "Winner"
+  },
+  {
+    "offset": "0x0DEA35",
+    "max_bytes": 9,
+    "jp": "きまったみたいだね",
+    "en": "is set!"
+  },
+  {
+    "offset": "0x0DEA64",
+    "max_bytes": 9,
+    "jp": "えっと ゆうしょう",
+    "en": "Uh, the"
+  },
+  {
+    "offset": "0x0DEA6F",
+    "max_bytes": 8,
+    "jp": "したのは・・・・",
+    "en": "champ..."
+  },
+  {
+    "offset": "0x0DEA97",
+    "max_bytes": 11,
+    "jp": "ツトムくん おめでとう",
+    "en": "Go Tsutomu!"
+  },
+  {
+    "offset": "0x0DEAA4",
+    "max_bytes": 7,
+    "jp": "おいっ じい!",
+    "en": "Gramps!"
+  },
+  {
+    "offset": "0x0DEAD5",
+    "max_bytes": 5,
+    "jp": "オレさまは",
+    "en": "I am"
+  },
+  {
+    "offset": "0x0DEAED",
+    "max_bytes": 9,
+    "jp": "まけちゃった・・・",
+    "en": "I lost..."
+  },
+  {
+    "offset": "0x0DEAF8",
+    "max_bytes": 7,
+    "jp": "しょうがないわ",
+    "en": "Oh well"
+  },
+  {
+    "offset": "0x0DEB01",
+    "max_bytes": 5,
+    "jp": "ツトムくん",
+    "en": "He's"
+  },
+  {
+    "offset": "0x0DEB08",
+    "max_bytes": 8,
+    "jp": "つよかったもんね",
+    "en": "too good"
+  },
+  {
+    "offset": "0x0DEB26",
+    "max_bytes": 8,
+    "jp": "これで ツトムと",
+    "en": "Tsutomu"
+  },
+  {
+    "offset": "0x0DEB30",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんが",
+    "en": "& <PLAYER>"
+  },
+  {
+    "offset": "0x0DEB36",
+    "max_bytes": 12,
+    "jp": "3しょう0はい どうしで",
+    "en": "are both 3-0"
+  },
+  {
+    "offset": "0x0DEB44",
+    "max_bytes": 7,
+    "jp": "ならんだ デフ",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0DEB51",
+    "max_bytes": 12,
+    "jp": "これは けっしょうせんに",
+    "en": "Time for the"
+  },
+  {
+    "offset": "0x0DEB5F",
+    "max_bytes": 7,
+    "jp": "なるみたいだね",
+    "en": "finals!"
+  },
+  {
+    "offset": "0x0DEB7A",
+    "max_bytes": 9,
+    "jp": "えっと 3せんして",
+    "en": "After 3,"
+  },
+  {
+    "offset": "0x0DEB85",
+    "max_bytes": 13,
+    "jp": "3しょう0はい なのは・・",
+    "en": "undefeated.."
+  },
+  {
+    "offset": "0x0DEBAC",
+    "max_bytes": 6,
+    "jp": "ツトムくんと",
+    "en": "Tsutom"
+  },
+  {
+    "offset": "0x0DEBB4",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くんだね",
+    "en": "& <PLAYER>!"
+  },
+  {
+    "offset": "0x0DEBBB",
+    "max_bytes": 7,
+    "jp": "では ふたりで",
+    "en": "You two"
+  },
+  {
+    "offset": "0x0DEBC4",
+    "max_bytes": 9,
+    "jp": "たたかってもらおう",
+    "en": "will duel"
+  },
+  {
+    "offset": "0x0DEBD0",
+    "max_bytes": 3,
+    "jp": "じゃあ",
+    "en": "So,"
+  },
+  {
+    "offset": "0x0DEBD5",
+    "max_bytes": 8,
+    "jp": "けっしょうせんを",
+    "en": "finals"
+  },
+  {
+    "offset": "0x0DEBDF",
+    "max_bytes": 5,
+    "jp": "はじめよう",
+    "en": "begin"
+  },
+  {
+    "offset": "0x0DEBE7",
+    "max_bytes": 11,
+    "jp": "じゅんびは いいかな?",
+    "en": "Ready now?"
+  },
+  {
+    "offset": "0x0DEBF8",
+    "max_bytes": 13,
+    "jp": " ドラオマッチ けっしょう",
+    "en": " Draoh Finals"
+  },
+  {
+    "offset": "0x0DEC07",
+    "max_bytes": 8,
+    "jp": " ショップへいく",
+    "en": " To Shop"
+  },
+  {
+    "offset": "0x0DEC20",
+    "max_bytes": 8,
+    "jp": "では はじめよう",
+    "en": "Let's go"
+  },
+  {
+    "offset": "0x0DEC2A",
+    "max_bytes": 10,
+    "jp": "テーブルに ついてね",
+    "en": "Take seats"
+  },
+  {
+    "offset": "0x0DEC4D",
+    "max_bytes": 3,
+    "jp": "はやく",
+    "en": "Be"
+  },
+  {
+    "offset": "0x0DEC52",
+    "max_bytes": 6,
+    "jp": "いってきてね",
+    "en": "quick!"
+  },
+  {
+    "offset": "0x0DED11",
+    "max_bytes": 3,
+    "jp": "じゃあ",
+    "en": "So,"
+  },
+  {
+    "offset": "0x0DED16",
+    "max_bytes": 8,
+    "jp": "けっしょうせんを",
+    "en": "finals"
+  },
+  {
+    "offset": "0x0DED20",
+    "max_bytes": 5,
+    "jp": "はじめよう",
+    "en": "begin"
+  },
+  {
+    "offset": "0x0DED28",
+    "max_bytes": 11,
+    "jp": "じゅんびは いいかな?",
+    "en": "Ready now?"
+  },
+  {
+    "offset": "0x0DED39",
+    "max_bytes": 13,
+    "jp": " ドラオマッチ けっしょう",
+    "en": " Draoh Finals"
+  },
+  {
+    "offset": "0x0DED48",
+    "max_bytes": 8,
+    "jp": " ショップへいく",
+    "en": " To Shop"
+  },
+  {
+    "offset": "0x0DED61",
+    "max_bytes": 8,
+    "jp": "では はじめよう",
+    "en": "Let's go"
+  },
+  {
+    "offset": "0x0DED6B",
+    "max_bytes": 10,
+    "jp": "テーブルに ついてね",
+    "en": "Take seats"
+  },
+  {
+    "offset": "0x0DED8E",
+    "max_bytes": 3,
+    "jp": "はやく",
+    "en": "Be"
+  },
+  {
+    "offset": "0x0DED93",
+    "max_bytes": 6,
+    "jp": "いってきてね",
+    "en": "quick!"
+  },
+  {
+    "offset": "0x0DEE68",
+    "max_bytes": 11,
+    "jp": "じゅんびは いいかい?",
+    "en": "You ready?"
+  },
+  {
+    "offset": "0x0DEE79",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0DEE86",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0DEEB6",
+    "max_bytes": 8,
+    "jp": "ずっと おまえの",
+    "en": "Watched"
+  },
+  {
+    "offset": "0x0DEEC0",
+    "max_bytes": 7,
+    "jp": "バトルを みて",
+    "en": "duels"
+  },
+  {
+    "offset": "0x0DEECA",
+    "max_bytes": 9,
+    "jp": "けんきゅう させて",
+    "en": "& studied"
+  },
+  {
+    "offset": "0x0DEEEB",
+    "max_bytes": 12,
+    "jp": "おまえを けんきゅうした",
+    "en": "See what"
+  },
+  {
+    "offset": "0x0DEEF9",
+    "max_bytes": 10,
+    "jp": "せいかを みせてやる",
+    "en": "I learned!"
+  },
+  {
+    "offset": "0x0DEF09",
+    "max_bytes": 11,
+    "jp": "こんどこそ オレさまの",
+    "en": "Now for my"
+  },
+  {
+    "offset": "0x0DEF17",
+    "max_bytes": 13,
+    "jp": "ぜっっっっっっっっっっっっ",
+    "en": "viccccccccccc"
+  },
+  {
+    "offset": "0x0DEF26",
+    "max_bytes": 13,
+    "jp": "っっっっっっっっっっっっっ",
+    "en": "ccccccccccccc"
+  },
+  {
+    "offset": "0x0DEF35",
+    "max_bytes": 13,
+    "jp": "っっっっっっっっっっっっっ",
+    "en": "ccccccccccccc"
+  },
+  {
+    "offset": "0x0DEF44",
+    "max_bytes": 13,
+    "jp": "っっ・・・・・・・・・・・",
+    "en": "cc..........."
+  },
+  {
+    "offset": "0x0DF01F",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0DF025",
+    "max_bytes": 6,
+    "jp": "もんくなしの",
+    "en": "won it"
+  },
+  {
+    "offset": "0x0DF02D",
+    "max_bytes": 7,
+    "jp": "ゆうしょうだね",
+    "en": "clean!"
+  },
+  {
+    "offset": "0x0DF036",
+    "max_bytes": 7,
+    "jp": "おいっ じい!",
+    "en": "Gramps!"
+  },
+  {
+    "offset": "0x0DF06A",
+    "max_bytes": 2,
+    "jp": "さて",
+    "en": "So"
+  },
+  {
+    "offset": "0x0DF06E",
+    "max_bytes": 6,
+    "jp": "しょうきんの",
+    "en": "prize:"
+  },
+  {
+    "offset": "0x0DF076",
+    "max_bytes": 9,
+    "jp": "2000マッカだよ",
+    "en": "2000Macca"
+  },
+  {
+    "offset": "0x0DF081",
+    "max_bytes": 5,
+    "jp": "おめでとう",
+    "en": "Grats"
+  },
+  {
+    "offset": "0x0DF09F",
+    "max_bytes": 7,
+    "jp": " てにいれた)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0DF0AD",
+    "max_bytes": 3,
+    "jp": "ううっ",
+    "en": "Ooh"
+  },
+  {
+    "offset": "0x0DF0B2",
+    "max_bytes": 8,
+    "jp": "うらやましーデフ",
+    "en": "jealous!"
+  },
+  {
+    "offset": "0x0DF0C0",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0DF0C5",
+    "max_bytes": 11,
+    "jp": "おめでとう よかったね",
+    "en": "congrats!"
+  },
+  {
+    "offset": "0x0DF0D6",
+    "max_bytes": 5,
+    "jp": "これからも",
+    "en": "Keep"
+  },
+  {
+    "offset": "0x0DF0DD",
+    "max_bytes": 5,
+    "jp": "がんばって",
+    "en": "it up"
+  },
+  {
+    "offset": "0x0DF0E4",
+    "max_bytes": 8,
+    "jp": "バトルしてくれよ",
+    "en": "& duel!"
+  },
+  {
+    "offset": "0x0DF0EF",
+    "max_bytes": 4,
+    "jp": "そうそう",
+    "en": "Oh,"
+  },
+  {
+    "offset": "0x0DF0F5",
+    "max_bytes": 7,
+    "jp": "さんかしょうは",
+    "en": "prizes:"
+  },
+  {
+    "offset": "0x0DF0FE",
+    "max_bytes": 6,
+    "jp": "マユミさんに",
+    "en": "Mayumi"
+  },
+  {
+    "offset": "0x0DF106",
+    "max_bytes": 8,
+    "jp": "あずけて あるよ",
+    "en": "has 'em!"
+  },
+  {
+    "offset": "0x0DF111",
+    "max_bytes": 8,
+    "jp": "みんな かってに",
+    "en": "Go ahead"
+  },
+  {
+    "offset": "0x0DF11B",
+    "max_bytes": 9,
+    "jp": "もらって いってね",
+    "en": "grab 'em!"
+  },
+  {
+    "offset": "0x0DF199",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0DF19E",
+    "max_bytes": 7,
+    "jp": "おめでとうデフ",
+    "en": "grats!"
+  },
+  {
+    "offset": "0x0DF1A8",
+    "max_bytes": 11,
+    "jp": "で おねがいがあるデフ",
+    "en": "Um, a favor"
+  },
+  {
+    "offset": "0x0DF1B5",
+    "max_bytes": 8,
+    "jp": "じつは ちょっと",
+    "en": "Well, I"
+  },
+  {
+    "offset": "0x0DF1BF",
+    "max_bytes": 7,
+    "jp": "ほしいカードが",
+    "en": "want a"
+  },
+  {
+    "offset": "0x0DF1C8",
+    "max_bytes": 4,
+    "jp": "あるデフ",
+    "en": "card"
+  },
+  {
+    "offset": "0x0DF1CF",
+    "max_bytes": 7,
+    "jp": "<D3>ビャッコ<D4>が",
+    "en": "Byakko!"
+  },
+  {
+    "offset": "0x0DF1D8",
+    "max_bytes": 5,
+    "jp": "ほしいデフ",
+    "en": "Plz,"
+  },
+  {
+    "offset": "0x0DF1DF",
+    "max_bytes": 9,
+    "jp": "おごってほしいデフ",
+    "en": "treat me!"
+  },
+  {
+    "offset": "0x0DF219",
+    "max_bytes": 8,
+    "jp": "ちょっと・・・・",
+    "en": "Wait..."
+  },
+  {
+    "offset": "0x0DF223",
+    "max_bytes": 6,
+    "jp": "タイゾーくん",
+    "en": "Taizo,"
+  },
+  {
+    "offset": "0x0DF22B",
+    "max_bytes": 6,
+    "jp": "50マッカも",
+    "en": "not 50"
+  },
+  {
+    "offset": "0x0DF233",
+    "max_bytes": 7,
+    "jp": "もってないの?",
+    "en": "Macca?"
+  },
+  {
+    "offset": "0x0DF245",
+    "max_bytes": 6,
+    "jp": "そんなことは",
+    "en": "Forget"
+  }
+]

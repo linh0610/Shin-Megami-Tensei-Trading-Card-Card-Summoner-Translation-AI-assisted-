@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0DA055",
+    "max_bytes": 5,
+    "jp": "<D3>かんろ<D4>",
+    "en": "Ambro"
+  },
+  {
+    "offset": "0x0DA05C",
+    "max_bytes": 7,
+    "jp": "<D3>チャグリン<D4>",
+    "en": "Chagrin"
+  },
+  {
+    "offset": "0x0DA065",
+    "max_bytes": 10,
+    "jp": "これを つかってくれ",
+    "en": "Use this!"
+  },
+  {
+    "offset": "0x0DA08A",
+    "max_bytes": 6,
+    "jp": "<D3>トウコツ<D4>",
+    "en": "Taowu"
+  },
+  {
+    "offset": "0x0DA092",
+    "max_bytes": 9,
+    "jp": "<D3>しのルーレット<D4>",
+    "en": "DeathRol"
+  },
+  {
+    "offset": "0x0DA09D",
+    "max_bytes": 10,
+    "jp": "これを つかってくれ",
+    "en": "Use this!"
+  },
+  {
+    "offset": "0x0DA0C2",
+    "max_bytes": 8,
+    "jp": "<D3>インキュバス<D4>",
+    "en": "Incubus"
+  },
+  {
+    "offset": "0x0DA0CC",
+    "max_bytes": 4,
+    "jp": "<D3>モト<D4>",
+    "en": "Mot"
+  },
+  {
+    "offset": "0x0DA0D2",
+    "max_bytes": 10,
+    "jp": "これを つかってくれ",
+    "en": "Use this!"
+  },
+  {
+    "offset": "0x0DA0E2",
+    "max_bytes": 4,
+    "jp": "あんまり",
+    "en": "Stop"
+  },
+  {
+    "offset": "0x0DA0E8",
+    "max_bytes": 11,
+    "jp": "あげるんじゃ ないホー",
+    "en": "giving, ho!"
+  },
+  {
+    "offset": "0x0DA101",
+    "max_bytes": 4,
+    "jp": "すまない",
+    "en": "Sry,"
+  },
+  {
+    "offset": "0x0DA107",
+    "max_bytes": 9,
+    "jp": "もう わたせそうな",
+    "en": "no extra"
+  },
+  {
+    "offset": "0x0DA112",
+    "max_bytes": 9,
+    "jp": "カードは ないんだ",
+    "en": "cards."
+  },
+  {
+    "offset": "0x0DA121",
+    "max_bytes": 9,
+    "jp": "ホッホー おまえら",
+    "en": "Ho, so"
+  },
+  {
+    "offset": "0x0DA12C",
+    "max_bytes": 8,
+    "jp": "なっさけないホー",
+    "en": "sad, ho!"
+  },
+  {
+    "offset": "0x0DA136",
+    "max_bytes": 5,
+    "jp": "もういいホ",
+    "en": "Fine!"
+  },
+  {
+    "offset": "0x0DA13D",
+    "max_bytes": 8,
+    "jp": "いいつづけるホー",
+    "en": "Talk, ho"
+  },
+  {
+    "offset": "0x0DA179",
+    "max_bytes": 7,
+    "jp": "さあ バトルを",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x0DA182",
+    "max_bytes": 6,
+    "jp": "つづけるホー",
+    "en": "on, ho"
+  },
+  {
+    "offset": "0x0DA18A",
+    "max_bytes": 9,
+    "jp": "ジャックフロスト!",
+    "en": "J.Frost!"
+  },
+  {
+    "offset": "0x0DA195",
+    "max_bytes": 7,
+    "jp": "やっつけろホー",
+    "en": "Get'em!"
+  },
+  {
+    "offset": "0x0DA1A7",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x0DA1AD",
+    "max_bytes": 7,
+    "jp": "しょうぶだホー",
+    "en": "Duel ho"
+  },
+  {
+    "offset": "0x0DA1C3",
+    "max_bytes": 7,
+    "jp": "さあ バトルを",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x0DA1CC",
+    "max_bytes": 6,
+    "jp": "つづけるホー",
+    "en": "on, ho"
+  },
+  {
+    "offset": "0x0DA1D5",
+    "max_bytes": 5,
+    "jp": "もういちど",
+    "en": "Again"
+  },
+  {
+    "offset": "0x0DA1DC",
+    "max_bytes": 10,
+    "jp": "ジャックフロストから",
+    "en": "J.Frost's"
+  },
+  {
+    "offset": "0x0DA1E8",
+    "max_bytes": 6,
+    "jp": "しょうぶだホ",
+    "en": "up, ho"
+  },
+  {
+    "offset": "0x0DA20C",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x0DA212",
+    "max_bytes": 9,
+    "jp": "かかって こいホー",
+    "en": "Bring it!"
+  },
+  {
+    "offset": "0x0DA22A",
+    "max_bytes": 7,
+    "jp": "さあ バトルを",
+    "en": "Battle"
+  },
+  {
+    "offset": "0x0DA233",
+    "max_bytes": 6,
+    "jp": "つづけるホー",
+    "en": "on, ho"
+  },
+  {
+    "offset": "0x0DA244",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x0DA24A",
+    "max_bytes": 5,
+    "jp": "まおうさま",
+    "en": "Lord!"
+  },
+  {
+    "offset": "0x0DA2AD",
+    "max_bytes": 6,
+    "jp": "ホ ホントに",
+    "en": "H-He's"
+  },
+  {
+    "offset": "0x0DA2B5",
+    "max_bytes": 6,
+    "jp": "もどったホ!",
+    "en": "back!"
+  },
+  {
+    "offset": "0x0DA2C1",
+    "max_bytes": 4,
+    "jp": "ふんっ!",
+    "en": "Hmph"
+  },
+  {
+    "offset": "0x0DA2C7",
+    "max_bytes": 7,
+    "jp": "けっかいなんて",
+    "en": "Seal's"
+  },
+  {
+    "offset": "0x0DA2E2",
+    "max_bytes": 3,
+    "jp": "むだよ",
+    "en": "nil"
+  },
+  {
+    "offset": "0x0DA2EB",
+    "max_bytes": 5,
+    "jp": "そんなこと",
+    "en": "Won't"
+  },
+  {
+    "offset": "0x0DA2F2",
+    "max_bytes": 7,
+    "jp": "させるものか!",
+    "en": "let u!"
+  },
+  {
+    "offset": "0x0DA30E",
+    "max_bytes": 3,
+    "jp": "なんだ",
+    "en": "Who"
+  },
+  {
+    "offset": "0x0DA313",
+    "max_bytes": 7,
+    "jp": "このオンナ!!",
+    "en": "is she!"
+  },
+  {
+    "offset": "0x0DA328",
+    "max_bytes": 8,
+    "jp": "それに タクヤが",
+    "en": "Takuya's"
+  },
+  {
+    "offset": "0x0DA332",
+    "max_bytes": 9,
+    "jp": "もどってきてるホ!",
+    "en": "back, ho!"
+  },
+  {
+    "offset": "0x0DA341",
+    "max_bytes": 8,
+    "jp": "もう おまえらは",
+    "en": "You're"
+  },
+  {
+    "offset": "0x0DA34B",
+    "max_bytes": 6,
+    "jp": "おしまいさ!",
+    "en": "done!"
+  },
+  {
+    "offset": "0x0DA357",
+    "max_bytes": 2,
+    "jp": "さあ",
+    "en": "So"
+  },
+  {
+    "offset": "0x0DA35B",
+    "max_bytes": 7,
+    "jp": "あなたたちには",
+    "en": "you all"
+  },
+  {
+    "offset": "0x0DA364",
+    "max_bytes": 9,
+    "jp": "きえてもらうわよ!",
+    "en": "must go!"
+  },
+  {
+    "offset": "0x0DA36F",
+    "max_bytes": 8,
+    "jp": "キングフロスト!",
+    "en": "K.Frost!"
+  },
+  {
+    "offset": "0x0DA37D",
+    "max_bytes": 9,
+    "jp": "おもいだしたホー!",
+    "en": "I recall!"
+  },
+  {
+    "offset": "0x0DA388",
+    "max_bytes": 7,
+    "jp": "この オンナは",
+    "en": "She's a"
+  },
+  {
+    "offset": "0x0DA391",
+    "max_bytes": 12,
+    "jp": "すごうでの サマナーだホ",
+    "en": "top Smnr,ho!"
+  },
+  {
+    "offset": "0x0DA3A3",
+    "max_bytes": 10,
+    "jp": "それが どうしたっ!",
+    "en": "So what?!"
+  },
+  {
+    "offset": "0x0DA3AF",
+    "max_bytes": 11,
+    "jp": "まおうに かなうとでも",
+    "en": "Think u can"
+  },
+  {
+    "offset": "0x0DA3BC",
+    "max_bytes": 8,
+    "jp": "おもってるのか!",
+    "en": "beat me?"
+  },
+  {
+    "offset": "0x0DA3CF",
+    "max_bytes": 8,
+    "jp": "ま まおうさま!",
+    "en": "L-Lord!"
+  },
+  {
+    "offset": "0x0DA3D9",
+    "max_bytes": 4,
+    "jp": "オイラは",
+    "en": "I've"
+  },
+  {
+    "offset": "0x0DA3DF",
+    "max_bytes": 12,
+    "jp": "ようじを おもいだしたホ",
+    "en": "an errand,ho"
+  },
+  {
+    "offset": "0x0DA425",
+    "max_bytes": 11,
+    "jp": "ど どこにいくホ!!!",
+    "en": "W-Where, ho"
+  },
+  {
+    "offset": "0x0DA462",
+    "max_bytes": 9,
+    "jp": "・・・オ オイラも",
+    "en": "..I-I got"
+  },
+  {
+    "offset": "0x0DA46D",
+    "max_bytes": 9,
+    "jp": "ちょっと おなかが",
+    "en": "a tummy"
+  },
+  {
+    "offset": "0x0DA478",
+    "max_bytes": 11,
+    "jp": "いたくなって きたので",
+    "en": "ache, so"
+  },
+  {
+    "offset": "0x0DA485",
+    "max_bytes": 8,
+    "jp": "しつれい するホ",
+    "en": "bye, ho!"
+  },
+  {
+    "offset": "0x0DA4C7",
+    "max_bytes": 7,
+    "jp": "フロストまで!",
+    "en": "Frost?!"
+  },
+  {
+    "offset": "0x0DA50A",
+    "max_bytes": 5,
+    "jp": "タクヤくん",
+    "en": "Taku,"
+  },
+  {
+    "offset": "0x0DA511",
+    "max_bytes": 11,
+    "jp": "ランタンと フロストを",
+    "en": "Pyro&Frost!"
+  },
+  {
+    "offset": "0x0DA51E",
+    "max_bytes": 7,
+    "jp": "おいなさい!!",
+    "en": "Chase!!"
+  },
+  {
+    "offset": "0x0DA527",
+    "max_bytes": 11,
+    "jp": "にがしちゃ だめよ!!",
+    "en": "Stop them!"
+  },
+  {
+    "offset": "0x0DA53D",
+    "max_bytes": 10,
+    "jp": "まかせて おいてくれ",
+    "en": "Leave it!"
+  },
+  {
+    "offset": "0x0DA586",
+    "max_bytes": 2,
+    "jp": "さあ",
+    "en": "Ok"
+  },
+  {
+    "offset": "0x0DA58A",
+    "max_bytes": 9,
+    "jp": "かんねん しなさい",
+    "en": "Give up!"
+  },
+  {
+    "offset": "0x0DA5EE",
+    "max_bytes": 4,
+    "jp": "くっそー",
+    "en": "Darn"
+  },
+  {
+    "offset": "0x0DA5F4",
+    "max_bytes": 5,
+    "jp": "にげるホー",
+    "en": "Flee!"
+  },
+  {
+    "offset": "0x0DA61C",
+    "max_bytes": 5,
+    "jp": "むだじゃな",
+    "en": "Nope."
+  },
+  {
+    "offset": "0x0DA660",
+    "max_bytes": 4,
+    "jp": "えーい!",
+    "en": "Hey!"
+  },
+  {
+    "offset": "0x0DA666",
+    "max_bytes": 13,
+    "jp": "じじい そこをどくホー!!",
+    "en": "Move, oldie!!"
+  },
+  {
+    "offset": "0x0DA679",
+    "max_bytes": 6,
+    "jp": "いいかげんに",
+    "en": "Enough"
+  },
+  {
+    "offset": "0x0DA681",
+    "max_bytes": 5,
+    "jp": "するのだな",
+    "en": "now."
+  },
+  {
+    "offset": "0x0DA6F0",
+    "max_bytes": 11,
+    "jp": "どうしても というなら",
+    "en": "If u insist"
+  },
+  {
+    "offset": "0x0DA6FD",
+    "max_bytes": 5,
+    "jp": "ワレワレが",
+    "en": "we'll"
+  },
+  {
+    "offset": "0x0DA704",
+    "max_bytes": 8,
+    "jp": "あいてだ・・・・",
+    "en": "fight..."
+  },
+  {
+    "offset": "0x0DA776",
+    "max_bytes": 11,
+    "jp": "パ パラスアテナ・・・",
+    "en": "P-P.Athena."
+  },
+  {
+    "offset": "0x0DA786",
+    "max_bytes": 11,
+    "jp": "・・・・・・・・・・・",
+    "en": "..........."
+  },
+  {
+    "offset": "0x0DA796",
+    "max_bytes": 11,
+    "jp": "ケルベロス・・・・・・",
+    "en": "Cerberus..."
+  },
+  {
+    "offset": "0x0DA7A6",
+    "max_bytes": 11,
+    "jp": "・・・・・・・・・・・",
+    "en": "..........."
+  },
+  {
+    "offset": "0x0DA7D5",
+    "max_bytes": 8,
+    "jp": "・・・・・・・・",
+    "en": "........"
+  },
+  {
+    "offset": "0x0DA7E2",
+    "max_bytes": 8,
+    "jp": "わ わかったホー",
+    "en": "O-Ok, ho"
+  },
+  {
+    "offset": "0x0DA7EF",
+    "max_bytes": 8,
+    "jp": "すきに するホー",
+    "en": "As u say"
+  },
+  {
+    "offset": "0x0DA800",
+    "max_bytes": 6,
+    "jp": "では レイカ",
+    "en": "Reika,"
+  },
+  {
+    "offset": "0x0DA808",
+    "max_bytes": 8,
+    "jp": "キングフロストは",
+    "en": "K.Frost"
+  },
+  {
+    "offset": "0x0DA812",
+    "max_bytes": 9,
+    "jp": "わしが あずかるぞ",
+    "en": "I'll keep"
+  },
+  {
+    "offset": "0x0DA821",
+    "max_bytes": 10,
+    "jp": "ええ おねがいするわ",
+    "en": "Please do."
+  },
+  {
+    "offset": "0x0DA840",
+    "max_bytes": 4,
+    "jp": "あおうぞ",
+    "en": "Cya!"
+  },
+  {
+    "offset": "0x0DA8DF",
+    "max_bytes": 10,
+    "jp": "よく やってくれたわ",
+    "en": "Well done!"
+  },
+  {
+    "offset": "0x0DA8EF",
+    "max_bytes": 9,
+    "jp": "あなたは りっぱな",
+    "en": "You are a"
+  },
+  {
+    "offset": "0x0DA8FA",
+    "max_bytes": 9,
+    "jp": "カードサマナー よ",
+    "en": "Summoner!"
+  },
+  {
+    "offset": "0x0DA920",
+    "max_bytes": 9,
+    "jp": "みんなが まってる",
+    "en": "All wait,"
+  },
+  {
+    "offset": "0x0DA92B",
+    "max_bytes": 6,
+    "jp": "いきましょう",
+    "en": "let's!"
+  },
+  {
+    "offset": "0x0DAAEC",
+    "max_bytes": 4,
+    "jp": "やったぞ",
+    "en": "Yes!"
+  },
+  {
+    "offset": "0x0DAAF2",
+    "max_bytes": 8,
+    "jp": "ボクチンのかちだ",
+    "en": "I win!"
+  },
+  {
+    "offset": "0x0DAAFC",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0DAB02",
+    "max_bytes": 12,
+    "jp": "このカードは もらったよ",
+    "en": "card is mine"
+  },
+  {
+    "offset": "0x0DAB1A",
+    "max_bytes": 10,
+    "jp": "かわりに ボクチンの",
+    "en": "I'll give"
+  },
+  {
+    "offset": "0x0DAB26",
+    "max_bytes": 10,
+    "jp": "<D3>カイメイジュウ<D4>を",
+    "en": "Kaimei"
+  },
+  {
+    "offset": "0x0DAB32",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "to u"
+  },
+  {
+    "offset": "0x0DAB49",
+    "max_bytes": 11,
+    "jp": "つづけて よそうする?",
+    "en": "Guess more?"
+  },
+  {
+    "offset": "0x0DAB56",
+    "max_bytes": 8,
+    "jp": "つぎに <PLAYER>くんが",
+    "en": "If <PLAYER>"
+  },
+  {
+    "offset": "0x0DAB60",
+    "max_bytes": 9,
+    "jp": "かったら カードを",
+    "en": "wins, it"
+  },
+  {
+    "offset": "0x0DAB6B",
+    "max_bytes": 8,
+    "jp": "かえしてあげるよ",
+    "en": "returns!"
+  },
+  {
+    "offset": "0x0DAB76",
+    "max_bytes": 7,
+    "jp": "でも まけたら",
+    "en": "On loss"
+  },
+  {
+    "offset": "0x0DAB7F",
+    "max_bytes": 10,
+    "jp": "<D3>カイメイジュウ<D4>は",
+    "en": "Kaimei,"
+  },
+  {
+    "offset": "0x0DAB8B",
+    "max_bytes": 8,
+    "jp": "<D3>キジムナー<D4>と",
+    "en": "Kijimuna"
+  },
+  {
+    "offset": "0x0DAB95",
+    "max_bytes": 10,
+    "jp": "トレードしてもらうよ",
+    "en": "trade 'em!"
+  },
+  {
+    "offset": "0x0DABAD",
+    "max_bytes": 8,
+    "jp": "<PLAYER>くんの かちだ",
+    "en": "<PLAYER> wins!"
+  },
+  {
+    "offset": "0x0DABB7",
+    "max_bytes": 7,
+    "jp": "<PLAYER>くんのカード",
+    "en": "<PLAYER>'s crd"
+  },
+  {
+    "offset": "0x0DABCC",
+    "max_bytes": 12,
+    "jp": "1つしかないのにな・・・",
+    "en": "is only 1..."
+  },
+  {
+    "offset": "0x0DABDB",
+    "max_bytes": 10,
+    "jp": "トレードは なしだね",
+    "en": "No trade."
+  },
+  {
+    "offset": "0x0DABE7",
+    "max_bytes": 6,
+    "jp": "ざんねんだな",
+    "en": "Shame!"
+  },
+  {
+    "offset": "0x0DAC3A",
+    "max_bytes": 4,
+    "jp": "やったぞ",
+    "en": "Yes!"
+  },
+  {
+    "offset": "0x0DAC40",
+    "max_bytes": 9,
+    "jp": "ボクチンのかちだね",
+    "en": "I won!"
+  },
+  {
+    "offset": "0x0DAC4B",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんの",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0DAC51",
+    "max_bytes": 13,
+    "jp": "このカードは かえさないよ",
+    "en": "card's kept!"
+  },
+  {
+    "offset": "0x0DAC67",
+    "max_bytes": 7,
+    "jp": "やくそくどおり",
+    "en": "As said"
+  },
+  {
+    "offset": "0x0DAC83",
+    "max_bytes": 10,
+    "jp": "<D3>カイメイジュウ<D4>を",
+    "en": "Kaimei,"
+  },
+  {
+    "offset": "0x0DAC8F",
+    "max_bytes": 8,
+    "jp": "<D3>キジムナー<D4>と",
+    "en": "Kijimuna"
+  },
+  {
+    "offset": "0x0DAC99",
+    "max_bytes": 6,
+    "jp": "トレードだよ",
+    "en": "trade!"
+  },
+  {
+    "offset": "0x0DACC8",
+    "max_bytes": 8,
+    "jp": "<D3>キジムナー<D4>を",
+    "en": "Kijimuna"
+  },
+  {
+    "offset": "0x0DACD2",
+    "max_bytes": 8,
+    "jp": "<D3>クシミタマ<D4>と",
+    "en": "KushiMit"
+  },
+  {
+    "offset": "0x0DACDC",
+    "max_bytes": 6,
+    "jp": "トレードだよ",
+    "en": "trade!"
+  },
+  {
+    "offset": "0x0DAD0B",
+    "max_bytes": 8,
+    "jp": "<D3>クシミタマ<D4>を",
+    "en": "KushiMit"
+  },
+  {
+    "offset": "0x0DAD15",
+    "max_bytes": 7,
+    "jp": "<D3>アンズー<D4>と",
+    "en": "Anzu"
+  },
+  {
+    "offset": "0x0DAD1E",
+    "max_bytes": 6,
+    "jp": "トレードだよ",
+    "en": "trade!"
+  },
+  {
+    "offset": "0x0DAD48",
+    "max_bytes": 11,
+    "jp": "つづけて よそうする?",
+    "en": "Guess more?"
+  },
+  {
+    "offset": "0x0DAD55",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんが",
+    "en": "If <PLAYER>"
+  },
+  {
+    "offset": "0x0DAD5B",
+    "max_bytes": 9,
+    "jp": "かったら カードを",
+    "en": "wins, it"
+  },
+  {
+    "offset": "0x0DAD66",
+    "max_bytes": 8,
+    "jp": "かえしてあげるよ",
+    "en": "returns!"
+  },
+  {
+    "offset": "0x0DAD71",
+    "max_bytes": 7,
+    "jp": "でも まけたら",
+    "en": "On loss"
+  },
+  {
+    "offset": "0x0DAD7A",
+    "max_bytes": 7,
+    "jp": "<D3>アンズー<D4>は",
+    "en": "Anzu,"
+  },
+  {
+    "offset": "0x0DAD83",
+    "max_bytes": 11,
+    "jp": "<D3>Bハワイフロスト<D4>と",
+    "en": "B.Hawaii"
+  },
+  {
+    "offset": "0x0DAD90",
+    "max_bytes": 10,
+    "jp": "トレードしてもらうよ",
+    "en": "trade 'em!"
+  },
+  {
+    "offset": "0x0DADA5",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんも",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0DADAB",
+    "max_bytes": 10,
+    "jp": "<D3>Bハワイフロスト<D4>",
+    "en": "B.Hawaii"
+  },
+  {
+    "offset": "0x0DADB7",
+    "max_bytes": 7,
+    "jp": "もってるんだね",
+    "en": "u own 2"
+  },
+  {
+    "offset": "0x0DADC1",
+    "max_bytes": 5,
+    "jp": "ボクチンは",
+    "en": "I got"
+  },
+  {
+    "offset": "0x0DADC8",
+    "max_bytes": 8,
+    "jp": "100まいくらい",
+    "en": "like 100"
+  },
+  {
+    "offset": "0x0DADD2",
+    "max_bytes": 5,
+    "jp": "もってるよ",
+    "en": "cards"
+  },
+  {
+    "offset": "0x0DAE22",
+    "max_bytes": 11,
+    "jp": "つづけて よそうする?",
+    "en": "Guess more?"
+  }
+]

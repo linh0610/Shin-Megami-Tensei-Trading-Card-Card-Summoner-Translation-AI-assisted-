@@ -1,0 +1,560 @@
+[
+  {
+    "offset": "0x0BCCF4",
+    "max_bytes": 7,
+    "jp": "ちゅう ちゅう",
+    "en": "Squeak!"
+  },
+  {
+    "offset": "0x0BCCFD",
+    "max_bytes": 10,
+    "jp": "たこ かい な っと",
+    "en": "1, 2, 3..."
+  },
+  {
+    "offset": "0x0BCD09",
+    "max_bytes": 11,
+    "jp": "けっこう あるじゃない",
+    "en": "Nice stash!"
+  },
+  {
+    "offset": "0x0BCD16",
+    "max_bytes": 9,
+    "jp": "ウッシッシッシッシ",
+    "en": "Heeheehee"
+  },
+  {
+    "offset": "0x0BCD30",
+    "max_bytes": 7,
+    "jp": "いくらなんでも",
+    "en": "No way"
+  },
+  {
+    "offset": "0x0BCD39",
+    "max_bytes": 5,
+    "jp": "ここまでは",
+    "en": "he'd"
+  },
+  {
+    "offset": "0x0BCD40",
+    "max_bytes": 9,
+    "jp": "おってこないでしょ",
+    "en": "follow me"
+  },
+  {
+    "offset": "0x0BCD58",
+    "max_bytes": 8,
+    "jp": "で このマッカで",
+    "en": "Now I'll"
+  },
+  {
+    "offset": "0x0BCD62",
+    "max_bytes": 11,
+    "jp": "カードを かって・・・",
+    "en": "buy cards.."
+  },
+  {
+    "offset": "0x0BCD6F",
+    "max_bytes": 9,
+    "jp": "ウッシッシッシッシ",
+    "en": "Heeheehee"
+  },
+  {
+    "offset": "0x0BCDA3",
+    "max_bytes": 5,
+    "jp": "あ あらー",
+    "en": "O-Oh!"
+  },
+  {
+    "offset": "0x0BCDAA",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0BCDAF",
+    "max_bytes": 13,
+    "jp": "こ ここは じょしトイレよ",
+    "en": "Girls' room!"
+  },
+  {
+    "offset": "0x0BCDBF",
+    "max_bytes": 11,
+    "jp": "え? アームコンプから",
+    "en": "ArmCOMP's"
+  },
+  {
+    "offset": "0x0BCDCC",
+    "max_bytes": 12,
+    "jp": "マッカが へっちゃった?",
+    "en": "lost Macca?"
+  },
+  {
+    "offset": "0x0BCDDA",
+    "max_bytes": 7,
+    "jp": "ほへー まあー",
+    "en": "Oh my,"
+  },
+  {
+    "offset": "0x0BCDE3",
+    "max_bytes": 6,
+    "jp": "たいへんねー",
+    "en": "oh no!"
+  },
+  {
+    "offset": "0x0BCE14",
+    "max_bytes": 9,
+    "jp": "・・・・・・・・・",
+    "en": "........."
+  },
+  {
+    "offset": "0x0BCE1F",
+    "max_bytes": 9,
+    "jp": "・・・・・・・・・",
+    "en": "........."
+  },
+  {
+    "offset": "0x0BCE2A",
+    "max_bytes": 10,
+    "jp": "・・・・わかったわよ",
+    "en": "....Fine,"
+  },
+  {
+    "offset": "0x0BCE37",
+    "max_bytes": 11,
+    "jp": "かえせば いいんでしょ",
+    "en": "take it bk!"
+  },
+  {
+    "offset": "0x0BCE44",
+    "max_bytes": 11,
+    "jp": "ほら・・・・・・・・・",
+    "en": "Here......."
+  },
+  {
+    "offset": "0x0BCE51",
+    "max_bytes": 9,
+    "jp": "これで いいでしょ",
+    "en": "Good now?"
+  },
+  {
+    "offset": "0x0BCE6F",
+    "max_bytes": 9,
+    "jp": "・・・・・・・・・",
+    "en": "........."
+  },
+  {
+    "offset": "0x0BCE7A",
+    "max_bytes": 10,
+    "jp": "・・・・おこってる?",
+    "en": "....Angry?"
+  },
+  {
+    "offset": "0x0BCE90",
+    "max_bytes": 8,
+    "jp": "もう しないから",
+    "en": "No more!"
+  },
+  {
+    "offset": "0x0BCE9A",
+    "max_bytes": 7,
+    "jp": "ね ゆるしてね",
+    "en": "Please?"
+  },
+  {
+    "offset": "0x0BCEC7",
+    "max_bytes": 3,
+    "jp": "はいっ",
+    "en": "Ok!"
+  },
+  {
+    "offset": "0x0BCF01",
+    "max_bytes": 5,
+    "jp": "(マッカが",
+    "en": "(Got"
+  },
+  {
+    "offset": "0x0BCF08",
+    "max_bytes": 11,
+    "jp": " もどってきた・・・)",
+    "en": " Macca bk!)"
+  },
+  {
+    "offset": "0x0BD089",
+    "max_bytes": 10,
+    "jp": "ホーホッホッホッホ!",
+    "en": "Ohohohoho!"
+  },
+  {
+    "offset": "0x0BD0A3",
+    "max_bytes": 12,
+    "jp": "あら オトコのコじゃない",
+    "en": "Oh, a boy?!"
+  },
+  {
+    "offset": "0x0BD0B1",
+    "max_bytes": 10,
+    "jp": "ここ じょしトイレよ",
+    "en": "Girls' WC!"
+  },
+  {
+    "offset": "0x0BD0BE",
+    "max_bytes": 10,
+    "jp": "バトルが したいの?",
+    "en": "Battle me?"
+  },
+  {
+    "offset": "0x0BD0CA",
+    "max_bytes": 4,
+    "jp": "いいわよ",
+    "en": "Fine"
+  },
+  {
+    "offset": "0x0BD0D0",
+    "max_bytes": 9,
+    "jp": "かかってらっしゃい",
+    "en": "Bring it!"
+  },
+  {
+    "offset": "0x0BD0F2",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0BD0FF",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0BD12B",
+    "max_bytes": 11,
+    "jp": "オホホ オホホホホホホ",
+    "en": "Ohohohohoho"
+  },
+  {
+    "offset": "0x0BD19C",
+    "max_bytes": 11,
+    "jp": "ハイランダーバトルには",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0BD1A9",
+    "max_bytes": 7,
+    "jp": "きんしカードが",
+    "en": "bans:"
+  },
+  {
+    "offset": "0x0BD1B2",
+    "max_bytes": 10,
+    "jp": "<D3>ヤクシャのかめん<D4>",
+    "en": "YakshaMk,"
+  },
+  {
+    "offset": "0x0BD1BE",
+    "max_bytes": 9,
+    "jp": "<D3>ピクシーナイフ<D4>",
+    "en": "PixieKnf,"
+  },
+  {
+    "offset": "0x0BD1CA",
+    "max_bytes": 11,
+    "jp": "<D3>ほしのすなどけい<D4>の",
+    "en": "& StarSand"
+  },
+  {
+    "offset": "0x0BD1D7",
+    "max_bytes": 8,
+    "jp": "3まい あるのよ",
+    "en": "3 total."
+  },
+  {
+    "offset": "0x0BD1E1",
+    "max_bytes": 8,
+    "jp": "きを つけなさい",
+    "en": "Careful!"
+  },
+  {
+    "offset": "0x0BD22D",
+    "max_bytes": 12,
+    "jp": "あなた つよいじゃないの",
+    "en": "U're strong!"
+  },
+  {
+    "offset": "0x0BD23B",
+    "max_bytes": 5,
+    "jp": "ごほうびよ",
+    "en": "Prize"
+  },
+  {
+    "offset": "0x0BD242",
+    "max_bytes": 8,
+    "jp": "カードを 1まい",
+    "en": "Take 1"
+  },
+  {
+    "offset": "0x0BD24C",
+    "max_bytes": 4,
+    "jp": "あげるわ",
+    "en": "card"
+  },
+  {
+    "offset": "0x0BD26C",
+    "max_bytes": 5,
+    "jp": "<D3>リリム<D4>",
+    "en": "Lilim"
+  },
+  {
+    "offset": "0x0BD288",
+    "max_bytes": 8,
+    "jp": "<D3>カシマレイコ<D4>",
+    "en": "Kashima"
+  },
+  {
+    "offset": "0x0BD2A1",
+    "max_bytes": 9,
+    "jp": "<D3>テスカトリポカ<D4>",
+    "en": "Tezcatl"
+  },
+  {
+    "offset": "0x0BD2AC",
+    "max_bytes": 6,
+    "jp": "を あげるわ",
+    "en": "for u!"
+  },
+  {
+    "offset": "0x0BD2D0",
+    "max_bytes": 9,
+    "jp": "わたしと あうには",
+    "en": "Seeing me"
+  },
+  {
+    "offset": "0x0BD2DB",
+    "max_bytes": 10,
+    "jp": "じょうけんが あるの",
+    "en": "has rules."
+  },
+  {
+    "offset": "0x0BD2E7",
+    "max_bytes": 10,
+    "jp": "いつでも あえるわけ",
+    "en": "Not always"
+  },
+  {
+    "offset": "0x0BD2F3",
+    "max_bytes": 5,
+    "jp": "じゃないわ",
+    "en": "here!"
+  },
+  {
+    "offset": "0x0BD2FB",
+    "max_bytes": 3,
+    "jp": "またね",
+    "en": "Bye"
+  },
+  {
+    "offset": "0x0BD300",
+    "max_bytes": 6,
+    "jp": "オホホホホホ",
+    "en": "Ohoho!"
+  },
+  {
+    "offset": "0x0BD382",
+    "max_bytes": 9,
+    "jp": "ハーッハッハッハ!",
+    "en": "Hahahaha!"
+  },
+  {
+    "offset": "0x0BD38E",
+    "max_bytes": 6,
+    "jp": "わしの なは",
+    "en": "I am"
+  },
+  {
+    "offset": "0x0BD3A8",
+    "max_bytes": 12,
+    "jp": "なんだ オトコじゃないか",
+    "en": "What, a guy?"
+  },
+  {
+    "offset": "0x0BD3B6",
+    "max_bytes": 5,
+    "jp": "つまらんな",
+    "en": "Lame."
+  },
+  {
+    "offset": "0x0BD3BD",
+    "max_bytes": 11,
+    "jp": "なに バトルがしたい?",
+    "en": "Battle me?"
+  },
+  {
+    "offset": "0x0BD3CA",
+    "max_bytes": 7,
+    "jp": "いいぞ いいぞ",
+    "en": "Fine!"
+  },
+  {
+    "offset": "0x0BD3EA",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0BD3F7",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0BD423",
+    "max_bytes": 9,
+    "jp": "ワーハッハッハッハ",
+    "en": "Wahahaha!"
+  },
+  {
+    "offset": "0x0BD42E",
+    "max_bytes": 7,
+    "jp": "やってやるぞー",
+    "en": "U're on"
+  },
+  {
+    "offset": "0x0BD49B",
+    "max_bytes": 11,
+    "jp": "ハイランダーバトルには",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0BD4A8",
+    "max_bytes": 7,
+    "jp": "きんしカードが",
+    "en": "bans:"
+  },
+  {
+    "offset": "0x0BD4B1",
+    "max_bytes": 10,
+    "jp": "<D3>ヤクシャのかめん<D4>",
+    "en": "YakshaMk,"
+  },
+  {
+    "offset": "0x0BD4BD",
+    "max_bytes": 9,
+    "jp": "<D3>ピクシーナイフ<D4>",
+    "en": "PixieKnf,"
+  },
+  {
+    "offset": "0x0BD4C9",
+    "max_bytes": 11,
+    "jp": "<D3>ほしのすなどけい<D4>の",
+    "en": "& StarSand"
+  },
+  {
+    "offset": "0x0BD4D6",
+    "max_bytes": 9,
+    "jp": "3まい あるんだよ",
+    "en": "3 total!"
+  },
+  {
+    "offset": "0x0BD4E1",
+    "max_bytes": 7,
+    "jp": "きを つけろよ",
+    "en": "Beware!"
+  },
+  {
+    "offset": "0x0BD52D",
+    "max_bytes": 5,
+    "jp": "つよいなー",
+    "en": "Tough"
+  },
+  {
+    "offset": "0x0BD534",
+    "max_bytes": 6,
+    "jp": "オトコだけど",
+    "en": "4 guy!"
+  },
+  {
+    "offset": "0x0BD53C",
+    "max_bytes": 8,
+    "jp": "カードを 1まい",
+    "en": "Take 1"
+  },
+  {
+    "offset": "0x0BD546",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "card"
+  },
+  {
+    "offset": "0x0BD566",
+    "max_bytes": 8,
+    "jp": "<D3>ムールムール<D4>",
+    "en": "Murmur"
+  },
+  {
+    "offset": "0x0BD585",
+    "max_bytes": 7,
+    "jp": "<D3>ガネーシャ<D4>",
+    "en": "Ganesha"
+  },
+  {
+    "offset": "0x0BD596",
+    "max_bytes": 5,
+    "jp": "を やるよ",
+    "en": "for u"
+  },
+  {
+    "offset": "0x0BD5A6",
+    "max_bytes": 7,
+    "jp": "・・・・・・・",
+    "en": "......."
+  },
+  {
+    "offset": "0x0BD5B2",
+    "max_bytes": 7,
+    "jp": "・・・・・・・",
+    "en": "......."
+  },
+  {
+    "offset": "0x0BD5BE",
+    "max_bytes": 8,
+    "jp": "やっぱ やーめた",
+    "en": "Nah, JK!"
+  },
+  {
+    "offset": "0x0BD5E4",
+    "max_bytes": 9,
+    "jp": "わたしと あうには",
+    "en": "Seeing me"
+  },
+  {
+    "offset": "0x0BD5EF",
+    "max_bytes": 10,
+    "jp": "じょうけんが あるぞ",
+    "en": "has rules."
+  },
+  {
+    "offset": "0x0BD5FC",
+    "max_bytes": 10,
+    "jp": "いつでも あえるわけ",
+    "en": "Not always"
+  },
+  {
+    "offset": "0x0BD608",
+    "max_bytes": 4,
+    "jp": "じゃない",
+    "en": "here"
+  },
+  {
+    "offset": "0x0BD60F",
+    "max_bytes": 8,
+    "jp": "ワハハハハハハハ",
+    "en": "Wahahaha"
+  },
+  {
+    "offset": "0x0BD619",
+    "max_bytes": 7,
+    "jp": "では さらばだ",
+    "en": "See ya!"
+  }
+]

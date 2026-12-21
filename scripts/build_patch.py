@@ -94,28 +94,19 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Build patched English ROM and IPS patch.")
     parser.add_argument("rom", type=Path, help="Path to clean Japanese .gbc ROM")
     parser.add_argument("--tbl", type=Path, default=Path("tables/en_patch.tbl"), help="English encoding table")
+    def default_translations() -> list[Path]:
+        tr_dir = Path("translation")
+        files: list[Path] = []
+        for pattern in ("intro_en.json", "section*_en.json", "tutorial*_en.json", "battle*_en.json", "menus_en.json"):
+            files.extend(sorted(tr_dir.glob(pattern)))
+        return files
+
     parser.add_argument(
         "--translations",
         nargs="+",
         type=Path,
-        default=[
-            Path("translation/intro_en.json"),
-            Path("translation/section00_en.json"),
-            Path("translation/section00_part2_en.json"),
-            Path("translation/section00_part3_en.json"),
-            Path("translation/section01_p1_en.json"),
-            Path("translation/section01_p2_en.json"),
-            Path("translation/section01_p3_en.json"),
-            Path("translation/section01_p4_en.json"),
-            Path("translation/section01_p5_en.json"),
-            Path("translation/section02_p1_en.json"),
-            Path("translation/tutorial_en.json"),
-            Path("translation/tutorial_part2_en.json"),
-            Path("translation/tutorial_p3_en.json"),
-            Path("translation/tutorial_p4_en.json"),
-            Path("translation/menus_en.json"),
-        ],
-        help="Script 0x70 translation JSON files",
+        default=None,
+        help="Script 0x70 translation JSON files (defaults to all section/tutorial/battle/intro/menus files)",
     )
     parser.add_argument("--fixed-tables", nargs="*", type=Path, default=[Path("translation/cards_en.json")], help="Fixed-width name translation JSON files")
     parser.add_argument("--raw-blocks", nargs="*", type=Path, default=[Path("translation/prologue_en.json")], help="Raw text block translation JSON files")
@@ -123,6 +114,8 @@ def main() -> int:
     parser.add_argument("--out-rom", type=Path, default=Path("build/card_summoner_en_proto.gbc"), help="Output patched .gbc path")
     parser.add_argument("--out-ips", type=Path, default=Path("build/card_summoner_en_proto.ips"), help="Output .ips patch path")
     args = parser.parse_args()
+    if args.translations is None:
+        args.translations = default_translations()
 
     orig = args.rom.read_bytes()
     patched = bytearray(orig)

@@ -1,0 +1,488 @@
+[
+  {
+    "offset": "0x0BB9EE",
+    "max_bytes": 6,
+    "jp": "ウフフフフフ",
+    "en": "Teehee"
+  },
+  {
+    "offset": "0x0BBA5E",
+    "max_bytes": 5,
+    "jp": "フフフフフ",
+    "en": "Hehe."
+  },
+  {
+    "offset": "0x0BBA65",
+    "max_bytes": 7,
+    "jp": "こっちにきなよ",
+    "en": "C'mere!"
+  },
+  {
+    "offset": "0x0BBAEF",
+    "max_bytes": 11,
+    "jp": "フフフフフ でれないよ",
+    "en": "Heh,no exit"
+  },
+  {
+    "offset": "0x0BBB11",
+    "max_bytes": 6,
+    "jp": "めずらしいね",
+    "en": "Rare.."
+  },
+  {
+    "offset": "0x0BBB19",
+    "max_bytes": 7,
+    "jp": "わたしのことが",
+    "en": "you see"
+  },
+  {
+    "offset": "0x0BBB22",
+    "max_bytes": 5,
+    "jp": "みれるのね",
+    "en": "me..."
+  },
+  {
+    "offset": "0x0BBB2A",
+    "max_bytes": 11,
+    "jp": "わたしは<D3>ハナコさん<D4>",
+    "en": "I'm Hanako!"
+  },
+  {
+    "offset": "0x0BBB38",
+    "max_bytes": 4,
+    "jp": "フフフフ",
+    "en": "Heh."
+  },
+  {
+    "offset": "0x0BBB3E",
+    "max_bytes": 10,
+    "jp": "そうだ クイズだすよ",
+    "en": "Quiz time!"
+  },
+  {
+    "offset": "0x0BBB4A",
+    "max_bytes": 7,
+    "jp": "せいかいしたら",
+    "en": "Right?"
+  },
+  {
+    "offset": "0x0BBB53",
+    "max_bytes": 8,
+    "jp": "いいものあげるよ",
+    "en": "Get gift"
+  },
+  {
+    "offset": "0x0BBBB6",
+    "max_bytes": 8,
+    "jp": "じゃあ 2もんめ",
+    "en": "Now, #2!"
+  },
+  {
+    "offset": "0x0BBBC0",
+    "max_bytes": 11,
+    "jp": "こんどは わかるかな?",
+    "en": "Know this?"
+  },
+  {
+    "offset": "0x0BBBE5",
+    "max_bytes": 10,
+    "jp": "かんたんだったかな?",
+    "en": "Too easy?"
+  },
+  {
+    "offset": "0x0BBBF1",
+    "max_bytes": 7,
+    "jp": "さあ 3もんめ",
+    "en": "Now #3!"
+  },
+  {
+    "offset": "0x0BBBFA",
+    "max_bytes": 11,
+    "jp": "こんどは わかるかな?",
+    "en": "Know this?"
+  },
+  {
+    "offset": "0x0BBC54",
+    "max_bytes": 7,
+    "jp": "3もん ぜんぶ",
+    "en": "All 3.."
+  },
+  {
+    "offset": "0x0BBC5D",
+    "max_bytes": 10,
+    "jp": "かんたんだったかな?",
+    "en": "too easy?"
+  },
+  {
+    "offset": "0x0BBC6A",
+    "max_bytes": 4,
+    "jp": "クイズに",
+    "en": "Quiz"
+  },
+  {
+    "offset": "0x0BBC70",
+    "max_bytes": 9,
+    "jp": "せいかい したから",
+    "en": "passed!"
+  },
+  {
+    "offset": "0x0BBC7B",
+    "max_bytes": 9,
+    "jp": "カードを あげるよ",
+    "en": "Get cards"
+  },
+  {
+    "offset": "0x0BBC8E",
+    "max_bytes": 9,
+    "jp": "(<D3>バー<D4><D3>ルフ<D4>",
+    "en": "(Ba,Rukh,"
+  },
+  {
+    "offset": "0x0BBC99",
+    "max_bytes": 7,
+    "jp": " <D3>レギオン<D4>",
+    "en": " Legion"
+  },
+  {
+    "offset": "0x0BBCA2",
+    "max_bytes": 9,
+    "jp": " <D3>アーマーン<D4>を",
+    "en": " &Ahriman"
+  },
+  {
+    "offset": "0x0BBCAD",
+    "max_bytes": 7,
+    "jp": " てにいれた)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0BBCF1",
+    "max_bytes": 9,
+    "jp": " <D3>レギオン<D4><DD>1",
+    "en": " Legionx1"
+  },
+  {
+    "offset": "0x0BBCFC",
+    "max_bytes": 10,
+    "jp": " <D3>アーマーン<D4><DD>1",
+    "en": " Ahrimanx1"
+  },
+  {
+    "offset": "0x0BBD08",
+    "max_bytes": 4,
+    "jp": " つぎへ",
+    "en": " Nxt"
+  },
+  {
+    "offset": "0x0BBD5D",
+    "max_bytes": 7,
+    "jp": " <D3>バー<D4><DD>1",
+    "en": " Ba x1"
+  },
+  {
+    "offset": "0x0BBD66",
+    "max_bytes": 7,
+    "jp": " <D3>ルフ<D4><DD>1",
+    "en": " Rukhx1"
+  },
+  {
+    "offset": "0x0BBD6F",
+    "max_bytes": 4,
+    "jp": " もどる",
+    "en": " Bck"
+  },
+  {
+    "offset": "0x0BBD75",
+    "max_bytes": 12,
+    "jp": " カードかくにん おわる",
+    "en": " End Check"
+  },
+  {
+    "offset": "0x0BBDF6",
+    "max_bytes": 7,
+    "jp": "クイズ・・・・",
+    "en": "Quiz..."
+  },
+  {
+    "offset": "0x0BBDFF",
+    "max_bytes": 10,
+    "jp": "また やろうね・・・",
+    "en": "Play again"
+  },
+  {
+    "offset": "0x0BBE0C",
+    "max_bytes": 11,
+    "jp": "わたしに あいたければ",
+    "en": "To see me,"
+  },
+  {
+    "offset": "0x0BBE19",
+    "max_bytes": 11,
+    "jp": "トイレに はなしかけて",
+    "en": "talk to the"
+  },
+  {
+    "offset": "0x0BBE26",
+    "max_bytes": 7,
+    "jp": "みてね・・・・",
+    "en": "toilet."
+  },
+  {
+    "offset": "0x0BBE30",
+    "max_bytes": 8,
+    "jp": "うんが よければ",
+    "en": "If lucky"
+  },
+  {
+    "offset": "0x0BBE3A",
+    "max_bytes": 10,
+    "jp": "また あえるよ・・・",
+    "en": "meet again"
+  },
+  {
+    "offset": "0x0BBE94",
+    "max_bytes": 11,
+    "jp": "またきてね フフフフフ",
+    "en": "See ya! Heh"
+  },
+  {
+    "offset": "0x0BC0FB",
+    "max_bytes": 5,
+    "jp": "フフフフフ",
+    "en": "Hehe."
+  },
+  {
+    "offset": "0x0BC102",
+    "max_bytes": 12,
+    "jp": "また きてくれたね・・・",
+    "en": "Back again.."
+  },
+  {
+    "offset": "0x0BC4C2",
+    "max_bytes": 9,
+    "jp": "ブロッククイズだよ",
+    "en": "BlockQuiz"
+  },
+  {
+    "offset": "0x0BC4CD",
+    "max_bytes": 8,
+    "jp": "せいかい したら",
+    "en": "Right?"
+  },
+  {
+    "offset": "0x0BC4D7",
+    "max_bytes": 6,
+    "jp": "600マッカ",
+    "en": "600 Mc"
+  },
+  {
+    "offset": "0x0BC4DF",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "4 u!"
+  },
+  {
+    "offset": "0x0BC52B",
+    "max_bytes": 9,
+    "jp": "アタッククイズだよ",
+    "en": "Atk Quiz!"
+  },
+  {
+    "offset": "0x0BC536",
+    "max_bytes": 8,
+    "jp": "せいかい したら",
+    "en": "Right?"
+  },
+  {
+    "offset": "0x0BC540",
+    "max_bytes": 6,
+    "jp": "800マッカ",
+    "en": "800 Mc"
+  },
+  {
+    "offset": "0x0BC548",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "4 u!"
+  },
+  {
+    "offset": "0x0BC5B4",
+    "max_bytes": 9,
+    "jp": "ブロッククイズだよ",
+    "en": "BlockQuiz"
+  },
+  {
+    "offset": "0x0BC5D9",
+    "max_bytes": 9,
+    "jp": "アタッククイズだよ",
+    "en": "Atk Quiz!"
+  },
+  {
+    "offset": "0x0BC5E4",
+    "max_bytes": 8,
+    "jp": "せいかい したら",
+    "en": "Right?"
+  },
+  {
+    "offset": "0x0BC5EE",
+    "max_bytes": 7,
+    "jp": "1000マッカ",
+    "en": "1000 Mc"
+  },
+  {
+    "offset": "0x0BC5F7",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "4 u!"
+  },
+  {
+    "offset": "0x0BC6A5",
+    "max_bytes": 9,
+    "jp": "アタッククイズだよ",
+    "en": "Atk Quiz!"
+  },
+  {
+    "offset": "0x0BC6BE",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-Choice!"
+  },
+  {
+    "offset": "0x0BC6D7",
+    "max_bytes": 9,
+    "jp": "3たく クイズだよ",
+    "en": "3-Choice!"
+  },
+  {
+    "offset": "0x0BC6E2",
+    "max_bytes": 8,
+    "jp": "せいかい したら",
+    "en": "Right?"
+  },
+  {
+    "offset": "0x0BC6EC",
+    "max_bytes": 7,
+    "jp": "1400マッカ",
+    "en": "1400 Mc"
+  },
+  {
+    "offset": "0x0BC6F5",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "4 u!"
+  },
+  {
+    "offset": "0x0BC9E0",
+    "max_bytes": 10,
+    "jp": "つぎは がんばってね",
+    "en": "Next time!"
+  },
+  {
+    "offset": "0x0BC9F8",
+    "max_bytes": 8,
+    "jp": "はい やくそくの",
+    "en": "Here is"
+  },
+  {
+    "offset": "0x0BCA02",
+    "max_bytes": 8,
+    "jp": "600マッカだよ",
+    "en": "600 Mc!"
+  },
+  {
+    "offset": "0x0BCA35",
+    "max_bytes": 8,
+    "jp": "はい やくそくの",
+    "en": "Here is"
+  },
+  {
+    "offset": "0x0BCA3F",
+    "max_bytes": 8,
+    "jp": "800マッカだよ",
+    "en": "800 Mc!"
+  },
+  {
+    "offset": "0x0BCA72",
+    "max_bytes": 8,
+    "jp": "はい やくそくの",
+    "en": "Here is"
+  },
+  {
+    "offset": "0x0BCA7C",
+    "max_bytes": 9,
+    "jp": "1000マッカだよ",
+    "en": "1000 Mc!"
+  },
+  {
+    "offset": "0x0BCA9E",
+    "max_bytes": 7,
+    "jp": " てにいれた)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0BCAB3",
+    "max_bytes": 8,
+    "jp": "はい やくそくの",
+    "en": "Here is"
+  },
+  {
+    "offset": "0x0BCABD",
+    "max_bytes": 9,
+    "jp": "1400マッカだよ",
+    "en": "1400 Mc!"
+  },
+  {
+    "offset": "0x0BCADF",
+    "max_bytes": 7,
+    "jp": " てにいれた)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0BCB47",
+    "max_bytes": 8,
+    "jp": "これで クイズは",
+    "en": "Quiz is"
+  },
+  {
+    "offset": "0x0BCB51",
+    "max_bytes": 5,
+    "jp": "おわりだよ",
+    "en": "over!"
+  },
+  {
+    "offset": "0x0BCB59",
+    "max_bytes": 5,
+    "jp": "さいごまで",
+    "en": "Thank"
+  },
+  {
+    "offset": "0x0BCB60",
+    "max_bytes": 7,
+    "jp": "あそんでくれて",
+    "en": "you for"
+  },
+  {
+    "offset": "0x0BCB69",
+    "max_bytes": 10,
+    "jp": "ありがとう・・・・・",
+    "en": "playing..."
+  },
+  {
+    "offset": "0x0BCBE2",
+    "max_bytes": 10,
+    "jp": "また あそびにきてね",
+    "en": "Come play!"
+  },
+  {
+    "offset": "0x0BCBEE",
+    "max_bytes": 8,
+    "jp": "うんが よければ",
+    "en": "If lucky"
+  },
+  {
+    "offset": "0x0BCBF8",
+    "max_bytes": 13,
+    "jp": "わたしに あえるわよ・・・",
+    "en": "you'll see me"
+  }
+]

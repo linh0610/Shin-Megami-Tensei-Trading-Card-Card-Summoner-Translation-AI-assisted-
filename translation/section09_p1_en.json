@@ -1,0 +1,176 @@
+[
+  {
+    "offset": "0x0BDB92",
+    "max_bytes": 7,
+    "jp": "(・・・・・?",
+    "en": "(.....?"
+  },
+  {
+    "offset": "0x0BDB9B",
+    "max_bytes": 10,
+    "jp": " あかない・・・・)",
+    "en": "Locked...)"
+  },
+  {
+    "offset": "0x0BDC69",
+    "max_bytes": 7,
+    "jp": "(・・・・・?",
+    "en": "(.....?"
+  },
+  {
+    "offset": "0x0BDC72",
+    "max_bytes": 10,
+    "jp": " あかない・・・・)",
+    "en": "Locked...)"
+  },
+  {
+    "offset": "0x0BDC98",
+    "max_bytes": 7,
+    "jp": "(・・・・・?",
+    "en": "(.....?"
+  },
+  {
+    "offset": "0x0BDCA1",
+    "max_bytes": 10,
+    "jp": " あかない・・・・)",
+    "en": "Locked...)"
+  },
+  {
+    "offset": "0x0BDCCC",
+    "max_bytes": 9,
+    "jp": "(カギで とびらが",
+    "en": "(The key"
+  },
+  {
+    "offset": "0x0BDCD7",
+    "max_bytes": 10,
+    "jp": " あいた・・・・・)",
+    "en": "opened it)"
+  },
+  {
+    "offset": "0x0BDD68",
+    "max_bytes": 12,
+    "jp": "くそっ こんなところにも",
+    "en": "Tch! Barrier"
+  },
+  {
+    "offset": "0x0BDD76",
+    "max_bytes": 9,
+    "jp": "けっかいが あるぜ",
+    "en": "here too!"
+  },
+  {
+    "offset": "0x0BDD82",
+    "max_bytes": 12,
+    "jp": "でも ここの けっかいは",
+    "en": "But this one"
+  },
+  {
+    "offset": "0x0BDD90",
+    "max_bytes": 9,
+    "jp": "よわくなってる!!",
+    "en": "is weak!!"
+  },
+  {
+    "offset": "0x0BDD9C",
+    "max_bytes": 11,
+    "jp": "2Fに いる みんなが",
+    "en": "I'm worried"
+  },
+  {
+    "offset": "0x0BDDA9",
+    "max_bytes": 5,
+    "jp": "しんぱいだ",
+    "en": "about"
+  },
+  {
+    "offset": "0x0BDDB0",
+    "max_bytes": 12,
+    "jp": "オレは 2Fへいってくる",
+    "en": "2F. I'll go!"
+  },
+  {
+    "offset": "0x0BDDC8",
+    "max_bytes": 5,
+    "jp": "まかせたぜ",
+    "en": "yours"
+  },
+  {
+    "offset": "0x0BDDD0",
+    "max_bytes": 8,
+    "jp": "オレの せなかを",
+    "en": "Push my"
+  },
+  {
+    "offset": "0x0BDDDA",
+    "max_bytes": 6,
+    "jp": "おしてくれ!",
+    "en": "back!"
+  },
+  {
+    "offset": "0x0BDDFF",
+    "max_bytes": 8,
+    "jp": "よし たのむぜ!",
+    "en": "OK, now!"
+  },
+  {
+    "offset": "0x0BDE42",
+    "max_bytes": 5,
+    "jp": "くぉぉぉぉ",
+    "en": "Hnggh"
+  },
+  {
+    "offset": "0x0BDE4C",
+    "max_bytes": 10,
+    "jp": "だああああぁぁぁ!!",
+    "en": "raaaaaah!!"
+  },
+  {
+    "offset": "0x0BDE6F",
+    "max_bytes": 9,
+    "jp": "3Fは たのんだぜ",
+    "en": "Take 3F!"
+  },
+  {
+    "offset": "0x0BDE7A",
+    "max_bytes": 4,
+    "jp": "またな!",
+    "en": "Bye!"
+  },
+  {
+    "offset": "0x0BDF97",
+    "max_bytes": 7,
+    "jp": "(・・・・・?",
+    "en": "(.....?"
+  },
+  {
+    "offset": "0x0BDFA0",
+    "max_bytes": 10,
+    "jp": " あかない・・・・)",
+    "en": "Locked...)"
+  },
+  {
+    "offset": "0x0BE063",
+    "max_bytes": 10,
+    "jp": "ここは ドラオさまの",
+    "en": "Draoh's"
+  },
+  {
+    "offset": "0x0BE06F",
+    "max_bytes": 8,
+    "jp": "ヘヤに なります",
+    "en": "room."
+  },
+  {
+    "offset": "0x0BE079",
+    "max_bytes": 7,
+    "jp": "まだ たちいり",
+    "en": "No one"
+  },
+  {
+    "offset": "0x0BE082",
+    "max_bytes": 10,
+    "jp": "きんしで ございます",
+    "en": "may enter."
+  }
+]

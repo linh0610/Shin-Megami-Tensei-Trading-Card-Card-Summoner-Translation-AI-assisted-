@@ -1,0 +1,116 @@
+[
+  {
+    "offset": "0x0CA254",
+    "max_bytes": 11,
+    "jp": "ちゅういしてみてくれよ",
+    "en": "watch out!"
+  },
+  {
+    "offset": "0x0CA277",
+    "max_bytes": 10,
+    "jp": "サマナービデオその4",
+    "en": "S.Video #4"
+  },
+  {
+    "offset": "0x0CA283",
+    "max_bytes": 9,
+    "jp": "<D3>プリペアーSP<D4>",
+    "en": "\"Prep SP\""
+  },
+  {
+    "offset": "0x0CA28F",
+    "max_bytes": 8,
+    "jp": "プリペアーSPと",
+    "en": "Prep SPs"
+  },
+  {
+    "offset": "0x0CA299",
+    "max_bytes": 9,
+    "jp": "いうのは ちょっと",
+    "en": "are a bit"
+  },
+  {
+    "offset": "0x0CA2A4",
+    "max_bytes": 9,
+    "jp": "とくべつな SPだ",
+    "en": "special."
+  },
+  {
+    "offset": "0x0CA2B0",
+    "max_bytes": 6,
+    "jp": "コストがなく",
+    "en": "0 cost"
+  },
+  {
+    "offset": "0x0CA2B8",
+    "max_bytes": 10,
+    "jp": "プリペアーフェイズに",
+    "en": "Prep Phase"
+  },
+  {
+    "offset": "0x0CA2C4",
+    "max_bytes": 13,
+    "jp": "じどうてきに はつどうする",
+    "en": "auto-trigger"
+  },
+  {
+    "offset": "0x0CA2DB",
+    "max_bytes": 8,
+    "jp": "タップしていると",
+    "en": "Tapped,"
+  },
+  {
+    "offset": "0x0CA2E5",
+    "max_bytes": 8,
+    "jp": "プリペアーSPは",
+    "en": "Prep SPs"
+  },
+  {
+    "offset": "0x0CA2EF",
+    "max_bytes": 9,
+    "jp": "はつどうしないから",
+    "en": "won't run"
+  },
+  {
+    "offset": "0x0CA2FA",
+    "max_bytes": 9,
+    "jp": "ちゅういしてくれよ",
+    "en": "careful!"
+  },
+  {
+    "offset": "0x0CA306",
+    "max_bytes": 4,
+    "jp": "マークは",
+    "en": "Mark"
+  },
+  {
+    "offset": "0x0CA359",
+    "max_bytes": 3,
+    "jp": "これだ",
+    "en": "is!"
+  },
+  {
+    "offset": "0x0CA35F",
+    "max_bytes": 4,
+    "jp": "たとえば",
+    "en": "E.g."
+  },
+  {
+    "offset": "0x0CA365",
+    "max_bytes": 6,
+    "jp": "アーマーンの",
+    "en": "Ahrman"
+  },
+  {
+    "offset": "0x0CA36D",
+    "max_bytes": 8,
+    "jp": "<D3>きょうえん<D4>は",
+    "en": "\"Feast\""
+  },
+  {
+    "offset": "0x0CA377",
+    "max_bytes": 9,
+    "jp": "プリペアーSPだな",
+    "en": "is PrepSP"
+  }
+]

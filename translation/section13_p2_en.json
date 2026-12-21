@@ -1,0 +1,614 @@
+[
+  {
+    "offset": "0x0CE232",
+    "max_bytes": 11,
+    "jp": "えらんで くれるかい?",
+    "en": "to replace?"
+  },
+  {
+    "offset": "0x0CE294",
+    "max_bytes": 7,
+    "jp": "また きてくれ",
+    "en": "See ya!"
+  },
+  {
+    "offset": "0x0CE2A2",
+    "max_bytes": 10,
+    "jp": "これで できあがりさ",
+    "en": "All done!"
+  },
+  {
+    "offset": "0x0CE2AE",
+    "max_bytes": 6,
+    "jp": "ボクのデッキ",
+    "en": "Use my"
+  },
+  {
+    "offset": "0x0CE2B6",
+    "max_bytes": 7,
+    "jp": "つかってくれよ",
+    "en": "deck!"
+  },
+  {
+    "offset": "0x0CE2DE",
+    "max_bytes": 7,
+    "jp": "また きてくれ",
+    "en": "See ya!"
+  },
+  {
+    "offset": "0x0CE2F7",
+    "max_bytes": 7,
+    "jp": "また きてくれ",
+    "en": "See ya!"
+  },
+  {
+    "offset": "0x0CE31D",
+    "max_bytes": 3,
+    "jp": "じつは",
+    "en": "My"
+  },
+  {
+    "offset": "0x0CE322",
+    "max_bytes": 9,
+    "jp": "デッキへんしゅうが",
+    "en": "day job:"
+  },
+  {
+    "offset": "0x0CE32D",
+    "max_bytes": 6,
+    "jp": "しごとなんだ",
+    "en": "decks."
+  },
+  {
+    "offset": "0x0CE336",
+    "max_bytes": 8,
+    "jp": "アクマに かてる",
+    "en": "Decks to"
+  },
+  {
+    "offset": "0x0CE340",
+    "max_bytes": 12,
+    "jp": "デッキを つくってやるよ",
+    "en": "beat demons."
+  },
+  {
+    "offset": "0x0CE34F",
+    "max_bytes": 12,
+    "jp": "わたしの つくるデッキは",
+    "en": "My decks are"
+  },
+  {
+    "offset": "0x0CE35D",
+    "max_bytes": 12,
+    "jp": "ダークゾクセイのデッキだ",
+    "en": "Dark Align."
+  },
+  {
+    "offset": "0x0CE377",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0CE37C",
+    "max_bytes": 12,
+    "jp": "わたしの つくるデッキは",
+    "en": "My decks are"
+  },
+  {
+    "offset": "0x0CE38A",
+    "max_bytes": 12,
+    "jp": "ダークゾクセイのデッキだ",
+    "en": "Dark Align."
+  },
+  {
+    "offset": "0x0CE39C",
+    "max_bytes": 12,
+    "jp": " デッキをつくってもらう",
+    "en": " Build Deck"
+  },
+  {
+    "offset": "0x0CE3AA",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " No"
+  },
+  {
+    "offset": "0x0CE3BF",
+    "max_bytes": 10,
+    "jp": "どのデッキをつくる?",
+    "en": "Which one?"
+  },
+  {
+    "offset": "0x0CE3E9",
+    "max_bytes": 11,
+    "jp": " <D3>コージィ きほん<D4>",
+    "en": " Kojii Base"
+  },
+  {
+    "offset": "0x0CE3F6",
+    "max_bytes": 11,
+    "jp": " <D3>コージィ ひこう<D4>",
+    "en": " Kojii Fly"
+  },
+  {
+    "offset": "0x0CE403",
+    "max_bytes": 12,
+    "jp": " <D3>コージィ ガッタイ<D4>",
+    "en": " Kojii Fuse"
+  },
+  {
+    "offset": "0x0CE419",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CE42B",
+    "max_bytes": 4,
+    "jp": " つぎへ",
+    "en": " Nxt"
+  },
+  {
+    "offset": "0x0CE498",
+    "max_bytes": 12,
+    "jp": " <D3>コージィ ボウガイ<D4>",
+    "en": " Kojii Jam"
+  },
+  {
+    "offset": "0x0CE4A6",
+    "max_bytes": 11,
+    "jp": " <D3>コージィ ジバク<D4>",
+    "en": " Kojii Bomb"
+  },
+  {
+    "offset": "0x0CE4B3",
+    "max_bytes": 13,
+    "jp": " <D3>コージィ スペシャル<D4>",
+    "en": " Kojii Spcl"
+  },
+  {
+    "offset": "0x0CE4C2",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0CE519",
+    "max_bytes": 4,
+    "jp": "わたしの",
+    "en": "My"
+  },
+  {
+    "offset": "0x0CE527",
+    "max_bytes": 8,
+    "jp": "きほんデッキだな",
+    "en": "Base?"
+  },
+  {
+    "offset": "0x0CE532",
+    "max_bytes": 8,
+    "jp": "ダークゾクセイの",
+    "en": "A basic"
+  },
+  {
+    "offset": "0x0CE53C",
+    "max_bytes": 11,
+    "jp": "きほんてきな デッキだ",
+    "en": "Dark deck."
+  },
+  {
+    "offset": "0x0CE552",
+    "max_bytes": 8,
+    "jp": "ひこうデッキだな",
+    "en": "Fly?"
+  },
+  {
+    "offset": "0x0CE55D",
+    "max_bytes": 8,
+    "jp": "ダークゾクセイの",
+    "en": "Dark w/"
+  },
+  {
+    "offset": "0x0CE567",
+    "max_bytes": 7,
+    "jp": "ひこうナカマを",
+    "en": "lots of"
+  },
+  {
+    "offset": "0x0CE570",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキだ",
+    "en": "Fly demons."
+  },
+  {
+    "offset": "0x0CE586",
+    "max_bytes": 9,
+    "jp": "ガッタイデッキだな",
+    "en": "Fuse?"
+  },
+  {
+    "offset": "0x0CE592",
+    "max_bytes": 8,
+    "jp": "ガッタイナカマを",
+    "en": "Mainly"
+  },
+  {
+    "offset": "0x0CE59C",
+    "max_bytes": 13,
+    "jp": "メインで つかうようにした",
+    "en": "uses Fused"
+  },
+  {
+    "offset": "0x0CE5AB",
+    "max_bytes": 13,
+    "jp": "ダークゾクセイの デッキだ",
+    "en": "Dark demons."
+  },
+  {
+    "offset": "0x0CE5C3",
+    "max_bytes": 9,
+    "jp": "ボウガイデッキだな",
+    "en": "Jam?"
+  },
+  {
+    "offset": "0x0CE5CF",
+    "max_bytes": 8,
+    "jp": "あいてのバトルを",
+    "en": "Full of"
+  },
+  {
+    "offset": "0x0CE5D9",
+    "max_bytes": 9,
+    "jp": "じゃまするカードを",
+    "en": "cards to"
+  },
+  {
+    "offset": "0x0CE5E4",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキだ",
+    "en": "jam the foe"
+  },
+  {
+    "offset": "0x0CE5FA",
+    "max_bytes": 8,
+    "jp": "ジバクデッキだな",
+    "en": "Bomb?"
+  },
+  {
+    "offset": "0x0CE605",
+    "max_bytes": 12,
+    "jp": "ヨミにおくられる SPを",
+    "en": "Packed with"
+  },
+  {
+    "offset": "0x0CE613",
+    "max_bytes": 7,
+    "jp": "もつ ナカマを",
+    "en": "Yomi-SP"
+  },
+  {
+    "offset": "0x0CE61C",
+    "max_bytes": 11,
+    "jp": "おおく いれたデッキだ",
+    "en": "demons."
+  },
+  {
+    "offset": "0x0CE632",
+    "max_bytes": 10,
+    "jp": "スペシャルデッキだな",
+    "en": "Special?"
+  },
+  {
+    "offset": "0x0CE63F",
+    "max_bytes": 10,
+    "jp": "どんなデッキなのかは",
+    "en": "Build it"
+  },
+  {
+    "offset": "0x0CE64B",
+    "max_bytes": 6,
+    "jp": "つくってから",
+    "en": "first"
+  },
+  {
+    "offset": "0x0CE653",
+    "max_bytes": 12,
+    "jp": "じぶんで たしかめてくれ",
+    "en": "to find out."
+  },
+  {
+    "offset": "0x0CE665",
+    "max_bytes": 10,
+    "jp": " このデッキをつくる",
+    "en": " Build it"
+  },
+  {
+    "offset": "0x0CE671",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " No"
+  },
+  {
+    "offset": "0x0CE686",
+    "max_bytes": 10,
+    "jp": "いれかえる デッキを",
+    "en": "Pick deck"
+  },
+  {
+    "offset": "0x0CE692",
+    "max_bytes": 5,
+    "jp": "えらぶんだ",
+    "en": "slot."
+  },
+  {
+    "offset": "0x0CE6EE",
+    "max_bytes": 3,
+    "jp": "またな",
+    "en": "Bye"
+  },
+  {
+    "offset": "0x0CE6F8",
+    "max_bytes": 9,
+    "jp": "つくって やったぞ",
+    "en": "All done."
+  },
+  {
+    "offset": "0x0CE703",
+    "max_bytes": 13,
+    "jp": "バトルに つかうかどうかは",
+    "en": "Using it is"
+  },
+  {
+    "offset": "0x0CE712",
+    "max_bytes": 8,
+    "jp": "キミの じゆうだ",
+    "en": "up to u."
+  },
+  {
+    "offset": "0x0CE73B",
+    "max_bytes": 3,
+    "jp": "またな",
+    "en": "Bye"
+  },
+  {
+    "offset": "0x0CE750",
+    "max_bytes": 3,
+    "jp": "またな",
+    "en": "Bye"
+  },
+  {
+    "offset": "0x0CE7AB",
+    "max_bytes": 7,
+    "jp": "・・・・・・?",
+    "en": "......?"
+  },
+  {
+    "offset": "0x0CE7B4",
+    "max_bytes": 6,
+    "jp": "だれなのぉ?",
+    "en": "Who..?"
+  },
+  {
+    "offset": "0x0CE7EA",
+    "max_bytes": 9,
+    "jp": "まったくぅ・・・・",
+    "en": "Sheesh..."
+  },
+  {
+    "offset": "0x0CE7F5",
+    "max_bytes": 12,
+    "jp": "せっかく かくれてたのに",
+    "en": "I was hiding"
+  },
+  {
+    "offset": "0x0CE868",
+    "max_bytes": 3,
+    "jp": "ふーん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0CE86D",
+    "max_bytes": 10,
+    "jp": "ここに かくれてるの",
+    "en": "U found me"
+  },
+  {
+    "offset": "0x0CE879",
+    "max_bytes": 7,
+    "jp": "よくわかったね",
+    "en": "hiding!"
+  },
+  {
+    "offset": "0x0CE883",
+    "max_bytes": 8,
+    "jp": "バトルしたいの?",
+    "en": "Battle?"
+  },
+  {
+    "offset": "0x0CE88D",
+    "max_bytes": 7,
+    "jp": "いいよ やろう",
+    "en": "Sure!"
+  },
+  {
+    "offset": "0x0CE8AD",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0CE8BA",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0CE8E6",
+    "max_bytes": 3,
+    "jp": "いくよ",
+    "en": "Go!"
+  },
+  {
+    "offset": "0x0CE94F",
+    "max_bytes": 11,
+    "jp": "ハイランダーバトルには",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0CE95C",
+    "max_bytes": 7,
+    "jp": "きんしカードが",
+    "en": "bans:"
+  },
+  {
+    "offset": "0x0CE965",
+    "max_bytes": 10,
+    "jp": "<D3>ヤクシャのかめん<D4>",
+    "en": "YakshaMk,"
+  },
+  {
+    "offset": "0x0CE971",
+    "max_bytes": 9,
+    "jp": "<D3>ピクシーナイフ<D4>",
+    "en": "PixieKnf,"
+  },
+  {
+    "offset": "0x0CE97D",
+    "max_bytes": 11,
+    "jp": "<D3>ほしのすなどけい<D4>の",
+    "en": "& StarSand"
+  },
+  {
+    "offset": "0x0CE98A",
+    "max_bytes": 9,
+    "jp": "3まい あるんだよ",
+    "en": "3 total."
+  },
+  {
+    "offset": "0x0CE995",
+    "max_bytes": 7,
+    "jp": "きを つけてよ",
+    "en": "Careful"
+  },
+  {
+    "offset": "0x0CE9E1",
+    "max_bytes": 5,
+    "jp": "まいったな",
+    "en": "Oh no"
+  },
+  {
+    "offset": "0x0CE9E8",
+    "max_bytes": 7,
+    "jp": "まけちゃったよ",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x0CE9F2",
+    "max_bytes": 8,
+    "jp": "しかたない・・・",
+    "en": "Oh well."
+  },
+  {
+    "offset": "0x0CE9FC",
+    "max_bytes": 8,
+    "jp": "カードを 1まい",
+    "en": "Take 1"
+  },
+  {
+    "offset": "0x0CEA06",
+    "max_bytes": 4,
+    "jp": "あげるよ",
+    "en": "card"
+  },
+  {
+    "offset": "0x0CEA27",
+    "max_bytes": 8,
+    "jp": "<D3>チェルノボグ<D4>",
+    "en": "Chernobg"
+  },
+  {
+    "offset": "0x0CEA47",
+    "max_bytes": 8,
+    "jp": "<D3>マンドレイク<D4>",
+    "en": "Mandrake"
+  },
+  {
+    "offset": "0x0CEA67",
+    "max_bytes": 7,
+    "jp": "<D3>アルラウネ<D4>",
+    "en": "Alraune"
+  },
+  {
+    "offset": "0x0CEA86",
+    "max_bytes": 7,
+    "jp": "<D3>サキミタマ<D4>",
+    "en": "SakiMtm"
+  },
+  {
+    "offset": "0x0CEAA5",
+    "max_bytes": 7,
+    "jp": "<D3>クシミタマ<D4>",
+    "en": "KushiMt"
+  },
+  {
+    "offset": "0x0CEAC4",
+    "max_bytes": 7,
+    "jp": "<D3>アラミタマ<D4>",
+    "en": "AraMitm"
+  },
+  {
+    "offset": "0x0CEAE4",
+    "max_bytes": 7,
+    "jp": "<D3>ニギミタマ<D4>",
+    "en": "NigiMtm"
+  },
+  {
+    "offset": "0x0CEAED",
+    "max_bytes": 6,
+    "jp": "を あげるよ",
+    "en": "for u!"
+  },
+  {
+    "offset": "0x0CEB10",
+    "max_bytes": 3,
+    "jp": "ふふふ",
+    "en": "Hee"
+  },
+  {
+    "offset": "0x0CEB15",
+    "max_bytes": 9,
+    "jp": "あたしの ほかにも",
+    "en": "Other"
+  },
+  {
+    "offset": "0x0CEB20",
+    "max_bytes": 11,
+    "jp": "かくれている アクマが",
+    "en": "demons are"
+  },
+  {
+    "offset": "0x0CEB2D",
+    "max_bytes": 8,
+    "jp": "いるわよ・・・・",
+    "en": "hiding.."
+  },
+  {
+    "offset": "0x0CEB3B",
+    "max_bytes": 6,
+    "jp": "また こんど",
+    "en": "We'll"
+  },
+  {
+    "offset": "0x0CEB43",
+    "max_bytes": 7,
+    "jp": "きが むいたら",
+    "en": "duel if"
+  },
+  {
+    "offset": "0x0CEB4C",
+    "max_bytes": 8,
+    "jp": "バトルしてあげる",
+    "en": "I wanna."
+  }
+]

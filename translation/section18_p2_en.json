@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0D55B5",
+    "max_bytes": 13,
+    "jp": "  えらばれたサマナーのみ",
+    "en": "  for chosen"
+  },
+  {
+    "offset": "0x0D55C4",
+    "max_bytes": 9,
+    "jp": "  つかえるように",
+    "en": "Summoners"
+  },
+  {
+    "offset": "0x0D55CF",
+    "max_bytes": 10,
+    "jp": "  するようです<D4>と",
+    "en": "to use,\""
+  },
+  {
+    "offset": "0x0D55DC",
+    "max_bytes": 10,
+    "jp": " ドラオさんのじいや",
+    "en": "Draoh aide"
+  },
+  {
+    "offset": "0x0D55E8",
+    "max_bytes": 10,
+    "jp": " セバスさんは いう",
+    "en": "Sebas says"
+  },
+  {
+    "offset": "0x0D55F5",
+    "max_bytes": 11,
+    "jp": " とにかく かんせいが",
+    "en": "Can't wait"
+  },
+  {
+    "offset": "0x0D5602",
+    "max_bytes": 7,
+    "jp": " まちどおしい",
+    "en": "for it!"
+  },
+  {
+    "offset": "0x0D5614",
+    "max_bytes": 11,
+    "jp": " アカデミーに おきた",
+    "en": "Academy's"
+  },
+  {
+    "offset": "0x0D5621",
+    "max_bytes": 9,
+    "jp": " アクマのさわぎも",
+    "en": "Demon"
+  },
+  {
+    "offset": "0x0D562C",
+    "max_bytes": 10,
+    "jp": " いっけんらくちゃく",
+    "en": "chaos ends"
+  },
+  {
+    "offset": "0x0D5639",
+    "max_bytes": 9,
+    "jp": " アクマをたおした",
+    "en": "The hero"
+  },
+  {
+    "offset": "0x0D5644",
+    "max_bytes": 5,
+    "jp": " <PLAYER>くんは",
+    "en": "<PLAYER> is"
+  },
+  {
+    "offset": "0x0D564B",
+    "max_bytes": 9,
+    "jp": " まさに おてがら",
+    "en": "praised!"
+  },
+  {
+    "offset": "0x0D5657",
+    "max_bytes": 8,
+    "jp": " <D3>まあ ボクの",
+    "en": "\"Well, I"
+  },
+  {
+    "offset": "0x0D5661",
+    "max_bytes": 8,
+    "jp": "  おしえかたが",
+    "en": "taught"
+  },
+  {
+    "offset": "0x0D566B",
+    "max_bytes": 12,
+    "jp": "  よかったんデフよ<D4>と",
+    "en": "<PLAYER> well,\""
+  },
+  {
+    "offset": "0x0D5679",
+    "max_bytes": 11,
+    "jp": " タイゾーくんは いう",
+    "en": "says Taizo."
+  },
+  {
+    "offset": "0x0D5687",
+    "max_bytes": 6,
+    "jp": " いっぽうで",
+    "en": "Still,"
+  },
+  {
+    "offset": "0x0D568F",
+    "max_bytes": 11,
+    "jp": " ほんとうに アクマが",
+    "en": "are Demons"
+  },
+  {
+    "offset": "0x0D569C",
+    "max_bytes": 11,
+    "jp": " いなくなったのか?と",
+    "en": "truly gone?"
+  },
+  {
+    "offset": "0x0D56A9",
+    "max_bytes": 11,
+    "jp": " ぎもんの こえもある",
+    "en": "some ask."
+  },
+  {
+    "offset": "0x0D56C0",
+    "max_bytes": 11,
+    "jp": "    ニュースおわり",
+    "en": "End of News"
+  },
+  {
+    "offset": "0x0D56E9",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんが",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0D56EF",
+    "max_bytes": 9,
+    "jp": "アクマたいじ して",
+    "en": "beat the"
+  },
+  {
+    "offset": "0x0D56FA",
+    "max_bytes": 8,
+    "jp": "くれた おかげで",
+    "en": "Demons!"
+  },
+  {
+    "offset": "0x0D5704",
+    "max_bytes": 13,
+    "jp": "もうすぐ バトルできまーす",
+    "en": "Battles soon!"
+  },
+  {
+    "offset": "0x0D5714",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん は",
+    "en": "<PLAYER>'s"
+  },
+  {
+    "offset": "0x0D571B",
+    "max_bytes": 12,
+    "jp": "きっと ゆうしょうこうほ",
+    "en": "bound to"
+  },
+  {
+    "offset": "0x0D5729",
+    "max_bytes": 3,
+    "jp": "ですね",
+    "en": "win"
+  },
+  {
+    "offset": "0x0D572F",
+    "max_bytes": 3,
+    "jp": "みんな",
+    "en": "All"
+  },
+  {
+    "offset": "0x0D5734",
+    "max_bytes": 5,
+    "jp": "<PLAYER>くん と",
+    "en": "want"
+  },
+  {
+    "offset": "0x0D573B",
+    "max_bytes": 8,
+    "jp": "バトルしたがって",
+    "en": "to duel"
+  },
+  {
+    "offset": "0x0D5745",
+    "max_bytes": 5,
+    "jp": "いますよー",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0D5773",
+    "max_bytes": 8,
+    "jp": " うわさによると",
+    "en": "Word is"
+  },
+  {
+    "offset": "0x0D577D",
+    "max_bytes": 8,
+    "jp": " トーナメントで",
+    "en": "tourneys"
+  },
+  {
+    "offset": "0x0D5787",
+    "max_bytes": 12,
+    "jp": " かたないと もらえない",
+    "en": "have win-"
+  },
+  {
+    "offset": "0x0D5795",
+    "max_bytes": 11,
+    "jp": " カードが あるらしい",
+    "en": "only cards."
+  },
+  {
+    "offset": "0x0D57A3",
+    "max_bytes": 12,
+    "jp": " コンプリートを めざす",
+    "en": "To collect"
+  },
+  {
+    "offset": "0x0D57B1",
+    "max_bytes": 11,
+    "jp": " には トーナメントで",
+    "en": "every card,"
+  },
+  {
+    "offset": "0x0D57BE",
+    "max_bytes": 11,
+    "jp": " かたなくてはならない",
+    "en": "win one!"
+  },
+  {
+    "offset": "0x0D57CC",
+    "max_bytes": 9,
+    "jp": " <D3>でも かならず",
+    "en": "\"Not a"
+  },
+  {
+    "offset": "0x0D57D7",
+    "max_bytes": 10,
+    "jp": "  もらえるわけじゃ",
+    "en": "guaranteed"
+  },
+  {
+    "offset": "0x0D57E3",
+    "max_bytes": 6,
+    "jp": "  ない<D4>と",
+    "en": "card,\""
+  },
+  {
+    "offset": "0x0D57EB",
+    "max_bytes": 11,
+    "jp": " ジョージさんは いう",
+    "en": "says George"
+  },
+  {
+    "offset": "0x0D5801",
+    "max_bytes": 12,
+    "jp": " ランダムデッキバトルは",
+    "en": "Random Deck:"
+  },
+  {
+    "offset": "0x0D580F",
+    "max_bytes": 7,
+    "jp": " 1かいかつと",
+    "en": "1 win"
+  },
+  {
+    "offset": "0x0D5818",
+    "max_bytes": 12,
+    "jp": " 700マッカ もらえて",
+    "en": "is 700 Macca"
+  },
+  {
+    "offset": "0x0D5826",
+    "max_bytes": 13,
+    "jp": " ほかのバトルより おとく",
+    "en": "a great deal!"
+  },
+  {
+    "offset": "0x0D5836",
+    "max_bytes": 12,
+    "jp": " <D3>おとくだが デッキが",
+    "en": "\"Pays, but"
+  },
+  {
+    "offset": "0x0D5844",
+    "max_bytes": 9,
+    "jp": "  ランダムだけに",
+    "en": "random is"
+  },
+  {
+    "offset": "0x0D584F",
+    "max_bytes": 9,
+    "jp": "  むずかしい<D4>と",
+    "en": "tough,\""
+  },
+  {
+    "offset": "0x0D585A",
+    "max_bytes": 11,
+    "jp": " ジョージさんは いう",
+    "en": "says George"
+  },
+  {
+    "offset": "0x0D5870",
+    "max_bytes": 9,
+    "jp": " グレートバトルは",
+    "en": "Great Btl"
+  },
+  {
+    "offset": "0x0D587B",
+    "max_bytes": 11,
+    "jp": " すごうでの サマナー",
+    "en": "features"
+  },
+  {
+    "offset": "0x0D5888",
+    "max_bytes": 11,
+    "jp": " ばかりが とうじょう",
+    "en": "top aces."
+  },
+  {
+    "offset": "0x0D5896",
+    "max_bytes": 12,
+    "jp": " <D3>ノーマルバトルよりも",
+    "en": "\"More card"
+  },
+  {
+    "offset": "0x0D58A4",
+    "max_bytes": 10,
+    "jp": "  カードがもらえる",
+    "en": "drops than"
+  },
+  {
+    "offset": "0x0D58B0",
+    "max_bytes": 13,
+    "jp": "  かくりつは たかい<D4>と",
+    "en": "Normal,\""
+  },
+  {
+    "offset": "0x0D58BF",
+    "max_bytes": 11,
+    "jp": " ジョージさんは いう",
+    "en": "says George"
+  },
+  {
+    "offset": "0x0D58D5",
+    "max_bytes": 12,
+    "jp": " 3Fの あかずのドアに",
+    "en": "At 3F's door"
+  },
+  {
+    "offset": "0x0D58E3",
+    "max_bytes": 11,
+    "jp": " 5ばんめの コーチが",
+    "en": "a 5th Coach"
+  },
+  {
+    "offset": "0x0D58F0",
+    "max_bytes": 8,
+    "jp": " はっけんされた",
+    "en": "is found"
+  },
+  {
+    "offset": "0x0D58FB",
+    "max_bytes": 8,
+    "jp": " <D3>ながいあいだ",
+    "en": "\"Trained"
+  },
+  {
+    "offset": "0x0D5905",
+    "max_bytes": 11,
+    "jp": "  カードしゅぎょうを",
+    "en": "with cards"
+  },
+  {
+    "offset": "0x0D5912",
+    "max_bytes": 13,
+    "jp": "  していたらしいです<D4>と",
+    "en": "for ages,\""
+  },
+  {
+    "offset": "0x0D5921",
+    "max_bytes": 11,
+    "jp": " ジョージさんは いう",
+    "en": "says George"
+  },
+  {
+    "offset": "0x0D592F",
+    "max_bytes": 10,
+    "jp": " しかしコーチよりも",
+    "en": "More wild:"
+  },
+  {
+    "offset": "0x0D593B",
+    "max_bytes": 8,
+    "jp": " おどろきなのは",
+    "en": "a gal in"
+  },
+  {
+    "offset": "0x0D5945",
+    "max_bytes": 8,
+    "jp": " ふりそでギャル",
+    "en": "kimono!"
+  },
+  {
+    "offset": "0x0D5950",
+    "max_bytes": 10,
+    "jp": " <D3>オー! シーイズ",
+    "en": "\"Oh! She's"
+  },
+  {
+    "offset": "0x0D595C",
+    "max_bytes": 11,
+    "jp": "  ゲイシャガール!!",
+    "en": "GeishaGirl!"
+  },
+  {
+    "offset": "0x0D5969",
+    "max_bytes": 12,
+    "jp": "  ビューティホー<D4>とは",
+    "en": "Beautifo!\""
+  },
+  {
+    "offset": "0x0D5977",
+    "max_bytes": 12,
+    "jp": " マイケルさんの ことば",
+    "en": "says Michael"
+  },
+  {
+    "offset": "0x0D598F",
+    "max_bytes": 11,
+    "jp": "    ニュースおわり",
+    "en": "End of News"
+  },
+  {
+    "offset": "0x0D59B0",
+    "max_bytes": 5,
+    "jp": "こんにちは",
+    "en": "Hello"
+  },
+  {
+    "offset": "0x0D59B7",
+    "max_bytes": 9,
+    "jp": "<D3>ノーマルバトル<D4>",
+    "en": "\"Normal\""
+  },
+  {
+    "offset": "0x0D59C2",
+    "max_bytes": 7,
+    "jp": "トーナメントが",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0D59CB",
+    "max_bytes": 8,
+    "jp": "はじまりましたよ",
+    "en": "is open!"
+  },
+  {
+    "offset": "0x0D59E1",
+    "max_bytes": 5,
+    "jp": "こんにちは",
+    "en": "Hello"
+  },
+  {
+    "offset": "0x0D59E8",
+    "max_bytes": 13,
+    "jp": "<D3>ランダムデッキバトル<D4>が",
+    "en": "\"Random Deck\""
+  },
+  {
+    "offset": "0x0D59F7",
+    "max_bytes": 8,
+    "jp": "はじまりましたよ",
+    "en": "is open!"
+  },
+  {
+    "offset": "0x0D5A0D",
+    "max_bytes": 5,
+    "jp": "こんにちは",
+    "en": "Hello"
+  },
+  {
+    "offset": "0x0D5A14",
+    "max_bytes": 9,
+    "jp": "<D3>グレートバトル<D4>",
+    "en": "\"Great\""
+  },
+  {
+    "offset": "0x0D5A1F",
+    "max_bytes": 7,
+    "jp": "トーナメントが",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0D5A28",
+    "max_bytes": 8,
+    "jp": "はじまりましたよ",
+    "en": "is open!"
+  },
+  {
+    "offset": "0x0D5A64",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0D5A69",
+    "max_bytes": 7,
+    "jp": "トーナメントに",
+    "en": "enter"
+  },
+  {
+    "offset": "0x0D5A72",
+    "max_bytes": 10,
+    "jp": "エントリーしますか?",
+    "en": "a tourney?"
+  },
+  {
+    "offset": "0x0D5A8A",
+    "max_bytes": 10,
+    "jp": " <D3>ノーマルバトル<D4>",
+    "en": " NormalBtl"
+  },
+  {
+    "offset": "0x0D5A96",
+    "max_bytes": 4,
+    "jp": " おわる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0D5ACD",
+    "max_bytes": 10,
+    "jp": " <D3>ノーマルバトル<D4>",
+    "en": " NormalBtl"
+  },
+  {
+    "offset": "0x0D5AD9",
+    "max_bytes": 13,
+    "jp": " <D3>ランダムデッキバトル<D4>",
+    "en": " Random Deck"
+  },
+  {
+    "offset": "0x0D5AE8",
+    "max_bytes": 4,
+    "jp": " おわる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0D5B2F",
+    "max_bytes": 10,
+    "jp": " <D3>ノーマルバトル<D4>",
+    "en": " NormalBtl"
+  },
+  {
+    "offset": "0x0D5B3B",
+    "max_bytes": 13,
+    "jp": " <D3>ランダムデッキバトル<D4>",
+    "en": " Random Deck"
+  },
+  {
+    "offset": "0x0D5B4A",
+    "max_bytes": 10,
+    "jp": " <D3>グレートバトル<D4>",
+    "en": " Great Btl"
+  },
+  {
+    "offset": "0x0D5B56",
+    "max_bytes": 4,
+    "jp": " おわる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0D5BAD",
+    "max_bytes": 9,
+    "jp": "<D3>ノーマルバトル<D4>",
+    "en": "\"Normal\""
+  },
+  {
+    "offset": "0x0D5BB8",
+    "max_bytes": 7,
+    "jp": "トーナメントは",
+    "en": "Tourney"
+  },
+  {
+    "offset": "0x0D5BC1",
+    "max_bytes": 5,
+    "jp": "6にん で",
+    "en": "has 6"
+  },
+  {
+    "offset": "0x0D5BC8",
+    "max_bytes": 6,
+    "jp": "たたかいます",
+    "en": "people"
+  },
+  {
+    "offset": "0x0D5BD1",
+    "max_bytes": 10,
+    "jp": "エントリーしますか?",
+    "en": "Enter now?"
+  },
+  {
+    "offset": "0x0D5BE1",
+    "max_bytes": 3,
+    "jp": " はい",
+    "en": " Y"
+  },
+  {
+    "offset": "0x0D5BE6",
+    "max_bytes": 9,
+    "jp": " やっぱり やめる",
+    "en": " Cancel"
+  },
+  {
+    "offset": "0x0D5C04",
+    "max_bytes": 10,
+    "jp": "では ひだりのドアへ",
+    "en": "Go to the"
+  },
+  {
+    "offset": "0x0D5C10",
+    "max_bytes": 9,
+    "jp": "おすすみ ください",
+    "en": "left door"
+  },
+  {
+    "offset": "0x0D5C1C",
+    "max_bytes": 5,
+    "jp": "がんばって",
+    "en": "Good"
+  },
+  {
+    "offset": "0x0D5C23",
+    "max_bytes": 5,
+    "jp": "くださーい",
+    "en": "luck!"
+  },
+  {
+    "offset": "0x0D5C58",
+    "max_bytes": 12,
+    "jp": "<D3>ランダムデッキバトル<D4>",
+    "en": "Random Deck"
+  },
+  {
+    "offset": "0x0D5C66",
+    "max_bytes": 3,
+    "jp": "ですね",
+    "en": "OK!"
+  },
+  {
+    "offset": "0x0D5C6B",
+    "max_bytes": 7,
+    "jp": "はじめますか?",
+    "en": "Start?"
+  },
+  {
+    "offset": "0x0D5C84",
+    "max_bytes": 5,
+    "jp": " はじめる",
+    "en": " Play"
+  },
+  {
+    "offset": "0x0D5C8B",
+    "max_bytes": 9,
+    "jp": " やっぱり やめる",
+    "en": " Cancel"
+  },
+  {
+    "offset": "0x0D5C96",
+    "max_bytes": 11,
+    "jp": " ランダムデッキって?",
+    "en": " What's it?"
+  },
+  {
+    "offset": "0x0D5CCC",
+    "max_bytes": 11,
+    "jp": "デッキへんしゅうにんが",
+    "en": "Deck Makers"
+  },
+  {
+    "offset": "0x0D5CD9",
+    "max_bytes": 8,
+    "jp": "つくる デッキで",
+    "en": "build"
+  },
+  {
+    "offset": "0x0D5CE3",
+    "max_bytes": 9,
+    "jp": "たたかうバトルです",
+    "en": "your deck"
+  },
+  {
+    "offset": "0x0D5CEF",
+    "max_bytes": 12,
+    "jp": "どんな デッキになるのか",
+    "en": "You'll find"
+  },
+  {
+    "offset": "0x0D5CFD",
+    "max_bytes": 6,
+    "jp": "たたかうまで",
+    "en": "out in"
+  },
+  {
+    "offset": "0x0D5D05",
+    "max_bytes": 7,
+    "jp": "わかりませんよ",
+    "en": "battle!"
+  },
+  {
+    "offset": "0x0D5D0F",
+    "max_bytes": 4,
+    "jp": "バトルは",
+    "en": "It's"
+  },
+  {
+    "offset": "0x0D5D15",
+    "max_bytes": 6,
+    "jp": "1かいせんで",
+    "en": "just 1"
+  },
+  {
+    "offset": "0x0D5D1D",
+    "max_bytes": 6,
+    "jp": "たたかいます",
+    "en": "round."
+  },
+  {
+    "offset": "0x0D5D26",
+    "max_bytes": 8,
+    "jp": "あいてサマナーは",
+    "en": "Foe uses"
+  },
+  {
+    "offset": "0x0D5D30",
+    "max_bytes": 9,
+    "jp": "ふつうの デッキで",
+    "en": "a normal"
+  },
+  {
+    "offset": "0x0D5D3B",
+    "max_bytes": 7,
+    "jp": "むかってきます",
+    "en": "deck."
+  },
+  {
+    "offset": "0x0D5D45",
+    "max_bytes": 5,
+    "jp": "そのかわり",
+    "en": "Win,"
+  },
+  {
+    "offset": "0x0D5D4C",
+    "max_bytes": 7,
+    "jp": "しょうりすると",
+    "en": "you get"
+  },
+  {
+    "offset": "0x0D5D55",
+    "max_bytes": 6,
+    "jp": "700マッカ",
+    "en": "700"
+  },
+  {
+    "offset": "0x0D5D5D",
+    "max_bytes": 5,
+    "jp": "もらえます",
+    "en": "Macca"
+  },
+  {
+    "offset": "0x0D5D65",
+    "max_bytes": 5,
+    "jp": "ひきわけは",
+    "en": "Ties"
+  },
+  {
+    "offset": "0x0D5D6C",
+    "max_bytes": 7,
+    "jp": "しょうきんなし",
+    "en": "pay 0;"
+  },
+  {
+    "offset": "0x0D5D75",
+    "max_bytes": 6,
+    "jp": "せいせきにも",
+    "en": "don't"
+  },
+  {
+    "offset": "0x0D5D7D",
+    "max_bytes": 9,
+    "jp": "カウントされません",
+    "en": "count."
+  },
+  {
+    "offset": "0x0D5D89",
+    "max_bytes": 3,
+    "jp": "さあ ",
+    "en": "Try"
+  },
+  {
+    "offset": "0x0D5D8E",
+    "max_bytes": 9,
+    "jp": "<D3>ランダムデッキ<D4>",
+    "en": "\"Random"
+  },
+  {
+    "offset": "0x0D5D99",
+    "max_bytes": 7,
+    "jp": "してみますか?",
+    "en": "Deck\"?"
+  },
+  {
+    "offset": "0x0D5DB1",
+    "max_bytes": 13,
+    "jp": "<D3>ランダムデッキバトル<D4>で",
+    "en": "For Random,"
+  },
+  {
+    "offset": "0x0D5DC0",
+    "max_bytes": 9,
+    "jp": "たたかうゾクセイを",
+    "en": "I'll pick"
+  },
+  {
+    "offset": "0x0D5DCB",
+    "max_bytes": 10,
+    "jp": "わたしが えらばせて",
+    "en": "Alignment"
+  },
+  {
+    "offset": "0x0D5DD7",
+    "max_bytes": 5,
+    "jp": "もらいます",
+    "en": "now!"
+  },
+  {
+    "offset": "0x0D5DDF",
+    "max_bytes": 9,
+    "jp": "・・・・・・・・・",
+    "en": "........."
+  },
+  {
+    "offset": "0x0D5DED",
+    "max_bytes": 9,
+    "jp": "・・・・・・・・・",
+    "en": "........."
+  },
+  {
+    "offset": "0x0D5DFB",
+    "max_bytes": 4,
+    "jp": "はいっ!",
+    "en": "Yes!"
+  },
+  {
+    "offset": "0x0D5E0C",
+    "max_bytes": 11,
+    "jp": "<D3>ライト<D4>ゾクセイです",
+    "en": "It's Light!"
+  },
+  {
+    "offset": "0x0D5E25",
+    "max_bytes": 11,
+    "jp": "<D3>ダーク<D4>ゾクセイです",
+    "en": "It's Dark!"
+  },
+  {
+    "offset": "0x0D5E3E",
+    "max_bytes": 11,
+    "jp": "<D3>カオス<D4>ゾクセイです",
+    "en": "It's Chaos!"
+  },
+  {
+    "offset": "0x0D5E57",
+    "max_bytes": 10,
+    "jp": "<D3>ロウ<D4>ゾクセイです",
+    "en": "It's Law!"
+  },
+  {
+    "offset": "0x0D5E74",
+    "max_bytes": 9,
+    "jp": "じつりょくの ある",
+    "en": "Only top"
+  },
+  {
+    "offset": "0x0D5E7F",
+    "max_bytes": 7,
+    "jp": "サマナーだけが",
+    "en": "Summnrs"
+  }
+]

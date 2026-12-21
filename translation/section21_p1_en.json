@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0D8DF5",
+    "max_bytes": 6,
+    "jp": "ホッホッホー",
+    "en": "Hohoho"
+  },
+  {
+    "offset": "0x0D8DFD",
+    "max_bytes": 9,
+    "jp": "じゃまな アクマは",
+    "en": "Bad foes"
+  },
+  {
+    "offset": "0x0D8E0C",
+    "max_bytes": 9,
+    "jp": "たおしてもらったし",
+    "en": "are gone,"
+  },
+  {
+    "offset": "0x0D8E18",
+    "max_bytes": 5,
+    "jp": "これからは",
+    "en": "we'll"
+  },
+  {
+    "offset": "0x0D8E1F",
+    "max_bytes": 7,
+    "jp": "ほんかくてきに",
+    "en": "really"
+  },
+  {
+    "offset": "0x0D8E28",
+    "max_bytes": 11,
+    "jp": "バトルを たのしむホー",
+    "en": "battle, ho!"
+  },
+  {
+    "offset": "0x0D8E36",
+    "max_bytes": 4,
+    "jp": "おおっ!",
+    "en": "Ooh!"
+  },
+  {
+    "offset": "0x0D8E3C",
+    "max_bytes": 4,
+    "jp": "いいぞ!",
+    "en": "Yes!"
+  },
+  {
+    "offset": "0x0D8E42",
+    "max_bytes": 8,
+    "jp": "やれ フロスト!",
+    "en": "Go Frost"
+  },
+  {
+    "offset": "0x0D8EB3",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x0D8EB9",
+    "max_bytes": 6,
+    "jp": "こうふんして",
+    "en": "Hyped,"
+  },
+  {
+    "offset": "0x0D8EC1",
+    "max_bytes": 8,
+    "jp": "もとの すがたに",
+    "en": "I turned"
+  },
+  {
+    "offset": "0x0D8ECB",
+    "max_bytes": 8,
+    "jp": "なっちゃったホー",
+    "en": "back, ho"
+  },
+  {
+    "offset": "0x0D8F55",
+    "max_bytes": 4,
+    "jp": "だれだ?",
+    "en": "Who?"
+  },
+  {
+    "offset": "0x0D8F5B",
+    "max_bytes": 8,
+    "jp": "いま いいところ",
+    "en": "Getting"
+  },
+  {
+    "offset": "0x0D8F65",
+    "max_bytes": 5,
+    "jp": "なんだホー",
+    "en": "good!"
+  },
+  {
+    "offset": "0x0D8F79",
+    "max_bytes": 6,
+    "jp": "なんだ <PLAYER>か",
+    "en": "Oh <PLAYER>?"
+  },
+  {
+    "offset": "0x0D8F81",
+    "max_bytes": 12,
+    "jp": "じゃまするんじゃないホー",
+    "en": "Butt out, ho"
+  },
+  {
+    "offset": "0x0D8F95",
+    "max_bytes": 4,
+    "jp": "まったく",
+    "en": "Jeez"
+  },
+  {
+    "offset": "0x0D8F9B",
+    "max_bytes": 9,
+    "jp": "きが きかないホー",
+    "en": "No tact!"
+  },
+  {
+    "offset": "0x0D8FA6",
+    "max_bytes": 8,
+    "jp": "・・・・・・・・",
+    "en": "........"
+  },
+  {
+    "offset": "0x0D8FE6",
+    "max_bytes": 11,
+    "jp": "いま みてたのかホー!",
+    "en": "Saw that?!"
+  },
+  {
+    "offset": "0x0D9069",
+    "max_bytes": 9,
+    "jp": "みられた からには",
+    "en": "Saw me?"
+  },
+  {
+    "offset": "0x0D9074",
+    "max_bytes": 5,
+    "jp": "おまえにも",
+    "en": "Taste"
+  },
+  {
+    "offset": "0x0D907B",
+    "max_bytes": 7,
+    "jp": "バトルじごくを",
+    "en": "battle"
+  },
+  {
+    "offset": "0x0D9084",
+    "max_bytes": 8,
+    "jp": "くれてやるホー!",
+    "en": "hell,ho!"
+  },
+  {
+    "offset": "0x0D908F",
+    "max_bytes": 8,
+    "jp": "かくごするホー!",
+    "en": "Prepare!"
+  },
+  {
+    "offset": "0x0D909F",
+    "max_bytes": 5,
+    "jp": "ホッホー!",
+    "en": "Hoho!"
+  },
+  {
+    "offset": "0x0D90A6",
+    "max_bytes": 3,
+    "jp": "みんな",
+    "en": "All"
+  },
+  {
+    "offset": "0x0D90AB",
+    "max_bytes": 9,
+    "jp": "もとにもどるホー!",
+    "en": "revert,ho"
+  },
+  {
+    "offset": "0x0D9178",
+    "max_bytes": 9,
+    "jp": "ユ ユキヒコくんが",
+    "en": "Yukihiko"
+  },
+  {
+    "offset": "0x0D9183",
+    "max_bytes": 9,
+    "jp": "ジャックフロストに",
+    "en": "became"
+  },
+  {
+    "offset": "0x0D918E",
+    "max_bytes": 7,
+    "jp": "なったデフ!!",
+    "en": "JFrost!"
+  },
+  {
+    "offset": "0x0D9409",
+    "max_bytes": 5,
+    "jp": "み みんな",
+    "en": "Guys!"
+  },
+  {
+    "offset": "0x0D9433",
+    "max_bytes": 9,
+    "jp": "おまえもきえろホー",
+    "en": "Vanish,ho"
+  },
+  {
+    "offset": "0x0D94A8",
+    "max_bytes": 5,
+    "jp": "く・・・・",
+    "en": "Guh.."
+  },
+  {
+    "offset": "0x0D94AF",
+    "max_bytes": 4,
+    "jp": "<PLAYER>・・・",
+    "en": "<PLAYER>..."
+  },
+  {
+    "offset": "0x0D94B6",
+    "max_bytes": 5,
+    "jp": "こいつらが",
+    "en": "They"
+  },
+  {
+    "offset": "0x0D94BD",
+    "max_bytes": 10,
+    "jp": "こんかいの じけんの",
+    "en": "are behind"
+  },
+  {
+    "offset": "0x0D94C9",
+    "max_bytes": 11,
+    "jp": "ちょうほんにんだ・・・",
+    "en": "all this..."
+  },
+  {
+    "offset": "0x0D9536",
+    "max_bytes": 6,
+    "jp": "うるさいホー",
+    "en": "Quiet!"
+  },
+  {
+    "offset": "0x0D953E",
+    "max_bytes": 4,
+    "jp": "おまえは",
+    "en": "Stay"
+  },
+  {
+    "offset": "0x0D9544",
+    "max_bytes": 7,
+    "jp": "きえていろホー",
+    "en": "gone,ho"
+  },
+  {
+    "offset": "0x0D95B3",
+    "max_bytes": 9,
+    "jp": "こんどは おまえが",
+    "en": "Next, you"
+  },
+  {
+    "offset": "0x0D95BE",
+    "max_bytes": 9,
+    "jp": "ここに すわるホー",
+    "en": "sit here!"
+  },
+  {
+    "offset": "0x0D969B",
+    "max_bytes": 3,
+    "jp": "まずは",
+    "en": "1st"
+  },
+  {
+    "offset": "0x0D96A0",
+    "max_bytes": 13,
+    "jp": "デビルバスターバスターズの",
+    "en": "DB Busters'"
+  },
+  {
+    "offset": "0x0D96B0",
+    "max_bytes": 11,
+    "jp": "ランタンと フロストと",
+    "en": "Pyro&JFrost"
+  },
+  {
+    "offset": "0x0D96BD",
+    "max_bytes": 7,
+    "jp": "しょうぶだホー",
+    "en": "battle!"
+  },
+  {
+    "offset": "0x0D96CA",
+    "max_bytes": 4,
+    "jp": "ヒーホー",
+    "en": "Hee!"
+  },
+  {
+    "offset": "0x0D96D0",
+    "max_bytes": 8,
+    "jp": "まけないんだホー",
+    "en": "Win, ho!"
+  },
+  {
+    "offset": "0x0D976C",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D9779",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D97A5",
+    "max_bytes": 5,
+    "jp": "フロストの",
+    "en": "See"
+  },
+  {
+    "offset": "0x0D97AC",
+    "max_bytes": 6,
+    "jp": "おそろしさを",
+    "en": "Frosts"
+  },
+  {
+    "offset": "0x0D97B4",
+    "max_bytes": 6,
+    "jp": "みせてやるホ",
+    "en": "wrath!"
+  },
+  {
+    "offset": "0x0D97FB",
+    "max_bytes": 4,
+    "jp": "ヒーホー",
+    "en": "Hee!"
+  },
+  {
+    "offset": "0x0D9801",
+    "max_bytes": 9,
+    "jp": "なかなか やるホー",
+    "en": "Not bad!"
+  },
+  {
+    "offset": "0x0D9815",
+    "max_bytes": 9,
+    "jp": "こんどは オイラの",
+    "en": "Now it's"
+  },
+  {
+    "offset": "0x0D9820",
+    "max_bytes": 7,
+    "jp": "でばんだ ホー",
+    "en": "my turn"
+  },
+  {
+    "offset": "0x0D982D",
+    "max_bytes": 8,
+    "jp": "なかなか やるホ",
+    "en": "Not bad"
+  },
+  {
+    "offset": "0x0D9837",
+    "max_bytes": 7,
+    "jp": "こうじゃなきゃ",
+    "en": "Or it's"
+  },
+  {
+    "offset": "0x0D9840",
+    "max_bytes": 10,
+    "jp": "おもしろく ないホー",
+    "en": "no fun,ho!"
+  },
+  {
+    "offset": "0x0D984D",
+    "max_bytes": 11,
+    "jp": "だが DBバスターズは",
+    "en": "DB Busters"
+  },
+  {
+    "offset": "0x0D985A",
+    "max_bytes": 6,
+    "jp": "ふたりいるホ",
+    "en": "has 2!"
+  },
+  {
+    "offset": "0x0D98A0",
+    "max_bytes": 7,
+    "jp": "デビルバスター",
+    "en": "Devil"
+  },
+  {
+    "offset": "0x0D98A9",
+    "max_bytes": 11,
+    "jp": "バスターズは だてじゃ",
+    "en": "BusterBstrs"
+  },
+  {
+    "offset": "0x0D98B6",
+    "max_bytes": 6,
+    "jp": "ないんだホー",
+    "en": "r real"
+  },
+  {
+    "offset": "0x0D98CF",
+    "max_bytes": 4,
+    "jp": "どうした",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0D98D8",
+    "max_bytes": 5,
+    "jp": "きみらしく",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0D98DF",
+    "max_bytes": 9,
+    "jp": "ないじゃ ないか!",
+    "en": "like you!"
+  },
+  {
+    "offset": "0x0D9935",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D9942",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D996E",
+    "max_bytes": 8,
+    "jp": "たおしてやるホー",
+    "en": "Beat ya!"
+  },
+  {
+    "offset": "0x0D99B3",
+    "max_bytes": 4,
+    "jp": "ヒーホー",
+    "en": "Hee!"
+  },
+  {
+    "offset": "0x0D99B9",
+    "max_bytes": 7,
+    "jp": "つ つよいホー",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0D99CB",
+    "max_bytes": 5,
+    "jp": "ホッホー!",
+    "en": "Hoho!"
+  },
+  {
+    "offset": "0x0D99D2",
+    "max_bytes": 9,
+    "jp": "こんな てごたえの",
+    "en": "A worthy"
+  },
+  {
+    "offset": "0x0D99DD",
+    "max_bytes": 5,
+    "jp": "あるやつは",
+    "en": "foe"
+  },
+  {
+    "offset": "0x0D99E4",
+    "max_bytes": 7,
+    "jp": "ひさしぶりだホ",
+    "en": "at last"
+  },
+  {
+    "offset": "0x0D9AB8",
+    "max_bytes": 3,
+    "jp": "よくも",
+    "en": "You"
+  },
+  {
+    "offset": "0x0D9ABD",
+    "max_bytes": 11,
+    "jp": "フロストと ランタンを",
+    "en": "beat Frost"
+  },
+  {
+    "offset": "0x0D9ACA",
+    "max_bytes": 6,
+    "jp": "かわいがって",
+    "en": "& Pyro"
+  },
+  {
+    "offset": "0x0D9ADA",
+    "max_bytes": 3,
+    "jp": "まおう",
+    "en": "See"
+  },
+  {
+    "offset": "0x0D9ADF",
+    "max_bytes": 8,
+    "jp": "キングフロストの",
+    "en": "K.Frost"
+  },
+  {
+    "offset": "0x0D9AE9",
+    "max_bytes": 6,
+    "jp": "おそろしさを",
+    "en": "terror"
+  },
+  {
+    "offset": "0x0D9B0A",
+    "max_bytes": 4,
+    "jp": "ヒーホー",
+    "en": "Hee!"
+  },
+  {
+    "offset": "0x0D9B10",
+    "max_bytes": 13,
+    "jp": "オイラたちは むてきダホー",
+    "en": "We can't lose"
+  },
+  {
+    "offset": "0x0D9B20",
+    "max_bytes": 7,
+    "jp": "デビルバスター",
+    "en": "Devil"
+  },
+  {
+    "offset": "0x0D9B29",
+    "max_bytes": 11,
+    "jp": "バスターズは だてじゃ",
+    "en": "BusterBstrs"
+  },
+  {
+    "offset": "0x0D9B36",
+    "max_bytes": 6,
+    "jp": "ないんだホー",
+    "en": "r real"
+  },
+  {
+    "offset": "0x0D9B68",
+    "max_bytes": 4,
+    "jp": "どうした",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0D9B71",
+    "max_bytes": 5,
+    "jp": "きみらしく",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0D9B78",
+    "max_bytes": 9,
+    "jp": "ないじゃ ないか!",
+    "en": "like you!"
+  },
+  {
+    "offset": "0x0D9BD3",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0D9BE0",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0D9C0C",
+    "max_bytes": 11,
+    "jp": "とくべつに 3かいせん",
+    "en": "Special 3rd"
+  },
+  {
+    "offset": "0x0D9C19",
+    "max_bytes": 9,
+    "jp": "たたかってやるホー",
+    "en": "match,ho!"
+  },
+  {
+    "offset": "0x0D9C24",
+    "max_bytes": 9,
+    "jp": "さあ たのしむホー",
+    "en": "Have fun!"
+  },
+  {
+    "offset": "0x0D9C85",
+    "max_bytes": 5,
+    "jp": "ま まさか",
+    "en": "N-no!"
+  },
+  {
+    "offset": "0x0D9C8C",
+    "max_bytes": 8,
+    "jp": "こんな こぞうに",
+    "en": "By a kid"
+  },
+  {
+    "offset": "0x0D9CC9",
+    "max_bytes": 5,
+    "jp": "こんなヤツ",
+    "en": "All 3"
+  },
+  {
+    "offset": "0x0D9CD0",
+    "max_bytes": 11,
+    "jp": "3にんで やっつければ",
+    "en": "crush him,"
+  },
+  {
+    "offset": "0x0D9CDD",
+    "max_bytes": 3,
+    "jp": "いいホ",
+    "en": "ho!"
+  },
+  {
+    "offset": "0x0D9CFB",
+    "max_bytes": 8,
+    "jp": "そこまで じゃな",
+    "en": "Enough!"
+  },
+  {
+    "offset": "0x0D9D24",
+    "max_bytes": 4,
+    "jp": "だれだ!",
+    "en": "Who?"
+  },
+  {
+    "offset": "0x0D9D40",
+    "max_bytes": 5,
+    "jp": "こっちだぞ",
+    "en": "Here,"
+  },
+  {
+    "offset": "0x0D9D47",
+    "max_bytes": 8,
+    "jp": "キングフロスト!",
+    "en": "K.Frost!"
+  },
+  {
+    "offset": "0x0D9D87",
+    "max_bytes": 8,
+    "jp": "・・・あれは?!",
+    "en": "...That?"
+  },
+  {
+    "offset": "0x0D9D91",
+    "max_bytes": 11,
+    "jp": "たしか スペクター?!",
+    "en": "Specter?!"
+  },
+  {
+    "offset": "0x0D9DA2",
+    "max_bytes": 10,
+    "jp": "なんだ このじじい!",
+    "en": "Old geezer"
+  },
+  {
+    "offset": "0x0D9DB2",
+    "max_bytes": 8,
+    "jp": "フォッフォッフォ",
+    "en": "Fohohoho"
+  },
+  {
+    "offset": "0x0D9DBC",
+    "max_bytes": 7,
+    "jp": "アクマのくせに",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0D9DC5",
+    "max_bytes": 9,
+    "jp": "ワシを しらんとは",
+    "en": "know me?"
+  },
+  {
+    "offset": "0x0D9DD0",
+    "max_bytes": 5,
+    "jp": "もぐりだな",
+    "en": "Fake!"
+  },
+  {
+    "offset": "0x0D9DD8",
+    "max_bytes": 5,
+    "jp": "おまえらが",
+    "en": "Your"
+  },
+  {
+    "offset": "0x0D9DDF",
+    "max_bytes": 8,
+    "jp": "このアカデミーに",
+    "en": "academy"
+  },
+  {
+    "offset": "0x0D9DE9",
+    "max_bytes": 10,
+    "jp": "つくった けっかいは",
+    "en": "barrier"
+  },
+  {
+    "offset": "0x0D9DF6",
+    "max_bytes": 10,
+    "jp": "ほかの アクマたちに",
+    "en": "is undone"
+  },
+  {
+    "offset": "0x0D9E02",
+    "max_bytes": 10,
+    "jp": "たのんで とりさって",
+    "en": "by other"
+  },
+  {
+    "offset": "0x0D9E0E",
+    "max_bytes": 6,
+    "jp": "もらっておる",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0D9E1A",
+    "max_bytes": 9,
+    "jp": "なに いってるホ!",
+    "en": "What?!Ho!"
+  },
+  {
+    "offset": "0x0D9E25",
+    "max_bytes": 6,
+    "jp": "そんなことが",
+    "en": "Can't"
+  },
+  {
+    "offset": "0x0D9E2D",
+    "max_bytes": 8,
+    "jp": "できるわけないホ",
+    "en": "do that!"
+  },
+  {
+    "offset": "0x0D9E3B",
+    "max_bytes": 7,
+    "jp": "まあ みておれ",
+    "en": "Watch."
+  },
+  {
+    "offset": "0x0D9E68",
+    "max_bytes": 9,
+    "jp": "この くそじじい!",
+    "en": "Old fool!"
+  },
+  {
+    "offset": "0x0D9EA9",
+    "max_bytes": 6,
+    "jp": "ホッホッホー",
+    "en": "Hohoho"
+  },
+  {
+    "offset": "0x0D9EB1",
+    "max_bytes": 9,
+    "jp": "やっぱり バトルは",
+    "en": "Battles"
+  },
+  {
+    "offset": "0x0D9EBC",
+    "max_bytes": 7,
+    "jp": "おもしろいホー",
+    "en": "are fun"
+  },
+  {
+    "offset": "0x0D9ED9",
+    "max_bytes": 4,
+    "jp": "ホッホー",
+    "en": "Hoho"
+  },
+  {
+    "offset": "0x0D9EE3",
+    "max_bytes": 6,
+    "jp": "よわすぎるホ",
+    "en": "Weak!"
+  },
+  {
+    "offset": "0x0D9EEC",
+    "max_bytes": 4,
+    "jp": "タクヤに",
+    "en": "Call"
+  },
+  {
+    "offset": "0x0D9EF2",
+    "max_bytes": 8,
+    "jp": "たすけて もらえ",
+    "en": "Takuya!"
+  },
+  {
+    "offset": "0x0D9EFC",
+    "max_bytes": 4,
+    "jp": "なんだホ",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0D9F69",
+    "max_bytes": 5,
+    "jp": "こ これは",
+    "en": "This"
+  },
+  {
+    "offset": "0x0D9F70",
+    "max_bytes": 9,
+    "jp": "いったい・・・・?",
+    "en": "is...?"
+  },
+  {
+    "offset": "0x0D9F8A",
+    "max_bytes": 8,
+    "jp": "よけいな くちを",
+    "en": "Don't"
+  },
+  {
+    "offset": "0x0D9F94",
+    "max_bytes": 8,
+    "jp": "きくんじゃないホ",
+    "en": "butt in!"
+  },
+  {
+    "offset": "0x0D9FAB",
+    "max_bytes": 6,
+    "jp": "ちょっとだけ",
+    "en": "I'll"
+  },
+  {
+    "offset": "0x0D9FB3",
+    "max_bytes": 8,
+    "jp": "カードを わけて",
+    "en": "share a"
+  },
+  {
+    "offset": "0x0D9FBD",
+    "max_bytes": 3,
+    "jp": "やるホ",
+    "en": "few"
+  },
+  {
+    "offset": "0x0D9FC3",
+    "max_bytes": 6,
+    "jp": "そうしないと",
+    "en": "Or it"
+  },
+  {
+    "offset": "0x0D9FCB",
+    "max_bytes": 5,
+    "jp": "てごたえが",
+    "en": "won't"
+  },
+  {
+    "offset": "0x0D9FD2",
+    "max_bytes": 6,
+    "jp": "なさすぎるホ",
+    "en": "be fun"
+  },
+  {
+    "offset": "0x0D9FEE",
+    "max_bytes": 4,
+    "jp": "<PLAYER>・・・",
+    "en": "<PLAYER>..."
+  },
+  {
+    "offset": "0x0D9FF4",
+    "max_bytes": 6,
+    "jp": "おまえだけが",
+    "en": "Count"
+  },
+  {
+    "offset": "0x0D9FFC",
+    "max_bytes": 4,
+    "jp": "たよりだ",
+    "en": "on u"
+  },
+  {
+    "offset": "0x0DA01B",
+    "max_bytes": 10,
+    "jp": "<D3>ギャッラルホルン<D4>",
+    "en": "Gjallarh"
+  },
+  {
+    "offset": "0x0DA027",
+    "max_bytes": 7,
+    "jp": "<D3>ガブリエル<D4>",
+    "en": "Gabriel"
+  },
+  {
+    "offset": "0x0DA030",
+    "max_bytes": 10,
+    "jp": "これを つかってくれ",
+    "en": "Use these!"
+  }
+]

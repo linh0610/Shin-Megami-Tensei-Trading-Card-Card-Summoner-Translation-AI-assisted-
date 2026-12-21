@@ -1,0 +1,26 @@
+[
+  {
+    "offset": "0x0BD9B1",
+    "max_bytes": 8,
+    "jp": "(エレベーターは",
+    "en": "(Lift is"
+  },
+  {
+    "offset": "0x0BD9BB",
+    "max_bytes": 13,
+    "jp": " こしょうちゅうだ・・・)",
+    "en": " broken...)"
+  },
+  {
+    "offset": "0x0BDA85",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  },
+  {
+    "offset": "0x0BDAF5",
+    "max_bytes": 4,
+    "jp": " やめる",
+    "en": " End"
+  }
+]

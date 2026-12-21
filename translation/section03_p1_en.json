@@ -1,0 +1,20 @@
+[
+  {
+    "offset": "0x0BA333",
+    "max_bytes": 4,
+    "jp": "ようこそ",
+    "en": "Ah,"
+  },
+  {
+    "offset": "0x0BA339",
+    "max_bytes": 10,
+    "jp": "おいでくださいました",
+    "en": "welcome!"
+  },
+  {
+    "offset": "0x0BA346",
+    "max_bytes": 8,
+    "jp": "こちらに どうぞ",
+    "en": "This way"
+  }
+]

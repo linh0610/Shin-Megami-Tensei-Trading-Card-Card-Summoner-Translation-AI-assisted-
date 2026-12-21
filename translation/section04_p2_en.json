@@ -1,0 +1,902 @@
+[
+  {
+    "offset": "0x0BB0F4",
+    "max_bytes": 6,
+    "jp": "<D3>タイホウ<D4>",
+    "en": "Taihou"
+  },
+  {
+    "offset": "0x0BB112",
+    "max_bytes": 6,
+    "jp": "<D3>キマイラ<D4>",
+    "en": "Chimra"
+  },
+  {
+    "offset": "0x0BB130",
+    "max_bytes": 6,
+    "jp": "<D3>ハニエル<D4>",
+    "en": "Haniel"
+  },
+  {
+    "offset": "0x0BB14E",
+    "max_bytes": 6,
+    "jp": "<D3>クドラク<D4>",
+    "en": "Kudlak"
+  },
+  {
+    "offset": "0x0BB15E",
+    "max_bytes": 6,
+    "jp": "を あげるわ",
+    "en": "for u!"
+  },
+  {
+    "offset": "0x0BB166",
+    "max_bytes": 8,
+    "jp": "だいじに してね",
+    "en": "Keep it!"
+  },
+  {
+    "offset": "0x0BB184",
+    "max_bytes": 4,
+    "jp": "えっへん",
+    "en": "Ahem"
+  },
+  {
+    "offset": "0x0BB18A",
+    "max_bytes": 7,
+    "jp": "どう けっこう",
+    "en": "Pretty"
+  },
+  {
+    "offset": "0x0BB193",
+    "max_bytes": 6,
+    "jp": "つよいでしょ",
+    "en": "tough?"
+  },
+  {
+    "offset": "0x0BB1E5",
+    "max_bytes": 6,
+    "jp": "こんなときに",
+    "en": "Where"
+  },
+  {
+    "offset": "0x0BB1ED",
+    "max_bytes": 6,
+    "jp": "オダコーチは",
+    "en": "is Oda"
+  },
+  {
+    "offset": "0x0BB1F5",
+    "max_bytes": 11,
+    "jp": "どこいったのかな・・・",
+    "en": "right now.."
+  },
+  {
+    "offset": "0x0BB216",
+    "max_bytes": 3,
+    "jp": "<PLAYER>くん",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0BB21B",
+    "max_bytes": 8,
+    "jp": "スペクターさんに",
+    "en": "Specter?"
+  },
+  {
+    "offset": "0x0BB225",
+    "max_bytes": 7,
+    "jp": "あいにいった?",
+    "en": "Go yet?"
+  },
+  {
+    "offset": "0x0BB237",
+    "max_bytes": 7,
+    "jp": "そう まだなの",
+    "en": "Not yet"
+  },
+  {
+    "offset": "0x0BB240",
+    "max_bytes": 10,
+    "jp": "あとで いってきなよ",
+    "en": "Go later!"
+  },
+  {
+    "offset": "0x0BB255",
+    "max_bytes": 7,
+    "jp": "そう あったの",
+    "en": "U did?"
+  },
+  {
+    "offset": "0x0BB25E",
+    "max_bytes": 9,
+    "jp": "スペクターさんって",
+    "en": "Just who"
+  },
+  {
+    "offset": "0x0BB269",
+    "max_bytes": 11,
+    "jp": "なにものなの かしらね",
+    "en": "is Specter?"
+  },
+  {
+    "offset": "0x0BB277",
+    "max_bytes": 7,
+    "jp": "タクヤくんがね",
+    "en": "Takuya"
+  },
+  {
+    "offset": "0x0BB280",
+    "max_bytes": 9,
+    "jp": "こんどこそ<PLAYER>くんと",
+    "en": "was eager"
+  },
+  {
+    "offset": "0x0BB28B",
+    "max_bytes": 10,
+    "jp": "けっちゃくつけるって",
+    "en": "to settle"
+  },
+  {
+    "offset": "0x0BB297",
+    "max_bytes": 8,
+    "jp": "はりきっていたわ",
+    "en": "with <PLAYER>"
+  },
+  {
+    "offset": "0x0BB2AD",
+    "max_bytes": 5,
+    "jp": "けっきょく",
+    "en": "So..."
+  },
+  {
+    "offset": "0x0BB2B4",
+    "max_bytes": 9,
+    "jp": "スペクターさんって",
+    "en": "just who"
+  },
+  {
+    "offset": "0x0BB2BF",
+    "max_bytes": 11,
+    "jp": "なにもの なのかしら?",
+    "en": "is Specter?"
+  },
+  {
+    "offset": "0x0BB2CD",
+    "max_bytes": 4,
+    "jp": "ところで",
+    "en": "Say,"
+  },
+  {
+    "offset": "0x0BB2D3",
+    "max_bytes": 7,
+    "jp": "オダコーチって",
+    "en": "where'd"
+  },
+  {
+    "offset": "0x0BB2DC",
+    "max_bytes": 3,
+    "jp": "どこに",
+    "en": "Oda"
+  },
+  {
+    "offset": "0x0BB2E1",
+    "max_bytes": 10,
+    "jp": "いっちゃったのかな?",
+    "en": "go off to?"
+  },
+  {
+    "offset": "0x0BB2F9",
+    "max_bytes": 10,
+    "jp": "<D3>ハイランダー<D4>って",
+    "en": "Highlander"
+  },
+  {
+    "offset": "0x0BB305",
+    "max_bytes": 8,
+    "jp": "ルールしってる?",
+    "en": "rules?"
+  },
+  {
+    "offset": "0x0BB30F",
+    "max_bytes": 6,
+    "jp": "オダコーチが",
+    "en": "Oda's"
+  },
+  {
+    "offset": "0x0BB317",
+    "max_bytes": 6,
+    "jp": "かえってきて",
+    "en": "back!"
+  },
+  {
+    "offset": "0x0BB320",
+    "max_bytes": 12,
+    "jp": "<D3>ハイランダー<D4>のへやを",
+    "en": "A Highlander"
+  },
+  {
+    "offset": "0x0BB32E",
+    "max_bytes": 6,
+    "jp": "つくったのよ",
+    "en": "room!"
+  },
+  {
+    "offset": "0x0BB336",
+    "max_bytes": 6,
+    "jp": "いってみた?",
+    "en": "Been?"
+  },
+  {
+    "offset": "0x0BB34A",
+    "max_bytes": 10,
+    "jp": "<D3>グレートバトル<D4>が",
+    "en": "Great Btl"
+  },
+  {
+    "offset": "0x0BB356",
+    "max_bytes": 7,
+    "jp": "はじまったわね",
+    "en": "is on!"
+  },
+  {
+    "offset": "0x0BB35F",
+    "max_bytes": 6,
+    "jp": "やってみた?",
+    "en": "Tried?"
+  },
+  {
+    "offset": "0x0BB373",
+    "max_bytes": 5,
+    "jp": "ちかしつで",
+    "en": "B1F:"
+  },
+  {
+    "offset": "0x0BB37A",
+    "max_bytes": 9,
+    "jp": "あたらしいアクマと",
+    "en": "new demon"
+  },
+  {
+    "offset": "0x0BB385",
+    "max_bytes": 6,
+    "jp": "たたかったわ",
+    "en": "battle"
+  },
+  {
+    "offset": "0x0BB38E",
+    "max_bytes": 3,
+    "jp": "たしか",
+    "en": "Um,"
+  },
+  {
+    "offset": "0x0BB393",
+    "max_bytes": 10,
+    "jp": "ベルセルクだったわよ",
+    "en": "Berserk!"
+  },
+  {
+    "offset": "0x0BB3B8",
+    "max_bytes": 8,
+    "jp": "なんだ おまえも",
+    "en": "U too?"
+  },
+  {
+    "offset": "0x0BB3C2",
+    "max_bytes": 8,
+    "jp": "しつこいな・・・",
+    "en": "So pushy"
+  },
+  {
+    "offset": "0x0BB3CD",
+    "max_bytes": 9,
+    "jp": "オレは アリーナに",
+    "en": "The Arena"
+  },
+  {
+    "offset": "0x0BB3D8",
+    "max_bytes": 6,
+    "jp": "いるヤツラが",
+    "en": "guys r"
+  },
+  {
+    "offset": "0x0BB3E0",
+    "max_bytes": 9,
+    "jp": "べつじんじゃないか",
+    "en": "fakes,"
+  },
+  {
+    "offset": "0x0BB3EB",
+    "max_bytes": 13,
+    "jp": "って おもっただけだ・・・",
+    "en": "I thought..."
+  },
+  {
+    "offset": "0x0BB3FB",
+    "max_bytes": 6,
+    "jp": "きになるか?",
+    "en": "Care?"
+  },
+  {
+    "offset": "0x0BB407",
+    "max_bytes": 5,
+    "jp": " きになる",
+    "en": " Yes"
+  },
+  {
+    "offset": "0x0BB40E",
+    "max_bytes": 7,
+    "jp": " きにならない",
+    "en": " No"
+  },
+  {
+    "offset": "0x0BB426",
+    "max_bytes": 4,
+    "jp": "わかった",
+    "en": "Fine"
+  },
+  {
+    "offset": "0x0BB42C",
+    "max_bytes": 4,
+    "jp": "おまえに",
+    "en": "Take"
+  },
+  {
+    "offset": "0x0BB432",
+    "max_bytes": 10,
+    "jp": "3Fのカギを やろう",
+    "en": "the 3F Key"
+  },
+  {
+    "offset": "0x0BB43F",
+    "max_bytes": 9,
+    "jp": "そこは アリーナの",
+    "en": "Leads to"
+  },
+  {
+    "offset": "0x0BB44A",
+    "max_bytes": 13,
+    "jp": "うらぐちに つながっている",
+    "en": "Arena's back."
+  },
+  {
+    "offset": "0x0BB459",
+    "max_bytes": 13,
+    "jp": "じぶんで かくにんしてこい",
+    "en": "Go check it!"
+  },
+  {
+    "offset": "0x0BB469",
+    "max_bytes": 5,
+    "jp": "そのかわり",
+    "en": "First"
+  },
+  {
+    "offset": "0x0BB470",
+    "max_bytes": 10,
+    "jp": "このカネで カードを",
+    "en": "buy cards"
+  },
+  {
+    "offset": "0x0BB47C",
+    "max_bytes": 10,
+    "jp": "そろえてから いけよ",
+    "en": "with this!"
+  },
+  {
+    "offset": "0x0BB489",
+    "max_bytes": 5,
+    "jp": "おっとっ!",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0BB490",
+    "max_bytes": 10,
+    "jp": "かんちがい するなよ",
+    "en": "Wrong idea"
+  },
+  {
+    "offset": "0x0BB49C",
+    "max_bytes": 3,
+    "jp": "べつに",
+    "en": "Not"
+  },
+  {
+    "offset": "0x0BB4A1",
+    "max_bytes": 10,
+    "jp": "おまえのためじゃない",
+    "en": "for you!"
+  },
+  {
+    "offset": "0x0BB4AE",
+    "max_bytes": 11,
+    "jp": "オレは かかわりあいは",
+    "en": "Count me"
+  },
+  {
+    "offset": "0x0BB4BB",
+    "max_bytes": 5,
+    "jp": "ごめんだぜ",
+    "en": "out!"
+  },
+  {
+    "offset": "0x0BB4DA",
+    "max_bytes": 7,
+    "jp": " もらった!)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0BB4E7",
+    "max_bytes": 7,
+    "jp": "ん? おまえの",
+    "en": "Hm? Ur"
+  },
+  {
+    "offset": "0x0BB4F0",
+    "max_bytes": 7,
+    "jp": "アームコンプの",
+    "en": "ArmCOMP"
+  },
+  {
+    "offset": "0x0BB508",
+    "max_bytes": 9,
+    "jp": "オレのは 20Pだ",
+    "en": "Mine: 20P"
+  },
+  {
+    "offset": "0x0BB513",
+    "max_bytes": 11,
+    "jp": "オレの アームコンプと",
+    "en": "Trade u"
+  },
+  {
+    "offset": "0x0BB520",
+    "max_bytes": 9,
+    "jp": "とりかえて やろう",
+    "en": "for mine!"
+  },
+  {
+    "offset": "0x0BB52C",
+    "max_bytes": 5,
+    "jp": "おまえには",
+    "en": "You"
+  },
+  {
+    "offset": "0x0BB533",
+    "max_bytes": 8,
+    "jp": "ひつようなはずだ",
+    "en": "need it."
+  },
+  {
+    "offset": "0x0BB53E",
+    "max_bytes": 5,
+    "jp": "おっとっ!",
+    "en": "Whoa!"
+  },
+  {
+    "offset": "0x0BB545",
+    "max_bytes": 10,
+    "jp": "かんちがい するなよ",
+    "en": "Wrong idea"
+  },
+  {
+    "offset": "0x0BB552",
+    "max_bytes": 5,
+    "jp": "オレはただ",
+    "en": "Just"
+  },
+  {
+    "offset": "0x0BB563",
+    "max_bytes": 7,
+    "jp": "アームコンプが",
+    "en": "ArmCOMP"
+  },
+  {
+    "offset": "0x0BB56C",
+    "max_bytes": 8,
+    "jp": "ほしかっただけだ",
+    "en": "wanted!"
+  },
+  {
+    "offset": "0x0BB577",
+    "max_bytes": 11,
+    "jp": "オレは かかわりあいは",
+    "en": "Count me"
+  },
+  {
+    "offset": "0x0BB584",
+    "max_bytes": 5,
+    "jp": "ごめんだぜ",
+    "en": "out!"
+  },
+  {
+    "offset": "0x0BB59C",
+    "max_bytes": 8,
+    "jp": " アームコンプを",
+    "en": " ArmCOMP"
+  },
+  {
+    "offset": "0x0BB5A6",
+    "max_bytes": 7,
+    "jp": " てにいれた)",
+    "en": " got!)"
+  },
+  {
+    "offset": "0x0BB5DE",
+    "max_bytes": 4,
+    "jp": "だったら",
+    "en": "Then"
+  },
+  {
+    "offset": "0x0BB5E4",
+    "max_bytes": 6,
+    "jp": "わすれちまえ",
+    "en": "don't!"
+  },
+  {
+    "offset": "0x0BB5ED",
+    "max_bytes": 11,
+    "jp": "オレも かかわりあいは",
+    "en": "I'm out"
+  },
+  {
+    "offset": "0x0BB5FA",
+    "max_bytes": 5,
+    "jp": "ごめんだぜ",
+    "en": "too!"
+  },
+  {
+    "offset": "0x0BB612",
+    "max_bytes": 11,
+    "jp": "オレは かかわりあいは",
+    "en": "Count me"
+  },
+  {
+    "offset": "0x0BB61F",
+    "max_bytes": 5,
+    "jp": "ごめんだぜ",
+    "en": "out!"
+  },
+  {
+    "offset": "0x0BB634",
+    "max_bytes": 7,
+    "jp": "エレベーターは",
+    "en": "Lift is"
+  },
+  {
+    "offset": "0x0BB63D",
+    "max_bytes": 10,
+    "jp": "もう なおっているわ",
+    "en": "fixed now."
+  },
+  {
+    "offset": "0x0BB64A",
+    "max_bytes": 4,
+    "jp": "ふたりに",
+    "en": "You"
+  },
+  {
+    "offset": "0x0BB650",
+    "max_bytes": 8,
+    "jp": "アクマ たいじは",
+    "en": "2 handle"
+  },
+  {
+    "offset": "0x0BB65A",
+    "max_bytes": 6,
+    "jp": "まかせたわよ",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0BB676",
+    "max_bytes": 4,
+    "jp": "1Fから",
+    "en": "From"
+  },
+  {
+    "offset": "0x0BB67C",
+    "max_bytes": 6,
+    "jp": "しらべてくれ",
+    "en": "1F up!"
+  },
+  {
+    "offset": "0x0BB690",
+    "max_bytes": 7,
+    "jp": "いくほうほうを",
+    "en": "Let me"
+  },
+  {
+    "offset": "0x0BB699",
+    "max_bytes": 8,
+    "jp": "かんがえてみるよ",
+    "en": "plan how"
+  },
+  {
+    "offset": "0x0BB6B9",
+    "max_bytes": 8,
+    "jp": "そらが こんなに",
+    "en": "The sky"
+  },
+  {
+    "offset": "0x0BB6C3",
+    "max_bytes": 12,
+    "jp": "くらくなるなんて・・・・",
+    "en": "got so dark."
+  },
+  {
+    "offset": "0x0BB6DE",
+    "max_bytes": 7,
+    "jp": "オダコーチなら",
+    "en": "Oda"
+  },
+  {
+    "offset": "0x0BB6E7",
+    "max_bytes": 7,
+    "jp": "アクマが でる",
+    "en": "left"
+  },
+  {
+    "offset": "0x0BB6F0",
+    "max_bytes": 7,
+    "jp": "ちょっとまえに",
+    "en": "before"
+  },
+  {
+    "offset": "0x0BB6F9",
+    "max_bytes": 10,
+    "jp": "でかけていきましたよ",
+    "en": "demons hit"
+  },
+  {
+    "offset": "0x0BB706",
+    "max_bytes": 12,
+    "jp": "こんな たいへんなときに",
+    "en": "In a crisis"
+  },
+  {
+    "offset": "0x0BB714",
+    "max_bytes": 10,
+    "jp": "いないなんてね・・・",
+    "en": "he's gone."
+  },
+  {
+    "offset": "0x0BB73B",
+    "max_bytes": 3,
+    "jp": "さっき",
+    "en": "Oh,"
+  },
+  {
+    "offset": "0x0BB740",
+    "max_bytes": 9,
+    "jp": "ジャックフロストと",
+    "en": "J.Frost &"
+  },
+  {
+    "offset": "0x0BB74B",
+    "max_bytes": 9,
+    "jp": "ジャックランタンが",
+    "en": "PyroJack"
+  },
+  {
+    "offset": "0x0BB756",
+    "max_bytes": 2,
+    "jp": "きて",
+    "en": ".."
+  },
+  {
+    "offset": "0x0BB75B",
+    "max_bytes": 5,
+    "jp": "けっかいを",
+    "en": "undid"
+  },
+  {
+    "offset": "0x0BB762",
+    "max_bytes": 12,
+    "jp": "といて いったみたいです",
+    "en": "the barrier."
+  },
+  {
+    "offset": "0x0BB77D",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんと",
+    "en": "<PLAYER> &"
+  },
+  {
+    "offset": "0x0BB783",
+    "max_bytes": 9,
+    "jp": "タクヤくん だけが",
+    "en": "Takuya r"
+  },
+  {
+    "offset": "0x0BB78E",
+    "max_bytes": 5,
+    "jp": "たよりです",
+    "en": "hope!"
+  },
+  {
+    "offset": "0x0BB796",
+    "max_bytes": 9,
+    "jp": "がんばってください",
+    "en": "Good luck"
+  },
+  {
+    "offset": "0x0BB7BA",
+    "max_bytes": 6,
+    "jp": "タクヤさん?",
+    "en": "Taku?"
+  },
+  {
+    "offset": "0x0BB7C2",
+    "max_bytes": 10,
+    "jp": "そういえば すがたを",
+    "en": "No sign of"
+  },
+  {
+    "offset": "0x0BB7CE",
+    "max_bytes": 7,
+    "jp": "みかけませんね",
+    "en": "him..."
+  },
+  {
+    "offset": "0x0BB7EA",
+    "max_bytes": 4,
+    "jp": "アクマが",
+    "en": "They"
+  },
+  {
+    "offset": "0x0BB7F0",
+    "max_bytes": 8,
+    "jp": "いなくなった と",
+    "en": "say the"
+  },
+  {
+    "offset": "0x0BB7FA",
+    "max_bytes": 12,
+    "jp": "みんなは いうけど・・・",
+    "en": "demons left."
+  },
+  {
+    "offset": "0x0BB809",
+    "max_bytes": 6,
+    "jp": "でも そらは",
+    "en": "Still,"
+  },
+  {
+    "offset": "0x0BB811",
+    "max_bytes": 10,
+    "jp": "くらいまま・・・・・",
+    "en": "sky's dark"
+  },
+  {
+    "offset": "0x0BB81E",
+    "max_bytes": 11,
+    "jp": "なにか おかしいですよ",
+    "en": "It's weird."
+  },
+  {
+    "offset": "0x0BB84A",
+    "max_bytes": 8,
+    "jp": "そらが こんなに",
+    "en": "The sky"
+  },
+  {
+    "offset": "0x0BB854",
+    "max_bytes": 12,
+    "jp": "くらくなるなんて・・・・",
+    "en": "got so dark."
+  },
+  {
+    "offset": "0x0BB86F",
+    "max_bytes": 7,
+    "jp": "オダコーチなら",
+    "en": "Oda"
+  },
+  {
+    "offset": "0x0BB878",
+    "max_bytes": 7,
+    "jp": "アクマが でる",
+    "en": "left"
+  },
+  {
+    "offset": "0x0BB881",
+    "max_bytes": 7,
+    "jp": "ちょっとまえに",
+    "en": "before"
+  },
+  {
+    "offset": "0x0BB88A",
+    "max_bytes": 10,
+    "jp": "でかけていきましたよ",
+    "en": "demons hit"
+  },
+  {
+    "offset": "0x0BB897",
+    "max_bytes": 12,
+    "jp": "こんな たいへんなときに",
+    "en": "In a crisis"
+  },
+  {
+    "offset": "0x0BB8A5",
+    "max_bytes": 10,
+    "jp": "いないなんてね・・・",
+    "en": "he's gone."
+  },
+  {
+    "offset": "0x0BB8CC",
+    "max_bytes": 3,
+    "jp": "さっき",
+    "en": "Oh,"
+  },
+  {
+    "offset": "0x0BB8D1",
+    "max_bytes": 9,
+    "jp": "ジャックフロストと",
+    "en": "J.Frost &"
+  },
+  {
+    "offset": "0x0BB8DC",
+    "max_bytes": 9,
+    "jp": "ジャックランタンが",
+    "en": "PyroJack"
+  },
+  {
+    "offset": "0x0BB8E7",
+    "max_bytes": 2,
+    "jp": "きて",
+    "en": ".."
+  },
+  {
+    "offset": "0x0BB8EC",
+    "max_bytes": 5,
+    "jp": "けっかいを",
+    "en": "undid"
+  },
+  {
+    "offset": "0x0BB8F3",
+    "max_bytes": 12,
+    "jp": "といて いったみたいです",
+    "en": "the barrier."
+  },
+  {
+    "offset": "0x0BB90E",
+    "max_bytes": 4,
+    "jp": "<PLAYER>くんと",
+    "en": "<PLAYER> &"
+  },
+  {
+    "offset": "0x0BB914",
+    "max_bytes": 9,
+    "jp": "タクヤくん だけが",
+    "en": "Takuya r"
+  },
+  {
+    "offset": "0x0BB91F",
+    "max_bytes": 5,
+    "jp": "たよりです",
+    "en": "hope!"
+  },
+  {
+    "offset": "0x0BB927",
+    "max_bytes": 9,
+    "jp": "がんばってください",
+    "en": "Good luck"
+  },
+  {
+    "offset": "0x0BB94B",
+    "max_bytes": 6,
+    "jp": "タクヤさん?",
+    "en": "Taku?"
+  },
+  {
+    "offset": "0x0BB953",
+    "max_bytes": 10,
+    "jp": "そういえば すがたを",
+    "en": "No sign of"
+  },
+  {
+    "offset": "0x0BB95F",
+    "max_bytes": 7,
+    "jp": "みかけませんね",
+    "en": "him..."
+  }
+]

@@ -1,0 +1,626 @@
+[
+  {
+    "offset": "0x0CEC22",
+    "max_bytes": 13,
+    "jp": "オレは オーディンのせんし",
+    "en": "Odin warrior"
+  },
+  {
+    "offset": "0x0CEC31",
+    "max_bytes": 5,
+    "jp": "ベルセルク",
+    "en": "Brsrk"
+  },
+  {
+    "offset": "0x0CEC38",
+    "max_bytes": 10,
+    "jp": "さあ かかってこい!",
+    "en": "Bring it!"
+  },
+  {
+    "offset": "0x0CEC7A",
+    "max_bytes": 9,
+    "jp": "わたしは しのかみ",
+    "en": "Death god"
+  },
+  {
+    "offset": "0x0CEC85",
+    "max_bytes": 4,
+    "jp": "アヌビス",
+    "en": "Anub"
+  },
+  {
+    "offset": "0x0CEC8B",
+    "max_bytes": 9,
+    "jp": "かかってくるがいい",
+    "en": "Face me."
+  },
+  {
+    "offset": "0x0CECCC",
+    "max_bytes": 10,
+    "jp": "オレは かぜのまおう",
+    "en": "Wind demon"
+  },
+  {
+    "offset": "0x0CECD8",
+    "max_bytes": 3,
+    "jp": "パズス",
+    "en": "Paz"
+  },
+  {
+    "offset": "0x0CECDD",
+    "max_bytes": 8,
+    "jp": "さあ バトルだ!",
+    "en": "Duel me!"
+  },
+  {
+    "offset": "0x0CED1D",
+    "max_bytes": 7,
+    "jp": "おっす! オラ",
+    "en": "Yo! I'm"
+  },
+  {
+    "offset": "0x0CED26",
+    "max_bytes": 8,
+    "jp": "セイテンタイセイ",
+    "en": "SeitenTs"
+  },
+  {
+    "offset": "0x0CED30",
+    "max_bytes": 9,
+    "jp": "あいてに なるぞ!",
+    "en": "Let's go!"
+  },
+  {
+    "offset": "0x0CED71",
+    "max_bytes": 10,
+    "jp": "グワッグワッグワッ!",
+    "en": "Gwagwagwa!"
+  },
+  {
+    "offset": "0x0CED7D",
+    "max_bytes": 7,
+    "jp": "バトル スルゾ",
+    "en": "Battle!"
+  },
+  {
+    "offset": "0x0CED86",
+    "max_bytes": 6,
+    "jp": "カカッテコイ",
+    "en": "Try me"
+  },
+  {
+    "offset": "0x0CEDC4",
+    "max_bytes": 9,
+    "jp": "わたしは じごくの",
+    "en": "Hell chef"
+  },
+  {
+    "offset": "0x0CEDCF",
+    "max_bytes": 11,
+    "jp": "りょうりにん ニスロク",
+    "en": "Nisroch."
+  },
+  {
+    "offset": "0x0CEDDC",
+    "max_bytes": 11,
+    "jp": "あなたも りょうりして",
+    "en": "I'll cook"
+  },
+  {
+    "offset": "0x0CEDE9",
+    "max_bytes": 6,
+    "jp": "あげましょう",
+    "en": "you up"
+  },
+  {
+    "offset": "0x0CEE35",
+    "max_bytes": 11,
+    "jp": " デッキへんしゅうする",
+    "en": " Edit Deck"
+  },
+  {
+    "offset": "0x0CEE42",
+    "max_bytes": 9,
+    "jp": " へんしゅうしない",
+    "en": " No Edit"
+  },
+  {
+    "offset": "0x0CEED4",
+    "max_bytes": 4,
+    "jp": "おほっ!",
+    "en": "Oho!"
+  },
+  {
+    "offset": "0x0CEEDA",
+    "max_bytes": 9,
+    "jp": "まけてしまいました",
+    "en": "I've lost"
+  },
+  {
+    "offset": "0x0CEEF8",
+    "max_bytes": 10,
+    "jp": "<D3>ミシャグジさま<D4>を",
+    "en": "Mishaguj"
+  },
+  {
+    "offset": "0x0CEF04",
+    "max_bytes": 6,
+    "jp": "あげちゃうぞ",
+    "en": "yours!"
+  },
+  {
+    "offset": "0x0CEF1F",
+    "max_bytes": 9,
+    "jp": "あげられるカードが",
+    "en": "No cards"
+  },
+  {
+    "offset": "0x0CEF2A",
+    "max_bytes": 6,
+    "jp": "ありませんね",
+    "en": "left.."
+  },
+  {
+    "offset": "0x0CEF3E",
+    "max_bytes": 9,
+    "jp": "またきなさい・・・",
+    "en": "Come back"
+  },
+  {
+    "offset": "0x0CEF76",
+    "max_bytes": 4,
+    "jp": "ふんっ!",
+    "en": "Hmph"
+  },
+  {
+    "offset": "0x0CEF7C",
+    "max_bytes": 11,
+    "jp": "ニンゲン なかなかやる",
+    "en": "Nice, human"
+  },
+  {
+    "offset": "0x0CEFB2",
+    "max_bytes": 7,
+    "jp": "<D3>ベルゼブブ<D4>",
+    "en": "Beelzbb"
+  },
+  {
+    "offset": "0x0CEFD1",
+    "max_bytes": 7,
+    "jp": "<D3>ベルセルク<D4>",
+    "en": "Berserk"
+  },
+  {
+    "offset": "0x0CEFF0",
+    "max_bytes": 10,
+    "jp": "<D3>ナイトストーカー<D4>",
+    "en": "NightStk"
+  },
+  {
+    "offset": "0x0CF012",
+    "max_bytes": 5,
+    "jp": "<D3>スルト<D4>",
+    "en": "Surt"
+  },
+  {
+    "offset": "0x0CF020",
+    "max_bytes": 5,
+    "jp": "を やろう",
+    "en": "yours"
+  },
+  {
+    "offset": "0x0CF027",
+    "max_bytes": 11,
+    "jp": "さらに つよくなれるぞ",
+    "en": "Grow strong"
+  },
+  {
+    "offset": "0x0CF040",
+    "max_bytes": 3,
+    "jp": "いまは",
+    "en": "Now"
+  },
+  {
+    "offset": "0x0CF045",
+    "max_bytes": 13,
+    "jp": "わたせるカードがない・・・",
+    "en": "no cards left"
+  },
+  {
+    "offset": "0x0CF060",
+    "max_bytes": 8,
+    "jp": "また くるがいい",
+    "en": "Return."
+  },
+  {
+    "offset": "0x0CF097",
+    "max_bytes": 9,
+    "jp": "やるじゃねえかっ!",
+    "en": "Not bad!"
+  },
+  {
+    "offset": "0x0CF0A2",
+    "max_bytes": 11,
+    "jp": "ニンゲンの にいちゃん",
+    "en": "human bro!"
+  },
+  {
+    "offset": "0x0CF0D8",
+    "max_bytes": 5,
+    "jp": "<D3>パズス<D4>",
+    "en": "Pazuz"
+  },
+  {
+    "offset": "0x0CF0F5",
+    "max_bytes": 8,
+    "jp": "<D3>フレスベルグ<D4>",
+    "en": "Hresvelg"
+  },
+  {
+    "offset": "0x0CF115",
+    "max_bytes": 8,
+    "jp": "<D3>ニーズホッグ<D4>",
+    "en": "Nidhogg"
+  },
+  {
+    "offset": "0x0CF126",
+    "max_bytes": 5,
+    "jp": "を やるぜ",
+    "en": "yours"
+  },
+  {
+    "offset": "0x0CF12D",
+    "max_bytes": 5,
+    "jp": "つかえよな",
+    "en": "Use!"
+  },
+  {
+    "offset": "0x0CF140",
+    "max_bytes": 6,
+    "jp": "わりいなっ!",
+    "en": "Sorry!"
+  },
+  {
+    "offset": "0x0CF148",
+    "max_bytes": 12,
+    "jp": "あげられるカードがないぜ",
+    "en": "Out of cards"
+  },
+  {
+    "offset": "0x0CF162",
+    "max_bytes": 7,
+    "jp": "また こいよな",
+    "en": "See ya!"
+  },
+  {
+    "offset": "0x0CF198",
+    "max_bytes": 5,
+    "jp": "うっほっほ",
+    "en": "Uhoho"
+  },
+  {
+    "offset": "0x0CF19F",
+    "max_bytes": 8,
+    "jp": "やるじゃねえかよ",
+    "en": "Not bad!"
+  },
+  {
+    "offset": "0x0CF1AA",
+    "max_bytes": 9,
+    "jp": "よろこべ カードを",
+    "en": "Rejoice!"
+  },
+  {
+    "offset": "0x0CF1B5",
+    "max_bytes": 6,
+    "jp": "くれてやるぞ",
+    "en": "A gift"
+  },
+  {
+    "offset": "0x0CF1E5",
+    "max_bytes": 10,
+    "jp": "<D3>セイテンタイセイ<D4>",
+    "en": "SeitenTs"
+  },
+  {
+    "offset": "0x0CF20C",
+    "max_bytes": 8,
+    "jp": "<D3>オリバーくん<D4>",
+    "en": "Oliver"
+  },
+  {
+    "offset": "0x0CF231",
+    "max_bytes": 7,
+    "jp": "<D3>ハヌマーン<D4>",
+    "en": "Hanuman"
+  },
+  {
+    "offset": "0x0CF26E",
+    "max_bytes": 4,
+    "jp": "ごうけい",
+    "en": "Sum:"
+  },
+  {
+    "offset": "0x0CF27C",
+    "max_bytes": 3,
+    "jp": "4まい",
+    "en": "x4"
+  },
+  {
+    "offset": "0x0CF289",
+    "max_bytes": 3,
+    "jp": "3まい",
+    "en": "x3"
+  },
+  {
+    "offset": "0x0CF296",
+    "max_bytes": 3,
+    "jp": "2まい",
+    "en": "x2"
+  },
+  {
+    "offset": "0x0CF2A3",
+    "max_bytes": 3,
+    "jp": "1まい",
+    "en": "x1"
+  },
+  {
+    "offset": "0x0CF2A8",
+    "max_bytes": 10,
+    "jp": "の カードを やるぜ",
+    "en": "for you!"
+  },
+  {
+    "offset": "0x0CF2B5",
+    "max_bytes": 7,
+    "jp": "かんしゃしろよ",
+    "en": "Be glad"
+  },
+  {
+    "offset": "0x0CF2D0",
+    "max_bytes": 10,
+    "jp": "また こんどな・・・",
+    "en": "Next time."
+  },
+  {
+    "offset": "0x0CF2E8",
+    "max_bytes": 9,
+    "jp": "また たたかおうぜ",
+    "en": "Rematch!"
+  },
+  {
+    "offset": "0x0CF320",
+    "max_bytes": 9,
+    "jp": "ニンゲンのなかでも",
+    "en": "Strong"
+  },
+  {
+    "offset": "0x0CF32B",
+    "max_bytes": 12,
+    "jp": "つよいやつが いるのだな",
+    "en": "humans exist"
+  },
+  {
+    "offset": "0x0CF33A",
+    "max_bytes": 7,
+    "jp": "わたしにかった",
+    "en": "Honor"
+  },
+  {
+    "offset": "0x0CF343",
+    "max_bytes": 11,
+    "jp": "めいよとして カードを",
+    "en": "for winning"
+  },
+  {
+    "offset": "0x0CF350",
+    "max_bytes": 7,
+    "jp": "うけとれ・・・",
+    "en": "Take..."
+  },
+  {
+    "offset": "0x0CF381",
+    "max_bytes": 6,
+    "jp": "<D3>アヌビス<D4>",
+    "en": "Anubis"
+  },
+  {
+    "offset": "0x0CF3A4",
+    "max_bytes": 7,
+    "jp": "<D3>アーマーン<D4>",
+    "en": "Ahriman"
+  },
+  {
+    "offset": "0x0CF3C8",
+    "max_bytes": 4,
+    "jp": "<D3>バー<D4>",
+    "en": "Ba"
+  },
+  {
+    "offset": "0x0CF3E9",
+    "max_bytes": 5,
+    "jp": "<D3>コンス<D4>",
+    "en": "Khons"
+  },
+  {
+    "offset": "0x0CF40B",
+    "max_bytes": 6,
+    "jp": "<D3>ハルパス<D4>",
+    "en": "Halpas"
+  },
+  {
+    "offset": "0x0CF42E",
+    "max_bytes": 6,
+    "jp": "<D3>オシリス<D4>",
+    "en": "Osiris"
+  },
+  {
+    "offset": "0x0CF451",
+    "max_bytes": 7,
+    "jp": "<D3>ユニコーン<D4>",
+    "en": "Unicorn"
+  },
+  {
+    "offset": "0x0CF475",
+    "max_bytes": 5,
+    "jp": "<D3>ナーガ<D4>",
+    "en": "Naga"
+  },
+  {
+    "offset": "0x0CF4B0",
+    "max_bytes": 4,
+    "jp": "ごうけい",
+    "en": "Sum:"
+  },
+  {
+    "offset": "0x0CF4BE",
+    "max_bytes": 3,
+    "jp": "4まい",
+    "en": "x4"
+  },
+  {
+    "offset": "0x0CF4CB",
+    "max_bytes": 3,
+    "jp": "3まい",
+    "en": "x3"
+  },
+  {
+    "offset": "0x0CF4D8",
+    "max_bytes": 3,
+    "jp": "2まい",
+    "en": "x2"
+  },
+  {
+    "offset": "0x0CF4E5",
+    "max_bytes": 3,
+    "jp": "1まい",
+    "en": "x1"
+  },
+  {
+    "offset": "0x0CF4EA",
+    "max_bytes": 10,
+    "jp": "の カードをわたそう",
+    "en": "for you."
+  },
+  {
+    "offset": "0x0CF4FF",
+    "max_bytes": 11,
+    "jp": "・・・・・・・・・・・",
+    "en": "..."
+  },
+  {
+    "offset": "0x0CF50C",
+    "max_bytes": 11,
+    "jp": "カードが ない・・・・",
+    "en": "No cards..."
+  },
+  {
+    "offset": "0x0CF519",
+    "max_bytes": 11,
+    "jp": "すまぬ わたせぬぞ・・",
+    "en": "Can't give."
+  },
+  {
+    "offset": "0x0CF532",
+    "max_bytes": 9,
+    "jp": "また たたかおうぞ",
+    "en": "Rematch."
+  },
+  {
+    "offset": "0x0CF56A",
+    "max_bytes": 11,
+    "jp": "オマエ ツヨイ ツヨイ",
+    "en": "You strong!"
+  },
+  {
+    "offset": "0x0CF577",
+    "max_bytes": 11,
+    "jp": "オマエ ツヨイ ツヨイ",
+    "en": "You strong!"
+  },
+  {
+    "offset": "0x0CF585",
+    "max_bytes": 8,
+    "jp": "カードヲ ヤロウ",
+    "en": "Get card"
+  },
+  {
+    "offset": "0x0CF58F",
+    "max_bytes": 12,
+    "jp": "グワッグワッグワッ・・・",
+    "en": "Gwagwagwa..."
+  },
+  {
+    "offset": "0x0CF5B0",
+    "max_bytes": 10,
+    "jp": "<D3>マーラ<D4>ヲ ヤロウ",
+    "en": "Take Mara!"
+  },
+  {
+    "offset": "0x0CF5BC",
+    "max_bytes": 9,
+    "jp": "ツヨイゾ ヨロコベ",
+    "en": "So strong"
+  },
+  {
+    "offset": "0x0CF5C7",
+    "max_bytes": 12,
+    "jp": "グワッグワッグワッ・・・",
+    "en": "Gwagwagwa..."
+  },
+  {
+    "offset": "0x0CF5EB",
+    "max_bytes": 11,
+    "jp": "<D3>パイモン<D4>ヲ ヤロウ",
+    "en": "Take Paimon"
+  },
+  {
+    "offset": "0x0CF5F8",
+    "max_bytes": 9,
+    "jp": "ツヨイゾ ヨロコベ",
+    "en": "So strong"
+  },
+  {
+    "offset": "0x0CF603",
+    "max_bytes": 12,
+    "jp": "グワッグワッグワッ・・・",
+    "en": "Gwagwagwa..."
+  },
+  {
+    "offset": "0x0CF624",
+    "max_bytes": 7,
+    "jp": "・・・・・・・",
+    "en": "..."
+  },
+  {
+    "offset": "0x0CF630",
+    "max_bytes": 7,
+    "jp": "・・・・・・・",
+    "en": "..."
+  },
+  {
+    "offset": "0x0CF63C",
+    "max_bytes": 10,
+    "jp": "ナニ ヤッテタッケ?",
+    "en": "Wait what?"
+  },
+  {
+    "offset": "0x0CF64B",
+    "max_bytes": 8,
+    "jp": "ワスレチマッタゼ",
+    "en": "I forgot"
+  },
+  {
+    "offset": "0x0CF661",
+    "max_bytes": 12,
+    "jp": "グワッグワッグワッ・・・",
+    "en": "Gwagwagwa..."
+  },
+  {
+    "offset": "0x0CF66F",
+    "max_bytes": 10,
+    "jp": "マタ アソボーゼッ!",
+    "en": "Play agn!"
+  }
+]
