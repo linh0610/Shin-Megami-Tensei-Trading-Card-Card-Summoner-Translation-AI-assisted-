@@ -1,0 +1,1101 @@
+[
+  {
+    "offset": "0x020D9C",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ダメージを　うけなくなる",
+    "en": "No dmg taken"
+  },
+  {
+    "offset": "0x020DB6",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "このターン　ＡＰ－３",
+    "en": "Turn: AP-3"
+  },
+  {
+    "offset": "0x020DCB",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ダメージを　うけなくなる",
+    "en": "No dmg taken"
+  },
+  {
+    "offset": "0x020DE5",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "このターン　ＡＰ－１",
+    "en": "Turn: AP-1"
+  },
+  {
+    "offset": "0x020DFA",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "ブロック　されなくなる",
+    "en": "Unblockable"
+  },
+  {
+    "offset": "0x020E12",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "このターン　ＡＰ－２",
+    "en": "Turn: AP-2"
+  },
+  {
+    "offset": "0x020E27",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "ブロック　されなくなる",
+    "en": "Unblockable"
+  },
+  {
+    "offset": "0x020E3F",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "みかたナカマ１たいを",
+    "en": "1 ally:"
+  },
+  {
+    "offset": "0x020E54",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　Ｆ・ブレイク",
+    "en": "Blk: F-Break"
+  },
+  {
+    "offset": "0x020E6E",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "みかたナカマ１たいを",
+    "en": "1 ally:"
+  },
+  {
+    "offset": "0x020E83",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　ひこうにする",
+    "en": "Blk: Flying"
+  },
+  {
+    "offset": "0x020E9D",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックで　ナカマ１たいは",
+    "en": "Blk: 1 ally"
+  },
+  {
+    "offset": "0x020EB8",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ダメージを　はんしゃする",
+    "en": "Reflects dmg"
+  },
+  {
+    "offset": "0x020ED2",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "ブロックで　サマナーは",
+    "en": "On Blk, you"
+  },
+  {
+    "offset": "0x020EE9",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ダメージはんしゃ（３０％）",
+    "en": "Reflect (30%)"
+  },
+  {
+    "offset": "0x020F05",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x020F1E",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ダメージを　うけなくなる",
+    "en": "Takes no dmg"
+  },
+  {
+    "offset": "0x020F38",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックで　ナカマ１たいは",
+    "en": "Blk: 1 ally"
+  },
+  {
+    "offset": "0x020F53",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ダメージを　うけなくなる",
+    "en": "Takes no dmg"
+  },
+  {
+    "offset": "0x020F6D",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x020F86",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＨＰ＋１　になる",
+    "en": "HP +1"
+  },
+  {
+    "offset": "0x020F98",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x020FB1",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＨＰ＋２　になる",
+    "en": "HP +2"
+  },
+  {
+    "offset": "0x020FC3",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x020FDC",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＨＰ＋３　になる",
+    "en": "HP +3"
+  },
+  {
+    "offset": "0x020FEE",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x021007",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＨＰ＋４　になる",
+    "en": "HP +4"
+  },
+  {
+    "offset": "0x021019",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x021032",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＡＰ＋１　ＨＰ－１　になる",
+    "en": "AP+1, HP-1"
+  },
+  {
+    "offset": "0x02104E",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x021067",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＡＰ＋２　ＨＰ－２　になる",
+    "en": "AP+2, HP-2"
+  },
+  {
+    "offset": "0x021083",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x02109C",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＡＰ＋５　ＨＰ－５　になる",
+    "en": "AP+5, HP-5"
+  },
+  {
+    "offset": "0x0210B8",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x0210D1",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＡＰ－３　ＨＰ＋３　になる",
+    "en": "AP-3, HP+3"
+  },
+  {
+    "offset": "0x0210ED",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x021106",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＡＰ－４　ＨＰ＋４　になる",
+    "en": "AP-4, HP+4"
+  },
+  {
+    "offset": "0x021122",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブロックで　このナカマは",
+    "en": "Blk: self"
+  },
+  {
+    "offset": "0x02113B",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＡＰ－５　ＨＰ＋５　になる",
+    "en": "AP-5, HP+5"
+  },
+  {
+    "offset": "0x021157",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "ブロックで　ＡＰ＋１",
+    "en": "Blk: AP+1"
+  },
+  {
+    "offset": "0x02116C",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "ダメージをうけなくなる",
+    "en": "& no dmg"
+  },
+  {
+    "offset": "0x021184",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "てきナカマ　１たいを",
+    "en": "1 foe:"
+  },
+  {
+    "offset": "0x021199",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　タップさせる",
+    "en": "Tap nxt turn"
+  },
+  {
+    "offset": "0x0211B3",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "てきナカマ　１たいを",
+    "en": "1 foe:"
+  },
+  {
+    "offset": "0x0211C8",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "つぎターン　アタックさせる",
+    "en": "Atk next turn"
+  },
+  {
+    "offset": "0x0211E4",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターンに　アイテムを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x0211FD",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "つかうことが　できなくなる",
+    "en": "No items used"
+  },
+  {
+    "offset": "0x021219",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターンに　アイテムを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x021232",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "つかうと　ダメージ１Ｐ",
+    "en": "Item: 1 dmg"
+  },
+  {
+    "offset": "0x02124A",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターンに　アイテムを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x021263",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "つかうと　ダメージ３Ｐ",
+    "en": "Item: 3 dmg"
+  },
+  {
+    "offset": "0x02127B",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターンに　アイテムを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x021294",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "つかうと　ダメージ５Ｐ",
+    "en": "Item: 5 dmg"
+  },
+  {
+    "offset": "0x0212AC",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "つぎターンすべてのナカマの",
+    "en": "Next: all SP"
+  },
+  {
+    "offset": "0x0212C7",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＳＰを　ふうじる",
+    "en": "sealed"
+  },
+  {
+    "offset": "0x0212D9",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "つぎターン　てきナカマ",
+    "en": "Next: 1 foe"
+  },
+  {
+    "offset": "0x0212F0",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "１たいのＳＰを　ふうじる",
+    "en": "SP is sealed"
+  },
+  {
+    "offset": "0x02130A",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "てきナカマ１たい　ＳＰを",
+    "en": "1 foe SP:"
+  },
+  {
+    "offset": "0x021323",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "つかうと　タップさせる",
+    "en": "Tap if used"
+  },
+  {
+    "offset": "0x02133B",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "てきナカマ１たい　ＳＰを",
+    "en": "1 foe SP:"
+  },
+  {
+    "offset": "0x021354",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "つかうと　やまふだにもどす",
+    "en": "Use: to deck"
+  },
+  {
+    "offset": "0x021370",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "てきナカマ１たい　ＳＰを",
+    "en": "1 foe SP:"
+  },
+  {
+    "offset": "0x021389",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "つかうと　たおす",
+    "en": "Use: KO"
+  },
+  {
+    "offset": "0x02139B",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　しょうかんが",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x0213B4",
+    "max_bytes": 12,
+    "width_chars": 6,
+    "jp": "できなくなる",
+    "en": "No Sum"
+  },
+  {
+    "offset": "0x0213C2",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　しょうかんを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x0213DB",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "すると　ダメージ１Ｐ",
+    "en": "Sum: 1 dmg"
+  },
+  {
+    "offset": "0x0213F1",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　しょうかんを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x02140A",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "すると　ダメージ２Ｐ",
+    "en": "Sum: 2 dmg"
+  },
+  {
+    "offset": "0x021420",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　しょうかんを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x021439",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "すると　ダメージ３Ｐ",
+    "en": "Sum: 3 dmg"
+  },
+  {
+    "offset": "0x02144F",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　しょうかんを",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x021468",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "すると　ダメージ４Ｐ",
+    "en": "Sum: 4 dmg"
+  },
+  {
+    "offset": "0x02147E",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "つぎターン　しょうかんした",
+    "en": "Next: summon"
+  },
+  {
+    "offset": "0x021499",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ナカマを　たおす（３０％）",
+    "en": "KO foe (30%)"
+  },
+  {
+    "offset": "0x0214B5",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x0214C8",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "Ｆ・ブレイク　になる",
+    "en": "F-Break"
+  },
+  {
+    "offset": "0x0214DE",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "（プリペアーＳＰ）ガッタイ",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x0214F9",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ざいりょうに　なれなくなる",
+    "en": "No fusion use"
+  },
+  {
+    "offset": "0x021515",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x021528",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ひこうを　ブロックできる",
+    "en": "Blk Flying"
+  },
+  {
+    "offset": "0x021542",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x021555",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "アタック　できなくなる",
+    "en": "Can't Atk"
+  },
+  {
+    "offset": "0x02156D",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x021580",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "ブロック　できなくなる",
+    "en": "Can't Blk"
+  },
+  {
+    "offset": "0x021598",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x0215AB",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックでＨＰ＋１　になる",
+    "en": "Blk: HP+1"
+  },
+  {
+    "offset": "0x0215C7",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x0215DA",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックでＡＰ＋２　になる",
+    "en": "Blk: AP+2"
+  },
+  {
+    "offset": "0x0215F6",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x021609",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックでＨＰ＋２　になる",
+    "en": "Blk: HP+2"
+  },
+  {
+    "offset": "0x021625",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x021638",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックでＡＰ＋３　になる",
+    "en": "Blk: AP+3"
+  },
+  {
+    "offset": "0x021654",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x021667",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "アタックしてもタップしない",
+    "en": "No Tap on Atk"
+  },
+  {
+    "offset": "0x021683",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x021696",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "ドローを　２まいにする",
+    "en": "Draw 2/turn"
+  },
+  {
+    "offset": "0x0216AE",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x0216C1",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "すべてのＳＰを　ふうじる",
+    "en": "Seal all SP"
+  },
+  {
+    "offset": "0x0216DB",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "（プリペアーＳＰ）",
+    "en": "(Prep SP)"
+  },
+  {
+    "offset": "0x0216EE",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "アイテムが　つかえなくなる",
+    "en": "No items used"
+  },
+  {
+    "offset": "0x02170A",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "（プリペアーＳＰ）てふだが",
+    "en": "(PrepSP) Hand"
+  },
+  {
+    "offset": "0x021725",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "３まい　こえるとすてる",
+    "en": "drop over 3"
+  },
+  {
+    "offset": "0x02173D",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "（プリペアーＳＰ）アタック",
+    "en": "(PrepSP) Atk/"
+  },
+  {
+    "offset": "0x021758",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックで　あいうちになる",
+    "en": "Blk: mutualKO"
+  },
+  {
+    "offset": "0x021774",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "（プリペアーＳＰ）アタック",
+    "en": "(PrepSP) Atk/"
+  },
+  {
+    "offset": "0x02178F",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ブロックでやまふだへもどる",
+    "en": "Blk: to deck"
+  },
+  {
+    "offset": "0x0217AB",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "このターン　ＳＰとアイテム",
+    "en": "SP/Item rate"
+  },
+  {
+    "offset": "0x0217C6",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "の　かくりつが１００％",
+    "en": "is 100% now"
+  },
+  {
+    "offset": "0x0217DE",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "てふだを　やまふだに",
+    "en": "Hand to"
+  },
+  {
+    "offset": "0x0217F3",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "もどして　ひきなおす",
+    "en": "deck, draw"
+  },
+  {
+    "offset": "0x021809",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "つぎターン　でてくる",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x02181E",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＭＡＧは　かならず７ＭＡＧ",
+    "en": "Fixed 7 MAG"
+  },
+  {
+    "offset": "0x02183A",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "つぎターン　でてくる",
+    "en": "Next turn:"
+  },
+  {
+    "offset": "0x02184F",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ＭＡＧは　かならず４ＭＡＧ",
+    "en": "Fixed 4 MAG"
+  },
+  {
+    "offset": "0x02186B",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "つぎターンを　スキップ",
+    "en": "Skip turn"
+  },
+  {
+    "offset": "0x021882",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "サマナーに　３Ｐのダメージ",
+    "en": "3 dmg to foe"
+  },
+  {
+    "offset": "0x02189E",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "すべての　ノーマルナカマを",
+    "en": "Normal demons"
+  },
+  {
+    "offset": "0x0218B9",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "やまふだにもどす（６０％）",
+    "en": "to deck (60%)"
+  },
+  {
+    "offset": "0x0218D5",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ガッタイナカマを　１たい",
+    "en": "Draw 1 fused"
+  },
+  {
+    "offset": "0x0218EE",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "やまふだから　ひいてくる",
+    "en": "from deck"
+  },
+  {
+    "offset": "0x021908",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "つぎターン　てきサマナーは",
+    "en": "Next: foe"
+  },
+  {
+    "offset": "0x021923",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "かいふく　できなくなる",
+    "en": "can't heal"
+  },
+  {
+    "offset": "0x02193B",
+    "max_bytes": 10,
+    "width_chars": 5,
+    "jp": "サマナーに",
+    "en": "Foe:"
+  },
+  {
+    "offset": "0x021946",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "１０Ｐの　ダメージ",
+    "en": "10 dmg"
+  },
+  {
+    "offset": "0x02195A",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　サマナーへの",
+    "en": "Next: dmg to"
+  },
+  {
+    "offset": "0x021973",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ダメージを　つねに－１する",
+    "en": "Summoner -1"
+  },
+  {
+    "offset": "0x02198F",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "つぎターン　サマナーへの",
+    "en": "Next: dmg to"
+  },
+  {
+    "offset": "0x0219A8",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ダメージを　つねに－３する",
+    "en": "Summoner -3"
+  },
+  {
+    "offset": "0x0219C4",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "カードじょうたいの",
+    "en": "Untap a"
+  },
+  {
+    "offset": "0x0219D7",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "ナカマを　アンタップさせる",
+    "en": "carded ally"
+  },
+  {
+    "offset": "0x0219F3",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "てきナカマ１たいの",
+    "en": "Set 1 foe"
+  },
+  {
+    "offset": "0x021A06",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＨＰを　２にする",
+    "en": "HP to 2"
+  },
+  {
+    "offset": "0x021A18",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "すべてのナカマの",
+    "en": "Set all"
+  },
+  {
+    "offset": "0x021A29",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＨＰを　３にする",
+    "en": "HP to 3"
+  },
+  {
+    "offset": "0x021A3B",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "てきとみかた　ナカマ１たい",
+    "en": "KO 1 ally &"
+  },
+  {
+    "offset": "0x021A56",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ずつ　たおす　（５０％）",
+    "en": "1 foe (50%)"
+  },
+  {
+    "offset": "0x021A70",
+    "max_bytes": 12,
+    "width_chars": 6,
+    "jp": "ばのナカマの",
+    "en": "KO one"
+  },
+  {
+    "offset": "0x021A7D",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "どれかを　たおす",
+    "en": "on field"
+  },
+  {
+    "offset": "0x021A8F",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "てきナカマ１たいを",
+    "en": "1 foe:"
+  },
+  {
+    "offset": "0x021AA2",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "たおす　（３０％）",
+    "en": "KO (30%)"
+  },
+  {
+    "offset": "0x021AB6",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "てきナカマ１たいと",
+    "en": "5 dmg to"
+  },
+  {
+    "offset": "0x021AC9",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "サマナーに　５Ｐのダメージ",
+    "en": "foe & 1 unit"
+  },
+  {
+    "offset": "0x021AE5",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "てきナカマぜんたいに　３Ｐ",
+    "en": "3 dmg all foe"
+  },
+  {
+    "offset": "0x021B00",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "サマナーに　５Ｐのダメージ",
+    "en": "& 5 dmg Sum"
+  },
+  {
+    "offset": "0x021B1C",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "みかたナカマ１たいを",
+    "en": "KO 1 ally,"
+  },
+  {
+    "offset": "0x021B31",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "たおし　ＨＰぶん　かいふく",
+    "en": "heal its HP"
+  },
+  {
+    "offset": "0x021B4D",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "てきナカマ１たいを　たおす",
+    "en": "KO 1 foe"
+  },
+  {
+    "offset": "0x021B68",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "てきサマナーは　かいふく",
+    "en": "Foe heals"
+  },
+  {
+    "offset": "0x021B82",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "てきサマナーに　４Ｐ　６Ｐ",
+    "en": "4/6/8 dmg"
+  },
+  {
+    "offset": "0x021B9D",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "８Ｐ　どれかのダメージ",
+    "en": "to foe Sum"
+  },
+  {
+    "offset": "0x021BB5",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "てきナカマぜんたいに　３Ｐ",
+    "en": "3/4/5 dmg"
+  },
+  {
+    "offset": "0x021BD0",
+    "max_bytes": 26,
+    "width_chars": 13,
+    "jp": "４Ｐ　５Ｐどれかのダメージ",
+    "en": "to all foes"
+  },
+  {
+    "offset": "0x021BEC",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "てきナカマ１たいを",
+    "en": "1 foe:"
+  },
+  {
+    "offset": "0x021BFF",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "たおす　（１５％）",
+    "en": "KO (15%)"
+  },
+  {
+    "offset": "0x021C13",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "てきナカマ１たいを",
+    "en": "1 foe:"
+  },
+  {
+    "offset": "0x021C26",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "たおす　（３０％）",
+    "en": "KO (30%)"
+  }
+]

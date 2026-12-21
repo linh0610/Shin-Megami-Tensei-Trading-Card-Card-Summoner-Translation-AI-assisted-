@@ -1,0 +1,891 @@
+[
+  {
+    "offset": "0x01EB4A",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "エンジェルティア",
+    "en": "AnglTear"
+  },
+  {
+    "offset": "0x01EB5B",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "かみのなみだ　　",
+    "en": "GodTears"
+  },
+  {
+    "offset": "0x01EB6C",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "じごくづき　　　",
+    "en": "HellPoke"
+  },
+  {
+    "offset": "0x01EB7D",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "マカフージ　　　",
+    "en": "Makafuji"
+  },
+  {
+    "offset": "0x01EB8E",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "じくうふうさ　　",
+    "en": "DimBlock"
+  },
+  {
+    "offset": "0x01EB9F",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "サモントラップ　",
+    "en": "Smn Trap"
+  },
+  {
+    "offset": "0x01EBB0",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "サモンバースト　",
+    "en": "SmnBurst"
+  },
+  {
+    "offset": "0x01EBC1",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "サモンカウンター",
+    "en": "SmnCntr"
+  },
+  {
+    "offset": "0x01EBD2",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "Ｆ・ブレイク　　",
+    "en": "F-Break"
+  },
+  {
+    "offset": "0x01EBE3",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "こりつ　　　　　",
+    "en": "Isolate"
+  },
+  {
+    "offset": "0x01EBF4",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "せいくう　　　　",
+    "en": "AirMstry"
+  },
+  {
+    "offset": "0x01EC05",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ゆうあい　　　　",
+    "en": "Amity"
+  },
+  {
+    "offset": "0x01EC16",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "きょうえん　　　",
+    "en": "Revelry"
+  },
+  {
+    "offset": "0x01EC27",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "どくかみつき　　",
+    "en": "Psn Bite"
+  },
+  {
+    "offset": "0x01EC38",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ちょうふく　　　",
+    "en": "Double"
+  },
+  {
+    "offset": "0x01EC49",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "かごのいのり　　",
+    "en": "AidPray"
+  },
+  {
+    "offset": "0x01EC5A",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "いくさばのあくむ",
+    "en": "WarNtmre"
+  },
+  {
+    "offset": "0x01EC6B",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ドルフィンキック",
+    "en": "DolpKick"
+  },
+  {
+    "offset": "0x01EC7C",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "しゅんそく　　　",
+    "en": "Swift"
+  },
+  {
+    "offset": "0x01EC8D",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "めいかいのもん　",
+    "en": "HellGate"
+  },
+  {
+    "offset": "0x01EC9E",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ロストワード　　",
+    "en": "LostWord"
+  },
+  {
+    "offset": "0x01ECAF",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "あれはてただいち",
+    "en": "DeadLand"
+  },
+  {
+    "offset": "0x01ECC0",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "きゅうまけっかい",
+    "en": "EvilBarr"
+  },
+  {
+    "offset": "0x01ECD1",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "バエルののろい　",
+    "en": "BaelCrs"
+  },
+  {
+    "offset": "0x01ECE2",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ひっさつのかまえ",
+    "en": "DthStnce"
+  },
+  {
+    "offset": "0x01ECF3",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ときのかいろう　",
+    "en": "TimeHall"
+  },
+  {
+    "offset": "0x01ED04",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "フロストブレード",
+    "en": "FrostBld"
+  },
+  {
+    "offset": "0x01ED15",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ガン２Ｐ　　　　",
+    "en": "Gun 2P"
+  },
+  {
+    "offset": "0x01ED26",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ガン３Ｐ　　　　",
+    "en": "Gun 3P"
+  },
+  {
+    "offset": "0x01ED37",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ガン４Ｐ　　　　",
+    "en": "Gun 4P"
+  },
+  {
+    "offset": "0x01ED48",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ネコパンチバズ　",
+    "en": "CatBuzz"
+  },
+  {
+    "offset": "0x01ED59",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ガン５Ｐ　　　　",
+    "en": "Gun 5P"
+  },
+  {
+    "offset": "0x01ED6A",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "マシンガン２Ｐ　",
+    "en": "MGun 2P"
+  },
+  {
+    "offset": "0x01ED7B",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "マシンガン３Ｐ　",
+    "en": "MGun 3P"
+  },
+  {
+    "offset": "0x01ED8C",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "マシンガン４Ｐ　",
+    "en": "MGun 4P"
+  },
+  {
+    "offset": "0x01ED9D",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "イテンのけん　　",
+    "en": "YitenSwd"
+  },
+  {
+    "offset": "0x01EDAE",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "セイコウのけん　",
+    "en": "SeikoSwd"
+  },
+  {
+    "offset": "0x01EDBF",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ギャッラルホルン",
+    "en": "Gjallhrn"
+  },
+  {
+    "offset": "0x01EDD0",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "カタパルト　　　",
+    "en": "Catapult"
+  },
+  {
+    "offset": "0x01EDE1",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "イカロスのつばさ",
+    "en": "IcarWing"
+  },
+  {
+    "offset": "0x01EDF2",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "サプライズＡ　　",
+    "en": "SurprisA"
+  },
+  {
+    "offset": "0x01EE03",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "サプライズＢ　　",
+    "en": "SurprisB"
+  },
+  {
+    "offset": "0x01EE14",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "プログラム　　　",
+    "en": "Program"
+  },
+  {
+    "offset": "0x01EE25",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＨＩ－プログラム",
+    "en": "Hi-Prog"
+  },
+  {
+    "offset": "0x01EE36",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "きずぐすり３Ｐ　",
+    "en": "Med 3P"
+  },
+  {
+    "offset": "0x01EE47",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "きずぐすり７Ｐ　",
+    "en": "Med 7P"
+  },
+  {
+    "offset": "0x01EE58",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ほうぎょく　　　",
+    "en": "Bead"
+  },
+  {
+    "offset": "0x01EE69",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ぐしゃのいし　　",
+    "en": "FoolStn"
+  },
+  {
+    "offset": "0x01EE7A",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "けんじゃのいし　",
+    "en": "SageStn"
+  },
+  {
+    "offset": "0x01EE8B",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "エネミーソナー　",
+    "en": "EnSonar"
+  },
+  {
+    "offset": "0x01EE9C",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＧＵＭＰ　　　　",
+    "en": "GUMP"
+  },
+  {
+    "offset": "0x01EEAD",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "しえんこう　　　",
+    "en": "Shienko"
+  },
+  {
+    "offset": "0x01EEBE",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "グレイプニル　　",
+    "en": "Gleipnir"
+  },
+  {
+    "offset": "0x01EECF",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "かんろ　　　　　",
+    "en": "Nectar"
+  },
+  {
+    "offset": "0x01EEE0",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "フロストずきん　",
+    "en": "FrstHood"
+  },
+  {
+    "offset": "0x01EEF1",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "スケープドール　",
+    "en": "ScapDoll"
+  },
+  {
+    "offset": "0x01EF02",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "かすみのつぼ　　",
+    "en": "Mist Jar"
+  },
+  {
+    "offset": "0x01EF13",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ヤタのかがみ　　",
+    "en": "YataMirr"
+  },
+  {
+    "offset": "0x01EF24",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "どうのかがみ　　",
+    "en": "BrzMirr"
+  },
+  {
+    "offset": "0x01EF35",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "せいめいいんふ　",
+    "en": "LifeSeal"
+  },
+  {
+    "offset": "0x01EF46",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "はまや　　　　　",
+    "en": "Hamaya"
+  },
+  {
+    "offset": "0x01EF57",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ＣＯＭＰウィルス",
+    "en": "CMPVirus"
+  },
+  {
+    "offset": "0x01EF68",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "しきがみふ　　　",
+    "en": "ShikiTal"
+  },
+  {
+    "offset": "0x01EF79",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ちんかいふ　　　",
+    "en": "CalmSeal"
+  },
+  {
+    "offset": "0x01EF8A",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "きんじゅふ　　　",
+    "en": "SealChrm"
+  },
+  {
+    "offset": "0x01EF9B",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ヒノカグツチ　　",
+    "en": "Kagtschi"
+  },
+  {
+    "offset": "0x01EFAC",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "デスサイズ　　　",
+    "en": "DthScyth"
+  },
+  {
+    "offset": "0x01EFBD",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "クチナワのけん　",
+    "en": "KuchnSwd"
+  },
+  {
+    "offset": "0x01EFCE",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "やつかのけん　　",
+    "en": "YatskSwd"
+  },
+  {
+    "offset": "0x01EFDF",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "あまのみつるぎ　",
+    "en": "AmaSword"
+  },
+  {
+    "offset": "0x01EFF0",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ピクシーナイフ　",
+    "en": "PixiKnif"
+  },
+  {
+    "offset": "0x01F001",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "コペルニクス　　",
+    "en": "Copernic"
+  },
+  {
+    "offset": "0x01F012",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "サファイア　　　",
+    "en": "Sapphire"
+  },
+  {
+    "offset": "0x01F023",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "エメラルド　　　",
+    "en": "Emerald"
+  },
+  {
+    "offset": "0x01F034",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ほしのすなどけい",
+    "en": "StarGlas"
+  },
+  {
+    "offset": "0x01F045",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "あくまのいえ　　",
+    "en": "DmnHouse"
+  },
+  {
+    "offset": "0x01F056",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ドリーカドモン　",
+    "en": "DKadmon"
+  },
+  {
+    "offset": "0x01F067",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "くろやぎのあたま",
+    "en": "GoatHead"
+  },
+  {
+    "offset": "0x01F078",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "どくやく　　　　",
+    "en": "Poison"
+  },
+  {
+    "offset": "0x01F089",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "こうてつのたて　",
+    "en": "StlShld"
+  },
+  {
+    "offset": "0x01F09A",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ししのたて　　　",
+    "en": "LionShld"
+  },
+  {
+    "offset": "0x01F0AB",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ヤクシャのかめん",
+    "en": "YakshaMk"
+  },
+  {
+    "offset": "0x01F0BC",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "マーダーマスク　",
+    "en": "MurdrMsk"
+  },
+  {
+    "offset": "0x01F0CD",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ロザリオ　　　　",
+    "en": "Rosary"
+  },
+  {
+    "offset": "0x01F0DE",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "メデューサのくび",
+    "en": "MedusaHd"
+  },
+  {
+    "offset": "0x01F0EF",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ジリオニウムガン",
+    "en": "GirioGun"
+  },
+  {
+    "offset": "0x01F100",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "しのルーレット　",
+    "en": "DthRoult"
+  },
+  {
+    "offset": "0x01F111",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "エイボンのしょ　",
+    "en": "EibonBk"
+  },
+  {
+    "offset": "0x01F122",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ネクロノミコン　",
+    "en": "Necronom"
+  },
+  {
+    "offset": "0x01F133",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ルルイエいほん　",
+    "en": "RlyehTxt"
+  },
+  {
+    "offset": "0x01F144",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "くりからのこだち",
+    "en": "Kurikara"
+  },
+  {
+    "offset": "0x01F155",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ざんかんけん　　",
+    "en": "Zankankn"
+  },
+  {
+    "offset": "0x01F166",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ウェイワードボム",
+    "en": "WaywdBmb"
+  },
+  {
+    "offset": "0x01F177",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "さだめのばくだん",
+    "en": "FateBomb"
+  },
+  {
+    "offset": "0x01F188",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "みちづれ　　　　",
+    "en": "SelfDstr"
+  },
+  {
+    "offset": "0x01F199",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ひきちぎり　　　",
+    "en": "Rip"
+  },
+  {
+    "offset": "0x01F1AA",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "とりつき　　　　",
+    "en": "Grapple"
+  },
+  {
+    "offset": "0x01F1BB",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "けんがく　　　　",
+    "en": "Inspect"
+  },
+  {
+    "offset": "0x01F1CC",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "１かいせん　　　",
+    "en": "Round 1"
+  },
+  {
+    "offset": "0x01F1DD",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "２かいせん　　　",
+    "en": "Round 2"
+  },
+  {
+    "offset": "0x01F1EE",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "３かいせん　　　",
+    "en": "Round 3"
+  },
+  {
+    "offset": "0x01FAAC",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "８まいって　むずかしいね",
+    "en": "8 cards hard"
+  },
+  {
+    "offset": "0x01FAC5",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "デッキつくるのラクデフ",
+    "en": "Easy deck!"
+  },
+  {
+    "offset": "0x01FADC",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "カタつけてやるぜ　８まい",
+    "en": "8-card duel!"
+  },
+  {
+    "offset": "0x01FAF5",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "オレには　かてないかな",
+    "en": "Can't beat!"
+  },
+  {
+    "offset": "0x01FB0C",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ペットのなまえは　ぱどこ",
+    "en": "Pet: Padoko"
+  },
+  {
+    "offset": "0x01FB25",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "ひっしになりなよ",
+    "en": "Try hard"
+  },
+  {
+    "offset": "0x01FB36",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "アキちゃんの　８まい仝",
+    "en": "Aki's 8crd!"
+  },
+  {
+    "offset": "0x01FB4D",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "わたし　カゲうすいですね",
+    "en": "Low profile"
+  },
+  {
+    "offset": "0x01FB66",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "オイラの　８まい",
+    "en": "My 8 crd"
+  },
+  {
+    "offset": "0x01FB77",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "８まいなんですな～",
+    "en": "8 cards!"
+  },
+  {
+    "offset": "0x01FB8A",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ブルジョワジーの　８まい",
+    "en": "Rich 8 cards"
+  },
+  {
+    "offset": "0x01FBA3",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "やまとなでしこ　８まい",
+    "en": "Lady 8 crds"
+  },
+  {
+    "offset": "0x01FBBA",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "メガネっこだよ～",
+    "en": "Glasses!"
+  },
+  {
+    "offset": "0x01FBCB",
+    "max_bytes": 16,
+    "width_chars": 8,
+    "jp": "じじいの　８まい",
+    "en": "Old man"
+  },
+  {
+    "offset": "0x01FBDC",
+    "max_bytes": 14,
+    "width_chars": 7,
+    "jp": "ミーノ　８マイ",
+    "en": "Meeno 8"
+  },
+  {
+    "offset": "0x01FBEB",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "デビルサマナー　８まい",
+    "en": "Summoner 8"
+  },
+  {
+    "offset": "0x01FC02",
+    "max_bytes": 18,
+    "width_chars": 9,
+    "jp": "アクマみつかった？",
+    "en": "Any dmn?"
+  },
+  {
+    "offset": "0x01FC15",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "あんたには　まけないわ",
+    "en": "Won't lose!"
+  },
+  {
+    "offset": "0x01FC2C",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "しょうりつ６０％　８まい",
+    "en": "60% win rate"
+  },
+  {
+    "offset": "0x01FC45",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ゴッドドローやりました？",
+    "en": "Did GodDraw?"
+  },
+  {
+    "offset": "0x01FC5E",
+    "max_bytes": 22,
+    "width_chars": 11,
+    "jp": "まけの　びがく　８まい",
+    "en": "Art of loss"
+  },
+  {
+    "offset": "0x01FC75",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "アルラウネには　あった？",
+    "en": "Met Alraune?"
+  },
+  {
+    "offset": "0x01FC8E",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "ねむいってのに　もー",
+    "en": "So sleepy"
+  },
+  {
+    "offset": "0x01FCA3",
+    "max_bytes": 20,
+    "width_chars": 10,
+    "jp": "ここ　じょしトイレよ",
+    "en": "Girls WC!"
+  },
+  {
+    "offset": "0x01FCB8",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "オトコあいてじゃつまらん",
+    "en": "Boys boring"
+  },
+  {
+    "offset": "0x01FCD1",
+    "max_bytes": 24,
+    "width_chars": 12,
+    "jp": "ハイランダーよう　８まい",
+    "en": "Highlander 8"
+  }
+]

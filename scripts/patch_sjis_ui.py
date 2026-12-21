@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Patch standard Shift-JIS (CP932) battle choice & UI menu strings in Banks 0x01, 0x02, and 0x04."""
 
+import json
+from pathlib import Path
+
 # Full-width CP932 equivalents map directly through Bank 0x00's 0x108E decoder
 # to the exact English 9x9 glyphs injected at JIS 0x23xx / 0x21xx in Bank 0x78.
 _FW_PUNCT = {
@@ -17,6 +20,7 @@ _FW_PUNCT = {
     "%": "％",
     "&": "＆",
     "/": "／",
+    "'": "’",
 }
 
 
@@ -41,8 +45,8 @@ def encode_fullwidth_sjis(text: str, width_chars: int) -> bytes:
 # Every entry is verified against the clean ROM's 0x00 terminator at rom_offset + exact_byte_len.
 SJIS_UI_PATCHES: list[tuple[int, int, str]] = [
     # Bank 0x01: In-battle action & menu choice strings (each slot = 8 full-width chars = 16 bytes)
-    (0x007A35, 32, "Hand    EndTurn "),
-    (0x007A56, 32, "Block   EndBlock"),
+    (0x007A35, 32, "Hand    End Turn"),
+    (0x007A56, 32, "Block   End Blk "),
     (0x007A77, 16, "Attack  "),
     (0x007A88, 32, "Cancel  No      "),
     (0x007AA9, 16, "Cancel  "),
@@ -58,7 +62,7 @@ SJIS_UI_PATCHES: list[tuple[int, int, str]] = [
 
 
 def patch_sjis_ui(rom_bytes: bytearray) -> int:
-    """Apply in-place full-width CP932 English patches to battle/UI menu tables."""
+    """Apply in-place full-width CP932 English patches to battle/UI menu tables and Bank 0x07/0x08 JSONs."""
     count = 0
     for off, byte_len, en_text in SJIS_UI_PATCHES:
         if byte_len % 2 != 0:
@@ -67,7 +71,22 @@ def patch_sjis_ui(rom_bytes: bytearray) -> int:
             raise ValueError(
                 f"Expected 0x00 terminator at 0x{off + byte_len:06X}, got 0x{rom_bytes[off + byte_len]:02X}"
             )
-        encoded = encode_fullwidth_sjis(en_text, byte_len // 2)
-        rom_bytes[off : off + byte_len] = encoded
+        rom_bytes[off : off + byte_len] = encode_fullwidth_sjis(en_text, byte_len // 2)
         count += 1
+
+    tr_dir = Path("translation")
+    for fp in sorted(tr_dir.glob("sjis_b*_en.json")):
+        items = json.loads(fp.read_text(encoding="utf-8"))
+        for it in items:
+            en_text = it.get("en", "")
+            if not en_text:
+                continue
+            off = int(it["offset"], 16)
+            byte_len = int(it["max_bytes"])
+            if rom_bytes[off + byte_len] != 0x00:
+                raise ValueError(
+                    f"Expected 0x00 terminator at 0x{off + byte_len:06X} for {fp.name} @ 0x{off:06X}"
+                )
+            rom_bytes[off : off + byte_len] = encode_fullwidth_sjis(en_text, byte_len // 2)
+            count += 1
     return count
