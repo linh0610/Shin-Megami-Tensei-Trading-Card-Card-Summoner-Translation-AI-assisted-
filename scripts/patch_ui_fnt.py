@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Patch pre-rendered Japanese UI button .fnt 'ns\\xff\\xff' archives with crisp English pixel art."""
+
+from ns_archive import _pack_ns_stream, decompress_ns
+from extract_font import decode_2bpp_tile
+
+# Compact 5x7 uppercase bitmap font
+FONT_5X7: dict[str, list[str]] = {
+    "A": [".###.", "#...#", "#...#", "#####", "#...#", "#...#", "#...#"],
+    "B": ["####.", "#...#", "#...#", "####.", "#...#", "#...#", "####."],
+    "C": [".####", "#....", "#....", "#....", "#....", "#....", ".####"],
+    "D": ["####.", "#...#", "#...#", "#...#", "#...#", "#...#", "####."],
+    "E": ["#####", "#....", "#....", "####.", "#....", "#....", "#####"],
+    "F": ["#####", "#....", "#....", "####.", "#....", "#....", "#...."],
+    "G": [".####", "#....", "#....", "#..##", "#...#", "#...#", ".###."],
+    "H": ["#...#", "#...#", "#...#", "#####", "#...#", "#...#", "#...#"],
+    "I": ["###", ".#.", ".#.", ".#.", ".#.", ".#.", "###"],
+    "K": ["#...#", "#..#.", "#.#..", "##...", "#.#..", "#..#.", "#...#"],
+    "L": ["#....", "#....", "#....", "#....", "#....", "#....", "#####"],
+    "M": ["#...#", "##.##", "#.#.#", "#...#", "#...#", "#...#", "#...#"],
+    "N": ["#...#", "##..#", "#.#.#", "#..##", "#...#", "#...#", "#...#"],
+    "O": [".###.", "#...#", "#...#", "#...#", "#...#", "#...#", ".###."],
+    "P": ["####.", "#...#", "#...#", "####.", "#....", "#....", "#...."],
+    "R": ["####.", "#...#", "#...#", "####.", "#.#..", "#..#.", "#...#"],
+    "S": [".####", "#....", "#....", ".###.", "....#", "....#", "####."],
+    "T": ["#####", "..#..", "..#..", "..#..", "..#..", "..#..", "..#.."],
+    "U": ["#...#", "#...#", "#...#", "#...#", "#...#", "#...#", ".###."],
+    "V": ["#...#", "#...#", "#...#", "#...#", ".#.#.", ".#.#.", "..#.."],
+    "W": ["#...#", "#...#", "#...#", "#...#", "#.#.#", "##.##", "#...#"],
+    "Y": ["#...#", "#...#", ".#.#.", "..#..", "..#..", "..#..", "..#.."],
+    "1": [".#.", "##.", ".#.", ".#.", ".#.", ".#.", "###"],
+    "2": [".###.", "#...#", "....#", "..##.", ".#...", "#....", "#####"],
+    "!": ["#", "#", "#", "#", "#", ".", "#"],
+    " ": ["..", "..", "..", "..", "..", "..", ".."],
+}
+
+
+def encode_2bpp_tile_indices(grid: list[list[int]]) -> bytes:
+    out = bytearray()
+    for row in grid:
+        lo = 0
+        hi = 0
+        for x, val in enumerate(row):
+            bit = 1 << (7 - x)
+            if val & 1:
+                lo |= bit
+            if val & 2:
+                hi |= bit
+        out.append(lo)
+        out.append(hi)
+    return bytes(out)
+
+
+def bytes_to_canvas(tile_bytes: bytes, cols: int = 16) -> list[list[int]]:
+    count = len(tile_bytes) // 16
+    rows_t = (count + cols - 1) // cols
+    canvas = [[0] * (cols * 8) for _ in range(rows_t * 8)]
+    for idx in range(count):
+        tile = decode_2bpp_tile(tile_bytes[idx * 16 : (idx + 1) * 16])
+        tx = (idx % cols) * 8
+        ty = (idx // cols) * 8
+        for y in range(8):
+            for x in range(8):
+                canvas[ty + y][tx + x] = tile[y][x]
+    return canvas
+
+
+def canvas_to_bytes(canvas: list[list[int]], tile_count: int, cols: int = 16) -> bytes:
+    out = bytearray()
+    for idx in range(tile_count):
+        tx = (idx % cols) * 8
+        ty = (idx // cols) * 8
+        grid = [canvas[ty + y][tx : tx + 8] for y in range(8)]
+        out.extend(encode_2bpp_tile_indices(grid))
+    return bytes(out)
+
+
+def clear_rect(canvas: list[list[int]], x0: int, y0: int, w: int, h: int, bg: int) -> None:
+    for y in range(y0, min(y0 + h, len(canvas))):
+        for x in range(x0, min(x0 + w, len(canvas[0]))):
+            canvas[y][x] = bg
+
+
+def text_width(text: str, spacing: int = 1, scale_x: int = 1) -> int:
+    if not text:
+        return 0
+    return sum((len(FONT_5X7[ch][0]) * scale_x + spacing) for ch in text) - spacing
+
+
+def draw_text(
+    canvas: list[list[int]],
+    text: str,
+    x: int,
+    y: int,
+    fg: int = 3,
+    outline: int | None = None,
+    spacing: int = 1,
+    scale_x: int = 1,
+    scale_y: int = 1,
+) -> None:
+    h = len(canvas)
+    w = len(canvas[0])
+    # Collect foreground pixels
+    pts: list[tuple[int, int]] = []
+    cx = x
+    for ch in text:
+        glyph = FONT_5X7[ch]
+        gw = len(glyph[0])
+        for gy, row in enumerate(glyph):
+            for gx, pix in enumerate(row):
+                if pix == "#":
+                    for sy in range(scale_y):
+                        for sx in range(scale_x):
+                            px = cx + gx * scale_x + sx
+                            py = y + gy * scale_y + sy
+                            if 0 <= px < w and 0 <= py < h:
+                                pts.append((px, py))
+        cx += gw * scale_x + spacing
+    if outline is not None:
+        pt_set = set(pts)
+        for px, py in pts:
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    if dx == 0 and dy == 0:
+                        continue
+                    nx, ny = px + dx, py + dy
+                    if 0 <= nx < w and 0 <= ny < h and (nx, ny) not in pt_set:
+                        canvas[ny][nx] = outline
+    for px, py in pts:
+        canvas[py][px] = fg
+
+
+def _commit_ns(rom_bytes: bytearray, hdr_off: int, name: str, raw: bytes) -> None:
+    recomp = _pack_ns_stream(raw)
+    orig_csize = rom_bytes[hdr_off + 8] | (rom_bytes[hdr_off + 9] << 8)
+    if len(recomp) > orig_csize:
+        raise ValueError(f"{name} recompressed size {len(recomp)} > orig {orig_csize}")
+    rom_bytes[hdr_off + 0x20 : hdr_off + 0x20 + len(recomp)] = recomp
+    for pad in range(hdr_off + 0x20 + len(recomp), hdr_off + 0x20 + orig_csize):
+        rom_bytes[pad] = 0xFF
+
+
+def patch_ui_fnts(rom_bytes: bytearray) -> int:
+    """Translate phase.fnt and turn.fnt battle banners into English in-place."""
+    count = 0
+
+    # 1. phase.fnt @ 0x064904 (256 tiles, top 3 rows = 6 phase labels, bg=3 dark/black, fg=0 white, outline=1)
+    hdr = 0x064904
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    labels = [
+        (0, 0, "PREP"),
+        (64, 0, "DRAW"),
+        (0, 8, "MAIN"),
+        (64, 8, "DISCRD"),
+        (0, 16, "END"),
+        (64, 16, "BLOCK"),
+    ]
+    for lx, ly, txt in labels:
+        clear_rect(canvas, lx, ly, 64, 8, bg=3)
+        tw = text_width(txt, spacing=1)
+        tx = lx + max(0, (64 - tw) // 2)
+        draw_text(canvas, txt, tx, ly, fg=0, outline=1, spacing=1)
+    _commit_ns(rom_bytes, hdr, "phase.fnt", canvas_to_bytes(canvas, len(raw) // 16))
+    count += 1
+
+    # 2. turn.fnt @ 0x064DD2 (96 tiles, bg=0 transparent/white)
+    # Row 2 (y=16..23): x=0..47 = センコウ -> 1ST, x=48..95 = ターン -> TURN
+    # Row 3 (y=24..31): x=0..47 = コウコウ -> 2ND
+    # Row 4-5 (y=32..47): x=0..63 = スタート! -> START!
+    hdr = 0x064DD2
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    clear_rect(canvas, 0, 16, 96, 8, bg=0)
+    draw_text(canvas, "1ST", 12, 16, fg=1, outline=None, spacing=2)
+    draw_text(canvas, "TURN", 54, 16, fg=1, outline=None, spacing=2)
+    clear_rect(canvas, 0, 24, 48, 8, bg=0)
+    draw_text(canvas, "2ND", 12, 24, fg=1, outline=None, spacing=2)
+    clear_rect(canvas, 0, 32, 64, 16, bg=0)
+    draw_text(canvas, "START!", 10, 34, fg=3, outline=None, spacing=2, scale_x=1, scale_y=2)
+    draw_text(canvas, "START!", 9, 33, fg=1, outline=None, spacing=2, scale_x=1, scale_y=2)
+    _commit_ns(rom_bytes, hdr, "turn.fnt", canvas_to_bytes(canvas, len(raw) // 16))
+    count += 1
+
+    return count

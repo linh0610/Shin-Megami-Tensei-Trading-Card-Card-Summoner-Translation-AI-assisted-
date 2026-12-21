@@ -11,6 +11,7 @@ from build_font import inject_english_font
 from build_kanji_en_font import build_2byte_encoder, inject_kanji_english_font
 from inspect_rom import compute_global_checksum, compute_header_checksum
 from patch_screens import patch_ns_screens
+from patch_ui_fnt import patch_ui_fnts
 
 
 def load_encode_table(tbl_path: Path) -> dict[str, int]:
@@ -136,17 +137,27 @@ def main() -> int:
     # 2. Apply in-place script translations
     enc = load_encode_table(args.tbl)
     applied = 0
+    skipped_empty = 0
     for tr_path in args.translations:
         items = json.loads(tr_path.read_text(encoding="utf-8"))
         for item in items:
+            en_text = item.get("en", "")
+            if not en_text:
+                skipped_empty += 1
+                continue
             op_off = int(item["offset"], 16)
             max_bytes = int(item["max_bytes"])
             if patched[op_off] != 0x70:
                 raise ValueError(f"Expected 0x70 opcode at 0x{op_off:06X}, got 0x{patched[op_off]:02X}")
-            encoded = encode_text(item["en"], enc)
+            if patched[op_off + 1 + max_bytes] != 0x00:
+                raise ValueError(
+                    f"Expected 0x00 terminator at 0x{op_off + 1 + max_bytes:06X} for {tr_path.name} @ 0x{op_off:06X}, "
+                    f"got 0x{patched[op_off + 1 + max_bytes]:02X}"
+                )
+            encoded = encode_text(en_text, enc)
             if len(encoded) > max_bytes:
                 raise ValueError(
-                    f"Translation too long at 0x{op_off:06X}: {len(encoded)} > {max_bytes} ({item['en']!r})"
+                    f"Translation too long at 0x{op_off:06X}: {len(encoded)} > {max_bytes} ({en_text!r})"
                 )
             str_start = op_off + 1
             patched[str_start : str_start + len(encoded)] = encoded
@@ -155,6 +166,8 @@ def main() -> int:
                 patched[pad] = 0xFF
             patched[str_start + max_bytes] = 0x00
             applied += 1
+    if skipped_empty:
+        print(f"Skipped {skipped_empty} empty/non-text entries (left original bytes intact).")
 
     # 2b. Apply fixed-width name translations (e.g. 8-byte card/demon names, 0xFF-padded)
     fixed_applied = 0
@@ -226,8 +239,9 @@ def main() -> int:
             patched[off + max_bytes] = 0x00
             skills_applied += 1
 
-    # 2e. Patch LZSS .scr screens (monocro.scr, datadead.scr)
+    # 2e. Patch LZSS .scr screens (monocro.scr, datadead.scr) & UI .fnt banners (phase.fnt, turn.fnt)
     scr_applied = patch_ns_screens(patched, enc)
+    ui_applied = patch_ui_fnts(patched)
 
     # 3. Recalculate GBC header & global checksums
     patched[0x014D] = compute_header_checksum(bytes(patched))
@@ -239,7 +253,7 @@ def main() -> int:
     ips_data = create_ips_patch(orig, bytes(patched))
     args.out_ips.write_bytes(ips_data)
 
-    print(f"Applied {applied} script lines + {fixed_applied} fixed-width names + {raw_applied} raw blocks + {skills_applied} 2-byte skills + {scr_applied} LZ screens + English fonts.")
+    print(f"Applied {applied} script lines + {fixed_applied} fixed-width names + {raw_applied} raw blocks + {skills_applied} 2-byte skills + {scr_applied} LZ screens + {ui_applied} UI .fnts + English fonts.")
     print(f"Patched ROM : {args.out_rom} ({len(patched):,} bytes)")
     print(f"IPS Patch   : {args.out_ips} ({len(ips_data):,} bytes)")
     return 0
