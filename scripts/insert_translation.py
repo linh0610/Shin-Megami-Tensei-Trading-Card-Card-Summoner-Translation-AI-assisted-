@@ -91,6 +91,12 @@ def main() -> int:
         if patched[off] != 0x70:
             errors.append(f"0x{off:06X}: expected 0x70 opcode, found 0x{patched[off]:02X}")
             continue
+        if patched[off + 1 + max_bytes] != 0x00:
+            errors.append(
+                f"0x{off:06X}: expected 0x00 terminator at 0x{off + 1 + max_bytes:06X}, "
+                f"found 0x{patched[off + 1 + max_bytes]:02X}"
+            )
+            continue
         try:
             encoded = encode_text(item["en"], enc)
         except ValueError as exc:

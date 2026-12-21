@@ -103,49 +103,120 @@ def compress_ns_payload(raw: bytes) -> bytes:
     return _pack_ns_stream(raw)
 
 
-def _pack_ns_stream(raw: bytes) -> bytes:
-    """Emit interleaved flag bytes and literal/match tokens matching 0x135F bit consumption order."""
+def _best_match(raw: bytes, i: int) -> tuple[int, int, int]:
+    """Return (length, dist, bit_cost) for the best LZSS match at position i, or (0, 0, 9)."""
     n = len(raw)
+    max_len = min(18, n - i)
+    best_len = 0
+    best_dist = 0
+    best_cost = 9
+    best_gain = 0  # bits saved over literals
+
+    # 1. Near match (dist <= 256, len 2..5): 12 bits total
+    if max_len >= 2:
+        near_start = max(0, i - 256)
+        for mlen in range(min(5, max_len), 1, -1):
+            pos = raw.rfind(raw[i : i + mlen], near_start, i)
+            if pos != -1:
+                gain = mlen * 9 - 12
+                if gain > best_gain:
+                    best_gain = gain
+                    best_len = mlen
+                    best_dist = i - pos
+                    best_cost = 12
+                break
+
+    # 2. Far match (dist <= 4096, len 3..18): 18 bits total
+    if max_len >= 3:
+        win_start = max(0, i - 4096)
+        target = raw[i : i + 3]
+        pos = raw.rfind(target, win_start, i)
+        far_len = 0
+        far_dist = 0
+        while pos != -1:
+            mlen = 3
+            while mlen < max_len and raw[pos + mlen] == raw[i + mlen]:
+                mlen += 1
+            if mlen > far_len:
+                far_len = mlen
+                far_dist = i - pos
+                if far_len == 18:
+                    break
+            pos = raw.rfind(target, win_start, pos)
+        if far_len >= 3:
+            gain = far_len * 9 - 18
+            if gain > best_gain:
+                best_gain = gain
+                best_len = far_len
+                best_dist = far_dist
+                best_cost = 18
+
+    return best_len, best_dist, best_cost
+
+
+def _pack_ns_stream(raw: bytes) -> bytes:
+    """Emit optimal (backward-DP) interleaved flag bytes and LZSS tokens matching 0x135F."""
+    n = len(raw)
+    INF = 1 << 30
+    dp = [INF] * (n + 1)
+    choice: list[tuple[int, int, int]] = [(1, 0, 0)] * n  # (length, dist, kind: 0=lit,1=near,2=far)
+    dp[n] = 0
+
+    for i in range(n - 1, -1, -1):
+        best = dp[i + 1] + 9
+        best_c = (1, 0, 0)
+        max_len = min(18, n - i)
+
+        # Near match (dist <= 256, len 2..5): 12 bits
+        if max_len >= 2:
+            near_start = max(0, i - 256)
+            for mlen in range(2, min(5, max_len) + 1):
+                pos = raw.rfind(raw[i : i + mlen], near_start, i)
+                if pos == -1:
+                    break
+                cost = dp[i + mlen] + 12
+                if cost < best:
+                    best = cost
+                    best_c = (mlen, i - pos, 1)
+
+        # Far match (dist <= 4096, len 3..18): 18 bits
+        if max_len >= 3:
+            win_start = max(0, i - 4096)
+            pos = raw.rfind(raw[i : i + 3], win_start, i)
+            best_far_by_len: dict[int, int] = {}
+            while pos != -1:
+                mlen = 3
+                while mlen < max_len and raw[pos + mlen] == raw[i + mlen]:
+                    mlen += 1
+                for L in range(3, mlen + 1):
+                    if L not in best_far_by_len:
+                        best_far_by_len[L] = i - pos
+                if mlen == 18:
+                    break
+                pos = raw.rfind(raw[i : i + 3], win_start, pos)
+            for mlen, dist in best_far_by_len.items():
+                cost = dp[i + mlen] + 18
+                if cost < best:
+                    best = cost
+                    best_c = (mlen, dist, 2)
+
+        dp[i] = best
+        choice[i] = best_c
+
     events: list[tuple[list[int], bytes]] = []
     i = 0
     while i < n:
-        best_len = 0
-        best_dist = 0
-        win_start = max(0, i - 4096)
-        max_len = min(18, n - i)
-        if max_len >= 2:
-            # Try >=3 match up to 4096 bytes back
-            if max_len >= 3:
-                target = raw[i : i + 3]
-                pos = raw.rfind(target, win_start, i)
-                while pos != -1:
-                    mlen = 3
-                    while mlen < max_len and raw[pos + mlen] == raw[i + mlen]:
-                        mlen += 1
-                    if mlen > best_len:
-                        best_len = mlen
-                        best_dist = i - pos
-                        if best_len == 18:
-                            break
-                    pos = raw.rfind(target, win_start, pos)
-            # Also try 2-byte match within 256 bytes (12 bits vs 18 bits for 2 literals)
-            if best_len < 2:
-                pos2 = raw.rfind(raw[i : i + 2], max(0, i - 256), i)
-                if pos2 != -1:
-                    best_len = 2
-                    best_dist = i - pos2
-        if best_len >= 3 or (best_len == 2 and best_dist <= 256):
-            if best_len <= 5 and best_dist <= 256:
-                events.append(([0, 0, (best_len - 2) >> 1, (best_len - 2) & 1], bytes([best_dist - 1])))
-            else:
-                d = best_dist - 1
-                c = ((d & 0x0F) << 4) | (best_len - 3)
-                b = d >> 4
-                events.append(([0, 1], bytes([c, b])))
-            i += best_len
-        else:
+        mlen, dist, kind = choice[i]
+        if kind == 0:
             events.append(([1], bytes([raw[i]])))
-            i += 1
+        elif kind == 1:
+            events.append(([0, 0, (mlen - 2) >> 1, (mlen - 2) & 1], bytes([dist - 1])))
+        else:
+            d = dist - 1
+            c = ((d & 0x0F) << 4) | (mlen - 3)
+            b = d >> 4
+            events.append(([0, 1], bytes([c, b])))
+        i += mlen
 
     out = bytearray()
     flag_pos = None

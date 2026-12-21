@@ -31,6 +31,7 @@ FONT_5X7: dict[str, list[str]] = {
     "1": [".#.", "##.", ".#.", ".#.", ".#.", ".#.", "###"],
     "2": [".###.", "#...#", "....#", "..##.", ".#...", "#....", "#####"],
     "!": ["#", "#", "#", "#", "#", ".", "#"],
+    ".": ["..", "..", "..", "..", "..", "##", "##"],
     " ": ["..", "..", "..", "..", "..", "..", ".."],
 }
 
@@ -181,5 +182,50 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
     draw_text(canvas, "START!", 9, 33, fg=1, outline=None, spacing=2, scale_x=1, scale_y=2)
     _commit_ns(rom_bytes, hdr, "turn.fnt", canvas_to_bytes(canvas, len(raw) // 16))
     count += 1
+
+    # 3. logo.fnt @ 0x060B5A (title menu: CONT. / NEW / YES / NO)
+    hdr = 0x060B5A
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    clear_rect(canvas, 40, 176, 44, 8, bg=0)
+    draw_text(canvas, "CONT.", 44, 176, fg=3, outline=None, spacing=1)
+    clear_rect(canvas, 88, 176, 32, 8, bg=0)
+    draw_text(canvas, "NEW", 95, 176, fg=3, outline=None, spacing=1)
+    clear_rect(canvas, 40, 64, 24, 8, bg=0)
+    draw_text(canvas, "YES", 43, 64, fg=2, outline=None, spacing=1)
+    clear_rect(canvas, 16, 72, 32, 8, bg=0)
+    draw_text(canvas, "NO", 26, 72, fg=2, outline=None, spacing=1)
+    _commit_ns(rom_bytes, hdr, "logo.fnt", canvas_to_bytes(canvas, len(raw) // 16))
+    count += 1
+
+    # 4. name.fnt @ 0x067B90 (PLAYER NAME / DECK NAME / WIN! / LOSE)
+    hdr = 0x067B90
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    clear_rect(canvas, 0, 136, 104, 8, bg=3)
+    draw_text(canvas, "PLAYER NAME", 18, 136, fg=0, outline=2, spacing=1)
+    clear_rect(canvas, 0, 144, 104, 8, bg=3)
+    draw_text(canvas, "DECK NAME", 24, 144, fg=0, outline=2, spacing=1)
+    clear_rect(canvas, 56, 168, 32, 16, bg=3)
+    draw_text(canvas, "WIN!", 59, 169, fg=1, outline=None, spacing=1, scale_x=1, scale_y=2)
+    clear_rect(canvas, 88, 168, 32, 16, bg=3)
+    draw_text(canvas, "LOSE", 92, 169, fg=2, outline=None, spacing=1, scale_x=1, scale_y=2)
+    _commit_ns(rom_bytes, hdr, "name.fnt", canvas_to_bytes(canvas, len(raw) // 16))
+    count += 1
+
+    # 5. battle2a.fnt @ 0x062595 & battle3a.fnt @ 0x063373 (WAIT... / PHASE / ATTACK / BLOCK)
+    for bname, hdr in (("battle2a.fnt", 0x062595), ("battle3a.fnt", 0x063373)):
+        raw = decompress_ns(bytes(rom_bytes), hdr)
+        canvas = bytes_to_canvas(raw, cols=16)
+        clear_rect(canvas, 2, 29, 36, 8, bg=2)
+        draw_text(canvas, "WAIT...", 3, 29, fg=3, outline=None, spacing=1)
+        clear_rect(canvas, 0, 160, 32, 8, bg=3)
+        draw_text(canvas, "PHASE", 1, 160, fg=0, outline=None, spacing=1)
+        clear_rect(canvas, 40, 160, 40, 8, bg=3)
+        draw_text(canvas, "ATTACK", 42, 160, fg=0, outline=None, spacing=1)
+        clear_rect(canvas, 80, 160, 40, 8, bg=3)
+        draw_text(canvas, "BLOCK", 84, 160, fg=0, outline=None, spacing=1)
+        _commit_ns(rom_bytes, hdr, bname, canvas_to_bytes(canvas, len(raw) // 16))
+        count += 1
 
     return count
