@@ -128,7 +128,11 @@ def main() -> int:
     if args.skills is None:
         args.skills = default_skills()
 
+    import zlib
     orig = args.rom.read_bytes()
+    crc = zlib.crc32(orig)
+    if crc != 0x85264877:
+        parser.error(f"Expected Japanese ROM CRC32 85264877, got {crc:08X}")
     patched = bytearray(orig)
 
     # 1. Inject English 2BPP font + Bank 0x78 9x9 English glyphs

@@ -1,0 +1,25 @@
+name: Publish translation patch
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish patch and gameplay captures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="$GITHUB_REF_NAME"
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          awk -v heading="## $tag" '/^## / {show=($0==heading); next} show' CHANGELOG.md > notes.md
+          test -s notes.md
+          sed -i "s|(screenshots/|(https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$tag/screenshots/|g" notes.md
+          files=(screenshots/"$tag"/*.png)
+          test -s "${files[0]}"
+          cp build/card_summoner_en_proto.ips "Card-Summoner-$tag.ips"
+          gh release create "$tag" --verify-tag --title "Card Summoner English $tag" --notes-file notes.md "Card-Summoner-$tag.ips" "${files[@]}" CHANGELOG.md

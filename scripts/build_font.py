@@ -289,11 +289,26 @@ def encode_2bpp_tile(rows: list[str]) -> bytes:
 
 def inject_english_font(rom_bytes: bytearray) -> None:
     """Write lowercase a-z 2BPP tiles into 0x1B2800 + (0x25..0x3E) * 16."""
+    from ns_archive import decompress_ns, _pack_ns_stream
+
+    header = 0x60349  # dfont.fnt used by the opening crawl
+    if decompress_ns(bytes(rom_bytes), header) != rom_bytes[0x1B2000:0x1B3000]:
+        raise ValueError("Unexpected compressed dialogue font")
     base = 0x1B2800
     for idx, ch in enumerate("abcdefghijklmnopqrstuvwxyz"):
         tile_idx = 0x25 + idx
         off = base + tile_idx * 16
         rom_bytes[off : off + 16] = encode_2bpp_tile(LOWERCASE_GLYPHS[ch])
+
+
+    packed = _pack_ns_stream(bytes(rom_bytes[0x1B2000:0x1B3000]))
+    capacity = int.from_bytes(rom_bytes[header+8:header+10], "little")
+    if len(packed) > capacity:
+        raise ValueError("Opening font exceeds dfont.fnt allocation")
+    start = header + 0x20
+    rom_bytes[start:start+capacity] = packed.ljust(capacity, b"\xff")
+    if decompress_ns(bytes(rom_bytes), header) != rom_bytes[0x1B2000:0x1B3000]:
+        raise ValueError("Opening font failed round trip")
 
 
 if __name__ == "__main__":

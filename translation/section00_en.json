@@ -3,25 +3,25 @@
     "offset": "0x0B4211",
     "max_bytes": 7,
     "jp": "・・・でデフね",
-    "en": "..Right"
+    "en": "So..."
   },
   {
     "offset": "0x0B421A",
     "max_bytes": 10,
     "jp": "と・・・こうなんデフ",
-    "en": "So, it's.."
+    "en": "like this."
   },
   {
     "offset": "0x0B422A",
     "max_bytes": 11,
     "jp": "ふふふ タイゾーくんは",
-    "en": "Hehe, Taizo"
+    "en": "Oh, Taizo!"
   },
   {
     "offset": "0x0B4237",
     "max_bytes": 8,
     "jp": "へんなヒトですね",
-    "en": "is funny"
+    "en": "Ha ha!"
   },
   {
     "offset": "0x0B4245",
@@ -33,7 +33,7 @@
     "offset": "0x0B424E",
     "max_bytes": 8,
     "jp": "なにやってるの!",
-    "en": "Hey you!"
+    "en": "Cut it!"
   },
   {
     "offset": "0x0B4261",
@@ -51,55 +51,55 @@
     "offset": "0x0B4284",
     "max_bytes": 9,
     "jp": "カードを おぼえて",
-    "en": "Learn the"
+    "en": "I said"
   },
   {
     "offset": "0x0B428F",
     "max_bytes": 7,
     "jp": "おきなさいって",
-    "en": "cards,"
+    "en": "study"
   },
   {
     "offset": "0x0B4298",
     "max_bytes": 12,
     "jp": "あれほど いったじゃない",
-    "en": "didn't I?!"
+    "en": "your cards!"
   },
   {
     "offset": "0x0B42AA",
     "max_bytes": 11,
     "jp": "そんな カリカリすると",
-    "en": "Getting mad"
+    "en": "Easy now!"
   },
   {
     "offset": "0x0B42B7",
     "max_bytes": 12,
     "jp": "びよーに よくないデフよ",
-    "en": "isn't good!"
+    "en": "Just relax."
   },
   {
     "offset": "0x0B42CA",
     "max_bytes": 10,
     "jp": "ところで みかけない",
-    "en": "By the way"
+    "en": "Hey, who's"
   },
   {
     "offset": "0x0B42D6",
     "max_bytes": 9,
     "jp": "ヒトが いるデフね",
-    "en": "a new kid"
+    "en": "that kid"
   },
   {
     "offset": "0x0B42E1",
     "max_bytes": 7,
     "jp": "ダレ デフか?",
-    "en": "Who is?"
+    "en": "there?"
   },
   {
     "offset": "0x0B430B",
     "max_bytes": 9,
     "jp": "しょうかい するわ",
-    "en": "Meet him,"
+    "en": "This is"
   },
   {
     "offset": "0x0B4316",
@@ -111,19 +111,19 @@
     "offset": "0x0B431E",
     "max_bytes": 4,
     "jp": "これから",
-    "en": "Now"
+    "en": "I'll"
   },
   {
     "offset": "0x0B4324",
     "max_bytes": 7,
     "jp": "カードバトルを",
-    "en": "I'll"
+    "en": "show"
   },
   {
     "offset": "0x0B432D",
     "max_bytes": 9,
     "jp": "おしえて あげるの",
-    "en": "teach him"
+    "en": "him how."
   },
   {
     "offset": "0x0B433C",
@@ -135,19 +135,19 @@
     "offset": "0x0B4343",
     "max_bytes": 11,
     "jp": "ボクは タイゾーくんと",
-    "en": "I am Taizo,"
+    "en": "Hi there!"
   },
   {
     "offset": "0x0B4350",
     "max_bytes": 4,
     "jp": "いうデフ",
-    "en": "hi!"
+    "en": "I'm"
   },
   {
     "offset": "0x0B4356",
     "max_bytes": 6,
     "jp": "よろしくデフ",
-    "en": "Hiya!"
+    "en": "Taizo!"
   },
   {
     "offset": "0x0B436B",

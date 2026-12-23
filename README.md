@@ -42,3 +42,7 @@ You can easily customize or contribute translations using `scripts/insert_transl
 - `translation/` — Translated JSON files (`prologue_en.json`, `cards_en.json`, `sp_skills_en.json`, `section*_en.json`, `tutorial*_en.json`, `menus_en.json`)
 - `scripts/` — ROM inspector, script/card/SP extractors, 2BPP/1BPP font builders, LZSS `.scr` packer, custom translation inserter, and ROM/IPS builder
 - `build/` — Distributable `.ips` patch (no `.gbc` ROMs committed)
+
+## Versioned builds
+
+See the [changelog and screenshots](CHANGELOG.md). For each release, commit the rebuilt IPS, a matching `## vX.Y.Z` changelog section and Gambatte captures under `screenshots/vX.Y.Z/`. Push the corresponding version tag to publish the GitHub release. Keep ROMs and saves local.
