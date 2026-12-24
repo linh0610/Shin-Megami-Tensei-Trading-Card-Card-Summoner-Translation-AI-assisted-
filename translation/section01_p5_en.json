@@ -3,25 +3,25 @@
     "offset": "0x0B9659",
     "max_bytes": 11,
     "jp": "あったこと ないんだよ",
-    "en": "haven't met"
+    "en": "is unknown."
   },
   {
     "offset": "0x0B9680",
     "max_bytes": 8,
     "jp": "バトルアリーナが",
-    "en": "Battle"
+    "en": "The"
   },
   {
     "offset": "0x0B968A",
     "max_bytes": 12,
     "jp": "つかえるように なるには",
-    "en": "Arena needs"
+    "en": "arena isn't"
   },
   {
     "offset": "0x0B9698",
     "max_bytes": 9,
     "jp": "まだまだ じかんが",
-    "en": "more time"
+    "en": "ready yet"
   },
   {
     "offset": "0x0B96A3",
@@ -33,37 +33,37 @@
     "offset": "0x0B96B5",
     "max_bytes": 8,
     "jp": "バトルアリーナは",
-    "en": "Arena's"
+    "en": "Dorao's"
   },
   {
     "offset": "0x0B96BF",
     "max_bytes": 6,
     "jp": "ドラオくんが",
-    "en": "being"
+    "en": "fixing"
   },
   {
     "offset": "0x0B96C7",
     "max_bytes": 9,
     "jp": "つくりなおしている",
-    "en": "redone by"
+    "en": "up the"
   },
   {
     "offset": "0x0B96D2",
     "max_bytes": 5,
     "jp": "みたいだな",
-    "en": "Draoh"
+    "en": "arena"
   },
   {
     "offset": "0x0B9700",
     "max_bytes": 7,
     "jp": "ドラオマッチの",
-    "en": "Draoh"
+    "en": "Dorao"
   },
   {
     "offset": "0x0B9709",
     "max_bytes": 6,
     "jp": "しょうきんは",
-    "en": "Match:"
+    "en": "prize:"
   },
   {
     "offset": "0x0B9711",
@@ -81,43 +81,43 @@
     "offset": "0x0B9731",
     "max_bytes": 7,
     "jp": "ドラオマッチは",
-    "en": "Draoh"
+    "en": "Dorao's"
   },
   {
     "offset": "0x0B973A",
     "max_bytes": 9,
     "jp": "3かい バトルした",
-    "en": "Match is"
+    "en": "event has"
   },
   {
     "offset": "0x0B9745",
     "max_bytes": 10,
     "jp": "けっかで きまるんだ",
-    "en": "3 battles."
+    "en": "3 rounds."
   },
   {
     "offset": "0x0B9752",
     "max_bytes": 10,
     "jp": "3しょう0はい でも",
-    "en": "Even 3-0,"
+    "en": "If two go"
   },
   {
     "offset": "0x0B975E",
     "max_bytes": 8,
     "jp": "ほかのサマナーが",
-    "en": "if a foe"
+    "en": "3 for 3,"
   },
   {
     "offset": "0x0B9768",
     "max_bytes": 10,
     "jp": "おなじ せいせきなら",
-    "en": "ties you,"
+    "en": "they play"
   },
   {
     "offset": "0x0B9774",
     "max_bytes": 13,
     "jp": "けっしょうせんが あるんだ",
-    "en": "finals await!"
+    "en": "a final!"
   },
   {
     "offset": "0x0B9798",
@@ -255,7 +255,7 @@
     "offset": "0x0B98E3",
     "max_bytes": 7,
     "jp": "あつめた なら",
-    "en": "Mitama?"
+    "en": "four?"
   },
   {
     "offset": "0x0B98EC",
@@ -267,25 +267,25 @@
     "offset": "0x0B98F6",
     "max_bytes": 5,
     "jp": "いってみな",
-    "en": "Arena"
+    "en": "arena"
   },
   {
     "offset": "0x0B990B",
     "max_bytes": 6,
     "jp": "へえ ぜんぶ",
-    "en": "Whoa,"
+    "en": "Whoa!"
   },
   {
     "offset": "0x0B9913",
     "max_bytes": 11,
     "jp": "あつめ おわったのかい",
-    "en": "got'em all?"
+    "en": "All four?"
   },
   {
     "offset": "0x0B9920",
     "max_bytes": 7,
     "jp": "やるじゃないか",
-    "en": "Not bad"
+    "en": "Nice!"
   },
   {
     "offset": "0x0B992F",
@@ -303,19 +303,19 @@
     "offset": "0x0B9960",
     "max_bytes": 13,
     "jp": "ミタマカードを あつめる?",
-    "en": "Mitama cards?"
+    "en": "All Mitamas?"
   },
   {
     "offset": "0x0B996F",
     "max_bytes": 13,
     "jp": "それなら バトルアリーナに",
-    "en": "Go to Battle"
+    "en": "Head to the"
   },
   {
     "offset": "0x0B997E",
     "max_bytes": 10,
     "jp": "いってみると いいよ",
-    "en": "Arena!"
+    "en": "arena!"
   },
   {
     "offset": "0x0B999E",
@@ -399,19 +399,19 @@
     "offset": "0x0B9A48",
     "max_bytes": 11,
     "jp": "なんか くらくなったな",
-    "en": "Got dark..."
+    "en": "It's dark!"
   },
   {
     "offset": "0x0B9A55",
     "max_bytes": 9,
     "jp": "アクマが でたって",
-    "en": "A demon's"
+    "en": "Is it a"
   },
   {
     "offset": "0x0B9A60",
     "max_bytes": 6,
     "jp": "ほんとうか?",
-    "en": "loose?"
+    "en": "demon?"
   },
   {
     "offset": "0x0B9A7D",
@@ -429,25 +429,25 @@
     "offset": "0x0B9A94",
     "max_bytes": 11,
     "jp": "デュエルルーム までは",
-    "en": "Duel Room"
+    "en": "The Duel"
   },
   {
     "offset": "0x0B9AA1",
     "max_bytes": 8,
     "jp": "すすめる ように",
-    "en": "is open,"
+    "en": "Room is"
   },
   {
     "offset": "0x0B9AAB",
     "max_bytes": 4,
     "jp": "なったが",
-    "en": "but"
+    "en": "open"
   },
   {
     "offset": "0x0B9AB1",
     "max_bytes": 13,
     "jp": "かいだんまでは いけないな",
-    "en": "no stairs."
+    "en": "but not 2F."
   },
   {
     "offset": "0x0B9AD5",
@@ -519,19 +519,19 @@
     "offset": "0x0B9B7D",
     "max_bytes": 12,
     "jp": "いま ジャックフロストと",
-    "en": "J. Frost &"
+    "en": "Jack Frost"
   },
   {
     "offset": "0x0B9B8B",
     "max_bytes": 9,
     "jp": "ジャックランタンが",
-    "en": "PyroJack"
+    "en": "and Pyro"
   },
   {
     "offset": "0x0B9B96",
     "max_bytes": 7,
     "jp": "エレベーターへ",
-    "en": "went to"
+    "en": "took"
   },
   {
     "offset": "0x0B9B9F",
@@ -543,19 +543,19 @@
     "offset": "0x0B9BAA",
     "max_bytes": 8,
     "jp": "タクヤとか いう",
-    "en": "That kid"
+    "en": "Takuya"
   },
   {
     "offset": "0x0B9BB4",
     "max_bytes": 10,
     "jp": "こぞうも そのあとを",
-    "en": "Takuya"
+    "en": "went after"
   },
   {
     "offset": "0x0B9BC0",
     "max_bytes": 7,
     "jp": "おっていったぞ",
-    "en": "chased!"
+    "en": "them!"
   },
   {
     "offset": "0x0B9BEA",

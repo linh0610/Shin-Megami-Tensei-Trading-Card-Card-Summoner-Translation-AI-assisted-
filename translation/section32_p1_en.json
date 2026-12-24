@@ -321,7 +321,7 @@
     "offset": "0x0EFA0C",
     "max_bytes": 9,
     "jp": "いつでも かってに",
-    "en": "Feel free"
+    "en": "Happy"
   },
   {
     "offset": "0x0EFA17",
@@ -345,7 +345,7 @@
     "offset": "0x0EFA3B",
     "max_bytes": 8,
     "jp": "タクヤとか いう",
-    "en": "go fight"
+    "en": "take on"
   },
   {
     "offset": "0x0EFA45",
@@ -357,7 +357,7 @@
     "offset": "0x0EFA54",
     "max_bytes": 4,
     "jp": "どうだ?",
-    "en": "kid?"
+    "en": "kid!"
   },
   {
     "offset": "0x0EFA5B",
@@ -387,13 +387,13 @@
     "offset": "0x0EFA8D",
     "max_bytes": 8,
     "jp": "カードガッタイを",
-    "en": "try Card"
+    "en": "try card"
   },
   {
     "offset": "0x0EFA97",
     "max_bytes": 7,
     "jp": "やってみるか?",
-    "en": "Fusion?"
+    "en": "fusion?"
   },
   {
     "offset": "0x0EFAA4",
@@ -453,19 +453,19 @@
     "offset": "0x0EFB21",
     "max_bytes": 7,
     "jp": "アカデミーには",
-    "en": "besides"
+    "en": "did you"
   },
   {
     "offset": "0x0EFB2A",
     "max_bytes": 11,
     "jp": "このドアのむこうにいる",
-    "en": "this door's"
+    "en": "know about"
   },
   {
     "offset": "0x0EFB37",
     "max_bytes": 7,
     "jp": "アクマいがいに",
-    "en": "foes,"
+    "en": "other"
   },
   {
     "offset": "0x0EFB41",
@@ -483,7 +483,7 @@
     "offset": "0x0EFB5A",
     "max_bytes": 7,
     "jp": "しっておるか?",
-    "en": "exist?"
+    "en": "nearby?"
   },
   {
     "offset": "0x0EFB64",
@@ -495,7 +495,7 @@
     "offset": "0x0EFB6F",
     "max_bytes": 11,
     "jp": "さがしてみることじゃな",
-    "en": "Seek them!"
+    "en": "Find them!"
   },
   {
     "offset": "0x0EFB9F",

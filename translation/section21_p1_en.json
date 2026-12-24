@@ -501,19 +501,19 @@
     "offset": "0x0D9ADA",
     "max_bytes": 3,
     "jp": "まおう",
-    "en": "See"
+    "en": "Now"
   },
   {
     "offset": "0x0D9ADF",
     "max_bytes": 8,
     "jp": "キングフロストの",
-    "en": "K.Frost"
+    "en": "face my"
   },
   {
     "offset": "0x0D9AE9",
     "max_bytes": 6,
     "jp": "おそろしさを",
-    "en": "terror"
+    "en": "wrath,"
   },
   {
     "offset": "0x0D9B0A",
@@ -579,49 +579,49 @@
     "offset": "0x0D9C0C",
     "max_bytes": 11,
     "jp": "とくべつに 3かいせん",
-    "en": "Special 3rd"
+    "en": "Round 3,"
   },
   {
     "offset": "0x0D9C19",
     "max_bytes": 9,
     "jp": "たたかってやるホー",
-    "en": "match,ho!"
+    "en": "hee-ho!"
   },
   {
     "offset": "0x0D9C24",
     "max_bytes": 9,
     "jp": "さあ たのしむホー",
-    "en": "Have fun!"
+    "en": "Enjoy!"
   },
   {
     "offset": "0x0D9C85",
     "max_bytes": 5,
     "jp": "ま まさか",
-    "en": "N-no!"
+    "en": "No!"
   },
   {
     "offset": "0x0D9C8C",
     "max_bytes": 8,
     "jp": "こんな こぞうに",
-    "en": "By a kid"
+    "en": "I lost"
   },
   {
     "offset": "0x0D9CC9",
     "max_bytes": 5,
     "jp": "こんなヤツ",
-    "en": "All 3"
+    "en": "Let's"
   },
   {
     "offset": "0x0D9CD0",
     "max_bytes": 11,
     "jp": "3にんで やっつければ",
-    "en": "crush him,"
+    "en": "attack as"
   },
   {
     "offset": "0x0D9CDD",
     "max_bytes": 3,
     "jp": "いいホ",
-    "en": "ho!"
+    "en": "one"
   },
   {
     "offset": "0x0D9CFB",
@@ -645,13 +645,13 @@
     "offset": "0x0D9D47",
     "max_bytes": 8,
     "jp": "キングフロスト!",
-    "en": "K.Frost!"
+    "en": "Frost!"
   },
   {
     "offset": "0x0D9D87",
     "max_bytes": 8,
     "jp": "・・・あれは?!",
-    "en": "...That?"
+    "en": "Is that"
   },
   {
     "offset": "0x0D9D91",
@@ -669,7 +669,7 @@
     "offset": "0x0D9DB2",
     "max_bytes": 8,
     "jp": "フォッフォッフォ",
-    "en": "Fohohoho"
+    "en": "Ha ha!"
   },
   {
     "offset": "0x0D9DBC",
@@ -699,49 +699,49 @@
     "offset": "0x0D9DDF",
     "max_bytes": 8,
     "jp": "このアカデミーに",
-    "en": "academy"
+    "en": "barrier"
   },
   {
     "offset": "0x0D9DE9",
     "max_bytes": 10,
     "jp": "つくった けっかいは",
-    "en": "barrier"
+    "en": "is down."
   },
   {
     "offset": "0x0D9DF6",
     "max_bytes": 10,
     "jp": "ほかの アクマたちに",
-    "en": "is undone"
+    "en": "The other"
   },
   {
     "offset": "0x0D9E02",
     "max_bytes": 10,
     "jp": "たのんで とりさって",
-    "en": "by other"
+    "en": "demons"
   },
   {
     "offset": "0x0D9E0E",
     "max_bytes": 6,
     "jp": "もらっておる",
-    "en": "demons"
+    "en": "did it"
   },
   {
     "offset": "0x0D9E1A",
     "max_bytes": 9,
     "jp": "なに いってるホ!",
-    "en": "What?!Ho!"
+    "en": "What, ho?"
   },
   {
     "offset": "0x0D9E25",
     "max_bytes": 6,
     "jp": "そんなことが",
-    "en": "Can't"
+    "en": "No"
   },
   {
     "offset": "0x0D9E2D",
     "max_bytes": 8,
     "jp": "できるわけないホ",
-    "en": "do that!"
+    "en": "way!"
   },
   {
     "offset": "0x0D9E3B",
@@ -753,7 +753,7 @@
     "offset": "0x0D9E68",
     "max_bytes": 9,
     "jp": "この くそじじい!",
-    "en": "Old fool!"
+    "en": "old man!"
   },
   {
     "offset": "0x0D9EA9",
@@ -789,7 +789,7 @@
     "offset": "0x0D9EEC",
     "max_bytes": 4,
     "jp": "タクヤに",
-    "en": "Call"
+    "en": "Get"
   },
   {
     "offset": "0x0D9EF2",
@@ -819,25 +819,25 @@
     "offset": "0x0D9F8A",
     "max_bytes": 8,
     "jp": "よけいな くちを",
-    "en": "Don't"
+    "en": "Back"
   },
   {
     "offset": "0x0D9F94",
     "max_bytes": 8,
     "jp": "きくんじゃないホ",
-    "en": "butt in!"
+    "en": "off!"
   },
   {
     "offset": "0x0D9FAB",
     "max_bytes": 6,
     "jp": "ちょっとだけ",
-    "en": "I'll"
+    "en": "Here,"
   },
   {
     "offset": "0x0D9FB3",
     "max_bytes": 8,
     "jp": "カードを わけて",
-    "en": "share a"
+    "en": "take a"
   },
   {
     "offset": "0x0D9FBD",
@@ -873,13 +873,13 @@
     "offset": "0x0D9FF4",
     "max_bytes": 6,
     "jp": "おまえだけが",
-    "en": "Count"
+    "en": "Go for"
   },
   {
     "offset": "0x0D9FFC",
     "max_bytes": 4,
     "jp": "たよりだ",
-    "en": "on u"
+    "en": "it!"
   },
   {
     "offset": "0x0DA01B",

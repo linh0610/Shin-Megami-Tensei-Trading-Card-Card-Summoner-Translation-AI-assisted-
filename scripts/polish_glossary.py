@@ -16,7 +16,7 @@ REPLACEMENTS: list[tuple[str, str]] = [
     (r"\bKurosw\b", "Kurosawa"),
     (r"\bSakamt\b", "Sakamoto"),
     (r"\bTaiz\b", "Taizo"),
-    (r"\bDrao\b", "Draoh"),
+    (r"\bDrao\b", "Dorao"),
     (r"\bGodDraw\b", "God Draw"),
     (r"\bSummonrs\b", "Summoners"),
     (r"\bSummonVid1\b", "Summon"),

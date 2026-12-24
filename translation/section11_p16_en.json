@@ -57,31 +57,31 @@
     "offset": "0x0C8A14",
     "max_bytes": 9,
     "jp": "クシミタマカードは",
-    "en": "KushiMit:"
+    "en": "To earn"
   },
   {
     "offset": "0x0C8A1F",
     "max_bytes": 9,
     "jp": "オレに かたないと",
-    "en": "beat me"
+    "en": "Kushi,"
   },
   {
     "offset": "0x0C8A2A",
     "max_bytes": 5,
     "jp": "あげないよ",
-    "en": "1st!"
+    "en": "win!"
   },
   {
     "offset": "0x0C8A32",
     "max_bytes": 10,
     "jp": "じゅんびが できたら",
-    "en": "When ready"
+    "en": "Ready?"
   },
   {
     "offset": "0x0C8A3E",
     "max_bytes": 12,
     "jp": "むかいがわに すわんなよ",
-    "en": "sit across!"
+    "en": "Sit down!"
   },
   {
     "offset": "0x0C8A66",

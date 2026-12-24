@@ -102,7 +102,7 @@ NAMES_BY_ID: dict[int, str] = {
     466: "Emerald", 467: "StarSand", 468: "DemonHse", 469: "BlkGoat", 470: "IronShld",
     471: "LionShld", 472: "Rosary", 473: "MurdrMsk", 474: "ZirionGn", 475: "Necronom",
     476: "R'lyeh", 477: "WaywrdBm", 478: "FateBomb", 479: "MedusaHd", 480: "Kurikara",
-    481: "Zankan", 482: "DolyKadm", 484: "Draoh", 485: "Midori", 486: "Taizo",
+    481: "Zankan", 482: "DolyKadm", 484: "Dorao", 485: "Midori", 486: "Taizo",
     487: "PC", 488: "Oda", 489: "Tsutomu", 490: "Yukihiko", 491: "Takeshi",
     492: "Aki", 493: "Reika", 494: "Takuya", 495: "Sakura", 496: "Specter",
     497: "Maki", 498: "Carleco", 499: "Kojii", 500: "Hamamuu", 501: "Hiro",

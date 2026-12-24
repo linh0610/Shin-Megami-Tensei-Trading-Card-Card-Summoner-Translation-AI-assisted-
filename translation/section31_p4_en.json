@@ -3,31 +3,31 @@
     "offset": "0x0EE918",
     "max_bytes": 4,
     "jp": "あなたも",
-    "en": "& u,"
+    "en": "and"
   },
   {
     "offset": "0x0EE91E",
     "max_bytes": 8,
     "jp": "デビルサマナーの",
-    "en": "Summoner"
+    "en": "you have"
   },
   {
     "offset": "0x0EE928",
     "max_bytes": 12,
     "jp": "そしつが あるわね・・・",
-    "en": "potential.."
+    "en": "real talent."
   },
   {
     "offset": "0x0EE94A",
     "max_bytes": 9,
     "jp": "シズカに かてたら",
-    "en": "Shizuka:"
+    "en": "Shizuka"
   },
   {
     "offset": "0x0EE955",
     "max_bytes": 9,
     "jp": "サキミタマカードを",
-    "en": "win, get"
+    "en": "guards"
   },
   {
     "offset": "0x0EE960",
@@ -45,37 +45,37 @@
     "offset": "0x0EE96D",
     "max_bytes": 9,
     "jp": "こどもっぽい けど",
-    "en": "is a kid,"
+    "en": "may be a"
   },
   {
     "offset": "0x0EE978",
     "max_bytes": 9,
     "jp": "てごわい あいてよ",
-    "en": "but tough"
+    "en": "kid but"
   },
   {
     "offset": "0x0EE983",
     "max_bytes": 11,
     "jp": "あなたに かてるかしら",
-    "en": "Can u win?"
+    "en": "she's tough"
   },
   {
     "offset": "0x0EE9A6",
     "max_bytes": 8,
     "jp": "こんなに はやく",
-    "en": "So fast,"
+    "en": "Already?"
   },
   {
     "offset": "0x0EE9B0",
     "max_bytes": 11,
     "jp": "シズカに かてるとはね",
-    "en": "u beat her!"
+    "en": "You won!"
   },
   {
     "offset": "0x0EE9BE",
     "max_bytes": 7,
     "jp": "やくそくどおり",
-    "en": "As said"
+    "en": "Here's"
   },
   {
     "offset": "0x0EE9C7",
@@ -99,7 +99,7 @@
     "offset": "0x0EE9EC",
     "max_bytes": 8,
     "jp": " てにいれた!)",
-    "en": " card!)"
+    "en": "Mitama!)"
   },
   {
     "offset": "0x0EEA24",

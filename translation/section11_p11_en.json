@@ -3,13 +3,13 @@
     "offset": "0x0C4D9C",
     "max_bytes": 6,
     "jp": "かったデフか",
-    "en": "Won?!"
+    "en": "won?!"
   },
   {
     "offset": "0x0C4DA5",
     "max_bytes": 11,
     "jp": "きっと うんがよかった",
-    "en": "It was just"
+    "en": "Just dumb"
   },
   {
     "offset": "0x0C4DB2",
@@ -489,7 +489,7 @@
     "offset": "0x0C5403",
     "max_bytes": 9,
     "jp": "クシミタマカードは",
-    "en": "KushiMit?"
+    "en": "Kushi?"
   },
   {
     "offset": "0x0C540E",
@@ -501,7 +501,7 @@
     "offset": "0x0C5419",
     "max_bytes": 5,
     "jp": "あげないよ",
-    "en": "1st!"
+    "en": "first"
   },
   {
     "offset": "0x0C5449",
@@ -579,43 +579,43 @@
     "offset": "0x0C557A",
     "max_bytes": 10,
     "jp": "ほんとに つよいな!",
-    "en": "So strong!"
+    "en": "You won!"
   },
   {
     "offset": "0x0C5586",
     "max_bytes": 12,
     "jp": "ちょっと おどろいたぜ!",
-    "en": "I'm shocked!"
+    "en": "Impressive!"
   },
   {
     "offset": "0x0C5595",
     "max_bytes": 7,
     "jp": "やくそくどおり",
-    "en": "As said"
+    "en": "Take"
   },
   {
     "offset": "0x0C559E",
     "max_bytes": 9,
     "jp": "クシミタマカードを",
-    "en": "KushiMit"
+    "en": "Kushi!"
   },
   {
     "offset": "0x0C55A9",
     "max_bytes": 3,
     "jp": "やるよ",
-    "en": "now"
+    "en": "for"
   },
   {
     "offset": "0x0C55B6",
     "max_bytes": 10,
     "jp": "(クシミタマカードを",
-    "en": "(KushiMit"
+    "en": "(Got Kushi"
   },
   {
     "offset": "0x0C55C2",
     "max_bytes": 8,
     "jp": " てにいれた!)",
-    "en": " got!)"
+    "en": "Mitama!)"
   },
   {
     "offset": "0x0C55ED",

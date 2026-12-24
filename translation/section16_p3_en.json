@@ -93,25 +93,25 @@
     "offset": "0x0D213A",
     "max_bytes": 9,
     "jp": "ミタマカードかな?",
-    "en": "A Mitama?"
+    "en": "Take on"
   },
   {
     "offset": "0x0D2145",
     "max_bytes": 11,
     "jp": "サトシくんに かったら",
-    "en": "KO Satoshi:"
+    "en": "Satoshi to"
   },
   {
     "offset": "0x0D2152",
     "max_bytes": 9,
     "jp": "ニギミタマカードを",
-    "en": "NigiMitm"
+    "en": "earn"
   },
   {
     "offset": "0x0D215D",
     "max_bytes": 4,
     "jp": "あげるよ",
-    "en": "card"
+    "en": "Nigi"
   },
   {
     "offset": "0x0D2164",
@@ -135,13 +135,13 @@
     "offset": "0x0D2196",
     "max_bytes": 10,
     "jp": "サトシくんにかったら",
-    "en": "KO Satoshi"
+    "en": "Win to get"
   },
   {
     "offset": "0x0D21A2",
     "max_bytes": 10,
     "jp": "ニギミタマをあげるよ",
-    "en": "= NigiMtm!"
+    "en": "Nigi!"
   },
   {
     "offset": "0x0D21AF",
@@ -165,7 +165,7 @@
     "offset": "0x0D21D7",
     "max_bytes": 11,
     "jp": "サトシくんに かつとは",
-    "en": "KO Satoshi!"
+    "en": "You won!"
   },
   {
     "offset": "0x0D21E4",
@@ -177,13 +177,13 @@
     "offset": "0x0D21EC",
     "max_bytes": 12,
     "jp": "では ニギミタマカードを",
-    "en": "Take NigiMtm"
+    "en": "Here's Nigi"
   },
   {
     "offset": "0x0D21FA",
     "max_bytes": 6,
     "jp": "あげましょう",
-    "en": "card!"
+    "en": "Mitama"
   },
   {
     "offset": "0x0D220A",
@@ -195,7 +195,7 @@
     "offset": "0x0D2216",
     "max_bytes": 8,
     "jp": " てにいれた!)",
-    "en": " Mitm!)"
+    "en": "Mitama!)"
   },
   {
     "offset": "0x0D2242",
@@ -681,7 +681,7 @@
     "offset": "0x0D2737",
     "max_bytes": 7,
     "jp": "ドラオマッチが",
-    "en": "Draoh"
+    "en": "Dorao"
   },
   {
     "offset": "0x0D2740",

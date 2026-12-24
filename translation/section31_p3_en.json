@@ -15,7 +15,7 @@
     "offset": "0x0EE02A",
     "max_bytes": 13,
     "jp": "ゆうしょう するんだろうな",
-    "en": "Draoh Match."
+    "en": "Dorao Match."
   },
   {
     "offset": "0x0EE03A",
@@ -291,7 +291,7 @@
     "offset": "0x0EE2D4",
     "max_bytes": 7,
     "jp": "ドラオマッチに",
-    "en": "Draoh"
+    "en": "Dorao"
   },
   {
     "offset": "0x0EE2DD",
@@ -309,7 +309,7 @@
     "offset": "0x0EE318",
     "max_bytes": 11,
     "jp": "ドラオマッチ 1せんめ",
-    "en": "Draoh Rd 1"
+    "en": "Dorao Rd 1"
   },
   {
     "offset": "0x0EE32D",
@@ -843,7 +843,7 @@
     "offset": "0x0EE891",
     "max_bytes": 12,
     "jp": "あなたは ミタマカードを",
-    "en": "Not getting"
+    "en": "Skipping the"
   },
   {
     "offset": "0x0EE89F",
@@ -855,43 +855,43 @@
     "offset": "0x0EE8B4",
     "max_bytes": 5,
     "jp": "<PLAYER>くん も",
-    "en": "<PLAYER>'s"
+    "en": "<PLAYER>,"
   },
   {
     "offset": "0x0EE8BB",
     "max_bytes": 7,
     "jp": "ミタマカードを",
-    "en": "getting"
+    "en": "seeking"
   },
   {
     "offset": "0x0EE8C4",
     "max_bytes": 9,
     "jp": "あつめて いるのね",
-    "en": "Mitama!"
+    "en": "Mitama?"
   },
   {
     "offset": "0x0EE8D0",
     "max_bytes": 9,
     "jp": "シズカに かてたら",
-    "en": "Shizuka:"
+    "en": "Defeat"
   },
   {
     "offset": "0x0EE8DB",
     "max_bytes": 9,
     "jp": "サキミタマカードを",
-    "en": "win, get"
+    "en": "Shizuka:"
   },
   {
     "offset": "0x0EE8E6",
     "max_bytes": 4,
     "jp": "あげるわ",
-    "en": "Saki"
+    "en": "get"
   },
   {
     "offset": "0x0EE8EC",
     "max_bytes": 7,
     "jp": "がんばりなさい",
-    "en": "Go win!"
+    "en": "Saki!"
   },
   {
     "offset": "0x0EE910",

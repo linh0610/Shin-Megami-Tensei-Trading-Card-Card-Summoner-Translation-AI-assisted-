@@ -1,0 +1,992 @@
+[
+  {
+    "offset": "0x026977",
+    "max_bytes": 8,
+    "jp": "Ｓ－ＯＳ",
+    "en": "S-OS"
+  },
+  {
+    "offset": "0x026980",
+    "max_bytes": 22,
+    "jp": "（＾－＾）／ヨロシク！",
+    "en": "Hi There!"
+  },
+  {
+    "offset": "0x026997",
+    "max_bytes": 12,
+    "jp": "Ｘ６８０１０",
+    "en": "X68010"
+  },
+  {
+    "offset": "0x0269A4",
+    "max_bytes": 8,
+    "jp": "ＣＰ／Ｍ",
+    "en": "CP/M"
+  },
+  {
+    "offset": "0x0269AD",
+    "max_bytes": 16,
+    "jp": "（°△°）ホエ？",
+    "en": "What?!"
+  },
+  {
+    "offset": "0x0269BE",
+    "max_bytes": 18,
+    "jp": "オレサマ　かんぺき",
+    "en": "Perfect"
+  },
+  {
+    "offset": "0x0269D1",
+    "max_bytes": 14,
+    "jp": "ヤンキーパワー",
+    "en": "Outlaw"
+  },
+  {
+    "offset": "0x0269E0",
+    "max_bytes": 18,
+    "jp": "バランス　だいいち",
+    "en": "Balance"
+  },
+  {
+    "offset": "0x0269F3",
+    "max_bytes": 18,
+    "jp": "キアイで　かつデフ",
+    "en": "Guts!"
+  },
+  {
+    "offset": "0x026A06",
+    "max_bytes": 20,
+    "jp": "キリョクで　かつデフ",
+    "en": "Willpower"
+  },
+  {
+    "offset": "0x026A1B",
+    "max_bytes": 20,
+    "jp": "トウコンで　かつデフ",
+    "en": "Fight On!"
+  },
+  {
+    "offset": "0x026A30",
+    "max_bytes": 14,
+    "jp": "ブルジョワジー",
+    "en": "Wealth"
+  },
+  {
+    "offset": "0x026A3F",
+    "max_bytes": 14,
+    "jp": "スーパーフライ",
+    "en": "Sky Ace"
+  },
+  {
+    "offset": "0x026A4E",
+    "max_bytes": 22,
+    "jp": "あたしは　てごわいわよ",
+    "en": "Tough Girl"
+  },
+  {
+    "offset": "0x026A65",
+    "max_bytes": 24,
+    "jp": "まけるのは　あ・な・た仝",
+    "en": "You'll Lose!"
+  },
+  {
+    "offset": "0x026A7E",
+    "max_bytes": 14,
+    "jp": "まけないもん！",
+    "en": "I Win!"
+  },
+  {
+    "offset": "0x026A8D",
+    "max_bytes": 12,
+    "jp": "Ｘ６８０２０",
+    "en": "X68020"
+  },
+  {
+    "offset": "0x026A9A",
+    "max_bytes": 18,
+    "jp": "オレサマ　てんさい",
+    "en": "Genius"
+  },
+  {
+    "offset": "0x026AAD",
+    "max_bytes": 12,
+    "jp": "へや　かえせ",
+    "en": "My Den"
+  },
+  {
+    "offset": "0x026ABA",
+    "max_bytes": 18,
+    "jp": "オレサマ　さいこう",
+    "en": "The Best"
+  },
+  {
+    "offset": "0x026ACD",
+    "max_bytes": 16,
+    "jp": "ネバーギブアップ",
+    "en": "Fight On"
+  },
+  {
+    "offset": "0x026ADE",
+    "max_bytes": 14,
+    "jp": "まけないわよー",
+    "en": "Beat Me"
+  },
+  {
+    "offset": "0x026AED",
+    "max_bytes": 22,
+    "jp": "ドリルハンニャはきらい",
+    "en": "No Drills"
+  },
+  {
+    "offset": "0x026B04",
+    "max_bytes": 18,
+    "jp": "やまふだ　とばすぜ",
+    "en": "Mill Deck"
+  },
+  {
+    "offset": "0x026B17",
+    "max_bytes": 22,
+    "jp": "つよーいナカマだすよぉ",
+    "en": "Big Demons"
+  },
+  {
+    "offset": "0x026B2E",
+    "max_bytes": 16,
+    "jp": "ちょう　かいふく",
+    "en": "Max Heal"
+  },
+  {
+    "offset": "0x026B3F",
+    "max_bytes": 10,
+    "jp": "ジバクくん",
+    "en": "Blast"
+  },
+  {
+    "offset": "0x026B4A",
+    "max_bytes": 24,
+    "jp": "あたしにかてるわけないわ",
+    "en": "Can't Win!"
+  },
+  {
+    "offset": "0x026B63",
+    "max_bytes": 24,
+    "jp": "お！　しょうぶするのか？",
+    "en": "A Challenge?"
+  },
+  {
+    "offset": "0x026B7C",
+    "max_bytes": 20,
+    "jp": "アイテム　ふうじよ！",
+    "en": "Item Lock"
+  },
+  {
+    "offset": "0x026B91",
+    "max_bytes": 10,
+    "jp": "まけないぜ",
+    "en": "I Win"
+  },
+  {
+    "offset": "0x026B9C",
+    "max_bytes": 24,
+    "jp": "ふしぎなデッキな～のねん",
+    "en": "Odd Deck"
+  },
+  {
+    "offset": "0x026BB5",
+    "max_bytes": 22,
+    "jp": "うひょひょ～まけないね",
+    "en": "Can't Lose"
+  },
+  {
+    "offset": "0x026BCC",
+    "max_bytes": 20,
+    "jp": "オレ　ツヨイツヨイ！",
+    "en": "So Strong!"
+  },
+  {
+    "offset": "0x026BE1",
+    "max_bytes": 24,
+    "jp": "レジェンド・オブ・ドリル",
+    "en": "Drill Legend"
+  },
+  {
+    "offset": "0x026BFA",
+    "max_bytes": 22,
+    "jp": "ニンゲンに　かてるか？",
+    "en": "Human Test"
+  },
+  {
+    "offset": "0x026C11",
+    "max_bytes": 20,
+    "jp": "わたくし　めがみです",
+    "en": "Goddess"
+  },
+  {
+    "offset": "0x026C26",
+    "max_bytes": 16,
+    "jp": "われは　めがみぞ",
+    "en": "Divine"
+  },
+  {
+    "offset": "0x026C37",
+    "max_bytes": 24,
+    "jp": "ヒッホーかかってこいホー",
+    "en": "Come On, Ho!"
+  },
+  {
+    "offset": "0x026C50",
+    "max_bytes": 16,
+    "jp": "ねむらせてやるぜ",
+    "en": "Sleep!"
+  },
+  {
+    "offset": "0x026C61",
+    "max_bytes": 20,
+    "jp": "ゴートゥーヘルだホー",
+    "en": "To Hell Ho"
+  },
+  {
+    "offset": "0x026C76",
+    "max_bytes": 18,
+    "jp": "こおらせてやるホー",
+    "en": "Freeze Ho"
+  },
+  {
+    "offset": "0x026C89",
+    "max_bytes": 24,
+    "jp": "フロストより　つよいホー",
+    "en": "Beat Frost"
+  },
+  {
+    "offset": "0x026CA2",
+    "max_bytes": 18,
+    "jp": "かかってくるのニャ",
+    "en": "Duel Meow"
+  },
+  {
+    "offset": "0x026CB5",
+    "max_bytes": 24,
+    "jp": "じつりょくみせてもらおう",
+    "en": "Show Me!"
+  },
+  {
+    "offset": "0x026CCE",
+    "max_bytes": 20,
+    "jp": "あたいは　めがみだぞ",
+    "en": "Goddess!"
+  },
+  {
+    "offset": "0x026CE3",
+    "max_bytes": 16,
+    "jp": "シェフのおすすめ",
+    "en": "Top Dish"
+  },
+  {
+    "offset": "0x026CF4",
+    "max_bytes": 22,
+    "jp": "またのなを　そんごくう",
+    "en": "Son Goku"
+  },
+  {
+    "offset": "0x026D0B",
+    "max_bytes": 18,
+    "jp": "グワッグワッグワ！",
+    "en": "Quack!"
+  },
+  {
+    "offset": "0x026D1E",
+    "max_bytes": 24,
+    "jp": "しのきょうふを　あじわえ",
+    "en": "Fear Death"
+  },
+  {
+    "offset": "0x026D37",
+    "max_bytes": 22,
+    "jp": "オレは　かぜのまおうだ",
+    "en": "Wind King"
+  },
+  {
+    "offset": "0x026D4E",
+    "max_bytes": 14,
+    "jp": "みかづきパワー",
+    "en": "Moonbow"
+  },
+  {
+    "offset": "0x026D5D",
+    "max_bytes": 12,
+    "jp": "バーサーク！",
+    "en": "Rage!"
+  },
+  {
+    "offset": "0x026D6A",
+    "max_bytes": 24,
+    "jp": "ランタンより　つよいホー",
+    "en": "Hotter Ho!"
+  },
+  {
+    "offset": "0x026D83",
+    "max_bytes": 20,
+    "jp": "ウィル・オ・ウィスプ",
+    "en": "Will Wisp"
+  },
+  {
+    "offset": "0x026D98",
+    "max_bytes": 24,
+    "jp": "オイラは　まおうなんだホ",
+    "en": "Demon King"
+  },
+  {
+    "offset": "0x026DB1",
+    "max_bytes": 22,
+    "jp": "ほへ～バトルなのね～ん",
+    "en": "A Duel?"
+  },
+  {
+    "offset": "0x026DC8",
+    "max_bytes": 24,
+    "jp": "てかげん　し・て・ちょ仝",
+    "en": "Go Easy!"
+  },
+  {
+    "offset": "0x026DE1",
+    "max_bytes": 14,
+    "jp": "しんりのはかり",
+    "en": "Justice"
+  },
+  {
+    "offset": "0x026DF0",
+    "max_bytes": 18,
+    "jp": "パズス　スペシャル",
+    "en": "Pazuzu"
+  },
+  {
+    "offset": "0x026E03",
+    "max_bytes": 16,
+    "jp": "もっとジバクくん",
+    "en": "Big Boom"
+  },
+  {
+    "offset": "0x026E14",
+    "max_bytes": 24,
+    "jp": "わたしだって　サマナーよ",
+    "en": "Summoner Too"
+  },
+  {
+    "offset": "0x026E2D",
+    "max_bytes": 6,
+    "jp": "かり２",
+    "en": "T2"
+  },
+  {
+    "offset": "0x026E34",
+    "max_bytes": 6,
+    "jp": "かり３",
+    "en": "T3"
+  },
+  {
+    "offset": "0x026E3B",
+    "max_bytes": 24,
+    "jp": "ミドリちゃん　スペシャル",
+    "en": "Midori Mix"
+  },
+  {
+    "offset": "0x026E54",
+    "max_bytes": 22,
+    "jp": "てかげんは　しないでね",
+    "en": "Go All Out"
+  },
+  {
+    "offset": "0x026E6B",
+    "max_bytes": 20,
+    "jp": "プリペアーＳＰだよん",
+    "en": "Prepare SP"
+  },
+  {
+    "offset": "0x026E80",
+    "max_bytes": 22,
+    "jp": "すんごいナカマだすよぉ",
+    "en": "Mega Allies"
+  },
+  {
+    "offset": "0x026E97",
+    "max_bytes": 14,
+    "jp": "ＭＳＸ－ＤＯＳ",
+    "en": "MSX-DOS"
+  },
+  {
+    "offset": "0x026EA6",
+    "max_bytes": 24,
+    "jp": "かれいなるヤングでんせつ",
+    "en": "Young Legend"
+  },
+  {
+    "offset": "0x026EBF",
+    "max_bytes": 16,
+    "jp": "やまふだ　つぶし",
+    "en": "Deck Out"
+  },
+  {
+    "offset": "0x026ED0",
+    "max_bytes": 24,
+    "jp": "くれいしヒクゾー　おうぎ",
+    "en": "Hikuzo Ace"
+  },
+  {
+    "offset": "0x026EE9",
+    "max_bytes": 22,
+    "jp": "まけないナカマだすよぉ",
+    "en": "No KO"
+  },
+  {
+    "offset": "0x026F00",
+    "max_bytes": 16,
+    "jp": "ジャッカルヘッド",
+    "en": "Jackal"
+  },
+  {
+    "offset": "0x026F11",
+    "max_bytes": 22,
+    "jp": "わが　ちからうけてみよ",
+    "en": "Feel Power"
+  },
+  {
+    "offset": "0x026F28",
+    "max_bytes": 12,
+    "jp": "Ｘ６８０３０",
+    "en": "X68030"
+  },
+  {
+    "offset": "0x026F35",
+    "max_bytes": 22,
+    "jp": "ギャルが　おおいのニャ",
+    "en": "Cat Ladies"
+  },
+  {
+    "offset": "0x026F4C",
+    "max_bytes": 20,
+    "jp": "ジバクくん＆かいふく",
+    "en": "Bomb Heal"
+  },
+  {
+    "offset": "0x026F61",
+    "max_bytes": 24,
+    "jp": "バトル　おしえてあげるよ",
+    "en": "Battle Class"
+  },
+  {
+    "offset": "0x026F7A",
+    "max_bytes": 24,
+    "jp": "うひょひょ～やってやるね",
+    "en": "Let's Go!"
+  },
+  {
+    "offset": "0x026F93",
+    "max_bytes": 16,
+    "jp": "もっと　とべ～仝",
+    "en": "Sky Ace"
+  },
+  {
+    "offset": "0x026FA4",
+    "max_bytes": 16,
+    "jp": "シェフのきまぐれ",
+    "en": "Chef Mix"
+  },
+  {
+    "offset": "0x026FB5",
+    "max_bytes": 10,
+    "jp": "ＩＴＲＯＮ",
+    "en": "ITRON"
+  },
+  {
+    "offset": "0x026FC0",
+    "max_bytes": 22,
+    "jp": "アキちゃんの　ラブリー",
+    "en": "Aki's Love"
+  },
+  {
+    "offset": "0x026FD7",
+    "max_bytes": 24,
+    "jp": "バトルが　はやくおわるぞ",
+    "en": "Quick Finish"
+  },
+  {
+    "offset": "0x026FF0",
+    "max_bytes": 24,
+    "jp": "おたがい　がんばろーね仝",
+    "en": "Do Our Best!"
+  },
+  {
+    "offset": "0x027009",
+    "max_bytes": 26,
+    "jp": "うんだけで　かってみよっと",
+    "en": "Pure Luck"
+  },
+  {
+    "offset": "0x027024",
+    "max_bytes": 18,
+    "jp": "ＬＮの　りろんてき",
+    "en": "LN Theory"
+  },
+  {
+    "offset": "0x027037",
+    "max_bytes": 18,
+    "jp": "ＮＣの　りろんてき",
+    "en": "NC Theory"
+  },
+  {
+    "offset": "0x02704A",
+    "max_bytes": 8,
+    "jp": "ＫＣ８０",
+    "en": "KC80"
+  },
+  {
+    "offset": "0x027053",
+    "max_bytes": 18,
+    "jp": "キミには　まけない",
+    "en": "Beat You"
+  },
+  {
+    "offset": "0x027066",
+    "max_bytes": 20,
+    "jp": "ことしも　さむいホー",
+    "en": "Cold Year"
+  },
+  {
+    "offset": "0x02707B",
+    "max_bytes": 22,
+    "jp": "らいねんも　さむいホー",
+    "en": "Colder Yet"
+  },
+  {
+    "offset": "0x027092",
+    "max_bytes": 20,
+    "jp": "カードは　もたせない",
+    "en": "No Cards"
+  },
+  {
+    "offset": "0x0270A7",
+    "max_bytes": 16,
+    "jp": "ふゆはさむいホー",
+    "en": "Winter!"
+  },
+  {
+    "offset": "0x0270B8",
+    "max_bytes": 8,
+    "jp": "Ｚ３８０",
+    "en": "Z380"
+  },
+  {
+    "offset": "0x0270C1",
+    "max_bytes": 8,
+    "jp": "ほええ～",
+    "en": "Huh?"
+  },
+  {
+    "offset": "0x0270CA",
+    "max_bytes": 12,
+    "jp": "Ｘ６８０４０",
+    "en": "X68040"
+  },
+  {
+    "offset": "0x0270D7",
+    "max_bytes": 24,
+    "jp": "へや　かえしてほしいな～",
+    "en": "Room Please"
+  },
+  {
+    "offset": "0x0270F0",
+    "max_bytes": 16,
+    "jp": "いざ　まいらん！",
+    "en": "Onward!"
+  },
+  {
+    "offset": "0x027101",
+    "max_bytes": 20,
+    "jp": "（＞～＜）マケナーイ",
+    "en": "I Refuse"
+  },
+  {
+    "offset": "0x027116",
+    "max_bytes": 24,
+    "jp": "うひょひょ～かってやるね",
+    "en": "I'll Win!"
+  },
+  {
+    "offset": "0x02712F",
+    "max_bytes": 24,
+    "jp": "おねえさんは　つよいのよ",
+    "en": "Big Sister"
+  },
+  {
+    "offset": "0x027148",
+    "max_bytes": 18,
+    "jp": "ブロックしてみな！",
+    "en": "Block Me!"
+  },
+  {
+    "offset": "0x02715B",
+    "max_bytes": 22,
+    "jp": "オレサマの　さいきょう",
+    "en": "My Best"
+  },
+  {
+    "offset": "0x027172",
+    "max_bytes": 24,
+    "jp": "うほほほ　かかってこいよ",
+    "en": "Bring It!"
+  },
+  {
+    "offset": "0x02718B",
+    "max_bytes": 22,
+    "jp": "たいくつ　させないでよ",
+    "en": "Thrill Me"
+  },
+  {
+    "offset": "0x0271A2",
+    "max_bytes": 16,
+    "jp": "かてるのかしらね",
+    "en": "Can You?"
+  },
+  {
+    "offset": "0x0271B3",
+    "max_bytes": 18,
+    "jp": "オレは　つよいって",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0271C6",
+    "max_bytes": 22,
+    "jp": "ガッタイナカマなのよ仝",
+    "en": "Fusion Pal"
+  },
+  {
+    "offset": "0x0271DD",
+    "max_bytes": 24,
+    "jp": "オレサマは　まけないぃぃ",
+    "en": "Never Lose!"
+  },
+  {
+    "offset": "0x0271F6",
+    "max_bytes": 14,
+    "jp": "かかってこいよ",
+    "en": "Come On"
+  },
+  {
+    "offset": "0x027205",
+    "max_bytes": 18,
+    "jp": "おあいていたします",
+    "en": "My Turn"
+  },
+  {
+    "offset": "0x027218",
+    "max_bytes": 10,
+    "jp": "サクラサク",
+    "en": "Bloom"
+  },
+  {
+    "offset": "0x027223",
+    "max_bytes": 22,
+    "jp": "ベルセルク　スペシャル",
+    "en": "Berserk"
+  },
+  {
+    "offset": "0x02723A",
+    "max_bytes": 24,
+    "jp": "３ターン　いないに・・・",
+    "en": "Three Turns"
+  },
+  {
+    "offset": "0x027253",
+    "max_bytes": 24,
+    "jp": "（「＿「）アツクナルナヨ",
+    "en": "Stay Cool"
+  },
+  {
+    "offset": "0x02726C",
+    "max_bytes": 18,
+    "jp": "いちか　ばちかだ！",
+    "en": "All In!"
+  },
+  {
+    "offset": "0x02727F",
+    "max_bytes": 24,
+    "jp": "あたいと　しょうぶだぞぉ",
+    "en": "Duel Me!"
+  },
+  {
+    "offset": "0x027298",
+    "max_bytes": 20,
+    "jp": "きゅうきょくのレシピ",
+    "en": "Best Dish"
+  },
+  {
+    "offset": "0x0272AD",
+    "max_bytes": 12,
+    "jp": "Ｘ６８０５０",
+    "en": "X68050"
+  },
+  {
+    "offset": "0x0272BA",
+    "max_bytes": 24,
+    "jp": "われは　たたかいのめがみ",
+    "en": "War Goddess"
+  },
+  {
+    "offset": "0x0272D3",
+    "max_bytes": 12,
+    "jp": "まけないぜー",
+    "en": "I Win!"
+  },
+  {
+    "offset": "0x0272E0",
+    "max_bytes": 16,
+    "jp": "かかってきなさい",
+    "en": "Come On!"
+  },
+  {
+    "offset": "0x0272F1",
+    "max_bytes": 16,
+    "jp": "クロサワのドロー",
+    "en": "KuroDraw"
+  },
+  {
+    "offset": "0x027302",
+    "max_bytes": 24,
+    "jp": "アキちゃん　スペシャル仝",
+    "en": "Aki Special"
+  },
+  {
+    "offset": "0x02731B",
+    "max_bytes": 20,
+    "jp": "サムライ　フジヤマー",
+    "en": "Mt Fuji"
+  },
+  {
+    "offset": "0x027330",
+    "max_bytes": 24,
+    "jp": "あいてに　なってあげるわ",
+    "en": "I'll Duel!"
+  },
+  {
+    "offset": "0x027349",
+    "max_bytes": 18,
+    "jp": "ワシにかてるかのう",
+    "en": "Beat Me?"
+  },
+  {
+    "offset": "0x02735C",
+    "max_bytes": 18,
+    "jp": "ヘケト　スペシャル",
+    "en": "Heqet"
+  },
+  {
+    "offset": "0x02736F",
+    "max_bytes": 22,
+    "jp": "ヤタガラス　スペシャル",
+    "en": "Yatagarasu"
+  },
+  {
+    "offset": "0x027386",
+    "max_bytes": 22,
+    "jp": "ザントマン　スペシャル",
+    "en": "Sandman"
+  },
+  {
+    "offset": "0x02739D",
+    "max_bytes": 12,
+    "jp": "びんぼうＤＮ",
+    "en": "PoorDN"
+  },
+  {
+    "offset": "0x0273AA",
+    "max_bytes": 22,
+    "jp": "アーマーン　スペシャル",
+    "en": "Ammit"
+  },
+  {
+    "offset": "0x0273C1",
+    "max_bytes": 12,
+    "jp": "Ｘ６８０６０",
+    "en": "X68060"
+  },
+  {
+    "offset": "0x0273CE",
+    "max_bytes": 20,
+    "jp": "マイケル　スペシャル",
+    "en": "Michael"
+  },
+  {
+    "offset": "0x0273E3",
+    "max_bytes": 24,
+    "jp": "ネコマタ　スペシャルにゃ",
+    "en": "Nekomata"
+  },
+  {
+    "offset": "0x0273FC",
+    "max_bytes": 12,
+    "jp": "リッチメ～ン",
+    "en": "Wealth"
+  },
+  {
+    "offset": "0x027409",
+    "max_bytes": 24,
+    "jp": "オイラは　ようせいだホー",
+    "en": "Fairy, Ho!"
+  },
+  {
+    "offset": "0x027422",
+    "max_bytes": 24,
+    "jp": "ＭＡＧなしでかってやるぜ",
+    "en": "No MAG Win"
+  },
+  {
+    "offset": "0x02743B",
+    "max_bytes": 18,
+    "jp": "ひこうで　しょうぶ",
+    "en": "Air Duel"
+  },
+  {
+    "offset": "0x02744E",
+    "max_bytes": 24,
+    "jp": "プリペアーＳＰ　パート２",
+    "en": "Prepare SP 2"
+  },
+  {
+    "offset": "0x027467",
+    "max_bytes": 20,
+    "jp": "だんなは　シヴァです",
+    "en": "Mrs. Shiva"
+  },
+  {
+    "offset": "0x02747C",
+    "max_bytes": 22,
+    "jp": "ムスコは　ゾウのあたま",
+    "en": "Ganesha"
+  },
+  {
+    "offset": "0x027493",
+    "max_bytes": 20,
+    "jp": "がんばっちゃうぞぉ仝",
+    "en": "My Best!"
+  },
+  {
+    "offset": "0x0274A8",
+    "max_bytes": 20,
+    "jp": "ぶちのめしてあげるわ",
+    "en": "Crush You!"
+  },
+  {
+    "offset": "0x0274BD",
+    "max_bytes": 18,
+    "jp": "いざ　じんじょうに",
+    "en": "Fair Duel"
+  },
+  {
+    "offset": "0x0274D0",
+    "max_bytes": 22,
+    "jp": "オーディンさまの　ため",
+    "en": "For Odin"
+  },
+  {
+    "offset": "0x0274E7",
+    "max_bytes": 8,
+    "jp": "１００％",
+    "en": "100%"
+  },
+  {
+    "offset": "0x0274F0",
+    "max_bytes": 20,
+    "jp": "まだまだ　あおいのう",
+    "en": "Too Green"
+  },
+  {
+    "offset": "0x027505",
+    "max_bytes": 22,
+    "jp": "わかいものには　まけん",
+    "en": "Old Guard"
+  },
+  {
+    "offset": "0x02751C",
+    "max_bytes": 22,
+    "jp": "あくまのいえ　ですな～",
+    "en": "Demon House"
+  },
+  {
+    "offset": "0x027533",
+    "max_bytes": 18,
+    "jp": "クロサワのかいふく",
+    "en": "Kuro Heal"
+  },
+  {
+    "offset": "0x027546",
+    "max_bytes": 24,
+    "jp": "すばらしきヤングでんせつ",
+    "en": "Youth Legend"
+  },
+  {
+    "offset": "0x02755F",
+    "max_bytes": 22,
+    "jp": "（＾∧＾）カテルカノウ",
+    "en": "Can I Win?"
+  },
+  {
+    "offset": "0x027576",
+    "max_bytes": 24,
+    "jp": "（・。・）ショウブスル？",
+    "en": "Want a Duel?"
+  },
+  {
+    "offset": "0x02758F",
+    "max_bytes": 14,
+    "jp": "まけないだぞぇ",
+    "en": "No Loss"
+  },
+  {
+    "offset": "0x02759E",
+    "max_bytes": 24,
+    "jp": "オレは　せかいいちぃぃぃ",
+    "en": "World Champ"
+  },
+  {
+    "offset": "0x0275B7",
+    "max_bytes": 6,
+    "jp": "ふつう",
+    "en": "Std"
+  },
+  {
+    "offset": "0x0275BE",
+    "max_bytes": 16,
+    "jp": "ククククク・・・",
+    "en": "Heh heh"
+  },
+  {
+    "offset": "0x0275CF",
+    "max_bytes": 18,
+    "jp": "クククククク・・・",
+    "en": "Heh heh!"
+  },
+  {
+    "offset": "0x0275E2",
+    "max_bytes": 20,
+    "jp": "ククククククク・・・",
+    "en": "Heh heh..."
+  },
+  {
+    "offset": "0x0275F7",
+    "max_bytes": 6,
+    "jp": "ふつう",
+    "en": "Std"
+  },
+  {
+    "offset": "0x0275FE",
+    "max_bytes": 6,
+    "jp": "クイズ",
+    "en": "Q&A"
+  },
+  {
+    "offset": "0x027605",
+    "max_bytes": 24,
+    "jp": "ガッタイナカマもらったよ",
+    "en": "New Fusion"
+  }
+]

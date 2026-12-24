@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.3.0
+
+- Restored 220 previously skipped script entries and translated 165 more deck names.
+- Revised Dorao's tournament, the four Mitama rewards, the academy barrier, Taizo's rescue and postgame Highlander rules and tips. Standardized Dorao's name in dialogue and portrait labels.
+- Translated LINK and the save overwrite warning. The default choice remains NO.
+- Apply this IPS directly to the clean Japanese ROM (CRC32 85264877). The IPS round trip and both GBC checksums passed. Patched CRC32 is 2C94E98A.
+
+**Testing and limits**
+
+The Gambatte replay reached the MAG lesson. RetroArch captures below show the title and overwrite prompt using copied save data. No save deletion was confirmed.
+
+![Title menu](screenshots/v0.3.0/title.png) ![Save warning](screenshots/v0.3.0/erase.png)
+
+These three RetroArch previews show later script lines in a temporary classroom test scene. The speaker and location belong to the test scene. The IPS retains the original scene order.
+
+![Rift dialogue preview](screenshots/v0.3.0/rift-preview.png) ![Highlander deck preview](screenshots/v0.3.0/deck-preview.png) ![Win condition preview](screenshots/v0.3.0/win-preview.png)
+
+This is a partial translation through postgame. Both available saves were in the tutorials. Later progression, dialogue branches and link battles remain untested. The two latest walkthrough PDFs both cover Chapter 3, leaving Chapter 4 without a dedicated guide. Some graphics and labels still contain Japanese. Back up your save. The supplied Extras/Bugs guide warns of a possible freeze when speaking to Dorao in Stage 3. This report remains unverified.
+
 ## v0.2.0
 
 - Replaced the player name keyboard with English letters, numbers and punctuation. Choose AZ, LC or 12 to move a group to the first column.

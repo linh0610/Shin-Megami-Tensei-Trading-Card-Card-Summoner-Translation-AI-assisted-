@@ -9,19 +9,19 @@
     "offset": "0x0B7C8E",
     "max_bytes": 9,
     "jp": "どうして ですか?",
-    "en": "How come?"
+    "en": "Why stop?"
   },
   {
     "offset": "0x0B7C99",
     "max_bytes": 6,
     "jp": "もうすこしで",
-    "en": "Almost"
+    "en": "I was"
   },
   {
     "offset": "0x0B7CA1",
     "max_bytes": 12,
     "jp": "かてるところだったのに!",
-    "en": "had the win!"
+    "en": "so close!"
   },
   {
     "offset": "0x0B7CB3",
@@ -39,43 +39,43 @@
     "offset": "0x0B7CD3",
     "max_bytes": 3,
     "jp": "そうよ",
-    "en": "Yes"
+    "en": "We"
   },
   {
     "offset": "0x0B7CD8",
     "max_bytes": 10,
     "jp": "たいへんなんだから!",
-    "en": "it's bad!"
+    "en": "need help!"
   },
   {
     "offset": "0x0B7CE8",
     "max_bytes": 9,
     "jp": "せつめいは あとよ",
-    "en": "Ask later"
+    "en": "I'll tell"
   },
   {
     "offset": "0x0B7CF3",
     "max_bytes": 6,
     "jp": "ついてきて!",
-    "en": "C'mon!"
+    "en": "you!"
   },
   {
     "offset": "0x0B7D3A",
     "max_bytes": 4,
     "jp": "とにかく",
-    "en": "Just"
+    "en": "Come"
   },
   {
     "offset": "0x0B7D40",
     "max_bytes": 7,
     "jp": "いってみよう!",
-    "en": "go see!"
+    "en": "and see"
   },
   {
     "offset": "0x0B7DF4",
     "max_bytes": 9,
     "jp": "みえないけっかいが",
-    "en": "Invisible"
+    "en": "A hidden"
   },
   {
     "offset": "0x0B7DFF",
@@ -87,13 +87,13 @@
     "offset": "0x0B7E09",
     "max_bytes": 4,
     "jp": "そこから",
-    "en": "No"
+    "en": "cuts"
   },
   {
     "offset": "0x0B7E0F",
     "max_bytes": 10,
     "jp": "さきには いけないな",
-    "en": "way past."
+    "en": "us off."
   },
   {
     "offset": "0x0B7F9B",

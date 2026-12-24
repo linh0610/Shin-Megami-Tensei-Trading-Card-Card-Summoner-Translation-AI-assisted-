@@ -75,19 +75,19 @@
     "offset": "0x0D9AF1",
     "max_bytes": 7,
     "jp": "おもいしるホ[F0]",
-    "en": "Pay,ho!"
+    "en": "hee-ho!"
   },
   {
     "offset": "0x0D9C96",
     "max_bytes": 8,
     "jp": "まけるとは[F0]!!",
-    "en": "I lost?!"
+    "en": "to you?"
   },
   {
     "offset": "0x0D9CA0",
     "max_bytes": 9,
     "jp": "むっかつくホ[F0]!!",
-    "en": "So mad,ho"
+    "en": "No fair!"
   },
   {
     "offset": "0x0D9CBD",
@@ -99,7 +99,7 @@
     "offset": "0x0D9CE6",
     "max_bytes": 11,
     "jp": "よ[F0]し・・・・・・っ!",
-    "en": "A-alright!!"
+    "en": "All right!"
   },
   {
     "offset": "0x0D9E62",
@@ -117,7 +117,7 @@
     "offset": "0x0DA2D0",
     "max_bytes": 12,
     "jp": "すぐに つくりなおすホ[F0]",
-    "en": "Rebuild, ho!"
+    "en": "rebuild it!"
   },
   {
     "offset": "0x0DA4D0",

@@ -435,7 +435,7 @@
     "offset": "0x0B562A",
     "max_bytes": 7,
     "jp": "ドラオマッチの",
-    "en": "Draoh"
+    "en": "Dorao"
   },
   {
     "offset": "0x0B5633",
@@ -543,7 +543,7 @@
     "offset": "0x0B5779",
     "max_bytes": 10,
     "jp": "もう ドラオさんには",
-    "en": "Tell Draoh"
+    "en": "Told Dorao"
   },
   {
     "offset": "0x0B5785",
@@ -579,25 +579,25 @@
     "offset": "0x0B57CA",
     "max_bytes": 7,
     "jp": "クロサワコーチ",
-    "en": "Kurosw,"
+    "en": "Kuro or"
   },
   {
     "offset": "0x0B57D4",
     "max_bytes": 9,
     "jp": "サカモトコーチ に",
-    "en": "or Sakamt"
+    "en": "Sakamoto."
   },
   {
     "offset": "0x0B57DF",
     "max_bytes": 10,
     "jp": "はなしを してみると",
-    "en": "about"
+    "en": "They can"
   },
   {
     "offset": "0x0B57EB",
     "max_bytes": 9,
     "jp": "いいとおもいますよ",
-    "en": "those!"
+    "en": "help!"
   },
   {
     "offset": "0x0B57FC",

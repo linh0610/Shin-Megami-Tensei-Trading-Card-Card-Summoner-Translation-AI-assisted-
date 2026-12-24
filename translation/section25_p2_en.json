@@ -693,43 +693,43 @@
     "offset": "0x0E4B59",
     "max_bytes": 11,
     "jp": " ハイランダーのルール",
-    "en": " HL Rules"
+    "en": " Rules"
   },
   {
     "offset": "0x0E4B66",
     "max_bytes": 10,
     "jp": " ハイランダーのコツ",
-    "en": " HL Tips"
+    "en": " Tips"
   },
   {
     "offset": "0x0E4B81",
     "max_bytes": 7,
     "jp": "ハイランダーは",
-    "en": "HL is a"
+    "en": "Use an"
   },
   {
     "offset": "0x0E4B8A",
     "max_bytes": 11,
     "jp": "8まいの カードだけを",
-    "en": "battle with"
+    "en": "eight-card"
   },
   {
     "offset": "0x0E4B97",
     "max_bytes": 13,
     "jp": "つかった カードバトルです",
-    "en": "only 8 cards."
+    "en": "deck."
   },
   {
     "offset": "0x0E4BB0",
     "max_bytes": 9,
     "jp": "やまふだが0まいに",
-    "en": "Deck at 0"
+    "en": "An empty"
   },
   {
     "offset": "0x0E4BBB",
     "max_bytes": 11,
     "jp": "なっても ひきわけには",
-    "en": "is not a"
+    "en": "deck is no"
   },
   {
     "offset": "0x0E4BC8",
@@ -741,31 +741,31 @@
     "offset": "0x0E4BD0",
     "max_bytes": 8,
     "jp": "16ターンまでに",
-    "en": "By T16,"
+    "en": "Win by"
   },
   {
     "offset": "0x0E4BDA",
     "max_bytes": 12,
     "jp": "あいてのHPを0にするか",
-    "en": "KO foe, or"
+    "en": "KO or lead"
   },
   {
     "offset": "0x0E4BE8",
     "max_bytes": 9,
     "jp": "HPが おおければ",
-    "en": "win with"
+    "en": "on HP at"
   },
   {
     "offset": "0x0E4BF3",
     "max_bytes": 8,
     "jp": "かちと なります",
-    "en": "more HP!"
+    "en": "turn 16."
   },
   {
     "offset": "0x0E4BFE",
     "max_bytes": 10,
     "jp": "カードアカデミーでの",
-    "en": "Card Acad."
+    "en": "In school"
   },
   {
     "offset": "0x0E4C0A",
@@ -777,7 +777,7 @@
     "offset": "0x0E4C17",
     "max_bytes": 11,
     "jp": "きんしカードがあります",
-    "en": "has bans:"
+    "en": "duels, no"
   },
   {
     "offset": "0x0E4C25",
@@ -795,25 +795,25 @@
     "offset": "0x0E4C3C",
     "max_bytes": 11,
     "jp": "<D3>ヤクシャのかめん<D4>は",
-    "en": "& YakshaMk"
+    "en": "or YakshaMk"
   },
   {
     "offset": "0x0E4C49",
     "max_bytes": 8,
     "jp": "きんしカードです",
-    "en": "banned."
+    "en": "allowed."
   },
   {
     "offset": "0x0E4C54",
     "max_bytes": 5,
     "jp": "つかったら",
-    "en": "Using"
+    "en": "That"
   },
   {
     "offset": "0x0E4C5B",
     "max_bytes": 11,
     "jp": "バトルは ちゅうしです",
-    "en": "halts duel."
+    "en": "ends play!"
   },
   {
     "offset": "0x0E4C69",
@@ -825,13 +825,13 @@
     "offset": "0x0E4C70",
     "max_bytes": 10,
     "jp": "<D3>つうしんたいせん<D4>",
-    "en": "Duels with"
+    "en": "battles"
   },
   {
     "offset": "0x0E4C7C",
     "max_bytes": 13,
     "jp": "するときは きんしカードは",
-    "en": "friends allow"
+    "en": "allow them"
   },
   {
     "offset": "0x0E4C8B",
@@ -843,19 +843,19 @@
     "offset": "0x0E4C93",
     "max_bytes": 12,
     "jp": "<D3>つうしんたいせん<D4>する",
-    "en": "Decide with"
+    "en": "Ask your"
   },
   {
     "offset": "0x0E4CA1",
     "max_bytes": 5,
     "jp": "ともだちと",
-    "en": "Link"
+    "en": "link"
   },
   {
     "offset": "0x0E4CA8",
     "max_bytes": 7,
     "jp": "きめてください",
-    "en": "friend."
+    "en": "partner"
   },
   {
     "offset": "0x0E4CBD",
@@ -867,36 +867,36 @@
     "offset": "0x0E4CD5",
     "max_bytes": 9,
     "jp": "カードを たくさん",
-    "en": "use many"
+    "en": "cards at"
   },
   {
     "offset": "0x0E4CE0",
     "max_bytes": 7,
     "jp": "つかうことです",
-    "en": "cards!"
+    "en": "4 MAG."
   },
   {
     "offset": "0x0E4CEA",
     "max_bytes": 7,
     "jp": "ハイランダーで",
-    "en": "Check"
+    "en": "Pick"
   },
   {
     "offset": "0x0E4CF3",
     "max_bytes": 9,
     "jp": "つかいみちが ある",
-    "en": "for cards"
+    "en": "cards for"
   },
   {
     "offset": "0x0E4CFE",
     "max_bytes": 8,
     "jp": "カードが ないか",
-    "en": "useful"
+    "en": "short"
   },
   {
     "offset": "0x0E4D08",
     "max_bytes": 9,
     "jp": "しらべてみましょう",
-    "en": "in HL!"
+    "en": "duels!"
   }
 ]

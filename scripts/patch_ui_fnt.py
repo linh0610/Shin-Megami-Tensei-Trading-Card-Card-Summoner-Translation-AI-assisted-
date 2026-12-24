@@ -6,6 +6,7 @@ from extract_font import decode_2bpp_tile
 
 # Compact 5x7 uppercase bitmap font
 FONT_5X7: dict[str, list[str]] = {
+    "?": [".###.", "#...#", "....#", "...#.", "..#..", ".....", "..#.."],
     "A": [".###.", "#...#", "#...#", "#####", "#...#", "#...#", "#...#"],
     "B": ["####.", "#...#", "#...#", "####.", "#...#", "#...#", "####."],
     "C": [".####", "#....", "#....", "#....", "#....", "#....", ".####"],
@@ -201,6 +202,27 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
     draw_text(canvas, "YES", 43, 64, fg=2, outline=None, spacing=1)
     clear_rect(canvas, 16, 72, 32, 8, bg=0)
     draw_text(canvas, "NO", 26, 72, fg=2, outline=None, spacing=1)
+    # The original link and overwrite prompts share kana tiles. Give LINK
+    # four unused tiles, then reuse only the tiles belonging to the prompt.
+    screen = 0x6198D
+    layout = bytearray(decompress_ns(bytes(rom_bytes), screen))
+    layout[872:876] = bytes(range(0x7C, 0x80))
+    clear_rect(canvas, 96, 184, 32, 8, bg=0)
+    draw_text(canvas, "LINK", 100, 184, fg=3, outline=None, spacing=1)
+    tiles = iter([*range(0x8E, 0x90), *range(0x96, 0xA5)])
+    for row, col, size, label in ((19, 6, 5, "ERASE"), (20, 6, 7, "OLD SAVE"), (22, 1, 4, "SURE?")):
+        line = [[0] * (8 * size) for _ in range(8)]
+        draw_text(line, label, 0, 0, fg=2, outline=None, spacing=1)
+        start = row * 32 + col
+        layout[start:start+10] = bytes(10)
+        for index in range(size):
+            tile = next(tiles)
+            layout[start+index] = tile
+            x, y = tile % 16 * 8, tile // 16 * 8
+            for dy in range(8):
+                canvas[y+dy][x:x+8] = line[dy][index*8:index*8+8]
+
+    _commit_ns(rom_bytes, screen, "logo.scr", bytes(layout))
     _commit_ns(rom_bytes, hdr, "logo.fnt", canvas_to_bytes(canvas, len(raw) // 16))
     count += 1
 

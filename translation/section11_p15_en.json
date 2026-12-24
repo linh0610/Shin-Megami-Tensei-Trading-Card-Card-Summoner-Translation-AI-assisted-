@@ -861,31 +861,31 @@
     "offset": "0x0C894C",
     "max_bytes": 9,
     "jp": "ミタマカードのこと",
-    "en": "know"
+    "en": "heard of"
   },
   {
     "offset": "0x0C8957",
     "max_bytes": 11,
     "jp": "もう しっているかい?",
-    "en": "Mitama yet?"
+    "en": "Mitama?"
   },
   {
     "offset": "0x0C8965",
     "max_bytes": 8,
     "jp": "まだ しらない?",
-    "en": "Not yet?"
+    "en": "No?"
   },
   {
     "offset": "0x0C896F",
     "max_bytes": 8,
     "jp": "バトルアリーナに",
-    "en": "Visit"
+    "en": "Try the"
   },
   {
     "offset": "0x0C8979",
     "max_bytes": 7,
     "jp": "いって みなよ",
-    "en": "B.Arena"
+    "en": "arena."
   },
   {
     "offset": "0x0C898D",

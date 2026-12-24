@@ -3,31 +3,31 @@
     "offset": "0x0D47C9",
     "max_bytes": 11,
     "jp": "ここは バトルアリーナ",
-    "en": "BattleArena"
+    "en": "The arena"
   },
   {
     "offset": "0x0D47D6",
     "max_bytes": 9,
     "jp": "じつりょくの ある",
-    "en": "Only true"
+    "en": "is for"
   },
   {
     "offset": "0x0D47E1",
     "max_bytes": 8,
     "jp": "サマナー だけが",
-    "en": "Summonrs"
+    "en": "elite"
   },
   {
     "offset": "0x0D47EB",
     "max_bytes": 11,
     "jp": "バトルできーる ばしょ",
-    "en": "can battle."
+    "en": "Summoners."
   },
   {
     "offset": "0x0D47F9",
     "max_bytes": 6,
     "jp": "ドラオさまの",
-    "en": "Draoh"
+    "en": "Dorao"
   },
   {
     "offset": "0x0D4801",
@@ -39,7 +39,7 @@
     "offset": "0x0D4807",
     "max_bytes": 11,
     "jp": "かいそうちゅう デース",
-    "en": "to remodel!"
+    "en": "to fix it!"
   },
   {
     "offset": "0x0D4814",
@@ -51,31 +51,31 @@
     "offset": "0x0D4831",
     "max_bytes": 11,
     "jp": "そっちには いかないで",
-    "en": "Don't go in"
+    "en": "Stay out"
   },
   {
     "offset": "0x0D483E",
     "max_bytes": 5,
     "jp": "くださーい",
-    "en": "there"
+    "en": "until"
   },
   {
     "offset": "0x0D4846",
     "max_bytes": 11,
     "jp": "まだ バトルアリーナは",
-    "en": "The Arena"
+    "en": "the arena"
   },
   {
     "offset": "0x0D4853",
     "max_bytes": 6,
     "jp": "かんせいして",
-    "en": "is not"
+    "en": "opens"
   },
   {
     "offset": "0x0D485B",
     "max_bytes": 6,
     "jp": "なーいデース",
-    "en": "ready!"
+    "en": "again!"
   },
   {
     "offset": "0x0D4931",
@@ -87,49 +87,49 @@
     "offset": "0x0D4939",
     "max_bytes": 13,
     "jp": "アリーナも かんせいデース",
-    "en": "Arena's done!"
+    "en": "we reopen!"
   },
   {
     "offset": "0x0D4949",
     "max_bytes": 2,
     "jp": "でも",
-    "en": "Bt"
+    "en": "To"
   },
   {
     "offset": "0x0D494D",
     "max_bytes": 13,
     "jp": "アリーナで バトルするには",
-    "en": "to duel here,"
+    "en": "duel here,"
   },
   {
     "offset": "0x0D495C",
     "max_bytes": 8,
     "jp": "4にんのコーチの",
-    "en": "4 Coachs"
+    "en": "you need"
   },
   {
     "offset": "0x0D4966",
     "max_bytes": 12,
     "jp": "きょかが ひつようデース",
-    "en": "must OK you!"
+    "en": "4 approvals."
   },
   {
     "offset": "0x0D4975",
     "max_bytes": 8,
     "jp": "と ドラオさまが",
-    "en": "So Draoh"
+    "en": "Dorao's"
   },
   {
     "offset": "0x0D497F",
     "max_bytes": 6,
     "jp": "きめまーした",
-    "en": "ruled!"
+    "en": "orders"
   },
   {
     "offset": "0x0D4988",
     "max_bytes": 9,
     "jp": "4にんのコーチから",
-    "en": "4 Coaches"
+    "en": "Coaches"
   },
   {
     "offset": "0x0D4993",
@@ -147,31 +147,31 @@
     "offset": "0x0D49A8",
     "max_bytes": 11,
     "jp": "あつめ おわるころには",
-    "en": "When done,"
+    "en": "By then,"
   },
   {
     "offset": "0x0D49B5",
     "max_bytes": 8,
     "jp": "バトルアリーナの",
-    "en": "Arena's"
+    "en": "we may"
   },
   {
     "offset": "0x0D49BF",
     "max_bytes": 12,
     "jp": "かいそうも おわっている",
-    "en": "remodeling"
+    "en": "be open"
   },
   {
     "offset": "0x0D49CD",
     "max_bytes": 9,
     "jp": "かーもしれませーん",
-    "en": "may end."
+    "en": "again."
   },
   {
     "offset": "0x0D49D9",
     "max_bytes": 7,
     "jp": "ミタマカードを",
-    "en": "Collect"
+    "en": "Get"
   },
   {
     "offset": "0x0D49E2",
@@ -183,13 +183,13 @@
     "offset": "0x0D49E9",
     "max_bytes": 8,
     "jp": "こえを かーけて",
-    "en": "then see"
+    "en": "and come"
   },
   {
     "offset": "0x0D49F3",
     "max_bytes": 5,
     "jp": "くださーい",
-    "en": "me!"
+    "en": "back!"
   },
   {
     "offset": "0x0D49FB",
@@ -423,7 +423,7 @@
     "offset": "0x0D4F48",
     "max_bytes": 5,
     "jp": "ドラオさん",
-    "en": "Draoh"
+    "en": "Dorao"
   },
   {
     "offset": "0x0D4F57",
@@ -861,42 +861,42 @@
     "offset": "0x0D5567",
     "max_bytes": 7,
     "jp": " アカデミーに",
-    "en": " Arena"
+    "en": "The"
   },
   {
     "offset": "0x0D5570",
     "max_bytes": 9,
     "jp": " バトルアリーナが",
-    "en": " opens at"
+    "en": "arena is"
   },
   {
     "offset": "0x0D557B",
     "max_bytes": 9,
     "jp": " たんじょうする!",
-    "en": " Academy!"
+    "en": "opening!"
   },
   {
     "offset": "0x0D5587",
     "max_bytes": 8,
     "jp": " このアリーナは",
-    "en": " It is"
+    "en": "It's"
   },
   {
     "offset": "0x0D5591",
     "max_bytes": 11,
     "jp": " ドラオさんのしきんで",
-    "en": " funded by"
+    "en": "funded by"
   },
   {
     "offset": "0x0D559E",
     "max_bytes": 8,
     "jp": " つくられている",
-    "en": " Draoh."
+    "en": "Dorao."
   },
   {
     "offset": "0x0D55A9",
     "max_bytes": 10,
     "jp": " <D3>バトルアリーナは",
-    "en": " \"B.Arena"
+    "en": "Only the"
   }
 ]

@@ -3,13 +3,13 @@
     "offset": "0x0E8478",
     "max_bytes": 5,
     "jp": "かてたらの",
-    "en": "if u"
+    "en": "beat"
   },
   {
     "offset": "0x0E847F",
     "max_bytes": 5,
     "jp": "はなしです",
-    "en": "win!"
+    "en": "Yuki!"
   },
   {
     "offset": "0x0E8499",
@@ -27,7 +27,7 @@
     "offset": "0x0E84C8",
     "max_bytes": 5,
     "jp": "すごいなー",
-    "en": "Whoa!"
+    "en": "Wow!"
   },
   {
     "offset": "0x0E84CF",
@@ -45,31 +45,31 @@
     "offset": "0x0E84E4",
     "max_bytes": 7,
     "jp": "やくそくどおり",
-    "en": "As said"
+    "en": "Here's"
   },
   {
     "offset": "0x0E84ED",
     "max_bytes": 9,
     "jp": "アラミタマカードを",
-    "en": "AraMitama"
+    "en": "your Ara"
   },
   {
     "offset": "0x0E84F8",
     "max_bytes": 8,
     "jp": "あげるん ですな",
-    "en": "is yours"
+    "en": "Mitama!"
   },
   {
     "offset": "0x0E850A",
     "max_bytes": 10,
     "jp": "(アラミタマカードを",
-    "en": "(AraMitama"
+    "en": "(Got Ara"
   },
   {
     "offset": "0x0E8516",
     "max_bytes": 8,
     "jp": " てにいれた!)",
-    "en": " got!)"
+    "en": "Mitama!)"
   },
   {
     "offset": "0x0E8556",
@@ -129,7 +129,7 @@
     "offset": "0x0E85EB",
     "max_bytes": 12,
     "jp": "ユキヒコくんの デッキは",
-    "en": "Yuki's deck"
+    "en": "Yukihiko"
   },
   {
     "offset": "0x0E85F9",
@@ -141,25 +141,25 @@
     "offset": "0x0E8604",
     "max_bytes": 7,
     "jp": "すてられるから",
-    "en": "a lot,"
+    "en": "a lot."
   },
   {
     "offset": "0x0E860E",
     "max_bytes": 5,
     "jp": "できるだけ",
-    "en": "so"
+    "en": "Try"
   },
   {
     "offset": "0x0E8615",
     "max_bytes": 10,
     "jp": "はやく けっちゃくを",
-    "en": "use a deck"
+    "en": "to win the"
   },
   {
     "offset": "0x0E8621",
     "max_bytes": 7,
     "jp": "つけるデッキで",
-    "en": "to win"
+    "en": "duel"
   },
   {
     "offset": "0x0E862A",

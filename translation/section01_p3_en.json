@@ -657,49 +657,49 @@
     "offset": "0x0B8F18",
     "max_bytes": 8,
     "jp": "サマナーのかちは",
-    "en": "Summoner"
+    "en": "A good"
   },
   {
     "offset": "0x0B8F22",
     "max_bytes": 11,
     "jp": "はいぼくを どのように",
-    "en": "worth is"
+    "en": "Summoner"
   },
   {
     "offset": "0x0B8F2F",
     "max_bytes": 10,
     "jp": "しょうりに かえるか",
-    "en": "turning a"
+    "en": "can rally"
   },
   {
     "offset": "0x0B8F3B",
     "max_bytes": 12,
     "jp": "そのすがたに あるものだ",
-    "en": "loss to win."
+    "en": "and win!"
   },
   {
     "offset": "0x0B8F4D",
     "max_bytes": 4,
     "jp": "ところで",
-    "en": "Say,"
+    "en": "Win"
   },
   {
     "offset": "0x0B8F53",
     "max_bytes": 7,
     "jp": "サマナーたちと",
-    "en": "beat a"
+    "en": "a duel"
   },
   {
     "offset": "0x0B8F5C",
     "max_bytes": 13,
     "jp": "たたかってかつと カードが",
-    "en": "Summoner to"
+    "en": "to earn"
   },
   {
     "offset": "0x0B8F6B",
     "max_bytes": 9,
     "jp": "もらえることがある",
-    "en": "win cards"
+    "en": "cards."
   },
   {
     "offset": "0x0B8F77",
@@ -711,12 +711,12 @@
     "offset": "0x0B8F83",
     "max_bytes": 9,
     "jp": "もらえないカードも",
-    "en": "only they"
+    "en": "are only"
   },
   {
     "offset": "0x0B8F8E",
     "max_bytes": 9,
     "jp": "あるらしい・・・・",
-    "en": "can give."
+    "en": "prizes!"
   }
 ]

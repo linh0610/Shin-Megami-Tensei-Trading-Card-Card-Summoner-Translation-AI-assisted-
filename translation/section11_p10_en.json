@@ -777,13 +777,13 @@
     "offset": "0x0C4B8C",
     "max_bytes": 8,
     "jp": "そうそう 2Fに",
-    "en": "Oh, 2F"
+    "en": "Visit"
   },
   {
     "offset": "0x0C4B96",
     "max_bytes": 10,
     "jp": "コンピュータルームが",
-    "en": "has a PC"
+    "en": "the PC"
   },
   {
     "offset": "0x0C4BA2",
@@ -795,13 +795,13 @@
     "offset": "0x0C4BA9",
     "max_bytes": 11,
     "jp": "へんな コンピュータが",
-    "en": "There's an"
+    "en": "on 2F. Try"
   },
   {
     "offset": "0x0C4BB6",
     "max_bytes": 11,
     "jp": "あるから いってみろよ",
-    "en": "odd PC, go!"
+    "en": "the odd PC!"
   },
   {
     "offset": "0x0C4BC3",
@@ -819,31 +819,31 @@
     "offset": "0x0C4D09",
     "max_bytes": 4,
     "jp": "<PLAYER>くんも",
-    "en": "<PLAYER> in"
+    "en": "In"
   },
   {
     "offset": "0x0C4D0F",
     "max_bytes": 7,
     "jp": "ドラオマッチに",
-    "en": "Draoh"
+    "en": "Dorao's"
   },
   {
     "offset": "0x0C4D18",
     "max_bytes": 12,
     "jp": "エントリーしてるデフか?",
-    "en": "Match too?"
+    "en": "match too?"
   },
   {
     "offset": "0x0C4D27",
     "max_bytes": 6,
     "jp": "かたならしに",
-    "en": "Warmup"
+    "en": "Want a"
   },
   {
     "offset": "0x0C4D2F",
     "max_bytes": 11,
     "jp": "バトルしても いいデフ",
-    "en": "battle, ok?"
+    "en": "warmup?"
   },
   {
     "offset": "0x0C4D50",
@@ -855,37 +855,37 @@
     "offset": "0x0C4D56",
     "max_bytes": 6,
     "jp": "ドラオマッチ",
-    "en": "Draoh"
+    "en": "you"
   },
   {
     "offset": "0x0C4D5E",
     "max_bytes": 4,
     "jp": "1せんめ",
-    "en": "Rd 1"
+    "en": "lost"
   },
   {
     "offset": "0x0C4D64",
     "max_bytes": 9,
     "jp": "まけちゃったデフか",
-    "en": "lost too?"
+    "en": "too?"
   },
   {
     "offset": "0x0C4D70",
     "max_bytes": 3,
     "jp": "ボクと",
-    "en": "Let"
+    "en": "How"
   },
   {
     "offset": "0x0C4D75",
     "max_bytes": 7,
     "jp": "とっくんバトル",
-    "en": "me spar"
+    "en": "about a"
   },
   {
     "offset": "0x0C4D7E",
     "max_bytes": 4,
     "jp": "するデフ",
-    "en": "you!"
+    "en": "duel"
   },
   {
     "offset": "0x0C4D90",
@@ -897,6 +897,6 @@
     "offset": "0x0C4D96",
     "max_bytes": 4,
     "jp": "1せんめ",
-    "en": "Rd 1"
+    "en": "you"
   }
 ]

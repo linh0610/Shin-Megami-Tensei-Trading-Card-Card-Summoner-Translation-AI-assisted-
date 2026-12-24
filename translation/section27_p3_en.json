@@ -807,13 +807,13 @@
     "offset": "0x0E839C",
     "max_bytes": 7,
     "jp": "ミタマカードを",
-    "en": "seeking"
+    "en": "hunting"
   },
   {
     "offset": "0x0E83A5",
     "max_bytes": 11,
     "jp": "あつめている ですな?",
-    "en": "Mitama too?"
+    "en": "Mitama?"
   },
   {
     "offset": "0x0E83C1",
@@ -825,43 +825,43 @@
     "offset": "0x0E83C7",
     "max_bytes": 8,
     "jp": "まだ しらない?",
-    "en": "No idea?"
+    "en": "Not yet?"
   },
   {
     "offset": "0x0E83D1",
     "max_bytes": 11,
     "jp": "では バトルアリーナに",
-    "en": "Go to Arena"
+    "en": "Try the"
   },
   {
     "offset": "0x0E83EE",
     "max_bytes": 7,
     "jp": "ミタマカードを",
-    "en": "Seeking"
+    "en": "After"
   },
   {
     "offset": "0x0E83F7",
     "max_bytes": 9,
     "jp": "あつめてる ですね",
-    "en": "Mitamas?"
+    "en": "Mitama?"
   },
   {
     "offset": "0x0E8402",
     "max_bytes": 9,
     "jp": "アラミタマカードを",
-    "en": "AraMitama"
+    "en": "Get Ara"
   },
   {
     "offset": "0x0E840D",
     "max_bytes": 5,
     "jp": "あげるです",
-    "en": "for u"
+    "en": "if"
   },
   {
     "offset": "0x0E8415",
     "max_bytes": 10,
     "jp": "でも ユキヒコくんに",
-    "en": "If u beat"
+    "en": "you beat"
   },
   {
     "offset": "0x0E8421",
@@ -873,30 +873,30 @@
     "offset": "0x0E8446",
     "max_bytes": 7,
     "jp": "ミタマカードを",
-    "en": "Seeking"
+    "en": "After"
   },
   {
     "offset": "0x0E844F",
     "max_bytes": 8,
     "jp": "あつめてるんだね",
-    "en": "Mitamas?"
+    "en": "Mitama?"
   },
   {
     "offset": "0x0E8459",
     "max_bytes": 9,
     "jp": "アラミタマカードを",
-    "en": "AraMitama"
+    "en": "Ara is"
   },
   {
     "offset": "0x0E8464",
     "max_bytes": 5,
     "jp": "あげるです",
-    "en": "for u"
+    "en": "yours"
   },
   {
     "offset": "0x0E846C",
     "max_bytes": 10,
     "jp": "でも ユキヒコくんに",
-    "en": "Yukihiko,"
+    "en": "if you can"
   }
 ]

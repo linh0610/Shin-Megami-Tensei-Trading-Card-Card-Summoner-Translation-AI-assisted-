@@ -33,7 +33,7 @@
     "offset": "0x0B957B",
     "max_bytes": 6,
     "jp": "MAXHPが",
-    "en": "Max HP"
+    "en": "to add"
   },
   {
     "offset": "0x0BA7F6",
@@ -699,7 +699,7 @@
     "offset": "0x0DA835",
     "max_bytes": 9,
     "jp": "BF(ちかしつ)で",
-    "en": "in BF(B1)"
+    "en": "See me on"
   },
   {
     "offset": "0x0DFB4C",
@@ -759,13 +759,13 @@
     "offset": "0x0E4BA7",
     "max_bytes": 7,
     "jp": "HPは10です",
-    "en": "HP: 10."
+    "en": "10 HP."
   },
   {
     "offset": "0x0E4CCA",
     "max_bytes": 9,
     "jp": "4MAGで たりる",
-    "en": "4-MAG OK"
+    "en": "Look for"
   },
   {
     "offset": "0x0E72B2",

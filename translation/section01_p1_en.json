@@ -321,7 +321,7 @@
     "offset": "0x0B7678",
     "max_bytes": 8,
     "jp": "ドラオマッチでは",
-    "en": "In Draoh"
+    "en": "In Dorao"
   },
   {
     "offset": "0x0B7682",
@@ -711,12 +711,12 @@
     "offset": "0x0B7C63",
     "max_bytes": 11,
     "jp": "わたしが あずからせて",
-    "en": "match is on"
+    "en": "match is"
   },
   {
     "offset": "0x0B7C70",
     "max_bytes": 5,
     "jp": "もらうわ!",
-    "en": "hold!"
+    "en": "over!"
   }
 ]

@@ -3,25 +3,25 @@
     "offset": "0x0BA490",
     "max_bytes": 4,
     "jp": "なんだ!",
-    "en": "Wha!"
+    "en": "Huh?"
   },
   {
     "offset": "0x0BA496",
     "max_bytes": 9,
     "jp": "このくらいそらは!",
-    "en": "Dark sky!"
+    "en": "The sky!"
   },
   {
     "offset": "0x0BA4EC",
     "max_bytes": 7,
     "jp": "とりが 1わも",
-    "en": "No bird"
+    "en": "Not one"
   },
   {
     "offset": "0x0BA4F5",
     "max_bytes": 7,
     "jp": "いないわ・・・",
-    "en": "here..."
+    "en": "bird..."
   },
   {
     "offset": "0x0BA532",
@@ -39,7 +39,7 @@
     "offset": "0x0BA54C",
     "max_bytes": 4,
     "jp": "どうやら",
-    "en": "This"
+    "en": "The"
   },
   {
     "offset": "0x0BA552",
@@ -51,19 +51,19 @@
     "offset": "0x0BA55C",
     "max_bytes": 11,
     "jp": "<D3>いじげんくうかん<D4>に",
-    "en": "got pulled"
+    "en": "was pulled"
   },
   {
     "offset": "0x0BA569",
     "max_bytes": 12,
     "jp": "ひきずり こまれたようね",
-    "en": "to alt realm"
+    "en": "into a rift!"
   },
   {
     "offset": "0x0BA58B",
     "max_bytes": 12,
     "jp": "<D3>いじげんくうかん<D4>?!",
-    "en": "Alt realm?!"
+    "en": "A rift?!"
   },
   {
     "offset": "0x0BA599",
@@ -75,7 +75,7 @@
     "offset": "0x0BA5A5",
     "max_bytes": 8,
     "jp": "なっちゃうのよ!",
-    "en": "this be!"
+    "en": "that be?"
   },
   {
     "offset": "0x0BA5CA",
@@ -93,13 +93,13 @@
     "offset": "0x0BA5E2",
     "max_bytes": 9,
     "jp": "まさか ほんとうの",
-    "en": "Is this a"
+    "en": "Did real"
   },
   {
     "offset": "0x0BA5ED",
     "max_bytes": 11,
     "jp": "アクマのしわざか・・・",
-    "en": "demon's..."
+    "en": "demons...?"
   },
   {
     "offset": "0x0BA60D",
@@ -111,31 +111,31 @@
     "offset": "0x0BA618",
     "max_bytes": 11,
     "jp": "これは アクマのしわざ",
-    "en": "It's demons"
+    "en": "Demons."
   },
   {
     "offset": "0x0BA626",
     "max_bytes": 12,
     "jp": "アクマが アームコンプの",
-    "en": "If ArmCOMP"
+    "en": "Maybe the"
   },
   {
     "offset": "0x0BA634",
     "max_bytes": 7,
     "jp": "マグネタイトに",
-    "en": "MAG"
+    "en": "MAG in"
   },
   {
     "offset": "0x0BA63D",
     "max_bytes": 9,
     "jp": "ひきよせられたなら",
-    "en": "drew them"
+    "en": "our COMPs"
   },
   {
     "offset": "0x0BA648",
     "max_bytes": 10,
     "jp": "わからなくも ないわ",
-    "en": "I see why."
+    "en": "drew them."
   },
   {
     "offset": "0x0BA658",
@@ -159,19 +159,19 @@
     "offset": "0x0BA67D",
     "max_bytes": 12,
     "jp": "きいていたと おもうけど",
-    "en": "the rumors,"
+    "en": "the rumors?"
   },
   {
     "offset": "0x0BA68C",
     "max_bytes": 10,
     "jp": "みんなが もっている",
-    "en": "ArmCOMPs"
+    "en": "Each COMP"
   },
   {
     "offset": "0x0BA698",
     "max_bytes": 8,
     "jp": "アームコンプには",
-    "en": "all hold"
+    "en": "holds a"
   },
   {
     "offset": "0x0BA6A2",
@@ -201,7 +201,7 @@
     "offset": "0x0BA6CB",
     "max_bytes": 6,
     "jp": "たおすことが",
-    "en": "defeat"
+    "en": "stop"
   },
   {
     "offset": "0x0BA6D3",
@@ -213,13 +213,13 @@
     "offset": "0x0BA6DE",
     "max_bytes": 7,
     "jp": "カードバトルで",
-    "en": "Cards"
+    "en": "With"
   },
   {
     "offset": "0x0BA6E7",
     "max_bytes": 10,
     "jp": "アクマを たおせる?",
-    "en": "beat them?"
+    "en": "cards?!"
   },
   {
     "offset": "0x0BA6F4",

@@ -27,7 +27,7 @@
     "offset": "0x0B9E06",
     "max_bytes": 12,
     "jp": "アクマに つかまってるの",
-    "en": "got Taizo&co"
+    "en": "took Taizo!"
   },
   {
     "offset": "0x0B9E15",
@@ -39,7 +39,7 @@
     "offset": "0x0B9E1B",
     "max_bytes": 12,
     "jp": "はやく たすけてあげて!",
-    "en": "out & help!"
+    "en": "help him!"
   },
   {
     "offset": "0x0B9E54",
@@ -141,25 +141,25 @@
     "offset": "0x0BA009",
     "max_bytes": 4,
     "jp": "ゴメンね",
-    "en": "Sry,"
+    "en": "I'll"
   },
   {
     "offset": "0x0BA00F",
     "max_bytes": 7,
     "jp": "わたし 1Fで",
-    "en": "waiting"
+    "en": "wait on"
   },
   {
     "offset": "0x0BA018",
     "max_bytes": 4,
     "jp": "まってる",
-    "en": "on1F"
+    "en": "1F."
   },
   {
     "offset": "0x0BA01E",
     "max_bytes": 7,
     "jp": "きを つけてね",
-    "en": "Be safe"
+    "en": "Careful"
   },
   {
     "offset": "0x0BA03C",
@@ -183,7 +183,7 @@
     "offset": "0x0BA177",
     "max_bytes": 12,
     "jp": "アクマに つかまってるの",
-    "en": "got Taizo&co"
+    "en": "took Taizo!"
   },
   {
     "offset": "0x0BA186",
@@ -195,7 +195,7 @@
     "offset": "0x0BA18C",
     "max_bytes": 12,
     "jp": "はやく たすけてあげて!",
-    "en": "out & help!"
+    "en": "help him!"
   },
   {
     "offset": "0x0BA19B",
@@ -225,7 +225,7 @@
     "offset": "0x0BA1D9",
     "max_bytes": 6,
     "jp": "なかに いる",
-    "en": "u talk"
+    "en": "you go"
   },
   {
     "offset": "0x0BA1E1",

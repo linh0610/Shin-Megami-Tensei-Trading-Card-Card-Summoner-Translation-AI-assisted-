@@ -567,49 +567,49 @@
     "offset": "0x0B952F",
     "max_bytes": 4,
     "jp": "2Fには",
-    "en": "2F"
+    "en": "On"
   },
   {
     "offset": "0x0B9535",
     "max_bytes": 11,
     "jp": "カードバトルが できる",
-    "en": "has a duel"
+    "en": "2F you can"
   },
   {
     "offset": "0x0B9542",
     "max_bytes": 7,
     "jp": "コンピュータが",
-    "en": "PC, it"
+    "en": "duel a"
   },
   {
     "offset": "0x0B954B",
     "max_bytes": 6,
     "jp": "あるらしいな",
-    "en": "seems."
+    "en": "PC!"
   },
   {
     "offset": "0x0B9567",
     "max_bytes": 7,
     "jp": "アームコンプは",
-    "en": "ArmCOMP"
+    "en": "Upgrade"
   },
   {
     "offset": "0x0B9570",
     "max_bytes": 9,
     "jp": "チューンUPすると",
-    "en": "tune up,"
+    "en": "your COMP"
   },
   {
     "offset": "0x0B9583",
     "max_bytes": 7,
     "jp": "あがるらしいぜ",
-    "en": "goes up"
+    "en": "max HP."
   },
   {
     "offset": "0x0B959E",
     "max_bytes": 7,
     "jp": "アカデミーには",
-    "en": "Academy"
+    "en": "We have"
   },
   {
     "offset": "0x0B95A7",
@@ -627,96 +627,96 @@
     "offset": "0x0B95B9",
     "max_bytes": 4,
     "jp": "まじめな",
-    "en": "Prim"
+    "en": "One"
   },
   {
     "offset": "0x0B95BF",
     "max_bytes": 7,
     "jp": "サカモトコーチ",
-    "en": "Sakamt:"
+    "en": "is a"
   },
   {
     "offset": "0x0B95C8",
     "max_bytes": 12,
     "jp": "いっつも ほんよんでるよ",
-    "en": "always reads"
+    "en": "bookworm."
   },
   {
     "offset": "0x0B95D7",
     "max_bytes": 6,
     "jp": "いいかげんな",
-    "en": "Sloppy"
+    "en": "Oda's"
   },
   {
     "offset": "0x0B95DF",
     "max_bytes": 5,
     "jp": "オダコーチ",
-    "en": "Oda:"
+    "en": "laid"
   },
   {
     "offset": "0x0B95E6",
     "max_bytes": 12,
     "jp": "けっこう つよいんだけど",
-    "en": "strong, but"
+    "en": "back but"
   },
   {
     "offset": "0x0B95F4",
     "max_bytes": 10,
     "jp": "てきとーな ヒトだよ",
-    "en": "laid back!"
+    "en": "strong."
   },
   {
     "offset": "0x0B9601",
     "max_bytes": 4,
     "jp": "きれいな",
-    "en": "Fair"
+    "en": "Then"
   },
   {
     "offset": "0x0B9607",
     "max_bytes": 6,
     "jp": "レイカコーチ",
-    "en": "Reika:"
+    "en": "Reika."
   },
   {
     "offset": "0x0B960F",
     "max_bytes": 10,
     "jp": "かおは かわいいけど",
-    "en": "cute face,"
+    "en": "She's cute"
   },
   {
     "offset": "0x0B961B",
     "max_bytes": 9,
     "jp": "すっごくつよいんだ",
-    "en": "so strong"
+    "en": "and tough"
   },
   {
     "offset": "0x0B9627",
     "max_bytes": 5,
     "jp": "ねっしんな",
-    "en": "Eager"
+    "en": "Kuro"
   },
   {
     "offset": "0x0B962E",
     "max_bytes": 7,
     "jp": "クロサワコーチ",
-    "en": "Kurosw:"
+    "en": "trains"
   },
   {
     "offset": "0x0B9637",
     "max_bytes": 11,
     "jp": "よわいひとを あつめて",
-    "en": "trains weak"
+    "en": "all the"
   },
   {
     "offset": "0x0B9644",
     "max_bytes": 8,
     "jp": "おしえてくれるよ",
-    "en": "novices."
+    "en": "rookies."
   },
   {
     "offset": "0x0B964F",
     "max_bytes": 8,
     "jp": "あと ひとりには",
-    "en": "The 5th,"
+    "en": "The last"
   }
 ]

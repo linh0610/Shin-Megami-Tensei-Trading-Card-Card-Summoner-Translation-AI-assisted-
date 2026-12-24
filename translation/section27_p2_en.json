@@ -753,13 +753,13 @@
     "offset": "0x0E76D7",
     "max_bytes": 9,
     "jp": "<D3>ハイランダー<D4>は",
-    "en": "In HL,"
+    "en": "Your deck"
   },
   {
     "offset": "0x0E76E2",
     "max_bytes": 10,
     "jp": "デッキが いのちだよ",
-    "en": "deck's key"
+    "en": "is key!"
   },
   {
     "offset": "0x0E774C",

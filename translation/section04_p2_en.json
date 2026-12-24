@@ -213,13 +213,13 @@
     "offset": "0x0BB320",
     "max_bytes": 12,
     "jp": "<D3>ハイランダー<D4>のへやを",
-    "en": "A Highlander"
+    "en": "Highlander"
   },
   {
     "offset": "0x0BB32E",
     "max_bytes": 6,
     "jp": "つくったのよ",
-    "en": "room!"
+    "en": "Room!"
   },
   {
     "offset": "0x0BB336",
@@ -231,7 +231,7 @@
     "offset": "0x0BB34A",
     "max_bytes": 10,
     "jp": "<D3>グレートバトル<D4>が",
-    "en": "Great Btl"
+    "en": "Grand Duel"
   },
   {
     "offset": "0x0BB356",
@@ -255,13 +255,13 @@
     "offset": "0x0BB37A",
     "max_bytes": 9,
     "jp": "あたらしいアクマと",
-    "en": "new demon"
+    "en": "a demon"
   },
   {
     "offset": "0x0BB385",
     "max_bytes": 6,
     "jp": "たたかったわ",
-    "en": "battle"
+    "en": "duel!"
   },
   {
     "offset": "0x0BB38E",
@@ -291,25 +291,25 @@
     "offset": "0x0BB3CD",
     "max_bytes": 9,
     "jp": "オレは アリーナに",
-    "en": "The Arena"
+    "en": "I thought"
   },
   {
     "offset": "0x0BB3D8",
     "max_bytes": 6,
     "jp": "いるヤツラが",
-    "en": "guys r"
+    "en": "those"
   },
   {
     "offset": "0x0BB3E0",
     "max_bytes": 9,
     "jp": "べつじんじゃないか",
-    "en": "fakes,"
+    "en": "fighters"
   },
   {
     "offset": "0x0BB3EB",
     "max_bytes": 13,
     "jp": "って おもっただけだ・・・",
-    "en": "I thought..."
+    "en": "were fakes..."
   },
   {
     "offset": "0x0BB3FB",

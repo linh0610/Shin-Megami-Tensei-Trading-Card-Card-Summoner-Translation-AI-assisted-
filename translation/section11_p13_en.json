@@ -315,7 +315,7 @@
     "offset": "0x0C6EF0",
     "max_bytes": 12,
     "jp": "エントリーしてるデフか?",
-    "en": "Draoh Match?"
+    "en": "Dorao Match?"
   },
   {
     "offset": "0x0C6EFF",
@@ -363,7 +363,7 @@
     "offset": "0x0C6F6F",
     "max_bytes": 11,
     "jp": "ドラオマッチ 1せんめ",
-    "en": "lost Draoh"
+    "en": "lost Dorao"
   },
   {
     "offset": "0x0C6F7C",
