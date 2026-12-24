@@ -3,37 +3,37 @@
     "offset": "0x0F6A01",
     "max_bytes": 9,
     "jp": "アタックにいくとき",
-    "en": "On attack"
+    "en": "Why does"
   },
   {
     "offset": "0x0F6A0C",
     "max_bytes": 10,
     "jp": "ナカマの<D3>HP<D4>って",
-    "en": "demon HP"
+    "en": "HP matter"
   },
   {
     "offset": "0x0F6A18",
     "max_bytes": 12,
     "jp": "どんなイミがあるのかしら",
-    "en": "means what?"
+    "en": "on offense?"
   },
   {
     "offset": "0x0F6A2A",
     "max_bytes": 3,
     "jp": "たしか",
-    "en": "Um,"
+    "en": "Uh,"
   },
   {
     "offset": "0x0F6A2F",
     "max_bytes": 9,
     "jp": "イミがあったような",
-    "en": "had a use"
+    "en": "I forget."
   },
   {
     "offset": "0x0F6A3A",
     "max_bytes": 11,
     "jp": "なかったような・・・・",
-    "en": "or not..."
+    "en": "Why?"
   },
   {
     "offset": "0x0F6A4B",
@@ -51,19 +51,19 @@
     "offset": "0x0F6A65",
     "max_bytes": 12,
     "jp": "アタックにきた ナカマは",
-    "en": "You can"
+    "en": "Your demons"
   },
   {
     "offset": "0x0F6A73",
     "max_bytes": 11,
     "jp": "ナカマで ブロックする",
-    "en": "block atks"
+    "en": "can block"
   },
   {
     "offset": "0x0F6A80",
     "max_bytes": 9,
     "jp": "ことが できるのよ",
-    "en": "w/ demons"
+    "en": "attacks."
   },
   {
     "offset": "0x0F6A8F",
@@ -81,43 +81,43 @@
     "offset": "0x0F6AA7",
     "max_bytes": 7,
     "jp": "タイゾーくんは",
-    "en": "Taizo"
+    "en": "Taizo,"
   },
   {
     "offset": "0x0F6AB0",
     "max_bytes": 5,
     "jp": "かんぜんに",
-    "en": "fully"
+    "en": "you"
   },
   {
     "offset": "0x0F6AB7",
     "max_bytes": 11,
     "jp": "わすれちゃったみたいね",
-    "en": "forgot all."
+    "en": "forgot it!"
   },
   {
     "offset": "0x0F6AC5",
     "max_bytes": 10,
     "jp": "ブロックをするために",
-    "en": "To block,"
+    "en": "I'll give"
   },
   {
     "offset": "0x0F6AD1",
     "max_bytes": 7,
     "jp": "<PLAYER>くんの ばに",
-    "en": "on <PLAYER>'s"
+    "en": "<PLAYER>"
   },
   {
     "offset": "0x0F6ADA",
     "max_bytes": 10,
     "jp": "ナカマを しょうかん",
-    "en": "I'll sum a"
+    "en": "a demon to"
   },
   {
     "offset": "0x0F6AE6",
     "max_bytes": 6,
     "jp": "してみるわよ",
-    "en": "demon!"
+    "en": "block."
   },
   {
     "offset": "0x0F6B0A",
@@ -183,13 +183,13 @@
     "offset": "0x0F6BB5",
     "max_bytes": 10,
     "jp": "でも<D3>アルラウネ<D4>は",
-    "en": "Alraune's"
+    "en": "Alraune"
   },
   {
     "offset": "0x0F6BC1",
     "max_bytes": 8,
     "jp": "HPがたかいのよ",
-    "en": "HP's hi!"
+    "en": "has 4 HP"
   },
   {
     "offset": "0x0F6BD7",
@@ -201,13 +201,13 @@
     "offset": "0x0F6BDE",
     "max_bytes": 5,
     "jp": "こうげきは",
-    "en": "Hit's"
+    "en": "A hit"
   },
   {
     "offset": "0x0F6BE5",
     "max_bytes": 9,
     "jp": "さいだいのぼうぎょ",
-    "en": "the best"
+    "en": "is a good"
   },
   {
     "offset": "0x0F6BF0",
@@ -231,13 +231,13 @@
     "offset": "0x0F6C17",
     "max_bytes": 7,
     "jp": "タイゾーくんの",
-    "en": "Taizo's"
+    "en": "Taizo"
   },
   {
     "offset": "0x0F6C20",
     "max_bytes": 13,
     "jp": "<D3>カタキラウワ<D4>でアタック",
-    "en": "Katakira atks"
+    "en": "attacks!"
   },
   {
     "offset": "0x0F6C42",
@@ -297,19 +297,19 @@
     "offset": "0x0F6CB1",
     "max_bytes": 9,
     "jp": "<D3>カタキラウワ<D4>は",
-    "en": "Katakira"
+    "en": "Just one"
   },
   {
     "offset": "0x0F6CBC",
     "max_bytes": 12,
     "jp": "<D3>アルラウネ<D4>のAP1で",
-    "en": "took Alr AP1"
+    "en": "hit took"
   },
   {
     "offset": "0x0F6CD7",
     "max_bytes": 7,
     "jp": "まけちゃったの",
-    "en": "& lost!"
+    "en": "HP!"
   },
   {
     "offset": "0x0F6CE1",
@@ -321,31 +321,31 @@
     "offset": "0x0F6CEB",
     "max_bytes": 13,
     "jp": "<D3>カタキラウワ<D4>のAP3で",
-    "en": "took Kat. AP3"
+    "en": "lost 3 HP"
   },
   {
     "offset": "0x0F6D07",
     "max_bytes": 8,
     "jp": "いきのこったのよ",
-    "en": "& lived!"
+    "en": "to spare"
   },
   {
     "offset": "0x0F6D12",
     "max_bytes": 13,
     "jp": "<D3>アタックにきたナカマ<D4>は",
-    "en": "You can block"
+    "en": "Your demons"
   },
   {
     "offset": "0x0F6D21",
     "max_bytes": 12,
     "jp": "じぶんが しょうかんした",
-    "en": "attackers w/"
+    "en": "can block"
   },
   {
     "offset": "0x0F6D2F",
     "max_bytes": 13,
     "jp": "ナカマで ブロックできるの",
-    "en": "your demons!"
+    "en": "enemy demons."
   },
   {
     "offset": "0x0F6D3F",
@@ -387,31 +387,31 @@
     "offset": "0x0F6D8D",
     "max_bytes": 9,
     "jp": "あいての<D3>HP<D4>へ",
-    "en": "hits hard"
+    "en": "is how"
   },
   {
     "offset": "0x0F6D98",
     "max_bytes": 13,
     "jp": "ダメージをあたえられるデフ",
-    "en": "to foe's HP!"
+    "en": "hard it hits!"
   },
   {
     "offset": "0x0F6DA8",
     "max_bytes": 11,
     "jp": "だから<D3>HP<D4>のたかい",
-    "en": "So high-HP"
+    "en": "High HP"
   },
   {
     "offset": "0x0F6DB5",
     "max_bytes": 11,
     "jp": "ナカマで ブロックする",
-    "en": "demons can"
+    "en": "helps when"
   },
   {
     "offset": "0x0F6DC2",
     "max_bytes": 8,
     "jp": "デフね・・・・・",
-    "en": "block..."
+    "en": "blocking"
   },
   {
     "offset": "0x0F6DD0",
@@ -423,13 +423,13 @@
     "offset": "0x0F6DD5",
     "max_bytes": 3,
     "jp": "これが",
-    "en": "The"
+    "en": "Now"
   },
   {
     "offset": "0x0F6DE6",
     "max_bytes": 7,
     "jp": "きほんだからね",
-    "en": "basics!"
+    "en": "how!"
   },
   {
     "offset": "0x0F6E1A",
@@ -603,7 +603,7 @@
     "offset": "0x0F6F69",
     "max_bytes": 12,
     "jp": "しょうかん できないデフ",
-    "en": "Dullahan yet"
+    "en": "Dawon yet"
   },
   {
     "offset": "0x0F6F8B",
@@ -759,13 +759,13 @@
     "offset": "0x0F7102",
     "max_bytes": 8,
     "jp": "<D3>ガッタイ<D4>って",
-    "en": "\"Fuse\"?"
+    "en": "Fusion?"
   },
   {
     "offset": "0x0F710C",
     "max_bytes": 6,
     "jp": "なんデフか?",
-    "en": "What?"
+    "en": "Huh?"
   },
   {
     "offset": "0x0F7125",
@@ -777,7 +777,7 @@
     "offset": "0x0F7137",
     "max_bytes": 10,
     "jp": "<D3>ガッタイナカマ<D4>も",
-    "en": "A Fusion"
+    "en": "Never seen"
   },
   {
     "offset": "0x0F714D",

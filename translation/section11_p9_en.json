@@ -105,13 +105,13 @@
     "offset": "0x0C377F",
     "max_bytes": 7,
     "jp": "も,もしかして",
-    "en": "Wait, u"
+    "en": "You're"
   },
   {
     "offset": "0x0C3788",
     "max_bytes": 10,
     "jp": "<D3>ビギナーバトル<D4>の",
-    "en": "Beginner"
+    "en": "in the"
   },
   {
     "offset": "0x0C3794",
@@ -537,13 +537,13 @@
     "offset": "0x0C3D66",
     "max_bytes": 10,
     "jp": "<D3>ビギナーバトル<D4>は",
-    "en": "Beginner's"
+    "en": "Head to"
   },
   {
     "offset": "0x0C3D72",
     "max_bytes": 8,
     "jp": "デュエルルームで",
-    "en": "in Duel"
+    "en": "the Duel"
   },
   {
     "offset": "0x0C3D7C",
@@ -555,7 +555,7 @@
     "offset": "0x0C3D83",
     "max_bytes": 9,
     "jp": "よせん がんばれよ",
-    "en": "Win qual!"
+    "en": "Good luck"
   },
   {
     "offset": "0x0C3D8E",
@@ -717,7 +717,7 @@
     "offset": "0x0C4020",
     "max_bytes": 7,
     "jp": "そうか・・・・",
-    "en": "I see.."
+    "en": "I see."
   },
   {
     "offset": "0x0C4029",
@@ -729,31 +729,31 @@
     "offset": "0x0C4031",
     "max_bytes": 7,
     "jp": "<D3>ブレイク<D4>を",
-    "en": "plays"
+    "en": "uses"
   },
   {
     "offset": "0x0C403A",
     "max_bytes": 11,
     "jp": "つかってくるのか・・・",
-    "en": "Break..."
+    "en": "F-Break."
   },
   {
     "offset": "0x0C4050",
     "max_bytes": 8,
     "jp": "でも <PLAYER>くん は",
-    "en": "Bet <PLAYER>"
+    "en": "I bet"
   },
   {
     "offset": "0x0C405A",
     "max_bytes": 10,
     "jp": "きっと<D3>ブレイク<D4>が",
-    "en": "doesn't"
+    "en": "<PLAYER> hasn't"
   },
   {
     "offset": "0x0C4066",
     "max_bytes": 8,
     "jp": "わかってないデフ",
-    "en": "get it!"
+    "en": "seen it!"
   },
   {
     "offset": "0x0C4070",
@@ -765,7 +765,7 @@
     "offset": "0x0C4084",
     "max_bytes": 3,
     "jp": "そうね",
-    "en": "Ok,"
+    "en": "OK,"
   },
   {
     "offset": "0x0C4089",
@@ -777,13 +777,13 @@
     "offset": "0x0C4092",
     "max_bytes": 7,
     "jp": "<D3>ブレイク<D4>を",
-    "en": "review"
+    "en": "let's"
   },
   {
     "offset": "0x0C409B",
     "max_bytes": 8,
     "jp": "おさらいしようよ",
-    "en": "Break!"
+    "en": "review!"
   },
   {
     "offset": "0x0C40B3",
@@ -801,7 +801,7 @@
     "offset": "0x0C40CA",
     "max_bytes": 11,
     "jp": "おしえて やってくれよ",
-    "en": "Break!"
+    "en": "F-Break!"
   },
   {
     "offset": "0x0C4116",
@@ -813,55 +813,55 @@
     "offset": "0x0C4185",
     "max_bytes": 12,
     "jp": "せっかく <D3>ブレイク<D4>を",
-    "en": "Now you know"
+    "en": "Now that you"
   },
   {
     "offset": "0x0C4193",
     "max_bytes": 6,
     "jp": "おぼえたんだ",
-    "en": "Break,"
+    "en": "get it"
   },
   {
     "offset": "0x0C419B",
     "max_bytes": 11,
     "jp": "オレから プレゼントだ",
-    "en": "my gift!"
+    "en": "take these!"
   },
   {
     "offset": "0x0C41A9",
     "max_bytes": 7,
     "jp": "アイテムカード",
-    "en": "Item"
+    "en": "A copy"
   },
   {
     "offset": "0x0C41B2",
     "max_bytes": 12,
     "jp": "<D3>サプライズA<D4>1まいと",
-    "en": "SurprisA &"
+    "en": "of Surprise"
   },
   {
     "offset": "0x0C41C1",
     "max_bytes": 9,
     "jp": "<D3>F・ブレイク<D4>の",
-    "en": "F.Break"
+    "en": "A and an"
   },
   {
     "offset": "0x0C41CC",
     "max_bytes": 10,
     "jp": "SPをもつ ナカマを",
-    "en": "SP Demon"
+    "en": "F-Break"
   },
   {
     "offset": "0x0C41D8",
     "max_bytes": 9,
     "jp": "3にんに あげよう",
-    "en": "for all 3"
+    "en": "demon!"
   },
   {
     "offset": "0x0C4231",
     "max_bytes": 8,
     "jp": "あげた カードを",
-    "en": "Check ur"
+    "en": "Read the"
   },
   {
     "offset": "0x0C423B",

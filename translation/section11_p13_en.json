@@ -231,7 +231,7 @@
     "offset": "0x0C6E0C",
     "max_bytes": 9,
     "jp": "と なってるデフよ",
-    "en": "are set!"
+    "en": "Good luck"
   },
   {
     "offset": "0x0C6E18",
@@ -243,31 +243,31 @@
     "offset": "0x0C6E22",
     "max_bytes": 9,
     "jp": "けっしょうせん を",
-    "en": "in finals"
+    "en": "meet in"
   },
   {
     "offset": "0x0C6E52",
     "max_bytes": 8,
     "jp": "デュエルルームに",
-    "en": "Before"
+    "en": "Stock up"
   },
   {
     "offset": "0x0C6E5C",
     "max_bytes": 11,
     "jp": "いくまえに ショップで",
-    "en": "Duel Room,"
+    "en": "at the shop"
   },
   {
     "offset": "0x0C6E69",
     "max_bytes": 9,
     "jp": "カードを そろえて",
-    "en": "buy cards"
+    "en": "before"
   },
   {
     "offset": "0x0C6E74",
     "max_bytes": 10,
     "jp": "きたほうが いいデフ",
-    "en": "at Shop!"
+    "en": "the duel"
   },
   {
     "offset": "0x0C6E9D",

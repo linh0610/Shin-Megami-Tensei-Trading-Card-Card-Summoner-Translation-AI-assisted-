@@ -603,7 +603,7 @@
     "offset": "0x0F8754",
     "max_bytes": 12,
     "jp": "ガッタイナカマの くせに",
-    "en": "A Fusion,yet"
+    "en": "A fusion"
   },
   {
     "offset": "0x0F876F",
@@ -639,19 +639,19 @@
     "offset": "0x0F87C1",
     "max_bytes": 9,
     "jp": "このナカマのSPは",
-    "en": "Its SP is"
+    "en": "its SP is"
   },
   {
     "offset": "0x0F87CC",
     "max_bytes": 7,
     "jp": "F・ブレイクだ",
-    "en": "F.Break"
+    "en": "F-Break"
   },
   {
     "offset": "0x0F87D5",
     "max_bytes": 8,
     "jp": "わかっているかい",
-    "en": "U know?"
+    "en": "Got it?"
   },
   {
     "offset": "0x0F87F6",
@@ -663,19 +663,19 @@
     "offset": "0x0F87FB",
     "max_bytes": 10,
     "jp": "なんで プールソンが",
-    "en": "Why Purson"
+    "en": "Why did"
   },
   {
     "offset": "0x0F8807",
     "max_bytes": 9,
     "jp": "まけちゃったデフ?",
-    "en": "lose?!"
+    "en": "I lose?!"
   },
   {
     "offset": "0x0F8812",
     "max_bytes": 10,
     "jp": "あいうちの はずデフ",
-    "en": "Was a tie!"
+    "en": "A tie, no?"
   },
   {
     "offset": "0x0F881F",
@@ -747,25 +747,25 @@
     "offset": "0x0F88D4",
     "max_bytes": 8,
     "jp": "F・ブレイクって",
-    "en": "F.Break"
+    "en": "F-Break?"
   },
   {
     "offset": "0x0F88DE",
     "max_bytes": 8,
     "jp": "なんのことデフ?",
-    "en": "means?"
+    "en": "What's"
   },
   {
     "offset": "0x0F88EB",
     "max_bytes": 12,
     "jp": "・・・・・・・・・・・・",
-    "en": "............"
+    "en": "that mean?"
   },
   {
     "offset": "0x0F88FC",
     "max_bytes": 12,
     "jp": "・・・・・・・・・・・・",
-    "en": "............"
+    "en": "..."
   },
   {
     "offset": "0x0F890B",

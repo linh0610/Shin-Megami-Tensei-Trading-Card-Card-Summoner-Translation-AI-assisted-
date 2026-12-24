@@ -3,43 +3,43 @@
     "offset": "0x0C02EE",
     "max_bytes": 11,
     "jp": "1かいしか できないの",
-    "en": "is once."
+    "en": "redraw."
   },
   {
     "offset": "0x0C02FC",
     "max_bytes": 12,
     "jp": "<D3>ひきなおし<D4>したあとは",
-    "en": "After redraw"
+    "en": "You must"
   },
   {
     "offset": "0x0C030A",
     "max_bytes": 11,
     "jp": "かならず そのてふだで",
-    "en": "you battle"
+    "en": "keep the"
   },
   {
     "offset": "0x0C0317",
     "max_bytes": 12,
     "jp": "バトルをすることになるの",
-    "en": "with it!"
+    "en": "new hand!"
   },
   {
     "offset": "0x0C0326",
     "max_bytes": 5,
     "jp": "とりあえず",
-    "en": "First"
+    "en": "Both"
   },
   {
     "offset": "0x0C032D",
     "max_bytes": 11,
     "jp": "こんかいは ふたりとも",
-    "en": "both of you"
+    "en": "of you,"
   },
   {
     "offset": "0x0C033A",
     "max_bytes": 8,
     "jp": "<D3>ひきなおし<D4>を",
-    "en": "choose"
+    "en": "pick"
   },
   {
     "offset": "0x0C0344",
@@ -51,25 +51,25 @@
     "offset": "0x0C0352",
     "max_bytes": 13,
     "jp": "こんどは しょうかんMAG",
-    "en": "Now a demon"
+    "en": "I can summon"
   },
   {
     "offset": "0x0C0361",
     "max_bytes": 10,
     "jp": "<D3>4<D4>より すくない",
-    "en": "under 4MAG"
+    "en": "a demon"
   },
   {
     "offset": "0x0C036D",
     "max_bytes": 9,
     "jp": "ナカマが てふだに",
-    "en": "is in my"
+    "en": "with just"
   },
   {
     "offset": "0x0C0378",
     "max_bytes": 5,
     "jp": "なったデフ",
-    "en": "hand!"
+    "en": "4 MAG"
   },
   {
     "offset": "0x0C0383",

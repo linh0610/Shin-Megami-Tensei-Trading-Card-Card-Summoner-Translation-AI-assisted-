@@ -141,13 +141,13 @@
     "offset": "0x0F370C",
     "max_bytes": 12,
     "jp": "<D3>ば<D4>から いなくなった",
-    "en": "Lost cards"
+    "en": "demons are"
   },
   {
     "offset": "0x0F371A",
     "max_bytes": 9,
     "jp": "カードは<D3>ヨミ<D4>へ",
-    "en": "all go to"
+    "en": "sent to"
   },
   {
     "offset": "0x0F3725",
@@ -165,19 +165,19 @@
     "offset": "0x0F3737",
     "max_bytes": 8,
     "jp": "なんデフかそれ?",
-    "en": "Whazzat?"
+    "en": "What's"
   },
   {
     "offset": "0x0F3745",
     "max_bytes": 12,
     "jp": "やくめをおえた カードの",
-    "en": "A grave for"
+    "en": "Yomi? It's a"
   },
   {
     "offset": "0x0F3753",
     "max_bytes": 11,
     "jp": "はかば みたいなものよ",
-    "en": "used cards."
+    "en": "graveyard."
   },
   {
     "offset": "0x0F3764",
@@ -225,19 +225,19 @@
     "offset": "0x0F37B8",
     "max_bytes": 13,
     "jp": "<D3>ヨミ<D4>にいった カードを",
-    "en": "Cards in Yomi"
+    "en": "Those cards"
   },
   {
     "offset": "0x0F37C7",
     "max_bytes": 13,
     "jp": "バトルに よびもどしたりは",
-    "en": "can't come"
+    "en": "are gone for"
   },
   {
     "offset": "0x0F37D6",
     "max_bytes": 6,
     "jp": "できないのよ",
-    "en": "back."
+    "en": "now."
   },
   {
     "offset": "0x0F37DF",
@@ -249,13 +249,13 @@
     "offset": "0x0F37EB",
     "max_bytes": 13,
     "jp": "べつのバトルなら カードは",
-    "en": "In new fights"
+    "en": "They return"
   },
   {
     "offset": "0x0F37FA",
     "max_bytes": 13,
     "jp": "なんどでも つかえるからね",
-    "en": "use them all!"
+    "en": "next battle!"
   },
   {
     "offset": "0x0F380A",
@@ -285,7 +285,7 @@
     "offset": "0x0F3832",
     "max_bytes": 5,
     "jp": " わかった",
-    "en": " Got!"
+    "en": " OK"
   },
   {
     "offset": "0x0F3848",

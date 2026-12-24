@@ -15,7 +15,7 @@
     "offset": "0x0F2CAA",
     "max_bytes": 7,
     "jp": "それは だめ!",
-    "en": "No way!"
+    "en": "Nope!"
   },
   {
     "offset": "0x0F2CB3",
@@ -27,13 +27,13 @@
     "offset": "0x0F2CBC",
     "max_bytes": 10,
     "jp": "やまふだの うえから",
-    "en": "deck, draw"
+    "en": "then draw"
   },
   {
     "offset": "0x0F2CC8",
     "max_bytes": 11,
     "jp": "じゅんばんに ひくのよ",
-    "en": "in order!"
+    "en": "in order."
   },
   {
     "offset": "0x0F2CD6",
@@ -57,7 +57,7 @@
     "offset": "0x0F2CF5",
     "max_bytes": 5,
     "jp": " わかった",
-    "en": " Got!"
+    "en": " OK"
   },
   {
     "offset": "0x0F2D0B",
@@ -75,13 +75,13 @@
     "offset": "0x0F2D2D",
     "max_bytes": 9,
     "jp": "それなら バトルを",
-    "en": "Continue"
+    "en": "Back to"
   },
   {
     "offset": "0x0F2D38",
     "max_bytes": 6,
     "jp": "すすめようね",
-    "en": "fight!"
+    "en": "play!"
   },
   {
     "offset": "0x0F2D4B",
@@ -111,31 +111,31 @@
     "offset": "0x0F2D6B",
     "max_bytes": 8,
     "jp": "しょうかんできる",
-    "en": "check"
+    "en": "look at"
   },
   {
     "offset": "0x0F2D75",
     "max_bytes": 12,
     "jp": "カードを しらべるために",
-    "en": "summonable"
+    "en": "your hand."
   },
   {
     "offset": "0x0F2D84",
     "max_bytes": 7,
     "jp": "てふだのカード",
-    "en": "cards:"
+    "en": "Check"
   },
   {
     "offset": "0x0F2D8D",
     "max_bytes": 5,
     "jp": "1まいずつ",
-    "en": "press"
+    "en": "each"
   },
   {
     "offset": "0x0F2D94",
     "max_bytes": 11,
     "jp": "Aボタン おしてみてね",
-    "en": "A on each!"
+    "en": "with A."
   },
   {
     "offset": "0x0F2DB4",
@@ -279,25 +279,25 @@
     "offset": "0x0F2F2C",
     "max_bytes": 6,
     "jp": "バジリスクの",
-    "en": "Basil."
+    "en": "This"
   },
   {
     "offset": "0x0F2F34",
     "max_bytes": 9,
     "jp": "しょうかんMAGは",
-    "en": "MAG cost"
+    "en": "one costs"
   },
   {
     "offset": "0x0F2F3F",
     "max_bytes": 6,
     "jp": "<D3>3<D4>だから",
-    "en": "is 3,"
+    "en": "3 MAG."
   },
   {
     "offset": "0x0F2F47",
     "max_bytes": 10,
     "jp": "しょうかん できるよ",
-    "en": "summon it!"
+    "en": "It fits!"
   },
   {
     "offset": "0x0F2FB6",
@@ -327,25 +327,25 @@
     "offset": "0x0F2FE4",
     "max_bytes": 6,
     "jp": "キキーモラの",
-    "en": "Kikim."
+    "en": "This"
   },
   {
     "offset": "0x0F2FEC",
     "max_bytes": 9,
     "jp": "しょうかんMAGは",
-    "en": "MAG cost"
+    "en": "one costs"
   },
   {
     "offset": "0x0F2FF7",
     "max_bytes": 6,
     "jp": "<D3>1<D4>だから",
-    "en": "is 1,"
+    "en": "1 MAG."
   },
   {
     "offset": "0x0F2FFF",
     "max_bytes": 10,
     "jp": "しょうかん できるよ",
-    "en": "summon it!"
+    "en": "It fits!"
   },
   {
     "offset": "0x0F3068",
@@ -381,19 +381,19 @@
     "offset": "0x0F30A4",
     "max_bytes": 9,
     "jp": "しょうかんMAGは",
-    "en": "MAG cost"
+    "en": "costs"
   },
   {
     "offset": "0x0F30AF",
     "max_bytes": 6,
     "jp": "<D3>0<D4>だから",
-    "en": "is 0,"
+    "en": "0 MAG."
   },
   {
     "offset": "0x0F30B7",
     "max_bytes": 11,
     "jp": "しょうかん できるわね",
-    "en": "summon it!"
+    "en": "It's free!"
   },
   {
     "offset": "0x0F3119",
@@ -405,7 +405,7 @@
     "offset": "0x0F3124",
     "max_bytes": 7,
     "jp": "みれた かな?",
-    "en": "cards?"
+    "en": "three?"
   },
   {
     "offset": "0x0F312D",
@@ -417,7 +417,7 @@
     "offset": "0x0F3136",
     "max_bytes": 10,
     "jp": "しょうかん しようね",
-    "en": "to summon!"
+    "en": "summoning!"
   },
   {
     "offset": "0x0F3143",
@@ -453,25 +453,25 @@
     "offset": "0x0F3173",
     "max_bytes": 10,
     "jp": "テストしてみようかな",
-    "en": "Let's test"
+    "en": "Try this."
   },
   {
     "offset": "0x0F3180",
     "max_bytes": 9,
     "jp": "しょうかんMAGが",
-    "en": "Summon"
+    "en": "Start at"
   },
   {
     "offset": "0x0F318B",
     "max_bytes": 9,
     "jp": "おおい ナカマから",
-    "en": "highest"
+    "en": "the top"
   },
   {
     "offset": "0x0F3196",
     "max_bytes": 11,
     "jp": "しょうかんして みてね",
-    "en": "MAG first!"
+    "en": "MAG cost!"
   },
   {
     "offset": "0x0F31D6",
@@ -495,7 +495,7 @@
     "offset": "0x0F321D",
     "max_bytes": 9,
     "jp": "しょうかんMAGが",
-    "en": "Summon"
+    "en": "Pay the"
   },
   {
     "offset": "0x0F3228",
@@ -507,7 +507,7 @@
     "offset": "0x0F3233",
     "max_bytes": 11,
     "jp": "しょうかんして みてね",
-    "en": "MAG first!"
+    "en": "cost first!"
   },
   {
     "offset": "0x0F3263",

@@ -92,7 +92,7 @@ def patch_sjis_ui(rom_bytes: bytearray) -> int:
 
     # Banks 0x76-0x78 (0x1D8000..0x1E0800): In-battle Shift-JIS demon & character names
     # Stride = 0x40 bytes, name = 16 bytes (8 full-width CP932 chars) at +0x30.
-    # IDs 483 and 513 are alignment labels. ID 512 is blank.
+    # IDs 483 and 513 are player portrait placeholders. ID 512 is blank.
     cards_path = tr_dir / "cards_en.json"
     if cards_path.exists():
         cards = json.loads(cards_path.read_text(encoding="utf-8"))
@@ -100,7 +100,7 @@ def patch_sjis_ui(rom_bytes: bytearray) -> int:
         if set(names) != set(range(1, 544)) - {483, 512, 513}:
             raise ValueError("Unexpected card IDs in the speaker and battle name table")
         # Portrait captions only display five characters.
-        names.update({483: "Evil", 485: "Mido", 505: "Mayu", 513: "Evil"})
+        names.update({483: "You", 485: "Mido", 505: "Mayu", 513: "You"})
         for idx, name in names.items():
             off = 0x1D8000 + idx * 0x40 + 0x30
             rom_bytes[off : off + 16] = encode_fullwidth_sjis(name[:8], 8)

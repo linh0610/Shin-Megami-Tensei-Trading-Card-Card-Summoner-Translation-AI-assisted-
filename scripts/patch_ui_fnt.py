@@ -136,13 +136,15 @@ def draw_text(
 
 
 def _commit_ns(rom_bytes: bytearray, hdr_off: int, name: str, raw: bytes) -> None:
-    recomp = _pack_ns_stream(raw)
-    orig_csize = rom_bytes[hdr_off + 8] | (rom_bytes[hdr_off + 9] << 8)
-    if len(recomp) > orig_csize:
-        raise ValueError(f"{name} recompressed size {len(recomp)} > orig {orig_csize}")
-    rom_bytes[hdr_off + 0x20 : hdr_off + 0x20 + len(recomp)] = recomp
-    for pad in range(hdr_off + 0x20 + len(recomp), hdr_off + 0x20 + orig_csize):
-        rom_bytes[pad] = 0xFF
+    capacity = int.from_bytes(rom_bytes[hdr_off+8:hdr_off+10], "little")
+    recomp = _pack_ns_stream(bytes(raw), capacity)
+    if len(recomp) != capacity:
+        raise ValueError(f"{name} compressed length mismatch")
+    start = hdr_off + 0x20
+    rom_bytes[start:start+capacity] = recomp
+    if decompress_ns(bytes(rom_bytes), hdr_off) != raw:
+        raise ValueError(f"{name} failed decompression check")
+
 
 
 def patch_ui_fnts(rom_bytes: bytearray) -> int:
@@ -207,6 +209,12 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
     raw = decompress_ns(bytes(rom_bytes), hdr)
     canvas = bytes_to_canvas(raw, cols=16)
     clear_rect(canvas, 0, 136, 104, 8, bg=3)
+    # Normal and highlighted page tabs share the same tile sheet.
+    for origin, color in ((0, 2), (48, 1)):
+        for index, label in enumerate(("AZ", "LC", "12")):
+            x = origin + index * 16
+            clear_rect(canvas, x, 152, 16, 8, bg=0)
+            draw_text(canvas, label, x+2, 152, fg=color, outline=None, spacing=1)
     draw_text(canvas, "PLAYER NAME", 18, 136, fg=0, outline=2, spacing=1)
     clear_rect(canvas, 0, 144, 104, 8, bg=3)
     draw_text(canvas, "DECK NAME", 24, 144, fg=0, outline=2, spacing=1)
@@ -222,17 +230,18 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
     count += 1
 
     # 5. battle2a.fnt @ 0x062595 & battle3a.fnt @ 0x063373 (WAIT... / PHASE / ATTACK / BLOCK)
-    for bname, hdr in (("battle2a.fnt", 0x062595), ("battle3a.fnt", 0x063373)):
+    for bname, hdr in (("battle2a.fnt", 0x062595), ("battle3a.fnt", 0x063373), ("bicon0.fnt", 0x6E88F)):
         raw = decompress_ns(bytes(rom_bytes), hdr)
         canvas = bytes_to_canvas(raw, cols=16)
-        clear_rect(canvas, 2, 29, 36, 8, bg=2)
-        draw_text(canvas, "WAIT...", 3, 29, fg=3, outline=None, spacing=1)
+        if bname != "bicon0.fnt":
+            clear_rect(canvas, 2, 29, 36, 8, bg=2)
+            draw_text(canvas, "WAIT...", 3, 29, fg=3, outline=None, spacing=1)
         clear_rect(canvas, 0, 160, 32, 8, bg=3)
         draw_text(canvas, "PHASE", 1, 160, fg=0, outline=None, spacing=1)
         clear_rect(canvas, 40, 160, 40, 8, bg=3)
-        draw_text(canvas, "ATTACK", 42, 160, fg=0, outline=None, spacing=1)
+        draw_text(canvas, "ATK" if hdr == 0x6E88F else "ATTACK", 48 if hdr == 0x6E88F else 42, 160, fg=0, outline=None, spacing=1)
         clear_rect(canvas, 80, 160, 40, 8, bg=3)
-        draw_text(canvas, "BLOCK", 84, 160, fg=0, outline=None, spacing=1)
+        draw_text(canvas, "BLK" if hdr == 0x6E88F else "BLOCK", 90 if hdr == 0x6E88F else 84, 160, fg=0, outline=None, spacing=1)
         _commit_ns(rom_bytes, hdr, bname, canvas_to_bytes(canvas, len(raw) // 16))
         count += 1
 
@@ -274,4 +283,53 @@ def patch_ui_fnts(rom_bytes: bytearray) -> int:
     _commit_ns(rom_bytes, hdr, "shop.fnt", canvas_to_bytes(canvas, len(raw) // 16))
     count += 1
 
-    return count
+    # Versus screen deck labels, one per player.
+    hdr = 0x642D0
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    for y in (152, 160):
+        clear_rect(canvas, 112, y, 16, 8, bg=0)
+        draw_text(canvas, "DK", 114, y, fg=2, outline=None, spacing=1)
+    _commit_ns(rom_bytes, hdr, "vsv3.fnt", canvas_to_bytes(canvas, len(raw)//16))
+    count += 1
+
+    # Classroom lesson. These words are separate pieces of chalk art.
+    hdr = 0x6BCA0
+    raw = decompress_ns(bytes(rom_bytes), hdr)
+    canvas = bytes_to_canvas(raw, cols=16)
+    for x, y, width, label in ((32,128,32,"ALLY"), (64,128,32,"DEMON"),
+                               (96,128,16,"AL"), (112,136,16,"LY")):
+        clear_rect(canvas, x, y, width, 16, bg=2)
+        draw_text(canvas, label, x + (width-text_width(label, spacing=1))//2,
+                  y+4, fg=0, outline=None, spacing=1)
+    # The second half of the combined word uses the lower tile row first.
+    for row in range(136, 144):
+        canvas[row][112:], canvas[row+8][112:] = canvas[row+8][112:], canvas[row][112:]
+    # The lower equations reuse the MAG suffix of the first line.
+    for x, y, width, label in ((0, 144, 56, "SUMMONER"), (56, 144, 56, "MAG"),
+                               (0, 160, 32, "DEMON"), (32, 160, 40, "TOTAL")):
+        clear_rect(canvas, x, y, width, 16, bg=2)
+        draw_text(canvas, label, x+2, y+4, fg=0, outline=None, spacing=1)
+    _commit_ns(rom_bytes, hdr, "kokuban.fnt", canvas_to_bytes(canvas, len(raw)//16))
+    count += 1
+
+    return count + patch_name_keyboards(rom_bytes)
+
+
+def patch_name_keyboards(rom_bytes):
+    """Keep the keyboard tile IDs in sync with the characters inserted by A."""
+    upper = bytes(range(11, 37)) + bytes([203, 204, 207, 208])
+    lower = bytes(range(37, 63)) + upper[-4:]
+    symbols = bytes(range(1, 11)) + bytes([203, 204, 207, 208, 232, 209, 210, 213, 214, 218, 216, 217, 219, 220, 223, 228, 229, 230, 231, 234])
+    columns = [upper, lower, symbols]
+    for page, hdr in enumerate((0x68358, 0x68559, 0x68762)):
+        data = bytearray(decompress_ns(bytes(rom_bytes), hdr))
+        for row in range(6):
+            for col in range(3):
+                start = (4 + 2 * row) * 32 + 1 + 6 * col
+                keys = columns[(col + page) % 3]
+                data[start:start+5] = keys[row*5:row*5+5]
+        _commit_ns(rom_bytes, hdr, "name keyboard", bytes(data))
+        if decompress_ns(bytes(rom_bytes), hdr) != data:
+            raise ValueError("Keyboard failed round trip")
+    return 3

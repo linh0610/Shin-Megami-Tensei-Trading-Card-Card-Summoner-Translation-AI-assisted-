@@ -141,13 +141,13 @@
     "offset": "0x0F8C2E",
     "max_bytes": 7,
     "jp": "F・ブレイクさ",
-    "en": "F.Break"
+    "en": "F-Break"
   },
   {
     "offset": "0x0F8C37",
     "max_bytes": 13,
     "jp": "あいうちには ならないぜ!",
-    "en": "Won't trade!"
+    "en": "breaks ties!"
   },
   {
     "offset": "0x0F8C62",

@@ -21,19 +21,19 @@
     "offset": "0x0BEC1D",
     "max_bytes": 3,
     "jp": "さてと",
-    "en": "Ok,"
+    "en": "OK,"
   },
   {
     "offset": "0x0BEC22",
     "max_bytes": 7,
     "jp": "では ふたりに",
-    "en": "you two"
+    "en": "take"
   },
   {
     "offset": "0x0BEC2B",
     "max_bytes": 11,
     "jp": "このカードを あげるわ",
-    "en": "take these!"
+    "en": "these cards"
   },
   {
     "offset": "0x0BEC6D",
@@ -51,19 +51,19 @@
     "offset": "0x0BECC1",
     "max_bytes": 11,
     "jp": "(<D3>タンガタ・マヌ<D4>と",
-    "en": "(Tangata"
+    "en": "(Got"
   },
   {
     "offset": "0x0BECCE",
     "max_bytes": 9,
     "jp": " <D3>プールソン<D4>を",
-    "en": " & Purson"
+    "en": "Tangata &"
   },
   {
     "offset": "0x0BECD9",
     "max_bytes": 7,
     "jp": " てにいれた)",
-    "en": " got!)"
+    "en": "Purson)"
   },
   {
     "offset": "0x0BECE6",
@@ -87,19 +87,19 @@
     "offset": "0x0BED02",
     "max_bytes": 10,
     "jp": "せんこう こうこうを",
-    "en": "decide 1st"
+    "en": "pick who"
   },
   {
     "offset": "0x0BED0E",
     "max_bytes": 6,
     "jp": "きめないとね",
-    "en": "& 2nd!"
+    "en": "starts"
   },
   {
     "offset": "0x0BED17",
     "max_bytes": 9,
     "jp": "なんでそんなことを",
-    "en": "Why pick"
+    "en": "Why is"
   },
   {
     "offset": "0x0BED22",
@@ -111,79 +111,79 @@
     "offset": "0x0BED2A",
     "max_bytes": 11,
     "jp": "タイゾーくん わかる?",
-    "en": "Know,Taizo?"
+    "en": "Taizo?"
   },
   {
     "offset": "0x0BED3B",
     "max_bytes": 6,
     "jp": "えっと・・・",
-    "en": "Uhh..."
+    "en": "Well,"
   },
   {
     "offset": "0x0BED43",
     "max_bytes": 7,
     "jp": "カードバトルは",
-    "en": "Battles"
+    "en": "players"
   },
   {
     "offset": "0x0BED4C",
     "max_bytes": 6,
     "jp": "ターンせいで",
-    "en": "run on"
+    "en": "take"
   },
   {
     "offset": "0x0BED54",
     "max_bytes": 11,
     "jp": "すすめられる からデフ",
-    "en": "turns, yep!"
+    "en": "turns!"
   },
   {
     "offset": "0x0BED65",
     "max_bytes": 12,
     "jp": "じゃあ<D3>ターンせい<D4>って",
-    "en": "What's turn-"
+    "en": "What does"
   },
   {
     "offset": "0x0BED73",
     "max_bytes": 6,
     "jp": "なんのこと?",
-    "en": "based?"
+    "en": "that"
   },
   {
     "offset": "0x0BED7B",
     "max_bytes": 5,
     "jp": "<PLAYER>くん に",
-    "en": "Teach"
+    "en": "mean,"
   },
   {
     "offset": "0x0BED82",
     "max_bytes": 9,
     "jp": "せつめいしてあげて",
-    "en": "it to <PLAYER>!"
+    "en": "Taizo?"
   },
   {
     "offset": "0x0BED9D",
     "max_bytes": 6,
     "jp": "それは・・・",
-    "en": "It's.."
+    "en": "We"
   },
   {
     "offset": "0x0BEDA5",
     "max_bytes": 7,
     "jp": "かわりばんこに",
-    "en": "trading"
+    "en": "take"
   },
   {
     "offset": "0x0BEDAE",
     "max_bytes": 12,
     "jp": "<D3>こうげき<D4>と<D3>まもり<D4>",
-    "en": "Atk and"
+    "en": "turns on"
   },
   {
     "offset": "0x0BEDBC",
     "max_bytes": 10,
     "jp": "をくりかえすことデフ",
-    "en": "each turn!"
+    "en": "offense."
   },
   {
     "offset": "0x0BEDC9",
@@ -201,109 +201,109 @@
     "offset": "0x0BEDE2",
     "max_bytes": 6,
     "jp": "やきゅう!!",
-    "en": "Basebl"
+    "en": "Hey!"
   },
   {
     "offset": "0x0BEDEA",
     "max_bytes": 6,
     "jp": "いいたとえね",
-    "en": "Smart!"
+    "en": "Nice!"
   },
   {
     "offset": "0x0BEDF2",
     "max_bytes": 11,
     "jp": "そう そのとおりなのよ",
-    "en": "That's it!"
+    "en": "Exactly!"
   },
   {
     "offset": "0x0BEE00",
     "max_bytes": 6,
     "jp": "やきゅうでは",
-    "en": "In it,"
+    "en": "First,"
   },
   {
     "offset": "0x0BEE08",
     "max_bytes": 10,
     "jp": "オモテは せんこうの",
-    "en": "Top: 1st's"
+    "en": "one team"
   },
   {
     "offset": "0x0BEE14",
     "max_bytes": 7,
     "jp": "<D3>こうげき<D4>で",
-    "en": "Atk &"
+    "en": "bats."
   },
   {
     "offset": "0x0BEE1D",
     "max_bytes": 10,
     "jp": "こうこうは<D3>まもり<D4>",
-    "en": "2nd's ."
+    "en": "One fields"
   },
   {
     "offset": "0x0BEE2D",
     "max_bytes": 9,
     "jp": "ウラは こうこうの",
-    "en": "Bot:2nd's"
+    "en": "Then"
   },
   {
     "offset": "0x0BEE38",
     "max_bytes": 7,
     "jp": "<D3>こうげき<D4>で",
-    "en": "Atk &"
+    "en": "they"
   },
   {
     "offset": "0x0BEE41",
     "max_bytes": 12,
     "jp": "せんこうは<D3>まもり<D4>デフ",
-    "en": "1st's !"
+    "en": "swap roles!"
   },
   {
     "offset": "0x0BEE53",
     "max_bytes": 11,
     "jp": "やきゅうは こうやって",
-    "en": "Baseball"
+    "en": "Each team"
   },
   {
     "offset": "0x0BEE60",
     "max_bytes": 6,
     "jp": "じゅんばんに",
-    "en": "swaps"
+    "en": "gets a"
   },
   {
     "offset": "0x0BEE68",
     "max_bytes": 12,
     "jp": "<D3>こうげき<D4>と<D3>まもり<D4>",
-    "en": "Atk &"
+    "en": "chance to"
   },
   {
     "offset": "0x0BEE76",
     "max_bytes": 10,
     "jp": "をいれかえるでしょう",
-    "en": "like that."
+    "en": "attack."
   },
   {
     "offset": "0x0BEE83",
     "max_bytes": 10,
     "jp": "これはカードバトルも",
-    "en": "Card games"
+    "en": "We do the"
   },
   {
     "offset": "0x0BEE8F",
     "max_bytes": 7,
     "jp": "おなじ なのよ",
-    "en": "do too!"
+    "en": "same!"
   },
   {
     "offset": "0x0BEE9C",
     "max_bytes": 9,
     "jp": "<D3>こうげき<D4>がわは",
-    "en": "Atk side"
+    "en": "On your"
   },
   {
     "offset": "0x0BEEA7",
     "max_bytes": 13,
     "jp": "ナカマを しょうかんしたり",
-    "en": "can summon"
+    "en": "turn, summon"
   },
   {
     "offset": "0x0BEEB6",
@@ -315,19 +315,19 @@
     "offset": "0x0BEEC5",
     "max_bytes": 10,
     "jp": "することができるデフ",
-    "en": "attack!"
+    "en": "attack."
   },
   {
     "offset": "0x0BEED2",
     "max_bytes": 8,
     "jp": "<D3>まもり<D4>がわは",
-    "en": "side"
+    "en": "On their"
   },
   {
     "offset": "0x0BEEDC",
     "max_bytes": 8,
     "jp": "アタックされたら",
-    "en": "when hit"
+    "en": "turn you"
   },
   {
     "offset": "0x0BEEE6",
@@ -339,7 +339,7 @@
     "offset": "0x0BEEF1",
     "max_bytes": 5,
     "jp": "できるデフ",
-    "en": "it!"
+    "en": "hits."
   },
   {
     "offset": "0x0BEEFC",
@@ -363,7 +363,7 @@
     "offset": "0x0BEF19",
     "max_bytes": 5,
     "jp": " わかった",
-    "en": " Got!"
+    "en": " OK"
   },
   {
     "offset": "0x0BEF2F",
@@ -393,19 +393,19 @@
     "offset": "0x0BEF69",
     "max_bytes": 9,
     "jp": "じゃあ せんこうは",
-    "en": "1st turn"
+    "en": "Taizo,"
   },
   {
     "offset": "0x0BEF74",
     "max_bytes": 12,
     "jp": "タイゾーくん でいいかな",
-    "en": "for Taizo?"
+    "en": "you first?"
   },
   {
     "offset": "0x0BEFB4",
     "max_bytes": 4,
     "jp": "いいデフ",
-    "en": "Yup!"
+    "en": "OK!"
   },
   {
     "offset": "0x0BEFBA",
@@ -417,43 +417,43 @@
     "offset": "0x0BEFC1",
     "max_bytes": 11,
     "jp": "さきに カードバトルの",
-    "en": "show how a"
+    "en": "show you"
   },
   {
     "offset": "0x0BEFCE",
     "max_bytes": 11,
     "jp": "おてほんを みせるデフ",
-    "en": "battle goes"
+    "en": "how to play"
   },
   {
     "offset": "0x0BEFDF",
     "max_bytes": 8,
     "jp": "さっきの2まいの",
-    "en": "Use the"
+    "en": "Play the"
   },
   {
     "offset": "0x0BEFE9",
     "max_bytes": 11,
     "jp": "カードを てふだにして",
-    "en": "2 cards in"
+    "en": "two cards"
   },
   {
     "offset": "0x0BEFF6",
     "max_bytes": 5,
     "jp": "つかってね",
-    "en": "hand!"
+    "en": "now!"
   },
   {
     "offset": "0x0BEFFE",
     "max_bytes": 8,
     "jp": "サマナーのHPは",
-    "en": "Each HP"
+    "en": "Start at"
   },
   {
     "offset": "0x0BF008",
     "max_bytes": 8,
     "jp": "<D3>4<D4>でいいわね",
-    "en": "is \"4\"!"
+    "en": "4 HP."
   },
   {
     "offset": "0x0BF033",
@@ -495,13 +495,13 @@
     "offset": "0x0BF066",
     "max_bytes": 6,
     "jp": "わかったけど",
-    "en": "Got it"
+    "en": "I get"
   },
   {
     "offset": "0x0BF06E",
     "max_bytes": 6,
     "jp": "くやしいデフ",
-    "en": "but..."
+    "en": "it..."
   },
   {
     "offset": "0x0BF077",
@@ -513,13 +513,13 @@
     "offset": "0x0BF07F",
     "max_bytes": 7,
     "jp": "せんぱいなのに",
-    "en": "senior,"
+    "en": "senior!"
   },
   {
     "offset": "0x0BF088",
     "max_bytes": 11,
     "jp": "なんでまけるデフ・・・",
-    "en": "why lose?!"
+    "en": "Why lose?!"
   },
   {
     "offset": "0x0BF099",
@@ -531,13 +531,13 @@
     "offset": "0x0BF0A3",
     "max_bytes": 8,
     "jp": "かちまけ よりも",
-    "en": "learning"
+    "en": "is for"
   },
   {
     "offset": "0x0BF0B9",
     "max_bytes": 13,
     "jp": "おぼえることが たいせつよ",
-    "en": "beats winning"
+    "en": "to fight!"
   },
   {
     "offset": "0x0BF0C9",
@@ -549,55 +549,55 @@
     "offset": "0x0BF0CE",
     "max_bytes": 9,
     "jp": "ムダな アタックは",
-    "en": "wild Atks"
+    "en": "a wild"
   },
   {
     "offset": "0x0BF0D9",
     "max_bytes": 8,
     "jp": "いのちとり って",
-    "en": "cost you"
+    "en": "attack"
   },
   {
     "offset": "0x0BF0E3",
     "max_bytes": 11,
     "jp": "ことを わすれないでね",
-    "en": "remember!"
+    "en": "can hurt!"
   },
   {
     "offset": "0x0BF0F1",
     "max_bytes": 3,
     "jp": "どう?",
-    "en": "So?"
+    "en": "So,"
   },
   {
     "offset": "0x0BF0F6",
     "max_bytes": 8,
     "jp": "カードバトルって",
-    "en": "Battles"
+    "en": "is this"
   },
   {
     "offset": "0x0BF100",
     "max_bytes": 9,
     "jp": "おもしろいでしょう",
-    "en": "are fun?"
+    "en": "fun?"
   },
   {
     "offset": "0x0BF10F",
     "max_bytes": 4,
     "jp": "まけると",
-    "en": "When"
+    "en": "Not"
   },
   {
     "offset": "0x0BF115",
     "max_bytes": 7,
     "jp": "おもしろいより",
-    "en": "I lose,"
+    "en": "when I"
   },
   {
     "offset": "0x0BF11E",
     "max_bytes": 6,
     "jp": "くやしいデフ",
-    "en": "so mad"
+    "en": "lose!"
   },
   {
     "offset": "0x0BF12A",
@@ -609,43 +609,43 @@
     "offset": "0x0BF12F",
     "max_bytes": 7,
     "jp": "タイゾーくんは",
-    "en": "Taizo,"
+    "en": "You let"
   },
   {
     "offset": "0x0BF138",
     "max_bytes": 9,
     "jp": "こうはいに かちを",
-    "en": "you let"
+    "en": "the new"
   },
   {
     "offset": "0x0BF143",
     "max_bytes": 11,
     "jp": "ゆずってあげたんでしょ",
-    "en": "rookie win?"
+    "en": "kid win?"
   },
   {
     "offset": "0x0BF154",
     "max_bytes": 6,
     "jp": "おーそうデフ",
-    "en": "Oh,ya!"
+    "en": "Yeah!"
   },
   {
     "offset": "0x0BF15C",
     "max_bytes": 7,
     "jp": "そのとおりデフ",
-    "en": "Exactly"
+    "en": "I did!"
   },
   {
     "offset": "0x0BF166",
     "max_bytes": 4,
     "jp": "かわいい",
-    "en": "Cute"
+    "en": "I"
   },
   {
     "offset": "0x0BF16C",
     "max_bytes": 9,
     "jp": "こうはいの ために",
-    "en": "kid, lost"
+    "en": "lost"
   },
   {
     "offset": "0x0BF177",
@@ -663,7 +663,7 @@
     "offset": "0x0BF18A",
     "max_bytes": 5,
     "jp": "・・・・と",
-    "en": "...so"
+    "en": "Well,"
   },
   {
     "offset": "0x0BF191",
@@ -675,25 +675,25 @@
     "offset": "0x0BF199",
     "max_bytes": 8,
     "jp": "そのくらいにして",
-    "en": "aside,"
+    "en": "aside..."
   },
   {
     "offset": "0x0BF1AD",
     "max_bytes": 5,
     "jp": "もうすこし",
-    "en": "a bit"
+    "en": "more"
   },
   {
     "offset": "0x0BF1B4",
     "max_bytes": 6,
     "jp": "せつめいして",
-    "en": "more"
+    "en": "about"
   },
   {
     "offset": "0x0BF1BC",
     "max_bytes": 9,
     "jp": "おくことが あるの",
-    "en": "to teach!"
+    "en": "MAG."
   },
   {
     "offset": "0x0BF20F",
@@ -711,13 +711,13 @@
     "offset": "0x0BF220",
     "max_bytes": 8,
     "jp": "ナカマが いても",
-    "en": "w/ demon"
+    "en": "with my"
   },
   {
     "offset": "0x0BF234",
     "max_bytes": 9,
     "jp": "<D3>4<D4>だったデフ!",
-    "en": "was \"4\"!"
+    "en": "I got 4!"
   },
   {
     "offset": "0x0BF243",
@@ -741,49 +741,49 @@
     "offset": "0x0BF25A",
     "max_bytes": 9,
     "jp": "さっきのバトルでも",
-    "en": "last bout"
+    "en": "our duel,"
   },
   {
     "offset": "0x0BF26F",
     "max_bytes": 7,
     "jp": "だしていたのよ",
-    "en": "did too"
+    "en": "made it"
   },
   {
     "offset": "0x0BF279",
     "max_bytes": 11,
     "jp": "でも<D3>4<D4>より おおく",
-    "en": "But over 4"
+    "en": "But to get"
   },
   {
     "offset": "0x0BF293",
     "max_bytes": 13,
     "jp": "<D3>4<D4>より おおいナカマの",
-    "en": "demon over 4"
+    "en": "your demons"
   },
   {
     "offset": "0x0BF2C0",
     "max_bytes": 11,
     "jp": "だまされてるみたいデフ",
-    "en": "Trickin me?"
+    "en": "Really?"
   },
   {
     "offset": "0x0BF2D1",
     "max_bytes": 4,
     "jp": "えっとね",
-    "en": "Umm,"
+    "en": "Hmm,"
   },
   {
     "offset": "0x0BF2D7",
     "max_bytes": 11,
     "jp": "ナカマを つかわないと",
-    "en": "Must use a"
+    "en": "that's hard"
   },
   {
     "offset": "0x0BF2E4",
     "max_bytes": 11,
     "jp": "ダメなんだけど・・・・",
-    "en": "demon tho.."
+    "en": "to explain."
   },
   {
     "offset": "0x0BF2F2",
@@ -813,90 +813,90 @@
     "offset": "0x0BF395",
     "max_bytes": 11,
     "jp": "こくばんをみてくれる?",
-    "en": "See board?"
+    "en": "Look here."
   },
   {
     "offset": "0x0BF3BC",
     "max_bytes": 8,
     "jp": "ターンのはじめに",
-    "en": "At turn"
+    "en": "You have"
   },
   {
     "offset": "0x0BF3D1",
     "max_bytes": 11,
     "jp": "2つのほうほうがあるの",
-    "en": "are 2 ways."
+    "en": "sources."
   },
   {
     "offset": "0x0BF3EE",
     "max_bytes": 10,
     "jp": "じどうてきにでてくる",
-    "en": "Auto-made"
+    "en": "Your own"
   },
   {
     "offset": "0x0BF3FA",
     "max_bytes": 11,
     "jp": "サマナーが だすものと",
-    "en": "by Summoner"
+    "en": "power and"
   },
   {
     "offset": "0x0BF407",
     "max_bytes": 13,
     "jp": "ナカマが だすものがあるの",
-    "en": "or by demons."
+    "en": "your demons."
   },
   {
     "offset": "0x0BF41A",
     "max_bytes": 7,
     "jp": "サマナーがだす",
-    "en": "Smner's"
+    "en": "I make"
   },
   {
     "offset": "0x0BF443",
     "max_bytes": 13,
     "jp": "かならず ターンのはじめに",
-    "en": "always comes"
+    "en": "your minimum"
   },
   {
     "offset": "0x0BF452",
     "max_bytes": 11,
     "jp": "サマナーから でてくる",
-    "en": "from Smner"
+    "en": "for each"
   },
   {
     "offset": "0x0BF4D4",
     "max_bytes": 10,
     "jp": "これは わかったデフ",
-    "en": "Got that!"
+    "en": "Got it!"
   },
   {
     "offset": "0x0BF4E0",
     "max_bytes": 12,
     "jp": "もんだいは ナカマのだす",
-    "en": "Issue: demon"
+    "en": "What about"
   },
   {
     "offset": "0x0BF509",
     "max_bytes": 8,
     "jp": "そして ナカマが",
-    "en": "If demon"
+    "en": "Demons"
   },
   {
     "offset": "0x0BF51F",
     "max_bytes": 8,
     "jp": "だしたとするわね",
-    "en": "makes it"
+    "en": "as well."
   },
   {
     "offset": "0x0BF67E",
     "max_bytes": 4,
     "jp": "それでも",
-    "en": "Yet,"
+    "en": "You"
   },
   {
     "offset": "0x0BF68F",
     "max_bytes": 5,
     "jp": "<D3>4<D4>なの",
-    "en": "\"4\"!"
+    "en": "4 MAG"
   }
 ]

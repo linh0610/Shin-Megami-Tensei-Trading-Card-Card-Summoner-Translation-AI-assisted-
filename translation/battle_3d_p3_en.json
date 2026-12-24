@@ -147,31 +147,31 @@
     "offset": "0x0F57A0",
     "max_bytes": 10,
     "jp": "ドゥンは しょうかん",
-    "en": "Dullahan:"
+    "en": "Don't play"
   },
   {
     "offset": "0x0F57AC",
     "max_bytes": 4,
     "jp": "しないで",
-    "en": "skip"
+    "en": "him."
   },
   {
     "offset": "0x0F57B2",
     "max_bytes": 10,
     "jp": "アチェリの<D3>アギ<D4>を",
-    "en": "Acheri's"
+    "en": "Use Agi"
   },
   {
     "offset": "0x0F57BF",
     "max_bytes": 7,
     "jp": "タイゾーくんの",
-    "en": "Agi on"
+    "en": "on his"
   },
   {
     "offset": "0x0F57C8",
     "max_bytes": 12,
     "jp": "キキーモラに つかうのよ",
-    "en": "Taizo's Kiki"
+    "en": "Kikimora!"
   },
   {
     "offset": "0x0F57FB",
@@ -627,13 +627,13 @@
     "offset": "0x0F5D9B",
     "max_bytes": 12,
     "jp": "ドゥンの しょうかんには",
-    "en": "Dullahan"
+    "en": "Dawon"
   },
   {
     "offset": "0x0F5DC3",
     "max_bytes": 12,
     "jp": "つかったほうが いいわよ",
-    "en": "is better!"
+    "en": "elsewhere."
   },
   {
     "offset": "0x0F5E2B",
@@ -789,37 +789,37 @@
     "offset": "0x0F60C5",
     "max_bytes": 2,
     "jp": "では",
-    "en": "Ok"
+    "en": "OK"
   },
   {
     "offset": "0x0F60C9",
     "max_bytes": 7,
     "jp": "せつめいするわ",
-    "en": "listen!"
+    "en": "look at"
   },
   {
     "offset": "0x0F60D2",
     "max_bytes": 6,
     "jp": "キキーモラを",
-    "en": "Kiki:"
+    "en": "this"
   },
   {
     "offset": "0x0F60DA",
     "max_bytes": 7,
     "jp": "みてちょうだい",
-    "en": "look!"
+    "en": "card."
   },
   {
     "offset": "0x0F60F6",
     "max_bytes": 9,
     "jp": "もう わかるわよね",
-    "en": "you know!"
+    "en": "AP and HP"
   },
   {
     "offset": "0x0F6101",
     "max_bytes": 5,
     "jp": "そのしたに",
-    "en": "Under"
+    "en": "you"
   },
   {
     "offset": "0x0F611A",
@@ -831,72 +831,72 @@
     "offset": "0x0F6131",
     "max_bytes": 4,
     "jp": "うんうん",
-    "en": "Yeah"
+    "en": "I"
   },
   {
     "offset": "0x0F6137",
     "max_bytes": 10,
     "jp": "こんなの あったデフ",
-    "en": "Saw that,"
+    "en": "saw it,"
   },
   {
     "offset": "0x0F6143",
     "max_bytes": 3,
     "jp": "いみが",
-    "en": "no"
+    "en": "but"
   },
   {
     "offset": "0x0F6148",
     "max_bytes": 9,
     "jp": "わかんなかったデフ",
-    "en": "clue!"
+    "en": "so what?"
   },
   {
     "offset": "0x0F6157",
     "max_bytes": 8,
     "jp": "タイゾーくんには",
-    "en": "Taizo, I"
+    "en": "We went"
   },
   {
     "offset": "0x0F6161",
     "max_bytes": 4,
     "jp": "まえにも",
-    "en": "said"
+    "en": "over"
   },
   {
     "offset": "0x0F6167",
     "max_bytes": 9,
     "jp": "おしえてあげたわよ",
-    "en": "before!"
+    "en": "this!"
   },
   {
     "offset": "0x0F6176",
     "max_bytes": 6,
     "jp": "まあいいデフ",
-    "en": "Anyway"
+    "en": "Tell"
   },
   {
     "offset": "0x0F617E",
     "max_bytes": 4,
     "jp": "ミドさん",
-    "en": "Mido"
+    "en": "me,"
   },
   {
     "offset": "0x0F6184",
     "max_bytes": 9,
     "jp": "さきにすすめるデフ",
-    "en": "go ahead!"
+    "en": "Mido."
   },
   {
     "offset": "0x0F618F",
     "max_bytes": 10,
     "jp": "どういういみデフか?",
-    "en": "Meaning?"
+    "en": "Please?"
   },
   {
     "offset": "0x0F619F",
     "max_bytes": 7,
     "jp": "ひだりのすうじ",
-    "en": "Left #,"
+    "en": "On the"
   }
 ]

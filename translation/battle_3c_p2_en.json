@@ -27,7 +27,7 @@
     "offset": "0x0F232E",
     "max_bytes": 11,
     "jp": "<D3>ブロック<D4>はしないで",
-    "en": "Don't Block"
+    "en": "Don't block"
   },
   {
     "offset": "0x0F233B",
@@ -39,31 +39,31 @@
     "offset": "0x0F2341",
     "max_bytes": 10,
     "jp": "<D3>ブロックエンド<D4>を",
-    "en": "Pick Block"
+    "en": "Pick"
   },
   {
     "offset": "0x0F234D",
     "max_bytes": 8,
     "jp": "えらんで みてね",
-    "en": "End now!"
+    "en": "End Blk."
   },
   {
     "offset": "0x0F2378",
     "max_bytes": 11,
     "jp": "<D3>ブロック<D4>はしないで",
-    "en": "Don't Block"
+    "en": "Don't block"
   },
   {
     "offset": "0x0F2385",
     "max_bytes": 10,
     "jp": "<D3>ブロックエンド<D4>を",
-    "en": "Pick Block"
+    "en": "Choose"
   },
   {
     "offset": "0x0F2391",
     "max_bytes": 8,
     "jp": "えらんで みてね",
-    "en": "End now!"
+    "en": "End Blk."
   },
   {
     "offset": "0x0F23BE",
@@ -135,19 +135,19 @@
     "offset": "0x0F243D",
     "max_bytes": 11,
     "jp": "このターンに 2たいの",
-    "en": "can send 2"
+    "en": "can attack"
   },
   {
     "offset": "0x0F244A",
     "max_bytes": 11,
     "jp": "ナカマが<D3>アタック<D4>に",
-    "en": "demons to"
+    "en": "with both"
   },
   {
     "offset": "0x0F2457",
     "max_bytes": 5,
     "jp": "これるのよ",
-    "en": "hit!"
+    "en": "now!"
   },
   {
     "offset": "0x0F2462",
@@ -165,13 +165,13 @@
     "offset": "0x0F2473",
     "max_bytes": 10,
     "jp": "2たい<D3>アタック<D4>に",
-    "en": "attacks"
+    "en": "sends both"
   },
   {
     "offset": "0x0F247F",
     "max_bytes": 10,
     "jp": "くるデフと・・・・・",
-    "en": "with 2..."
+    "en": "at me..."
   },
   {
     "offset": "0x0F248C",
@@ -207,7 +207,7 @@
     "offset": "0x0F24C0",
     "max_bytes": 11,
     "jp": "2たい<D3>アタック<D4>して",
-    "en": "Attack with"
+    "en": "attack with"
   },
   {
     "offset": "0x0F24CD",
@@ -279,7 +279,7 @@
     "offset": "0x0F25A1",
     "max_bytes": 13,
     "jp": "つぎは<D3>タンガタ・マヌ<D4>に",
-    "en": "Next, mark"
+    "en": "Now mark"
   },
   {
     "offset": "0x0F25B0",
@@ -291,7 +291,7 @@
     "offset": "0x0F25BC",
     "max_bytes": 4,
     "jp": "つけてね",
-    "en": "hit!"
+    "en": "too!"
   },
   {
     "offset": "0x0F25D3",
@@ -327,7 +327,7 @@
     "offset": "0x0F2623",
     "max_bytes": 11,
     "jp": "つぎは<D3>プールソン<D4>に",
-    "en": "Next, mark"
+    "en": "Now mark"
   },
   {
     "offset": "0x0F2630",
@@ -339,7 +339,7 @@
     "offset": "0x0F263C",
     "max_bytes": 5,
     "jp": "つけるのよ",
-    "en": "hit!"
+    "en": "too!"
   },
   {
     "offset": "0x0F2654",
@@ -417,7 +417,7 @@
     "offset": "0x0F2751",
     "max_bytes": 10,
     "jp": "てふだは もうないわ",
-    "en": "Empty hand"
+    "en": "No cards!"
   },
   {
     "offset": "0x0F278C",
@@ -501,13 +501,13 @@
     "offset": "0x0F2877",
     "max_bytes": 9,
     "jp": "2たいの ナカマで",
-    "en": "Have 2"
+    "en": "Attack"
   },
   {
     "offset": "0x0F2882",
     "max_bytes": 10,
     "jp": "<D3>アタック<D4>させてね",
-    "en": "Attack!"
+    "en": "with both!"
   },
   {
     "offset": "0x0F28AD",
@@ -627,19 +627,19 @@
     "offset": "0x0F2A10",
     "max_bytes": 11,
     "jp": "さあ バトルかいしよ!",
-    "en": "Battle now!"
+    "en": "Let's play!"
   },
   {
     "offset": "0x0F2A26",
     "max_bytes": 8,
     "jp": "まずは ナカマを",
-    "en": "Summon a"
+    "en": "Summon"
   },
   {
     "offset": "0x0F2A30",
     "max_bytes": 6,
     "jp": "しょうかんよ",
-    "en": "demon!"
+    "en": "first!"
   },
   {
     "offset": "0x0F2A3C",
@@ -657,25 +657,25 @@
     "offset": "0x0F2A4D",
     "max_bytes": 8,
     "jp": "しょうかんデフ!",
-    "en": "summon!"
+    "en": "time!"
   },
   {
     "offset": "0x0F2A62",
     "max_bytes": 9,
     "jp": "さらに もう1たい",
-    "en": "One more"
+    "en": "And one"
   },
   {
     "offset": "0x0F2A6D",
     "max_bytes": 6,
     "jp": "プールソンを",
-    "en": "Purson"
+    "en": "more"
   },
   {
     "offset": "0x0F2A75",
     "max_bytes": 8,
     "jp": "しょうかんデフ!",
-    "en": "summon!"
+    "en": "Purson!"
   },
   {
     "offset": "0x0F2A8A",
@@ -687,7 +687,7 @@
     "offset": "0x0F2AA0",
     "max_bytes": 12,
     "jp": "2たい しょうかんすると",
-    "en": "Summon 2 and"
+    "en": "Two leave me"
   },
   {
     "offset": "0x0F2ABC",
@@ -735,13 +735,13 @@
     "offset": "0x0F2B35",
     "max_bytes": 5,
     "jp": "2ターンめ",
-    "en": "Turn2"
+    "en": "Next,"
   },
   {
     "offset": "0x0F2B3C",
     "max_bytes": 5,
     "jp": "<PLAYER>くん の",
-    "en": "<PLAYER>'s"
+    "en": "your"
   },
   {
     "offset": "0x0F2B43",
@@ -789,25 +789,25 @@
     "offset": "0x0F2BA8",
     "max_bytes": 11,
     "jp": "じつは ターンに1かい",
-    "en": "Once a turn"
+    "en": "Each turn,"
   },
   {
     "offset": "0x0F2BB5",
     "max_bytes": 11,
     "jp": "カードをドロー つまり",
-    "en": "you Draw a"
+    "en": "you draw"
   },
   {
     "offset": "0x0F2BC2",
     "max_bytes": 11,
     "jp": "カードを やまふだから",
-    "en": "card from"
+    "en": "one card"
   },
   {
     "offset": "0x0F2BCF",
     "max_bytes": 13,
     "jp": "ひいてくる ことができるの",
-    "en": "your deck!"
+    "en": "from the deck"
   },
   {
     "offset": "0x0F2BDF",
@@ -831,43 +831,43 @@
     "offset": "0x0F2C03",
     "max_bytes": 11,
     "jp": "ミドさん おかしいデフ",
-    "en": "Hey Midori,"
+    "en": "But Midori,"
   },
   {
     "offset": "0x0F2C10",
     "max_bytes": 6,
     "jp": "ボクはさっき",
-    "en": "I had"
+    "en": "I got"
   },
   {
     "offset": "0x0F2C18",
     "max_bytes": 9,
     "jp": "ドローしてないデフ",
-    "en": "no Draw!"
+    "en": "nothing!"
   },
   {
     "offset": "0x0F2C27",
     "max_bytes": 6,
     "jp": "1ターンめは",
-    "en": "Turn 1"
+    "en": "No one"
   },
   {
     "offset": "0x0F2C2F",
     "max_bytes": 8,
     "jp": "ドローできないの",
-    "en": "no Draw."
+    "en": "draws on"
   },
   {
     "offset": "0x0F2C39",
     "max_bytes": 10,
     "jp": "ドローは 2ターンめ",
-    "en": "Turn 2 is"
+    "en": "the first"
   },
   {
     "offset": "0x0F2C45",
     "max_bytes": 9,
     "jp": "から はじまるのよ",
-    "en": "1st Draw!"
+    "en": "turn."
   },
   {
     "offset": "0x0F2C51",

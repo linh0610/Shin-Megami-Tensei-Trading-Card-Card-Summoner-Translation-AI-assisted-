@@ -183,37 +183,37 @@
     "offset": "0x0C5018",
     "max_bytes": 12,
     "jp": "でもツトムは ナマイキに",
-    "en": "Cocky Tsut"
+    "en": "Tsutomu"
   },
   {
     "offset": "0x0C5026",
     "max_bytes": 11,
     "jp": "1せんめ かってるデフ",
-    "en": "won Round 1"
+    "en": "won round 1"
   },
   {
     "offset": "0x0C504D",
     "max_bytes": 4,
     "jp": "<PLAYER>くんの",
-    "en": "<PLAYER>'s"
+    "en": "<PLAYER>,"
   },
   {
     "offset": "0x0C5053",
     "max_bytes": 4,
     "jp": "でばんよ",
-    "en": "turn"
+    "en": "your"
   },
   {
     "offset": "0x0C5059",
     "max_bytes": 9,
     "jp": "じゅんびができたら",
-    "en": "Ready? To"
+    "en": "turn! To"
   },
   {
     "offset": "0x0C5064",
     "max_bytes": 11,
     "jp": "デュエルルームにきてね",
-    "en": "Duel Room!"
+    "en": "the arena!"
   },
   {
     "offset": "0x0C5098",

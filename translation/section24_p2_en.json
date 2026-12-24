@@ -861,13 +861,13 @@
     "offset": "0x0DD42A",
     "max_bytes": 13,
     "jp": "キミを かいかぶっていたよ",
-    "en": "Overrated u."
+    "en": "I expected"
   },
   {
     "offset": "0x0DD439",
     "max_bytes": 13,
     "jp": "まったく ざんねんだ・・・",
-    "en": "What a shame."
+    "en": "more of you."
   },
   {
     "offset": "0x0DD472",
@@ -885,7 +885,7 @@
     "offset": "0x0DD47F",
     "max_bytes": 9,
     "jp": "もう わたしよりも",
-    "en": "U topped"
+    "en": "You beat"
   },
   {
     "offset": "0x0DD48A",

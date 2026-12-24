@@ -93,31 +93,31 @@
     "offset": "0x0C2156",
     "max_bytes": 13,
     "jp": "<D3>ディスカードフェイズ<D4>に",
-    "en": "Discard Phase"
+    "en": "At discard,"
   },
   {
     "offset": "0x0C2165",
     "max_bytes": 13,
     "jp": "てふだが 8まい あるとき",
-    "en": "if you hold 8"
+    "en": "if you have"
   },
   {
     "offset": "0x0C2174",
     "max_bytes": 11,
     "jp": "かならず 1まいすてて",
-    "en": "you must"
+    "en": "8 cards,"
   },
   {
     "offset": "0x0C2182",
     "max_bytes": 9,
     "jp": "てふだは 7まいに",
-    "en": "drop 1 to"
+    "en": "drop one"
   },
   {
     "offset": "0x0C218D",
     "max_bytes": 11,
     "jp": "しなくちゃ いけないの",
-    "en": "stay at 7."
+    "en": "to keep 7."
   },
   {
     "offset": "0x0C219E",
@@ -189,19 +189,19 @@
     "offset": "0x0C2236",
     "max_bytes": 11,
     "jp": "カードじょうたい から",
-    "en": "emerge from"
+    "en": "step out of"
   },
   {
     "offset": "0x0C2243",
     "max_bytes": 6,
     "jp": "あらわれる!",
-    "en": "cards!"
+    "en": "cards."
   },
   {
     "offset": "0x0C224C",
     "max_bytes": 8,
     "jp": "ダメージをうけた",
-    "en": "Damaged"
+    "en": "Injured"
   },
   {
     "offset": "0x0C2256",
@@ -213,31 +213,31 @@
     "offset": "0x0C225F",
     "max_bytes": 8,
     "jp": "もとに もどる!",
-    "en": "heal HP!"
+    "en": "heal up."
   },
   {
     "offset": "0x0C2277",
     "max_bytes": 6,
     "jp": "0にもどる!",
-    "en": "to 0!"
+    "en": "goes."
   },
   {
     "offset": "0x0C2280",
     "max_bytes": 6,
     "jp": "っていうのが",
-    "en": "That's"
+    "en": "All"
   },
   {
     "offset": "0x0C2288",
     "max_bytes": 6,
     "jp": "じどうてきに",
-    "en": "all"
+    "en": "done"
   },
   {
     "offset": "0x0C2290",
     "max_bytes": 8,
     "jp": "しょり されるの",
-    "en": "auto-run"
+    "en": "for you!"
   },
   {
     "offset": "0x0C229E",
@@ -351,7 +351,7 @@
     "offset": "0x0C2365",
     "max_bytes": 5,
     "jp": " わかった",
-    "en": " Got!"
+    "en": " OK"
   },
   {
     "offset": "0x0C237F",
@@ -543,85 +543,85 @@
     "offset": "0x0C25BB",
     "max_bytes": 5,
     "jp": "そういえば",
-    "en": "Oh, I"
+    "en": "Oh! I"
   },
   {
     "offset": "0x0C25C2",
     "max_bytes": 11,
     "jp": "まだ<D3>ひこうナカマ<D4>は",
-    "en": "forgot"
+    "en": "forgot to"
   },
   {
     "offset": "0x0C25CF",
     "max_bytes": 10,
     "jp": "おしえて なかったね",
-    "en": "Flying!"
+    "en": "cover that"
   },
   {
     "offset": "0x0C25DF",
     "max_bytes": 7,
     "jp": "タイゾーくんは",
-    "en": "Taizo's"
+    "en": "While"
   },
   {
     "offset": "0x0C25E8",
     "max_bytes": 5,
     "jp": "いないけど",
-    "en": "out,"
+    "en": "he's"
   },
   {
     "offset": "0x0C25EF",
     "max_bytes": 9,
     "jp": "<D3>ひこうナカマ<D4>を",
-    "en": "time for"
+    "en": "out, try"
   },
   {
     "offset": "0x0C25FA",
     "max_bytes": 7,
     "jp": "おしえてあげる",
-    "en": "Flying!"
+    "en": "flying!"
   },
   {
     "offset": "0x0C263C",
     "max_bytes": 13,
     "jp": "<D3>ひこうナカマ<D4>というのは",
-    "en": "Flying Demons"
+    "en": "Some demons"
   },
   {
     "offset": "0x0C264B",
     "max_bytes": 9,
     "jp": "そらを とんでいる",
-    "en": "fly the"
+    "en": "can"
   },
   {
     "offset": "0x0C2656",
     "max_bytes": 5,
     "jp": "ナカマなの",
-    "en": "skies"
+    "en": "fly."
   },
   {
     "offset": "0x0C266A",
     "max_bytes": 8,
     "jp": "ときに とっても",
-    "en": "They're"
+    "en": "matters"
   },
   {
     "offset": "0x0C2674",
     "max_bytes": 7,
     "jp": "じゅうようなの",
-    "en": "vital!"
+    "en": "a lot!"
   },
   {
     "offset": "0x0C267E",
     "max_bytes": 4,
     "jp": "とにかく",
-    "en": "So,"
+    "en": "Here"
   },
   {
     "offset": "0x0C2684",
     "max_bytes": 7,
     "jp": "やってみようね",
-    "en": "try it!"
+    "en": "we go!"
   },
   {
     "offset": "0x0C26DD",

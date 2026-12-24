@@ -114,7 +114,7 @@ def _best_match(raw: bytes, i: int) -> tuple[int, int, int]:
 
     # 1. Near match (dist <= 256, len 2..5): 12 bits total
     if max_len >= 2:
-        near_start = max(0, i - 256)
+        near_start = max(0, i - 255)  # INC C wraps distance 256 to zero
         for mlen in range(min(5, max_len), 1, -1):
             pos = raw.rfind(raw[i : i + mlen], near_start, i)
             if pos != -1:
@@ -154,7 +154,7 @@ def _best_match(raw: bytes, i: int) -> tuple[int, int, int]:
     return best_len, best_dist, best_cost
 
 
-def _pack_ns_stream(raw: bytes) -> bytes:
+def _pack_ns_stream(raw: bytes, target_size: int | None = None) -> bytes:
     """Emit optimal (backward-DP) interleaved flag bytes and LZSS tokens matching 0x135F."""
     n = len(raw)
     INF = 1 << 30
@@ -169,7 +169,7 @@ def _pack_ns_stream(raw: bytes) -> bytes:
 
         # Near match (dist <= 256, len 2..5): 12 bits
         if max_len >= 2:
-            near_start = max(0, i - 256)
+            near_start = max(0, i - 255)  # INC C wraps distance 256 to zero
             for mlen in range(2, min(5, max_len) + 1):
                 pos = raw.rfind(raw[i : i + mlen], near_start, i)
                 if pos == -1:
@@ -202,6 +202,34 @@ def _pack_ns_stream(raw: bytes) -> bytes:
 
         dp[i] = best
         choice[i] = best_c
+
+    if target_size is not None:
+        # The decoder at 0x135F counts compressed bytes, including flag bytes.
+        # Keep archive offsets fixed by expanding selected matches to literals.
+        # A near match costs 12 bits and a far match costs 18, versus 9 per byte.
+        budget = target_size * 8 - dp[0]
+        if budget < 0:
+            raise ValueError(f"Compressed data exceeds {target_size} bytes")
+        reachable = 1
+        mask = (1 << (budget + 1)) - 1
+        steps = []
+        pos = 0
+        while pos < n and reachable.bit_length() - 1 < budget - 7:
+            length, _, kind = choice[pos]
+            if kind:
+                extra = length * 9 - (12 if kind == 1 else 18)
+                steps.append((pos, extra, reachable))
+                reachable |= (reachable << extra) & mask
+            pos += length
+        remaining = reachable.bit_length() - 1
+        if remaining < budget - 7:
+            raise ValueError(f"Cannot fill {target_size} bytes with complete tokens")
+        for pos, extra, previous in reversed(steps):
+            if not (previous >> remaining) & 1:
+                length = choice[pos][0]
+                choice[pos:pos+length] = [(1, 0, 0)] * length
+                remaining -= extra
+
 
     events: list[tuple[list[int], bytes]] = []
     i = 0

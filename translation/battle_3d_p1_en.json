@@ -285,7 +285,7 @@
     "offset": "0x0F42FB",
     "max_bytes": 10,
     "jp": "ひけば だせるデフね",
-    "en": "Dullahan.."
+    "en": "Dawon.."
   },
   {
     "offset": "0x0F4307",
@@ -303,7 +303,7 @@
     "offset": "0x0F4324",
     "max_bytes": 9,
     "jp": "ホントに<D3>ドゥン<D4>",
-    "en": "Dullahan,"
+    "en": "Dawon,"
   },
   {
     "offset": "0x0F432F",
@@ -855,19 +855,19 @@
     "offset": "0x0F4A90",
     "max_bytes": 13,
     "jp": "アタックには いかないけど",
-    "en": "Not attacking"
+    "en": "We won't hit"
   },
   {
     "offset": "0x0F4A9F",
     "max_bytes": 10,
     "jp": "ナカマは つかうわよ",
-    "en": "but using"
+    "en": "them with"
   },
   {
     "offset": "0x0F4AAB",
     "max_bytes": 10,
     "jp": "アチェリの でばんね",
-    "en": "Acheri!"
+    "en": "an attack."
   },
   {
     "offset": "0x0F4ABB",
@@ -897,6 +897,6 @@
     "offset": "0x0F4AE9",
     "max_bytes": 9,
     "jp": "アタックじゃないわ",
-    "en": "Not atk!"
+    "en": "Try an SP"
   }
 ]

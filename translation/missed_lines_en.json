@@ -129,121 +129,121 @@
     "offset": "0x0BF1A4",
     "max_bytes": 7,
     "jp": "MAGについて",
-    "en": "on MAG,"
+    "en": "There's"
   },
   {
     "offset": "0x0BF22A",
     "max_bytes": 8,
     "jp": "でてきたMAGは",
-    "en": "MAG made"
+    "en": "demons,"
   },
   {
     "offset": "0x0BF265",
     "max_bytes": 8,
     "jp": "ナカマはMAGを",
-    "en": "had MAG"
+    "en": "they"
   },
   {
     "offset": "0x0BF286",
     "max_bytes": 11,
     "jp": "MAGを だすためには",
-    "en": "To make MAG"
+    "en": "over 4 MAG,"
   },
   {
     "offset": "0x0BF2A2",
     "max_bytes": 11,
     "jp": "MAGがひつよう なの",
-    "en": "needs MAG!"
+    "en": "must top 4."
   },
   {
     "offset": "0x0BF2B3",
     "max_bytes": 7,
     "jp": "???????",
-    "en": "???????"
+    "en": "What?!"
   },
   {
     "offset": "0x0BF3C6",
     "max_bytes": 9,
     "jp": "MAGを だすには",
-    "en": "For MAG,"
+    "en": "two MAG"
   },
   {
     "offset": "0x0BF45F",
     "max_bytes": 5,
     "jp": "MAGなの",
-    "en": "MAG!"
+    "en": "turn."
   },
   {
     "offset": "0x0BF4EE",
     "max_bytes": 8,
     "jp": "MAGのことデフ",
-    "en": "MAG, eh!"
+    "en": "demons?"
   },
   {
     "offset": "0x0BF684",
     "max_bytes": 9,
     "jp": "でてくる MAGは",
-    "en": "MAG made"
+    "en": "get just"
   },
   {
     "offset": "0x0BF87A",
     "max_bytes": 8,
     "jp": "でてくるMAGも",
-    "en": "MAG made"
+    "en": "I got"
   },
   {
     "offset": "0x0BF930",
     "max_bytes": 8,
     "jp": "おおい MAGが",
-    "en": "more MAG"
+    "en": "more"
   },
   {
     "offset": "0x0BF958",
     "max_bytes": 4,
     "jp": "MAGと",
-    "en": "MAG,"
+    "en": "your"
   },
   {
     "offset": "0x0BF969",
     "max_bytes": 4,
     "jp": "MAGを",
-    "en": "MAG."
+    "en": "your"
   },
   {
     "offset": "0x0BF97B",
     "max_bytes": 11,
     "jp": "おおいほうの MAGが",
-    "en": "Higher MAG"
+    "en": "Use the"
   },
   {
     "offset": "0x0BF9B4",
     "max_bytes": 4,
     "jp": "MAGは",
-    "en": "MAG"
+    "en": "You"
   },
   {
     "offset": "0x0BF9E5",
     "max_bytes": 7,
     "jp": "APや HPが",
-    "en": "AP & HP"
+    "en": "Same AP"
   },
   {
     "offset": "0x0BF9F8",
     "max_bytes": 9,
     "jp": "より MAGをだす",
-    "en": "more MAG"
+    "en": "Pick the"
   },
   {
     "offset": "0x0BFA27",
     "max_bytes": 4,
     "jp": "MAGを",
-    "en": "MAG"
+    "en": "team"
   },
   {
     "offset": "0x0BFA8D",
     "max_bytes": 10,
     "jp": "MAGの かんけいが",
-    "en": "MAG rules"
+    "en": "MAG clear"
   },
   {
     "offset": "0x0BFCA2",
@@ -267,13 +267,13 @@
     "offset": "0x0C0176",
     "max_bytes": 3,
     "jp": "???",
-    "en": "???"
+    "en": "Oh!"
   },
   {
     "offset": "0x0C017B",
     "max_bytes": 11,
     "jp": "6MAG だすためには",
-    "en": "To get 6MAG"
+    "en": "For 6 MAG,"
   },
   {
     "offset": "0x0C0C71",
@@ -333,7 +333,7 @@
     "offset": "0x0C1E4F",
     "max_bytes": 9,
     "jp": "MAGがはっせい!",
-    "en": "MAG flows"
+    "en": "You also"
   },
   {
     "offset": "0x0C1EB7",
@@ -363,7 +363,7 @@
     "offset": "0x0C1F6E",
     "max_bytes": 7,
     "jp": "SPをつかう!",
-    "en": "Use SP!"
+    "en": "demons,"
   },
   {
     "offset": "0x0C1FF8",
@@ -405,7 +405,7 @@
     "offset": "0x0C226A",
     "max_bytes": 11,
     "jp": "のこっていた MAGも",
-    "en": "LeftoverMAG"
+    "en": "Extra MAG"
   },
   {
     "offset": "0x0C23AB",
@@ -513,13 +513,13 @@
     "offset": "0x0C6DF7",
     "max_bytes": 10,
     "jp": "ミドリ VS タクヤ",
-    "en": "Mid vs Tak"
+    "en": "Mido-Taku"
   },
   {
     "offset": "0x0C6E03",
     "max_bytes": 7,
     "jp": "<PLAYER> VS アキ",
-    "en": "<PLAYER>vsAki"
+    "en": "<PLAYER>-Aki"
   },
   {
     "offset": "0x0C7D4A",
@@ -861,7 +861,7 @@
     "offset": "0x0F0FD3",
     "max_bytes": 10,
     "jp": "HPが 0にならない",
-    "en": "HP not 0,"
+    "en": "1 HP left?"
   },
   {
     "offset": "0x0F1985",
@@ -879,7 +879,7 @@
     "offset": "0x0F1A74",
     "max_bytes": 10,
     "jp": "HPは 3にもどって",
-    "en": "HP to 3,"
+    "en": "heals up."
   },
   {
     "offset": "0x0F23FB",
@@ -891,19 +891,19 @@
     "offset": "0x0F2A1D",
     "max_bytes": 7,
     "jp": "HP5だからね",
-    "en": "HP is 5"
+    "en": "5 HP."
   },
   {
     "offset": "0x0F2B49",
     "max_bytes": 8,
     "jp": "4MAGが でて",
-    "en": "4MAG out"
+    "en": "4 MAG!"
   },
   {
     "offset": "0x0F3702",
     "max_bytes": 8,
     "jp": "HPが0になって",
-    "en": "0 HP or"
+    "en": "At 0 HP,"
   },
   {
     "offset": "0x0F3E1E",
@@ -927,7 +927,7 @@
     "offset": "0x0F4B72",
     "max_bytes": 9,
     "jp": "HP2の ナカマを",
-    "en": "2-HP foes"
+    "en": "a foe at"
   },
   {
     "offset": "0x0F4B8D",
@@ -945,7 +945,7 @@
     "offset": "0x0F5017",
     "max_bytes": 11,
     "jp": "2MAGが ひつようで",
-    "en": "needs 2 MAG"
+    "en": "costs 2 MAG"
   },
   {
     "offset": "0x0F55CB",
@@ -969,19 +969,19 @@
     "offset": "0x0F5DA9",
     "max_bytes": 11,
     "jp": "6MAGも つかうのよ",
-    "en": "uses 6 MAG!"
+    "en": "costs 6 MAG"
   },
   {
     "offset": "0x0F5DB6",
     "max_bytes": 11,
     "jp": "MAGは ほかのことに",
-    "en": "other uses"
+    "en": "Use it"
   },
   {
     "offset": "0x0F60EE",
     "max_bytes": 6,
     "jp": "APとHPは",
-    "en": "AP/HP,"
+    "en": "Below"
   },
   {
     "offset": "0x0F61F6",
@@ -993,55 +993,55 @@
     "offset": "0x0F6277",
     "max_bytes": 11,
     "jp": "みぎが でてくるMAG",
-    "en": "Rgt=Out MAG"
+    "en": "Right: MAG"
   },
   {
     "offset": "0x0F628C",
     "max_bytes": 12,
     "jp": "でも ナカマが MAGを",
-    "en": "Demon MAG"
+    "en": "Demons"
   },
   {
     "offset": "0x0F62A6",
     "max_bytes": 9,
     "jp": "MAGは ターンの",
-    "en": "Turn MAG"
+    "en": "I thought"
   },
   {
     "offset": "0x0F6371",
     "max_bytes": 11,
     "jp": "おおいMAGが ないと",
-    "en": "more MAG,"
+    "en": "demons cost"
   },
   {
     "offset": "0x0F63DD",
     "max_bytes": 11,
     "jp": "ナカマは MAGをだす",
-    "en": "MAG-making"
+    "en": "Demons can"
   },
   {
     "offset": "0x0F6464",
     "max_bytes": 9,
     "jp": "MAGの かんけい",
-    "en": "MAG link"
+    "en": "MAG for"
   },
   {
     "offset": "0x0F655D",
     "max_bytes": 7,
     "jp": "Mは MAGを",
-    "en": "M = MAG"
+    "en": "M shows"
   },
   {
     "offset": "0x0F6CCA",
     "max_bytes": 11,
     "jp": "HPが0に なったから",
-    "en": "HP hit 0"
+    "en": "her last"
   },
   {
     "offset": "0x0F6CFA",
     "max_bytes": 11,
     "jp": "HPが1 のこったから",
-    "en": "1 HP left"
+    "en": "but had 1"
   },
   {
     "offset": "0x0F7384",
@@ -1077,7 +1077,7 @@
     "offset": "0x0F7B9D",
     "max_bytes": 8,
     "jp": "でてくるMAGは",
-    "en": "MAG made"
+    "en": "worth"
   },
   {
     "offset": "0x0F7BA7",
@@ -1089,31 +1089,31 @@
     "offset": "0x0F7BC7",
     "max_bytes": 11,
     "jp": "2MAG でるデフか?",
-    "en": "gives 2MAG?"
+    "en": "get 2 MAG?"
   },
   {
     "offset": "0x0F7BED",
     "max_bytes": 7,
     "jp": "1MAG でて",
-    "en": "1 MAG"
+    "en": "gives 1"
   },
   {
     "offset": "0x0F7C05",
     "max_bytes": 9,
     "jp": "2MAG でるんだ",
-    "en": "2 MAG!"
+    "en": "2 MAG."
   },
   {
     "offset": "0x0F7C70",
     "max_bytes": 8,
     "jp": "でてくるMAGは",
-    "en": "MAG made"
+    "en": "That"
   },
   {
     "offset": "0x0F7C7A",
     "max_bytes": 10,
     "jp": "1MAG になるんだ",
-    "en": "is 1 MAG!"
+    "en": "adds 1 MAG"
   },
   {
     "offset": "0x0F7D01",
@@ -1299,7 +1299,7 @@
     "offset": "0x0F8762",
     "max_bytes": 11,
     "jp": "HPが2しか ないデフ",
-    "en": "only 2 HP!"
+    "en": "with 2 HP?"
   },
   {
     "offset": "0x0F8E86",

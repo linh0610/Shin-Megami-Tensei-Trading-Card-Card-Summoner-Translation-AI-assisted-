@@ -273,7 +273,7 @@
     "offset": "0x0C4746",
     "max_bytes": 5,
     "jp": "きみたちは",
-    "en": "Past"
+    "en": "Leave"
   },
   {
     "offset": "0x0C474D",
@@ -285,25 +285,25 @@
     "offset": "0x0C4758",
     "max_bytes": 6,
     "jp": "そつぎょうだ",
-    "en": "Rules!"
+    "en": "rules."
   },
   {
     "offset": "0x0C4761",
     "max_bytes": 5,
     "jp": "これからは",
-    "en": "Now,"
+    "en": "Use"
   },
   {
     "offset": "0x0C4768",
     "max_bytes": 11,
     "jp": "<D3>レギュラールール<D4>で",
-    "en": "use Regular"
+    "en": "Regular"
   },
   {
     "offset": "0x0C4775",
     "max_bytes": 10,
     "jp": "デッキを くむんだよ",
-    "en": "for decks!"
+    "en": "rules now!"
   },
   {
     "offset": "0x0C4785",
@@ -321,79 +321,79 @@
     "offset": "0x0C47A2",
     "max_bytes": 9,
     "jp": "しんぱい いらない",
-    "en": "No sweat!"
+    "en": "Relax!"
   },
   {
     "offset": "0x0C47AD",
     "max_bytes": 10,
     "jp": "デッキの まいすうが",
-    "en": "Deck size"
+    "en": "Your deck"
   },
   {
     "offset": "0x0C47B9",
     "max_bytes": 11,
     "jp": "40まいに なっただけ",
-    "en": "is just 40."
+    "en": "now has 40."
   },
   {
     "offset": "0x0C47C7",
     "max_bytes": 3,
     "jp": "ただし",
-    "en": "But"
+    "en": "And"
   },
   {
     "offset": "0x0C47CC",
     "max_bytes": 9,
     "jp": "40まいに なると",
-    "en": "40-card"
+    "en": "with 40"
   },
   {
     "offset": "0x0C47D7",
     "max_bytes": 5,
     "jp": "ふくざつな",
-    "en": "decks"
+    "en": "cards"
   },
   {
     "offset": "0x0C47DE",
     "max_bytes": 8,
     "jp": "デッキになるから",
-    "en": "expand,"
+    "en": "you have"
   },
   {
     "offset": "0x0C47E9",
     "max_bytes": 10,
     "jp": "もっと おくがふかい",
-    "en": "opening"
+    "en": "more ways"
   },
   {
     "offset": "0x0C47F5",
     "max_bytes": 12,
     "jp": "カードバトルを てんかい",
-    "en": "deeper card"
+    "en": "to plan a"
   },
   {
     "offset": "0x0C4803",
     "max_bytes": 6,
     "jp": "できるんだぜ",
-    "en": "duels!"
+    "en": "duel!"
   },
   {
     "offset": "0x0C480C",
     "max_bytes": 12,
     "jp": "みんなの アームコンプを",
-    "en": "I'll update"
+    "en": "I'll switch"
   },
   {
     "offset": "0x0C481A",
     "max_bytes": 11,
     "jp": "<D3>レギュラールール<D4>に",
-    "en": "ArmCOMPs to"
+    "en": "your COMP"
   },
   {
     "offset": "0x0C4827",
     "max_bytes": 7,
     "jp": "なおしておくよ",
-    "en": "Regular"
+    "en": "over."
   },
   {
     "offset": "0x0C4864",

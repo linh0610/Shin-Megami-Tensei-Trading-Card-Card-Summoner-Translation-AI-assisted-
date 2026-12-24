@@ -3,19 +3,19 @@
     "offset": "0x0F03CD",
     "max_bytes": 10,
     "jp": "いる ナカマのことを",
-    "en": "form are"
+    "en": "they stay"
   },
   {
     "offset": "0x0F03D9",
     "max_bytes": 11,
     "jp": "<D3>カードじょうたい<D4>と",
-    "en": "called in"
+    "en": "in card"
   },
   {
     "offset": "0x0F03E6",
     "max_bytes": 4,
     "jp": "いうのよ",
-    "en": "card"
+    "en": "form"
   },
   {
     "offset": "0x0F03ED",
@@ -39,7 +39,7 @@
     "offset": "0x0F040B",
     "max_bytes": 5,
     "jp": " わかった",
-    "en": " Got!"
+    "en": " OK"
   },
   {
     "offset": "0x0F0421",
@@ -99,7 +99,7 @@
     "offset": "0x0F0490",
     "max_bytes": 10,
     "jp": "<D3>しょうかん<D4>しても",
-    "en": "2 demons"
+    "en": "two demons"
   },
   {
     "offset": "0x0F049C",
@@ -111,13 +111,13 @@
     "offset": "0x0F04A9",
     "max_bytes": 9,
     "jp": "なんたい だしても",
-    "en": "Summon as"
+    "en": "If you"
   },
   {
     "offset": "0x0F04B4",
     "max_bytes": 7,
     "jp": "かまわないのよ",
-    "en": "many!"
+    "en": "can pay"
   },
   {
     "offset": "0x0F04C1",
@@ -147,13 +147,13 @@
     "offset": "0x0F04FF",
     "max_bytes": 8,
     "jp": "あ! そうデフ!",
-    "en": "Oh right"
+    "en": "Oh, no!"
   },
   {
     "offset": "0x0F0509",
     "max_bytes": 4,
     "jp": "MAGが",
-    "en": "No"
+    "en": "Low"
   },
   {
     "offset": "0x0F050F",
@@ -171,19 +171,19 @@
     "offset": "0x0F0522",
     "max_bytes": 7,
     "jp": "タイゾーくんの",
-    "en": "Taizo's"
+    "en": "You've"
   },
   {
     "offset": "0x0F052B",
     "max_bytes": 8,
     "jp": "MAGが<D3>1<D4>に",
-    "en": "MAG is 1"
+    "en": "only got"
   },
   {
     "offset": "0x0F0535",
     "max_bytes": 9,
     "jp": "なっているでしょう",
-    "en": "right now"
+    "en": "1 MAG."
   },
   {
     "offset": "0x0F0544",
@@ -195,25 +195,25 @@
     "offset": "0x0F0550",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>の",
-    "en": "Tangata"
+    "en": "You spent"
   },
   {
     "offset": "0x0F055C",
     "max_bytes": 8,
     "jp": "<D3>しょうかん<D4>に",
-    "en": "needed 3"
+    "en": "3 MAG on"
   },
   {
     "offset": "0x0F0566",
     "max_bytes": 10,
     "jp": "ひつような MAGは",
-    "en": "MAG to"
+    "en": "Tangata,"
   },
   {
     "offset": "0x0F0572",
     "max_bytes": 8,
     "jp": "<D3>3<D4>だったから",
-    "en": "summon."
+    "en": "right?"
   },
   {
     "offset": "0x0F057D",
@@ -333,37 +333,37 @@
     "offset": "0x0F0667",
     "max_bytes": 8,
     "jp": "<D3>0<D4>にもどるの",
-    "en": "to 0 at"
+    "en": "to zero"
   },
   {
     "offset": "0x0F0672",
     "max_bytes": 12,
     "jp": "つぎの じぶんのターンに",
-    "en": "turn end."
+    "en": "at turn end."
   },
   {
     "offset": "0x0F0680",
     "max_bytes": 10,
     "jp": "とっておこう なんて",
-    "en": "You can't"
+    "en": "You lose"
   },
   {
     "offset": "0x0F068C",
     "max_bytes": 6,
     "jp": "できないのよ",
-    "en": "save!"
+    "en": "it all"
   },
   {
     "offset": "0x0F0698",
     "max_bytes": 9,
     "jp": "じゃあ できるだけ",
-    "en": "So try to"
+    "en": "So try"
   },
   {
     "offset": "0x0F06A3",
     "max_bytes": 9,
     "jp": "ムダの ないように",
-    "en": "spend all"
+    "en": "to use up"
   },
   {
     "offset": "0x0F06AE",
@@ -375,13 +375,13 @@
     "offset": "0x0F06C1",
     "max_bytes": 10,
     "jp": "さっきもいったとおり",
-    "en": "Like I"
+    "en": "Exactly."
   },
   {
     "offset": "0x0F06CD",
     "max_bytes": 9,
     "jp": "MAGを ムダなく",
-    "en": "said, use"
+    "en": "Use your"
   },
   {
     "offset": "0x0F06D8",
@@ -393,13 +393,13 @@
     "offset": "0x0F06DF",
     "max_bytes": 10,
     "jp": "バトルのポイントなの",
-    "en": "smartly!"
+    "en": "wisely!"
   },
   {
     "offset": "0x0F0707",
     "max_bytes": 5,
     "jp": "2ターンめ",
-    "en": "Turn2"
+    "en": "Next!"
   },
   {
     "offset": "0x0F070E",
@@ -447,43 +447,43 @@
     "offset": "0x0F076F",
     "max_bytes": 8,
     "jp": "ひだりの<D3>3<D4>が",
-    "en": "Left '3'"
+    "en": "The 3 on"
   },
   {
     "offset": "0x0F0779",
     "max_bytes": 8,
     "jp": "<D3>しょうかん<D4>に",
-    "en": "is its"
+    "en": "the left"
   },
   {
     "offset": "0x0F0783",
     "max_bytes": 12,
     "jp": "ひつような MAGなのよ",
-    "en": "summon MAG!"
+    "en": "is the cost."
   },
   {
     "offset": "0x0F079B",
     "max_bytes": 12,
     "jp": "<D3>しょうかん<D4>は<D3>ば<D4>が",
-    "en": "Summon if"
+    "en": "To summon,"
   },
   {
     "offset": "0x0F07A9",
     "max_bytes": 12,
     "jp": "あいていれば なんどでも",
-    "en": "slots are"
+    "en": "you need a"
   },
   {
     "offset": "0x0F07B7",
     "max_bytes": 10,
     "jp": "できるけど MAGが",
-    "en": "open and"
+    "en": "free slot"
   },
   {
     "offset": "0x0F07C3",
     "max_bytes": 12,
     "jp": "たりなければ できないの",
-    "en": "MAG allows!"
+    "en": "and MAG."
   },
   {
     "offset": "0x0F07D5",
@@ -513,7 +513,7 @@
     "offset": "0x0F0805",
     "max_bytes": 4,
     "jp": "<PLAYER>くんも",
-    "en": "You"
+    "en": "Now"
   },
   {
     "offset": "0x0F080B",
@@ -639,7 +639,7 @@
     "offset": "0x0F09AA",
     "max_bytes": 11,
     "jp": "それは タイゾーくんよ",
-    "en": "That's T.!"
+    "en": "It's Taizo!"
   },
   {
     "offset": "0x0F09D2",
@@ -669,25 +669,25 @@
     "offset": "0x0F0A24",
     "max_bytes": 5,
     "jp": "てふだから",
-    "en": "From"
+    "en": "Pick"
   },
   {
     "offset": "0x0F0A2B",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>を",
-    "en": "Hand, pick"
+    "en": "a card in"
   },
   {
     "offset": "0x0F0A37",
     "max_bytes": 4,
     "jp": "えらんで",
-    "en": "&"
+    "en": "Hand"
   },
   {
     "offset": "0x0F0A3D",
     "max_bytes": 10,
     "jp": "<D3>しょうかん<D4>してね",
-    "en": "summon!"
+    "en": "to summon."
   },
   {
     "offset": "0x0F0A5E",
@@ -711,7 +711,7 @@
     "offset": "0x0F0A9E",
     "max_bytes": 12,
     "jp": "もう なにもできないのよ",
-    "en": "Nothing left"
+    "en": "All done!"
   },
   {
     "offset": "0x0F0AAC",
@@ -723,7 +723,7 @@
     "offset": "0x0F0AB7",
     "max_bytes": 10,
     "jp": "ターンをおわらせてね",
-    "en": "Turn now!"
+    "en": "Turn now."
   },
   {
     "offset": "0x0F0AED",
@@ -753,7 +753,7 @@
     "offset": "0x0F0B4E",
     "max_bytes": 12,
     "jp": "<D3>しょうかん<D4> されたわ",
-    "en": "is summoned"
+    "en": "is in play!"
   },
   {
     "offset": "0x0F0B5C",
@@ -765,19 +765,19 @@
     "offset": "0x0F0B67",
     "max_bytes": 10,
     "jp": "ターンをおわらせてね",
-    "en": "Turn now!"
+    "en": "Turn now."
   },
   {
     "offset": "0x0F0B93",
     "max_bytes": 5,
     "jp": "3ターンめ",
-    "en": "Turn3"
+    "en": "Next,"
   },
   {
     "offset": "0x0F0B9A",
     "max_bytes": 11,
     "jp": "タイゾーくんの ばんね",
-    "en": "for Taizo!"
+    "en": "Taizo!"
   },
   {
     "offset": "0x0F0BB3",
@@ -819,7 +819,7 @@
     "offset": "0x0F0C00",
     "max_bytes": 10,
     "jp": "えっと・・・・・・・",
-    "en": "Um........"
+    "en": "Hmm..."
   },
   {
     "offset": "0x0F0C0F",

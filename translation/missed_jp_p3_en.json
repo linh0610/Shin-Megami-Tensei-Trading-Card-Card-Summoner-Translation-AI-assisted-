@@ -411,7 +411,7 @@
     "offset": "0x0F1087",
     "max_bytes": 7,
     "jp": "それだけかな[F0]",
-    "en": "All?"
+    "en": "all?"
   },
   {
     "offset": "0x0F3F88",
@@ -435,13 +435,13 @@
     "offset": "0x0F6108",
     "max_bytes": 12,
     "jp": "1[F9]M[F9]2 とあるでしょ",
-    "en": "See 1 M 2?"
+    "en": "see 1 M 2."
   },
   {
     "offset": "0x0F68B4",
     "max_bytes": 10,
     "jp": "みぎの [D3]1[D4]はHP",
-    "en": "[1] is HP"
+    "en": "Right: 1"
   },
   {
     "offset": "0x0F709C",

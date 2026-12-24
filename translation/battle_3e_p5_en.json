@@ -123,19 +123,19 @@
     "offset": "0x0FB329",
     "max_bytes": 12,
     "jp": "<D3>ひこうナカマ<D4>のように",
-    "en": "Flyers fly;"
+    "en": "Demons that"
   },
   {
     "offset": "0x0FB337",
     "max_bytes": 11,
     "jp": "とんでいない ナカマを",
-    "en": "non-flyers"
+    "en": "can't fly"
   },
   {
     "offset": "0x0FB344",
     "max_bytes": 13,
     "jp": "<D3>ほこうナカマ<D4>と よぶの",
-    "en": "are Walkers."
+    "en": "are walkers."
   },
   {
     "offset": "0x0FB354",
@@ -201,19 +201,19 @@
     "offset": "0x0FB3C4",
     "max_bytes": 9,
     "jp": "<D3>ひこうナカマ<D4>の",
-    "en": "Flyer"
+    "en": "Only"
   },
   {
     "offset": "0x0FB3CF",
     "max_bytes": 13,
     "jp": "アタックは<D3>ひこうナカマ<D4>",
-    "en": "atks: only"
+    "en": "flyers block"
   },
   {
     "offset": "0x0FB3DE",
     "max_bytes": 12,
     "jp": "でしか ブロックできない",
-    "en": "Flyers blk."
+    "en": "flyers."
   },
   {
     "offset": "0x0FB3ED",
@@ -273,7 +273,7 @@
     "offset": "0x0FB449",
     "max_bytes": 5,
     "jp": " わかった",
-    "en": " Got!"
+    "en": " OK"
   },
   {
     "offset": "0x0FB45F",
@@ -483,7 +483,7 @@
     "offset": "0x0FB6DC",
     "max_bytes": 13,
     "jp": "ドゥン しょうかんデフ!!",
-    "en": "Go, Dullahan!"
+    "en": "Go, Dawon!"
   },
   {
     "offset": "0x0FB6F6",

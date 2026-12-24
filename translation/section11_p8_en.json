@@ -111,37 +111,37 @@
     "offset": "0x0C2B11",
     "max_bytes": 7,
     "jp": "でも それだと",
-    "en": "But for"
+    "en": "That's"
   },
   {
     "offset": "0x0C2B1A",
     "max_bytes": 11,
     "jp": "<D3>ビギナールール<D4>には",
-    "en": "Beginner,"
+    "en": "too few for"
   },
   {
     "offset": "0x0C2B27",
     "max_bytes": 12,
     "jp": "ちょっと たりないんだよ",
-    "en": "too short."
+    "en": "beginners."
   },
   {
     "offset": "0x0C2B36",
     "max_bytes": 10,
     "jp": "<D3>ビギナールール<D4>は",
-    "en": "\"Beginner\""
+    "en": "Beginners"
   },
   {
     "offset": "0x0C2B42",
     "max_bytes": 8,
     "jp": "デッキまいすうが",
-    "en": "uses 30"
+    "en": "must use"
   },
   {
     "offset": "0x0C2B4C",
     "max_bytes": 8,
     "jp": "30まい なんだ",
-    "en": "cards."
+    "en": "30 cards"
   },
   {
     "offset": "0x0C2B5A",

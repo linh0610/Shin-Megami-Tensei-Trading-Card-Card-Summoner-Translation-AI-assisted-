@@ -3,13 +3,13 @@
     "offset": "0x0F03BE",
     "max_bytes": 13,
     "jp": "<D3>ば<D4>に カードのかたちで",
-    "en": "Those in card"
+    "en": "Until then,"
   },
   {
     "offset": "0x0F0C2C",
     "max_bytes": 13,
     "jp": "<D3>ターンエンド<D4>デフかね?",
-    "en": "End Turn now?"
+    "en": "End my turn?"
   },
   {
     "offset": "0x0F0C3F",
@@ -33,13 +33,13 @@
     "offset": "0x0F0C62",
     "max_bytes": 7,
     "jp": "・・・・・??",
-    "en": ".....??"
+    "en": "Really?"
   },
   {
     "offset": "0x0F0C6B",
     "max_bytes": 11,
     "jp": "なんか できたデフか?",
-    "en": "Can it act?"
+    "en": "How?"
   },
   {
     "offset": "0x0F0C7C",
@@ -51,7 +51,7 @@
     "offset": "0x0F0C85",
     "max_bytes": 6,
     "jp": "できるでしょ",
-    "en": "Attack"
+    "en": "attack"
   },
   {
     "offset": "0x0F0C91",
@@ -99,13 +99,13 @@
     "offset": "0x0F0CE9",
     "max_bytes": 10,
     "jp": "ようは ぶっとばしに",
-    "en": "So we go"
+    "en": "Let's hit"
   },
   {
     "offset": "0x0F0CF5",
     "max_bytes": 6,
     "jp": "いくんデフね",
-    "en": "bash!"
+    "en": "them!"
   },
   {
     "offset": "0x0F0D01",
@@ -117,31 +117,31 @@
     "offset": "0x0F0D0A",
     "max_bytes": 11,
     "jp": "<D3>カードじょうたい<D4>の",
-    "en": "Card-form"
+    "en": "Demons in"
   },
   {
     "offset": "0x0F0D17",
     "max_bytes": 5,
     "jp": "ナカマでは",
-    "en": "ones"
+    "en": "card"
   },
   {
     "offset": "0x0F0D1E",
     "max_bytes": 12,
     "jp": "<D3>アタック<D4>できないのよ",
-    "en": "can't Attack"
+    "en": "form can't."
   },
   {
     "offset": "0x0F0D30",
     "max_bytes": 10,
     "jp": "では<D3>アタック<D4>して",
-    "en": "So Attack"
+    "en": "So I can"
   },
   {
     "offset": "0x0F0D3C",
     "max_bytes": 6,
     "jp": "いいデフか?",
-    "en": "is OK?"
+    "en": "go now"
   },
   {
     "offset": "0x0F0D48",
@@ -165,43 +165,43 @@
     "offset": "0x0F0D78",
     "max_bytes": 7,
     "jp": "・・・・・??",
-    "en": ".....??"
+    "en": "Huh?"
   },
   {
     "offset": "0x0F0D81",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>に",
-    "en": "Tangata"
+    "en": "What's on"
   },
   {
     "offset": "0x0F0D8D",
     "max_bytes": 13,
     "jp": "へんな マークがついたデフ",
-    "en": "got odd mark!"
+    "en": "Tangata?"
   },
   {
     "offset": "0x0F0DA0",
     "max_bytes": 6,
     "jp": "このマークは",
-    "en": "That"
+    "en": "That's"
   },
   {
     "offset": "0x0F0DA8",
     "max_bytes": 13,
     "jp": "<D3>アタックマーク<D4>といって",
-    "en": "Attack Mark"
+    "en": "an attack"
   },
   {
     "offset": "0x0F0DB7",
     "max_bytes": 12,
     "jp": "<D3>アタック<D4>を えらんだ",
-    "en": "shows which"
+    "en": "mark. It"
   },
   {
     "offset": "0x0F0DC5",
     "max_bytes": 13,
     "jp": "ナカマを あらわしているの",
-    "en": "demon attacks"
+    "en": "flags a hit."
   },
   {
     "offset": "0x0F0DD8",
@@ -219,61 +219,61 @@
     "offset": "0x0F0DEA",
     "max_bytes": 13,
     "jp": "いつ<D3>アタック<D4>するデフ?",
-    "en": "When attack?"
+    "en": "When, though?"
   },
   {
     "offset": "0x0F0DFD",
     "max_bytes": 13,
     "jp": "<D3>アタックマーク<D4>のついた",
-    "en": "Attack-marked"
+    "en": "They attack"
   },
   {
     "offset": "0x0F0E0C",
     "max_bytes": 13,
     "jp": "ナカマは<D3>ターンエンド<D4>を",
-    "en": "demons Attack"
+    "en": "once you"
   },
   {
     "offset": "0x0F0E1B",
     "max_bytes": 7,
     "jp": "えらんだあとに",
-    "en": "after"
+    "en": "choose"
   },
   {
     "offset": "0x0F0E24",
     "max_bytes": 10,
     "jp": "<D3>アタック<D4>するのよ",
-    "en": "End Turn!"
+    "en": "End Turn."
   },
   {
     "offset": "0x0F0E34",
     "max_bytes": 9,
     "jp": "<D3>ターンエンド<D4>を",
-    "en": "Before"
+    "en": "So I act"
   },
   {
     "offset": "0x0F0E3F",
     "max_bytes": 5,
     "jp": "するまえに",
-    "en": "End,"
+    "en": "first"
   },
   {
     "offset": "0x0F0E46",
     "max_bytes": 10,
     "jp": "<D3>アタック<D4>しないと",
-    "en": "I must"
+    "en": "and then"
   },
   {
     "offset": "0x0F0E52",
     "max_bytes": 7,
     "jp": "いけないデフね",
-    "en": "Attack!"
+    "en": "end it!"
   },
   {
     "offset": "0x0F0E5C",
     "max_bytes": 2,
     "jp": "では",
-    "en": "So"
+    "en": "OK"
   },
   {
     "offset": "0x0F0E60",
@@ -291,13 +291,13 @@
     "offset": "0x0F0E81",
     "max_bytes": 12,
     "jp": "<D3>アタック<D4>を えらんで",
-    "en": "chose Attack"
+    "en": "set a hit,"
   },
   {
     "offset": "0x0F0E8F",
     "max_bytes": 10,
     "jp": "ターンエンドしたから",
-    "en": "& End Turn"
+    "en": "then ended"
   },
   {
     "offset": "0x0F0E9C",
@@ -309,7 +309,7 @@
     "offset": "0x0F0EA2",
     "max_bytes": 12,
     "jp": "<D3>ブロック<D4>するナカマを",
-    "en": "pick a Block"
+    "en": "pick an"
   },
   {
     "offset": "0x0F0EB0",
@@ -321,25 +321,25 @@
     "offset": "0x0F0EBA",
     "max_bytes": 9,
     "jp": "そうデフ そうデフ",
-    "en": "Yeah yeah"
+    "en": "Oh, yes!"
   },
   {
     "offset": "0x0F0EC5",
     "max_bytes": 13,
     "jp": "<D3>アタック<D4>されたあいては",
-    "en": "Attacked foe"
+    "en": "The defender"
   },
   {
     "offset": "0x0F0ED4",
     "max_bytes": 12,
     "jp": "<D3>ブロック<D4>ができるデフ",
-    "en": "can Block!"
+    "en": "can block!"
   },
   {
     "offset": "0x0F0EE2",
     "max_bytes": 7,
     "jp": "わすれてたデフ",
-    "en": "Forgot!"
+    "en": "Right!"
   },
   {
     "offset": "0x0F0EEF",
@@ -393,43 +393,43 @@
     "offset": "0x0F0F3B",
     "max_bytes": 11,
     "jp": "<D3>アタック<D4>にきている",
-    "en": "Pick enemy"
+    "en": "Choose his"
   },
   {
     "offset": "0x0F0F48",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>を",
-    "en": "Tangata,"
+    "en": "Tangata."
   },
   {
     "offset": "0x0F0F54",
     "max_bytes": 9,
     "jp": "えらんで Aボタン",
-    "en": "press A!"
+    "en": "Press A."
   },
   {
     "offset": "0x0F0F60",
     "max_bytes": 3,
     "jp": "そして",
-    "en": "And"
+    "en": "Now"
   },
   {
     "offset": "0x0F0F65",
     "max_bytes": 8,
     "jp": "<D3>ブロック<D4>する",
-    "en": "Blocker"
+    "en": "select"
   },
   {
     "offset": "0x0F0F6F",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>を",
-    "en": "Tangata"
+    "en": "your own"
   },
   {
     "offset": "0x0F0F7B",
     "max_bytes": 5,
     "jp": "えらんでね",
-    "en": "next!"
+    "en": "one!"
   },
   {
     "offset": "0x0F0F96",
@@ -447,7 +447,7 @@
     "offset": "0x0F0FDF",
     "max_bytes": 11,
     "jp": "ナカマは たおせないの",
-    "en": "is not KO'd"
+    "en": "Still alive"
   },
   {
     "offset": "0x0F0FF0",
@@ -477,19 +477,19 @@
     "offset": "0x0F1020",
     "max_bytes": 8,
     "jp": "おわると へった",
-    "en": "At end,"
+    "en": "returns"
   },
   {
     "offset": "0x0F102A",
     "max_bytes": 7,
     "jp": "ナカマのHPは",
-    "en": "lost HP"
+    "en": "at turn"
   },
   {
     "offset": "0x0F1033",
     "max_bytes": 8,
     "jp": "もとに もどるの",
-    "en": "recovers"
+    "en": "end."
   },
   {
     "offset": "0x0F1041",
@@ -513,13 +513,13 @@
     "offset": "0x0F106D",
     "max_bytes": 9,
     "jp": "<D3>ひきわけ<D4>デフね",
-    "en": "A draw!"
+    "en": "was a tie"
   },
   {
     "offset": "0x0F107C",
     "max_bytes": 9,
     "jp": "ふふふ ほんとうに",
-    "en": "Hehe, is"
+    "en": "Is that"
   },
   {
     "offset": "0x0F1098",
@@ -531,31 +531,31 @@
     "offset": "0x0F10A0",
     "max_bytes": 11,
     "jp": "これは<D3>ひきわけ<D4>デフ",
-    "en": "It's a draw"
+    "en": "It's a tie!"
   },
   {
     "offset": "0x0F10B1",
     "max_bytes": 11,
     "jp": "<D3>ひきわけ<D4>なんだけど",
-    "en": "A draw, but"
+    "en": "Yes, but"
   },
   {
     "offset": "0x0F10BE",
     "max_bytes": 8,
     "jp": "アタックにいった",
-    "en": "attacker"
+    "en": "the foe"
   },
   {
     "offset": "0x0F10C8",
     "max_bytes": 4,
     "jp": "ナカマは",
-    "en": "gets"
+    "en": "is"
   },
   {
     "offset": "0x0F10CE",
     "max_bytes": 9,
     "jp": "<D3>タップ<D4>するのよ",
-    "en": "Tapped!"
+    "en": "tapped!"
   },
   {
     "offset": "0x0F10DD",
@@ -567,19 +567,19 @@
     "offset": "0x0F10E5",
     "max_bytes": 7,
     "jp": "なんか はるか",
-    "en": "Think I"
+    "en": "Sounds"
   },
   {
     "offset": "0x0F10EE",
     "max_bytes": 7,
     "jp": "とおいむかしに",
-    "en": "heard"
+    "en": "sort of"
   },
   {
     "offset": "0x0F10F7",
     "max_bytes": 13,
     "jp": "きいたような きがするデフ",
-    "en": "that way back"
+    "en": "familiar..."
   },
   {
     "offset": "0x0F110A",
@@ -603,7 +603,7 @@
     "offset": "0x0F1151",
     "max_bytes": 11,
     "jp": "<D3>ブロック<D4>できたわね",
-    "en": "You Blocked"
+    "en": "Block set!"
   },
   {
     "offset": "0x0F1162",
@@ -621,43 +621,43 @@
     "offset": "0x0F1179",
     "max_bytes": 12,
     "jp": "これは<D3>ブロックマーク<D4>",
-    "en": "A Block Mark"
+    "en": "That's the"
   },
   {
     "offset": "0x0F1187",
     "max_bytes": 12,
     "jp": "<D3>ブロック<D4>を えらんだ",
-    "en": "shows who"
+    "en": "mark of a"
   },
   {
     "offset": "0x0F1195",
     "max_bytes": 11,
     "jp": "ナカマに このマークが",
-    "en": "was set to"
+    "en": "blocker."
   },
   {
     "offset": "0x0F11A2",
     "max_bytes": 3,
     "jp": "つくの",
-    "en": "Blk"
+    "en": "OK?"
   },
   {
     "offset": "0x0F11AB",
     "max_bytes": 8,
     "jp": "もし ブロックを",
-    "en": "To"
+    "en": "To undo"
   },
   {
     "offset": "0x0F11B5",
     "max_bytes": 9,
     "jp": "キャンセルするなら",
-    "en": "cancel,"
+    "en": "a block,"
   },
   {
     "offset": "0x0F11C0",
     "max_bytes": 12,
     "jp": "ブロックした ナカマでは",
-    "en": "don't pick"
+    "en": "choose"
   },
   {
     "offset": "0x0F11CE",
@@ -669,49 +669,49 @@
     "offset": "0x0F11D4",
     "max_bytes": 11,
     "jp": "ブロックすることにした",
-    "en": "blocker;"
+    "en": "attacker,"
   },
   {
     "offset": "0x0F11E1",
     "max_bytes": 9,
     "jp": "アタック ナカマを",
-    "en": "pick foe"
+    "en": "not your"
   },
   {
     "offset": "0x0F11EC",
     "max_bytes": 10,
     "jp": "えらんで キャンセル",
-    "en": "to cancel"
+    "en": "blocking"
   },
   {
     "offset": "0x0F11F8",
     "max_bytes": 4,
     "jp": "するのよ",
-    "en": "it!"
+    "en": "ally"
   },
   {
     "offset": "0x0F1202",
     "max_bytes": 11,
     "jp": "これで <D3>ブロック<D4>は",
-    "en": "Block is"
+    "en": "All set!"
   },
   {
     "offset": "0x0F120F",
     "max_bytes": 4,
     "jp": "できたわ",
-    "en": "set!"
+    "en": "Now"
   },
   {
     "offset": "0x0F1215",
     "max_bytes": 10,
     "jp": "<D3>ブロックエンド<D4>を",
-    "en": "Pick Block"
+    "en": "pick End"
   },
   {
     "offset": "0x0F1221",
     "max_bytes": 5,
     "jp": "えらんでね",
-    "en": "End!"
+    "en": "Blk."
   },
   {
     "offset": "0x0F125E",

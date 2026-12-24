@@ -837,7 +837,7 @@
     "offset": "0x0C1642",
     "max_bytes": 9,
     "jp": "やりかた おしえて",
-    "en": "Fusion"
+    "en": "fusion"
   },
   {
     "offset": "0x0C164D",
@@ -873,30 +873,30 @@
     "offset": "0x0C16B7",
     "max_bytes": 8,
     "jp": "ガッタイナカマを",
-    "en": "To call"
+    "en": "To fuse"
   },
   {
     "offset": "0x0C16C1",
     "max_bytes": 9,
     "jp": "しょうかんするには",
-    "en": "a Fusion,"
+    "en": "demons,"
   },
   {
     "offset": "0x0C16CC",
     "max_bytes": 12,
     "jp": "<D3>ガッタイざいりょう<D4>に",
-    "en": "you need a"
+    "en": "you need"
   },
   {
     "offset": "0x0C16DA",
     "max_bytes": 13,
     "jp": "なるナカマが ひつようなの",
-    "en": "Material ally"
+    "en": "materials."
   },
   {
     "offset": "0x0C16ED",
     "max_bytes": 13,
     "jp": "<D3>ガッタイざいりょう<D4>って",
-    "en": "\"Material\"?"
+    "en": "You mean"
   }
 ]

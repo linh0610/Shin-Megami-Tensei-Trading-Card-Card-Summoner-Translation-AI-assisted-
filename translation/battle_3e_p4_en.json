@@ -183,7 +183,7 @@
     "offset": "0x0FA812",
     "max_bytes": 7,
     "jp": "だせないデフよ",
-    "en": "Dulla."
+    "en": "Dawon."
   },
   {
     "offset": "0x0FA82B",
@@ -459,7 +459,7 @@
     "offset": "0x0FAB3A",
     "max_bytes": 8,
     "jp": "ドゥンかよ・・・",
-    "en": "Dulla..."
+    "en": "Dawon..."
   },
   {
     "offset": "0x0FAB44",
@@ -825,55 +825,55 @@
     "offset": "0x0FB125",
     "max_bytes": 7,
     "jp": "アタックにきた",
-    "en": "Flying"
+    "en": "Only"
   },
   {
     "offset": "0x0FB12E",
     "max_bytes": 9,
     "jp": "<D3>ひこうナカマ<D4>を",
-    "en": "attackers"
+    "en": "flyers"
   },
   {
     "offset": "0x0FB139",
     "max_bytes": 9,
     "jp": "ブロックできるのは",
-    "en": "need"
+    "en": "can block"
   },
   {
     "offset": "0x0FB144",
     "max_bytes": 12,
     "jp": "<D3>ひこうナカマ<D4>だけなの",
-    "en": "Flyers only!"
+    "en": "other flyers"
   },
   {
     "offset": "0x0FB153",
     "max_bytes": 9,
     "jp": "そらを とんでいる",
-    "en": "For a sky"
+    "en": "To stop"
   },
   {
     "offset": "0x0FB15E",
     "max_bytes": 10,
     "jp": "ナカマの アタックは",
-    "en": "demon atk,"
+    "en": "an attack"
   },
   {
     "offset": "0x0FB16B",
     "max_bytes": 8,
     "jp": "ブロックするにも",
-    "en": "to block"
+    "en": "from the"
   },
   {
     "offset": "0x0FB175",
     "max_bytes": 12,
     "jp": "そらを とんでいなくちゃ",
-    "en": "you must fly"
+    "en": "sky, you"
   },
   {
     "offset": "0x0FB183",
     "max_bytes": 9,
     "jp": "いけないってことね",
-    "en": "too, see?"
+    "en": "must fly!"
   },
   {
     "offset": "0x0FB18F",

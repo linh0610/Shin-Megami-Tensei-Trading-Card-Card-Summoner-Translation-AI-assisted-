@@ -3,25 +3,25 @@
     "offset": "0x0DD49C",
     "max_bytes": 8,
     "jp": "やっぱり ボクが",
-    "en": "It's cuz"
+    "en": "I taught"
   },
   {
     "offset": "0x0DD4A6",
     "max_bytes": 10,
     "jp": "おしえたおかげ デフ",
-    "en": "I taught u"
+    "en": "you well!"
   },
   {
     "offset": "0x0DD4DA",
     "max_bytes": 9,
     "jp": "まさか まけるとは",
-    "en": "No way"
+    "en": "No way..."
   },
   {
     "offset": "0x0DD4E5",
     "max_bytes": 8,
     "jp": "おもわなかったよ",
-    "en": "I lost.."
+    "en": "I lost!"
   },
   {
     "offset": "0x0DD4F0",
@@ -33,13 +33,13 @@
     "offset": "0x0DD4F6",
     "max_bytes": 8,
     "jp": "うえが いるって",
-    "en": "are just"
+    "en": "folks"
   },
   {
     "offset": "0x0DD500",
     "max_bytes": 8,
     "jp": "ところか・・・・",
-    "en": "better.."
+    "en": "are good"
   },
   {
     "offset": "0x0DD50B",
@@ -63,7 +63,7 @@
     "offset": "0x0DD57C",
     "max_bytes": 10,
     "jp": "おめでとうございます",
-    "en": "Congrats!"
+    "en": "Congrats,"
   },
   {
     "offset": "0x0DD588",
@@ -75,13 +75,13 @@
     "offset": "0x0DD593",
     "max_bytes": 7,
     "jp": "ゆうしょうです",
-    "en": "Champ!"
+    "en": "champ!"
   },
   {
     "offset": "0x0DD59D",
     "max_bytes": 5,
     "jp": "しょうきん",
-    "en": "Prize"
+    "en": "Your"
   },
   {
     "offset": "0x0DD5A4",
@@ -93,7 +93,7 @@
     "offset": "0x0DD5AF",
     "max_bytes": 7,
     "jp": "アームコンプに",
-    "en": "Sent to"
+    "en": "goes to"
   },
   {
     "offset": "0x0DD5B8",
@@ -105,13 +105,13 @@
     "offset": "0x0DD5CF",
     "max_bytes": 6,
     "jp": "(しょうきん",
-    "en": "(Prize"
+    "en": "(Won"
   },
   {
     "offset": "0x0DD5EF",
     "max_bytes": 11,
     "jp": "うらやましいデフ・・・",
-    "en": "So jealous!"
+    "en": "Lucky you!"
   },
   {
     "offset": "0x0DD60D",
@@ -123,7 +123,7 @@
     "offset": "0x0DD620",
     "max_bytes": 8,
     "jp": "そのしょうきんは",
-    "en": "Gift it"
+    "en": "Give it"
   },
   {
     "offset": "0x0DD62A",
@@ -135,13 +135,13 @@
     "offset": "0x0DD637",
     "max_bytes": 8,
     "jp": "プレゼントすると",
-    "en": "good to"
+    "en": "who was"
   },
   {
     "offset": "0x0DD641",
     "max_bytes": 4,
     "jp": "いいデフ",
-    "en": "you!"
+    "en": "kind"
   },
   {
     "offset": "0x0DD64B",
@@ -159,13 +159,13 @@
     "offset": "0x0DD65C",
     "max_bytes": 4,
     "jp": "<PLAYER>くんに",
-    "en": "bum"
+    "en": "are"
   },
   {
     "offset": "0x0DD662",
     "max_bytes": 8,
     "jp": "たかるきなの!?",
-    "en": "off <PLAYER>?!"
+    "en": "you OK?"
   },
   {
     "offset": "0x0DD670",

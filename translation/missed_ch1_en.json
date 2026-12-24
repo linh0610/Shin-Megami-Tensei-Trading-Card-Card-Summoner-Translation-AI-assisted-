@@ -1,0 +1,884 @@
+[
+  {
+    "offset": "0x0B743F",
+    "max_bytes": 10,
+    "jp": "チャンスを やるぜ<F0>",
+    "en": "Your shot!"
+  },
+  {
+    "offset": "0x0B8263",
+    "max_bytes": 10,
+    "jp": "カードを あげます<F2>",
+    "en": "Take this!"
+  },
+  {
+    "offset": "0x0BD396",
+    "max_bytes": 10,
+    "jp": "<D3>アカマント<D4><F0>!!",
+    "en": "Red Cape!!"
+  },
+  {
+    "offset": "0x0BDDC4",
+    "max_bytes": 2,
+    "jp": "<PLAYER>に",
+    "en": "<PLAYER>,"
+  },
+  {
+    "offset": "0x0BE76A",
+    "max_bytes": 13,
+    "jp": "<D3>ば<D4><DF>バトルフィールドに",
+    "en": "demons onto"
+  },
+  {
+    "offset": "0x0BEA51",
+    "max_bytes": 13,
+    "jp": "アタック<EA>ブロックについて",
+    "en": "is that clear"
+  },
+  {
+    "offset": "0x0BEB1A",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックの",
+    "en": "let's try"
+  },
+  {
+    "offset": "0x0BF0AD",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックを",
+    "en": "learning"
+  },
+  {
+    "offset": "0x0BF2BC",
+    "max_bytes": 2,
+    "jp": "ん?",
+    "en": "Hm"
+  },
+  {
+    "offset": "0x0BF423",
+    "max_bytes": 11,
+    "jp": "MAGは <D3>4<D4>デフね",
+    "en": "4 MAG?"
+  },
+  {
+    "offset": "0x0BF513",
+    "max_bytes": 10,
+    "jp": "さらに<D3>4<D4>MAGを",
+    "en": "make 4 MAG"
+  },
+  {
+    "offset": "0x0BF6A6",
+    "max_bytes": 9,
+    "jp": "MAGが<D3>4<D4>より",
+    "en": "demons"
+  },
+  {
+    "offset": "0x0BFB02",
+    "max_bytes": 12,
+    "jp": "<D3>ナカマが だすMAG<D4>",
+    "en": "demon MAG."
+  },
+  {
+    "offset": "0x0C0290",
+    "max_bytes": 9,
+    "jp": "つかえないデフね<F0>",
+    "en": "but stuck"
+  },
+  {
+    "offset": "0x0C10EC",
+    "max_bytes": 9,
+    "jp": "うるさ<F0><F0><F0>い!!",
+    "en": "Quiet!!"
+  },
+  {
+    "offset": "0x0C1105",
+    "max_bytes": 5,
+    "jp": "な<F0><F0>い!",
+    "en": "No!"
+  },
+  {
+    "offset": "0x0C1199",
+    "max_bytes": 10,
+    "jp": "あついバトルだ<F0><F0>!",
+    "en": "What heat!"
+  },
+  {
+    "offset": "0x0C1BC8",
+    "max_bytes": 12,
+    "jp": "することが あるデフか<F0>",
+    "en": "left to do?"
+  },
+  {
+    "offset": "0x0C2F5A",
+    "max_bytes": 9,
+    "jp": "(NEUTRAL)",
+    "en": "Neutral"
+  },
+  {
+    "offset": "0x0F0FA5",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックよ",
+    "en": "Tangata!"
+  },
+  {
+    "offset": "0x0F1848",
+    "max_bytes": 7,
+    "jp": "スゴイデフね<F0>",
+    "en": "Wow!"
+  },
+  {
+    "offset": "0x0F21E3",
+    "max_bytes": 9,
+    "jp": "アタックデフ<F0>!!",
+    "en": "Attack!!"
+  },
+  {
+    "offset": "0x0F24F8",
+    "max_bytes": 11,
+    "jp": "ブロックできない<F0>デフ",
+    "en": "Can't block"
+  },
+  {
+    "offset": "0x0F2A92",
+    "max_bytes": 12,
+    "jp": "しょうかんMAGは<D3>2<D4>",
+    "en": "costs 2 MAG."
+  },
+  {
+    "offset": "0x0F2AAE",
+    "max_bytes": 8,
+    "jp": "MAGは<D3>0<D4>ね",
+    "en": "0 MAG."
+  },
+  {
+    "offset": "0x0F2E0B",
+    "max_bytes": 12,
+    "jp": "しょうかんMAGは<D3>3<D4>",
+    "en": "costs 3 MAG."
+  },
+  {
+    "offset": "0x0F2E54",
+    "max_bytes": 12,
+    "jp": "しょうかんMAGは<D3>1<D4>",
+    "en": "costs 1 MAG."
+  },
+  {
+    "offset": "0x0F2E9E",
+    "max_bytes": 12,
+    "jp": "しょうかんMAGは<D3>0<D4>",
+    "en": "costs 0 MAG."
+  },
+  {
+    "offset": "0x0F36D8",
+    "max_bytes": 11,
+    "jp": "はぁ<F0>・・・・・・・・",
+    "en": "Sigh..."
+  },
+  {
+    "offset": "0x0F38B7",
+    "max_bytes": 7,
+    "jp": "HPは <D3>3<D4>",
+    "en": "3 HP!"
+  },
+  {
+    "offset": "0x0F3DA5",
+    "max_bytes": 10,
+    "jp": "ひけデフ<F0>デフデフ!",
+    "en": "Draw!"
+  },
+  {
+    "offset": "0x0F3FFD",
+    "max_bytes": 7,
+    "jp": "これないデフね",
+    "en": "come..."
+  },
+  {
+    "offset": "0x0F407B",
+    "max_bytes": 13,
+    "jp": "AP<D3>1<D4>HP<D3>1<D4>デフ!",
+    "en": "1 AP, 1 HP!"
+  },
+  {
+    "offset": "0x0F43EC",
+    "max_bytes": 6,
+    "jp": "つよいデフ<F0>",
+    "en": "Tough!"
+  },
+  {
+    "offset": "0x0F4FCE",
+    "max_bytes": 10,
+    "jp": "<D3>SP<D4>を つかうと",
+    "en": "an SP will"
+  },
+  {
+    "offset": "0x0F5B0B",
+    "max_bytes": 8,
+    "jp": "ひいてきたデフ<F0>",
+    "en": "Got one!"
+  },
+  {
+    "offset": "0x0F5E9B",
+    "max_bytes": 6,
+    "jp": "やめるデフ<F0>",
+    "en": "Stop!"
+  },
+  {
+    "offset": "0x0F5EE6",
+    "max_bytes": 12,
+    "jp": "しょうかんしたのにデフ<F0>",
+    "en": "summoned it!"
+  },
+  {
+    "offset": "0x0F61CE",
+    "max_bytes": 13,
+    "jp": "<D3>1<D4>MAGが ひつよう!",
+    "en": "costs 1 MAG"
+  },
+  {
+    "offset": "0x0F6240",
+    "max_bytes": 11,
+    "jp": "<D3>2<D4>MAGを だす!",
+    "en": "gives 2 MAG"
+  },
+  {
+    "offset": "0x0F62EA",
+    "max_bytes": 13,
+    "jp": "0<F0>3の MAGをだすのよ",
+    "en": "0 to 3 MAG."
+  },
+  {
+    "offset": "0x0F6311",
+    "max_bytes": 11,
+    "jp": "MAGを<D3>4<D4>いじょう",
+    "en": "over 4 MAG"
+  },
+  {
+    "offset": "0x0F6345",
+    "max_bytes": 11,
+    "jp": "ためには<D3>6<D4>MAGが",
+    "en": "costs"
+  },
+  {
+    "offset": "0x0F63A3",
+    "max_bytes": 8,
+    "jp": "<D3>4<D4>MAGしか",
+    "en": "Just 4"
+  },
+  {
+    "offset": "0x0F68A8",
+    "max_bytes": 10,
+    "jp": "ひだりの<D3>3<D4>はAP",
+    "en": "Left: 3 AP"
+  },
+  {
+    "offset": "0x0F695F",
+    "max_bytes": 8,
+    "jp": "HPが <D3>1<D4>に",
+    "en": "1 HP"
+  },
+  {
+    "offset": "0x0F69E3",
+    "max_bytes": 10,
+    "jp": "つかってないデフね<F0>",
+    "en": "idea!"
+  },
+  {
+    "offset": "0x0F6B86",
+    "max_bytes": 12,
+    "jp": "AP<D3>1<D4>HP<D3>4<D4>デフ",
+    "en": "1 AP, 4 HP"
+  },
+  {
+    "offset": "0x0F6DDA",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックの",
+    "en": "you know"
+  },
+  {
+    "offset": "0x0F7143",
+    "max_bytes": 7,
+    "jp": "しらないのか<F0>",
+    "en": "fusion?"
+  },
+  {
+    "offset": "0x0F7259",
+    "max_bytes": 8,
+    "jp": "わかんないデフ<F0>",
+    "en": "No clue!"
+  },
+  {
+    "offset": "0x0F72AC",
+    "max_bytes": 2,
+    "jp": "<PLAYER><F0>",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0F74D2",
+    "max_bytes": 12,
+    "jp": "かてるのは ドゥンだろ<F0>",
+    "en": "Dawon wins!"
+  },
+  {
+    "offset": "0x0F79F1",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックを",
+    "en": "in combat"
+  },
+  {
+    "offset": "0x0F7B6A",
+    "max_bytes": 9,
+    "jp": "<D3>NC<D4>だ そして",
+    "en": "NC. So is"
+  },
+  {
+    "offset": "0x0F7C8F",
+    "max_bytes": 8,
+    "jp": "なるほど デフ<F0>",
+    "en": "I see!"
+  },
+  {
+    "offset": "0x0F7D7C",
+    "max_bytes": 5,
+    "jp": "<D3>LN<D4>で",
+    "en": "LN"
+  },
+  {
+    "offset": "0x0F7E10",
+    "max_bytes": 4,
+    "jp": "<D3>NC<D4>",
+    "en": "NC"
+  },
+  {
+    "offset": "0x0F7E55",
+    "max_bytes": 7,
+    "jp": "<D3>LN<D4>のとき",
+    "en": "for LN"
+  },
+  {
+    "offset": "0x0F7FB1",
+    "max_bytes": 4,
+    "jp": "<D3>DC<D4>",
+    "en": "DC"
+  },
+  {
+    "offset": "0x0F81D1",
+    "max_bytes": 8,
+    "jp": "<D3>NC<D4>の とき",
+    "en": "for NC"
+  },
+  {
+    "offset": "0x0F82F8",
+    "max_bytes": 5,
+    "jp": "やるデフ<F0>",
+    "en": "Okay!"
+  },
+  {
+    "offset": "0x0F8327",
+    "max_bytes": 8,
+    "jp": "<D3>NC<D4>の とき",
+    "en": "for NC"
+  },
+  {
+    "offset": "0x0F852C",
+    "max_bytes": 7,
+    "jp": "おなじ<D3>LC<D4>",
+    "en": "also LC"
+  },
+  {
+    "offset": "0x0F8598",
+    "max_bytes": 10,
+    "jp": "<D3>LN<D4>と<D3>NL<D4>は",
+    "en": "LN and NL"
+  },
+  {
+    "offset": "0x0F8B13",
+    "max_bytes": 12,
+    "jp": "アチェリが ほしいデフ<F0>",
+    "en": "Need Acheri!"
+  },
+  {
+    "offset": "0x0F8C14",
+    "max_bytes": 9,
+    "jp": "たおせないデフか<F0>",
+    "en": "beat it?"
+  },
+  {
+    "offset": "0x0F8D79",
+    "max_bytes": 7,
+    "jp": "やばいんデフ<F0>",
+    "en": "Oh no!"
+  },
+  {
+    "offset": "0x0F8DB3",
+    "max_bytes": 10,
+    "jp": "でも おそいんデフ<F0>",
+    "en": "Too late!"
+  },
+  {
+    "offset": "0x0F93E6",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックを",
+    "en": "in combat"
+  },
+  {
+    "offset": "0x0F96A8",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックを",
+    "en": "in combat"
+  },
+  {
+    "offset": "0x0FA3E6",
+    "max_bytes": 12,
+    "jp": "APが<D3>4<D4>もあるデフ!",
+    "en": "4 AP!"
+  },
+  {
+    "offset": "0x0FA3F4",
+    "max_bytes": 7,
+    "jp": "つよいんデフ<F0>",
+    "en": "Strong!"
+  },
+  {
+    "offset": "0x0FA9BC",
+    "max_bytes": 9,
+    "jp": "グレイマン デフ<F0>",
+    "en": "Gray Man!"
+  },
+  {
+    "offset": "0x0FA9C7",
+    "max_bytes": 13,
+    "jp": "こ,こんなのはんそくデフ<F0>",
+    "en": "That's unfair"
+  },
+  {
+    "offset": "0x0FAD38",
+    "max_bytes": 2,
+    "jp": "<PLAYER><F0>",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0FBD9A",
+    "max_bytes": 10,
+    "jp": "きても HPは<D3>1<D4>",
+    "en": "only 1 HP"
+  },
+  {
+    "offset": "0x0FE352",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックで",
+    "en": "in combat"
+  },
+  {
+    "offset": "0x0FE53D",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックと",
+    "en": "combat and"
+  },
+  {
+    "offset": "0x0FF2AB",
+    "max_bytes": 2,
+    "jp": "<PLAYER>は",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0B42C6",
+    "max_bytes": 2,
+    "jp": "ん?",
+    "en": "?"
+  },
+  {
+    "offset": "0x0B5A74",
+    "max_bytes": 7,
+    "jp": "では A<F0>Dの",
+    "en": "A to D"
+  },
+  {
+    "offset": "0x0B6FDF",
+    "max_bytes": 2,
+    "jp": "<PLAYER><F0>",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B7224",
+    "max_bytes": 2,
+    "jp": "<PLAYER><F0>",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B72A7",
+    "max_bytes": 2,
+    "jp": "<PLAYER><F0>",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B7955",
+    "max_bytes": 2,
+    "jp": "<PLAYER>!",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0B914A",
+    "max_bytes": 2,
+    "jp": "オー",
+    "en": "Oh"
+  },
+  {
+    "offset": "0x0B92CE",
+    "max_bytes": 2,
+    "jp": "<PLAYER><F0>",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0BB672",
+    "max_bytes": 2,
+    "jp": "<PLAYER>は",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0BF434",
+    "max_bytes": 13,
+    "jp": "そうよ この<D3>4<D4>MAGは",
+    "en": "Yes, that's"
+  },
+  {
+    "offset": "0x0BF4FC",
+    "max_bytes": 11,
+    "jp": "いまは MAGが<D3>4<D4>",
+    "en": "You make 4."
+  },
+  {
+    "offset": "0x0C183E",
+    "max_bytes": 7,
+    "jp": "なるほどデフ<F0>",
+    "en": "I see!"
+  },
+  {
+    "offset": "0x0C2051",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックが",
+    "en": "Combat"
+  },
+  {
+    "offset": "0x0C2526",
+    "max_bytes": 2,
+    "jp": "え?",
+    "en": "Eh"
+  },
+  {
+    "offset": "0x0C265E",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックの",
+    "en": "Flying"
+  },
+  {
+    "offset": "0x0F1014",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックが",
+    "en": "Lost HP"
+  },
+  {
+    "offset": "0x0F105F",
+    "max_bytes": 12,
+    "jp": "このアタック<EA>ブロックは",
+    "en": "That fight"
+  },
+  {
+    "offset": "0x0F151D",
+    "max_bytes": 11,
+    "jp": "MAGが<D3>4<D4>でるのは",
+    "en": "You get"
+  },
+  {
+    "offset": "0x0F1940",
+    "max_bytes": 7,
+    "jp": "う<F0>ん・・・・",
+    "en": "Hmm..."
+  },
+  {
+    "offset": "0x0F1A1F",
+    "max_bytes": 6,
+    "jp": "くやし<F0>デフ",
+    "en": "Darn!"
+  },
+  {
+    "offset": "0x0F2528",
+    "max_bytes": 13,
+    "jp": "う<F0>まけちゃった<F0>デフ!!",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x0F33DF",
+    "max_bytes": 3,
+    "jp": "う<F0>ん",
+    "en": "Hmm"
+  },
+  {
+    "offset": "0x0F3DBD",
+    "max_bytes": 10,
+    "jp": "う<F0>ん まあまあデフ",
+    "en": "Not bad."
+  },
+  {
+    "offset": "0x0F40E8",
+    "max_bytes": 5,
+    "jp": "<D3>SP<D4>?",
+    "en": "SP?"
+  },
+  {
+    "offset": "0x0F442E",
+    "max_bytes": 13,
+    "jp": "APが<D3>6<D4>も あるデフ!",
+    "en": "6 AP!"
+  },
+  {
+    "offset": "0x0F63B7",
+    "max_bytes": 12,
+    "jp": "<D3>6<D4>MAG ひつような",
+    "en": "enough"
+  },
+  {
+    "offset": "0x0F68CB",
+    "max_bytes": 10,
+    "jp": "もし<D3>AP<D4>が3だと",
+    "en": "With 3 AP,"
+  },
+  {
+    "offset": "0x0F711D",
+    "max_bytes": 6,
+    "jp": "HPが<D3>5<D4>",
+    "en": "5 HP!"
+  },
+  {
+    "offset": "0x0F7C30",
+    "max_bytes": 12,
+    "jp": "<D3>レギオン<D4>は <D3>DC<D4>",
+    "en": "It's DC."
+  },
+  {
+    "offset": "0x0FAC6D",
+    "max_bytes": 2,
+    "jp": "<PLAYER><F0>",
+    "en": "<PLAYER>!"
+  },
+  {
+    "offset": "0x0FD8BE",
+    "max_bytes": 2,
+    "jp": "<PLAYER>の",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0FDC70",
+    "max_bytes": 10,
+    "jp": "アタック<EA>ブロックで",
+    "en": "in combat"
+  },
+  {
+    "offset": "0x0FDEFD",
+    "max_bytes": 2,
+    "jp": "え?",
+    "en": "Eh"
+  },
+  {
+    "offset": "0x0FDFA1",
+    "max_bytes": 2,
+    "jp": "え?",
+    "en": "Eh"
+  },
+  {
+    "offset": "0x0FE0C3",
+    "max_bytes": 11,
+    "jp": "アタック<EA>ブロックって",
+    "en": "Combat?"
+  },
+  {
+    "offset": "0x0FF23D",
+    "max_bytes": 13,
+    "jp": "2たいで 4Pのダメージ<DB>",
+    "en": "4 damage!"
+  },
+  {
+    "offset": "0x0FF9CE",
+    "max_bytes": 2,
+    "jp": "<PLAYER>の",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0FFA61",
+    "max_bytes": 8,
+    "jp": "キュ<F0> こんどは",
+    "en": "Now..."
+  },
+  {
+    "offset": "0x0FFB34",
+    "max_bytes": 2,
+    "jp": "<PLAYER>の",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0FFBB9",
+    "max_bytes": 10,
+    "jp": "キュッキュッキュ<F0><F2>",
+    "en": "Squeak!"
+  },
+  {
+    "offset": "0x0FFD18",
+    "max_bytes": 9,
+    "jp": "キュッキュッキュ<F0>",
+    "en": "Squeak!"
+  },
+  {
+    "offset": "0x0FFF78",
+    "max_bytes": 3,
+    "jp": "キュ<F0>",
+    "en": "Eek"
+  },
+  {
+    "offset": "0x0BEBB1",
+    "max_bytes": 9,
+    "jp": "きら<F0>くにやるデフ",
+    "en": "Relax!"
+  },
+  {
+    "offset": "0x0BFFD5",
+    "max_bytes": 9,
+    "jp": "でもデフね う<F0>ん",
+    "en": "But..."
+  },
+  {
+    "offset": "0x0F190B",
+    "max_bytes": 9,
+    "jp": "うう<F0> ひどいデフ",
+    "en": "So mean!"
+  },
+  {
+    "offset": "0x0F29DF",
+    "max_bytes": 6,
+    "jp": "まけたデフ<F0>",
+    "en": "I lost"
+  },
+  {
+    "offset": "0x0F4F64",
+    "max_bytes": 11,
+    "jp": "あうぅ<F0> プールソンが",
+    "en": "Oh, Purson!"
+  },
+  {
+    "offset": "0x0F512A",
+    "max_bytes": 13,
+    "jp": "アチェリが ひけないデフ<F0>",
+    "en": "No Acheri!"
+  },
+  {
+    "offset": "0x0F5FCF",
+    "max_bytes": 7,
+    "jp": "いたいんデフ<F0>",
+    "en": "Ouch!"
+  },
+  {
+    "offset": "0x0F6057",
+    "max_bytes": 11,
+    "jp": "またまけちゃったデフ<F0>",
+    "en": "Lost again!"
+  },
+  {
+    "offset": "0x0F85B3",
+    "max_bytes": 4,
+    "jp": "<D3>LN<D4>",
+    "en": "LN"
+  },
+  {
+    "offset": "0x0F8E46",
+    "max_bytes": 8,
+    "jp": "ま まけたデフ<F0>",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x0F9146",
+    "max_bytes": 9,
+    "jp": "まけちゃったデフ<F0>",
+    "en": "I lost!"
+  },
+  {
+    "offset": "0x0C4453",
+    "max_bytes": 7,
+    "jp": "できるデフよ<F0>",
+    "en": "Can do!"
+  },
+  {
+    "offset": "0x0C4F0B",
+    "max_bytes": 7,
+    "jp": "でないデフぅ<F0>",
+    "en": "Nope!"
+  },
+  {
+    "offset": "0x0C564B",
+    "max_bytes": 1,
+    "jp": "<PLAYER>",
+    "en": "<PLAYER>"
+  },
+  {
+    "offset": "0x0C6950",
+    "max_bytes": 10,
+    "jp": "しんじられないデフ<F0>",
+    "en": "No way!"
+  },
+  {
+    "offset": "0x0C6D34",
+    "max_bytes": 6,
+    "jp": "ないですな<F0>",
+    "en": "Nope."
+  },
+  {
+    "offset": "0x0C6D66",
+    "max_bytes": 6,
+    "jp": "いいですな<F0>",
+    "en": "Nice!"
+  },
+  {
+    "offset": "0x0C6E2D",
+    "max_bytes": 9,
+    "jp": "たたかうんデフよ<F0>",
+    "en": "the final"
+  },
+  {
+    "offset": "0x0C744B",
+    "max_bytes": 7,
+    "jp": "みえないデフ<F0>",
+    "en": "No view"
+  },
+  {
+    "offset": "0x0C7454",
+    "max_bytes": 11,
+    "jp": "おしえて ほしいデフ<F0>",
+    "en": "Tell me!"
+  },
+  {
+    "offset": "0x0C7721",
+    "max_bytes": 10,
+    "jp": "せいとたち ですな<F0>",
+    "en": "students!"
+  },
+  {
+    "offset": "0x0C7796",
+    "max_bytes": 4,
+    "jp": "ですな<F0>",
+    "en": "Yes!"
+  },
+  {
+    "offset": "0x0C7843",
+    "max_bytes": 12,
+    "jp": "ワタシもしらないですな<F0>",
+    "en": "No idea!"
+  },
+  {
+    "offset": "0x0C48A2",
+    "max_bytes": 5,
+    "jp": "<D3>HP<D4>が",
+    "en": "HP"
+  },
+  {
+    "offset": "0x0C7E94",
+    "max_bytes": 2,
+    "jp": "え?",
+    "en": "Eh"
+  }
+]

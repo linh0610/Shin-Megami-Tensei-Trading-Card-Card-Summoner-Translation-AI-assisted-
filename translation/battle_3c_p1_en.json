@@ -3,19 +3,19 @@
     "offset": "0x0F192F",
     "max_bytes": 11,
     "jp": "サマナーに2ダメージよ",
-    "en": "takes 2 hit"
+    "en": "I lose 2 HP"
   },
   {
     "offset": "0x0F1949",
     "max_bytes": 8,
     "jp": "<D3>プールソン<D4>で",
-    "en": "Purson"
+    "en": "Purson,"
   },
   {
     "offset": "0x0F1953",
     "max_bytes": 13,
     "jp": "<D3>ブロック<D4>するデフ・・・",
-    "en": "will Block..."
+    "en": "block it!"
   },
   {
     "offset": "0x0F1979",
@@ -75,19 +75,19 @@
     "offset": "0x0F19FB",
     "max_bytes": 8,
     "jp": "<D3>タップ<D4>すると",
-    "en": "if Tap'd"
+    "en": "it can't"
   },
   {
     "offset": "0x0F1A05",
     "max_bytes": 6,
     "jp": "つぎのターン",
-    "en": "next,"
+    "en": "block"
   },
   {
     "offset": "0x0F1A0D",
     "max_bytes": 12,
     "jp": "<D3>ブロック<D4>はできないの",
-    "en": "can't Block!"
+    "en": "while tapped"
   },
   {
     "offset": "0x0F1A27",
@@ -99,19 +99,19 @@
     "offset": "0x0F1A36",
     "max_bytes": 4,
     "jp": "いいデフ",
-    "en": "Fine"
+    "en": "Just"
   },
   {
     "offset": "0x0F1A3C",
     "max_bytes": 11,
     "jp": "つぎのターン しかえし",
-    "en": "Next turn,"
+    "en": "wait till"
   },
   {
     "offset": "0x0F1A49",
     "max_bytes": 7,
     "jp": "してやるデフよ",
-    "en": "payback"
+    "en": "my turn"
   },
   {
     "offset": "0x0F1A56",
@@ -129,13 +129,13 @@
     "offset": "0x0F1A68",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>の",
-    "en": "Tangata's"
+    "en": "Tangata"
   },
   {
     "offset": "0x0F1A81",
     "max_bytes": 9,
     "jp": "<D3>しょうかん<D4>した",
-    "en": "Summoned"
+    "en": "Now"
   },
   {
     "offset": "0x0F1A8C",
@@ -147,7 +147,7 @@
     "offset": "0x0F1A96",
     "max_bytes": 11,
     "jp": "ナカマに なって・・・",
-    "en": "appears..."
+    "en": "appears."
   },
   {
     "offset": "0x0F1AA3",
@@ -171,13 +171,13 @@
     "offset": "0x0F1AE6",
     "max_bytes": 8,
     "jp": "てふだも ないし",
-    "en": "No hand,"
+    "en": "No cards"
   },
   {
     "offset": "0x0F1AF0",
     "max_bytes": 13,
     "jp": "あとは<D3>アタック<D4>するだけ",
-    "en": "just Attack!"
+    "en": "left to play."
   },
   {
     "offset": "0x0F1AFF",
@@ -195,25 +195,25 @@
     "offset": "0x0F1B16",
     "max_bytes": 12,
     "jp": "<D3>アタック<D4>するデフか?",
-    "en": "Attacking?"
+    "en": "Attack?"
   },
   {
     "offset": "0x0F1B24",
     "max_bytes": 12,
     "jp": "さっき<D3>ひきわけ<D4>だった",
-    "en": "Wasn't it a"
+    "en": "We tied"
   },
   {
     "offset": "0x0F1B32",
     "max_bytes": 4,
     "jp": "はずデフ",
-    "en": "draw"
+    "en": "last"
   },
   {
     "offset": "0x0F1B38",
     "max_bytes": 7,
     "jp": "いみないデフよ",
-    "en": "No use!"
+    "en": "time!"
   },
   {
     "offset": "0x0F1B45",
@@ -237,13 +237,13 @@
     "offset": "0x0F1B5C",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>を",
-    "en": "Tangata"
+    "en": "send in"
   },
   {
     "offset": "0x0F1B68",
     "max_bytes": 10,
     "jp": "<D3>アタック<D4>してみよ",
-    "en": "go Attack!"
+    "en": "Tangata!"
   },
   {
     "offset": "0x0F1B75",
@@ -255,19 +255,19 @@
     "offset": "0x0F1B7F",
     "max_bytes": 13,
     "jp": "<D3>カードじょうたい<D4>だから",
-    "en": "is Card-form,"
+    "en": "is a card."
   },
   {
     "offset": "0x0F1B8E",
     "max_bytes": 13,
     "jp": "<D3>アタック<D4>は できないよ",
-    "en": "can't Attack!"
+    "en": "It can't act!"
   },
   {
     "offset": "0x0F1BBD",
     "max_bytes": 10,
     "jp": "<D3>アタックマーク<D4>が",
-    "en": "Atk Mark"
+    "en": "Attack"
   },
   {
     "offset": "0x0F1BC9",
@@ -279,13 +279,13 @@
     "offset": "0x0F1BCF",
     "max_bytes": 8,
     "jp": "マークがついたら",
-    "en": "Once on,"
+    "en": "Choose"
   },
   {
     "offset": "0x0F1BD9",
     "max_bytes": 11,
     "jp": "<D3>ターンエンド<D4>してね",
-    "en": "End Turn!"
+    "en": "End Turn."
   },
   {
     "offset": "0x0F1C13",
@@ -399,13 +399,13 @@
     "offset": "0x0F1D89",
     "max_bytes": 13,
     "jp": "<D3>カードじょうたい<D4>だから",
-    "en": "is Card-form,"
+    "en": "is a card."
   },
   {
     "offset": "0x0F1D98",
     "max_bytes": 13,
     "jp": "<D3>アタック<D4>は ムリなのよ",
-    "en": "can't Attack!"
+    "en": "It can't act!"
   },
   {
     "offset": "0x0F1DC9",
@@ -435,13 +435,13 @@
     "offset": "0x0F1E18",
     "max_bytes": 10,
     "jp": "<D3>タンガタ・マヌ<D4>で",
-    "en": "Tangata"
+    "en": "Attack"
   },
   {
     "offset": "0x0F1E24",
     "max_bytes": 12,
     "jp": "<D3>アタック<D4>してみようね",
-    "en": "try Attack!"
+    "en": "with Tangata"
   },
   {
     "offset": "0x0F1E43",
@@ -477,13 +477,13 @@
     "offset": "0x0F1EAC",
     "max_bytes": 12,
     "jp": "このターン<D3>アタック<D4>に",
-    "en": "will Attack"
+    "en": "is ready to"
   },
   {
     "offset": "0x0F1EBA",
     "max_bytes": 4,
     "jp": "いくわよ",
-    "en": "now!"
+    "en": "hit!"
   },
   {
     "offset": "0x0F1ED4",
@@ -537,7 +537,7 @@
     "offset": "0x0F1F7E",
     "max_bytes": 13,
     "jp": "てふだは 1まいもないわよ",
-    "en": "No hand left!"
+    "en": "Hand empty!"
   },
   {
     "offset": "0x0F1F8D",
@@ -597,31 +597,31 @@
     "offset": "0x0F2006",
     "max_bytes": 10,
     "jp": "<D3>タップ<D4>のはんたい",
-    "en": "Opposite"
+    "en": "Ready to"
   },
   {
     "offset": "0x0F2012",
     "max_bytes": 9,
     "jp": "ナカマが つかえる",
-    "en": "of Tap,"
+    "en": "act again"
   },
   {
     "offset": "0x0F201D",
     "max_bytes": 6,
     "jp": "じょうたいを",
-    "en": "active"
+    "en": "means"
   },
   {
     "offset": "0x0F2025",
     "max_bytes": 13,
     "jp": "<D3>アンタップ<D4>ってよぶのよ",
-    "en": "is \"Untap\"!"
+    "en": "untapped!"
   },
   {
     "offset": "0x0F2040",
     "max_bytes": 4,
     "jp": "ふむふむ",
-    "en": "Hmm,"
+    "en": "So,"
   },
   {
     "offset": "0x0F2046",
@@ -633,13 +633,13 @@
     "offset": "0x0F2055",
     "max_bytes": 9,
     "jp": "<D3>アンタップ<D4>した",
-    "en": "Untapped"
+    "en": "untapped"
   },
   {
     "offset": "0x0F2060",
     "max_bytes": 5,
     "jp": "わけデフね",
-    "en": "then!"
+    "en": "too!"
   },
   {
     "offset": "0x0F2068",
@@ -699,13 +699,13 @@
     "offset": "0x0F20CA",
     "max_bytes": 10,
     "jp": "<D3>ブロック<D4>しないと",
-    "en": "Block, or"
+    "en": "block or"
   },
   {
     "offset": "0x0F20D6",
     "max_bytes": 7,
     "jp": "2ダメージデフ",
-    "en": "2 hurt!"
+    "en": "lose 2!"
   },
   {
     "offset": "0x0F20E0",
@@ -723,7 +723,7 @@
     "offset": "0x0F20FB",
     "max_bytes": 6,
     "jp": "そんでもって",
-    "en": "Then,"
+    "en": "But"
   },
   {
     "offset": "0x0F2103",
@@ -741,13 +741,13 @@
     "offset": "0x0F2119",
     "max_bytes": 12,
     "jp": "タイゾーくんは やっぱり",
-    "en": "Taizo really"
+    "en": "Taizo went"
   },
   {
     "offset": "0x0F2127",
     "max_bytes": 11,
     "jp": "<D3>アタック<D4>にきたわね",
-    "en": "Attacked!"
+    "en": "for it!"
   },
   {
     "offset": "0x0F2135",
@@ -759,13 +759,13 @@
     "offset": "0x0F213C",
     "max_bytes": 10,
     "jp": "<D3>ブロック<D4>しないで",
-    "en": "skip Block"
+    "en": "don't"
   },
   {
     "offset": "0x0F2148",
     "max_bytes": 4,
     "jp": "おこうね",
-    "en": "now!"
+    "en": "act!"
   },
   {
     "offset": "0x0F2152",
@@ -783,37 +783,37 @@
     "offset": "0x0F2164",
     "max_bytes": 5,
     "jp": "<PLAYER>くん に",
-    "en": "take"
+    "en": "lose"
   },
   {
     "offset": "0x0F216B",
     "max_bytes": 8,
     "jp": "2ダメージデフよ",
-    "en": "2 damage"
+    "en": "2 HP!"
   },
   {
     "offset": "0x0F2181",
     "max_bytes": 5,
     "jp": "こんかいは",
-    "en": "Don't"
+    "en": "Skip"
   },
   {
     "offset": "0x0F2188",
     "max_bytes": 10,
     "jp": "<D3>ブロック<D4>しないで",
-    "en": "Block now;"
+    "en": "the block."
   },
   {
     "offset": "0x0F2194",
     "max_bytes": 10,
     "jp": "<D3>ブロックエンド<D4>を",
-    "en": "pick Block"
+    "en": "Choose"
   },
   {
     "offset": "0x0F21A0",
     "max_bytes": 7,
     "jp": "えらんでみてね",
-    "en": "End!"
+    "en": "End Blk"
   },
   {
     "offset": "0x0F21B5",
@@ -861,13 +861,13 @@
     "offset": "0x0F220E",
     "max_bytes": 10,
     "jp": "じぶんの さいのうが",
-    "en": "My skill's"
+    "en": "I'm good,"
   },
   {
     "offset": "0x0F221A",
     "max_bytes": 5,
     "jp": "こわいデフ",
-    "en": "scary"
+    "en": "huh?"
   },
   {
     "offset": "0x0F2225",
@@ -885,7 +885,7 @@
     "offset": "0x0F223A",
     "max_bytes": 11,
     "jp": "また<D3>タップ<D4>したわよ",
-    "en": "re-Tapped!"
+    "en": "is tapped!"
   },
   {
     "offset": "0x0F2293",

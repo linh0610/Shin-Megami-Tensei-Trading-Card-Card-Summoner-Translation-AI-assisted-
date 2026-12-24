@@ -189,7 +189,7 @@
     "offset": "0x0F74F3",
     "max_bytes": 6,
     "jp": "またドゥンを",
-    "en": "Dulla."
+    "en": "Dawon."
   },
   {
     "offset": "0x0F74FB",
@@ -207,7 +207,7 @@
     "offset": "0x0F7512",
     "max_bytes": 6,
     "jp": "するためには",
-    "en": "Dulla,"
+    "en": "Dawon,"
   },
   {
     "offset": "0x0F751A",
@@ -231,7 +231,7 @@
     "offset": "0x0F753D",
     "max_bytes": 9,
     "jp": "ひつようないでしょ",
-    "en": "no Dulla!"
+    "en": "no Dawon!"
   },
   {
     "offset": "0x0F7549",
@@ -567,61 +567,61 @@
     "offset": "0x0F7B5D",
     "max_bytes": 11,
     "jp": "ぼくのデッキゾクセイは",
-    "en": "My Deck is"
+    "en": "My deck is"
   },
   {
     "offset": "0x0F7B75",
     "max_bytes": 13,
     "jp": "<D3>キキーモラ<D4>のゾクセイは",
-    "en": "Kikim's Align"
+    "en": "Kikimora."
   },
   {
     "offset": "0x0F7B84",
     "max_bytes": 12,
     "jp": "<D3>NC<D4>だから・・・・・",
-    "en": "is \"NC\", so"
+    "en": "That's"
   },
   {
     "offset": "0x0F7BB3",
     "max_bytes": 10,
     "jp": "ゾクセイが ぴったり",
-    "en": "Full Align"
+    "en": "Both match"
   },
   {
     "offset": "0x0F7BBF",
     "max_bytes": 6,
     "jp": "あっていると",
-    "en": "match,"
+    "en": "so we"
   },
   {
     "offset": "0x0F7BD8",
     "max_bytes": 8,
     "jp": "そうだ 1つだけ",
-    "en": "Yes. If"
+    "en": "Right."
   },
   {
     "offset": "0x0F7BE2",
     "max_bytes": 9,
     "jp": "おなじゾクセイなら",
-    "en": "1 aligns,"
+    "en": "One match"
   },
   {
     "offset": "0x0F7BF7",
     "max_bytes": 12,
     "jp": "2つ おなじゾクセイなら",
-    "en": "if 2 match,"
+    "en": "and two give"
   },
   {
     "offset": "0x0F7C14",
     "max_bytes": 5,
     "jp": "ゾクセイが",
-    "en": "With"
+    "en": "Take"
   },
   {
     "offset": "0x0F7C1B",
     "max_bytes": 9,
     "jp": "1つあっているのは",
-    "en": "1 match:"
+    "en": "Legion."
   },
   {
     "offset": "0x0F7C26",
@@ -633,19 +633,19 @@
     "offset": "0x0F7C3E",
     "max_bytes": 12,
     "jp": "デッキゾクセイは<D3>NC<D4>",
-    "en": "Deck is \"NC\""
+    "en": "Deck: NC"
   },
   {
     "offset": "0x0F7C4C",
     "max_bytes": 9,
     "jp": "つまり カオスだけ",
-    "en": "So only"
+    "en": "Only"
   },
   {
     "offset": "0x0F7C57",
     "max_bytes": 12,
     "jp": "あってるから・・・・・・",
-    "en": "Chaos fits.."
+    "en": "Chaos fits."
   },
   {
     "offset": "0x0F7C8A",

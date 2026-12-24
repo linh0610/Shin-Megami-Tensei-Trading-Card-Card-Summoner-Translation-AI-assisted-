@@ -3,7 +3,7 @@
     "offset": "0x0F4AF4",
     "max_bytes": 10,
     "jp": "<D3>SP<D4>をつかうのよ",
-    "en": "Use \"SP\"!"
+    "en": "instead!"
   },
   {
     "offset": "0x0F4B00",
@@ -27,37 +27,37 @@
     "offset": "0x0F4B32",
     "max_bytes": 5,
     "jp": "<D3>アギ<D4>は",
-    "en": "\"Agi\""
+    "en": "Agi"
   },
   {
     "offset": "0x0F4B39",
     "max_bytes": 10,
     "jp": "ほのおのまほう なの",
-    "en": "is fire."
+    "en": "deals two"
   },
   {
     "offset": "0x0F4B45",
     "max_bytes": 12,
     "jp": "てきに 2Pのダメージを",
-    "en": "It deals 2P"
+    "en": "points of"
   },
   {
     "offset": "0x0F4B53",
     "max_bytes": 13,
     "jp": "あたえる ことができるのよ",
-    "en": "harm to foes"
+    "en": "fire damage."
   },
   {
     "offset": "0x0F4B66",
     "max_bytes": 10,
     "jp": "<D3>アギ<D4>を つかえば",
-    "en": "\"Agi\" can"
+    "en": "It can KO"
   },
   {
     "offset": "0x0F4B7D",
     "max_bytes": 10,
     "jp": "たおすことができるわ",
-    "en": "defeat it!"
+    "en": "2 HP!"
   },
   {
     "offset": "0x0F4B9B",
@@ -93,19 +93,19 @@
     "offset": "0x0F4BD9",
     "max_bytes": 11,
     "jp": "くわしい つかいかたは",
-    "en": "I'll show"
+    "en": "Select"
   },
   {
     "offset": "0x0F4BE6",
     "max_bytes": 13,
     "jp": "アチェリを えらんだときに",
-    "en": "when you pick"
+    "en": "Acheri. I'll"
   },
   {
     "offset": "0x0F4BF5",
     "max_bytes": 7,
     "jp": "せつめいするわ",
-    "en": "Acheri."
+    "en": "explain"
   },
   {
     "offset": "0x0F4BFF",
@@ -201,7 +201,7 @@
     "offset": "0x0F4D52",
     "max_bytes": 9,
     "jp": "ドゥンはアタックに",
-    "en": "Dullahan"
+    "en": "Dawon"
   },
   {
     "offset": "0x0F4D5D",
@@ -321,13 +321,13 @@
     "offset": "0x0F4F25",
     "max_bytes": 11,
     "jp": "アチェリの <D3>アギ<D4>を",
-    "en": "Acheri Agi,"
+    "en": "Try using"
   },
   {
     "offset": "0x0F4F32",
     "max_bytes": 7,
     "jp": "つかってみてね",
-    "en": "try it!"
+    "en": "Agi!"
   },
   {
     "offset": "0x0F4F89",
@@ -351,25 +351,25 @@
     "offset": "0x0F4FA8",
     "max_bytes": 12,
     "jp": "おなじように つかうのよ",
-    "en": "work alike."
+    "en": "work too."
   },
   {
     "offset": "0x0F4FC6",
     "max_bytes": 6,
     "jp": "きほんてきに",
-    "en": "Mostly"
+    "en": "Using"
   },
   {
     "offset": "0x0F4FDA",
     "max_bytes": 12,
     "jp": "そのナカマは <D3>タップ<D4>",
-    "en": "that demon"
+    "en": "usually tap"
   },
   {
     "offset": "0x0F4FE8",
     "max_bytes": 5,
     "jp": "しちゃうの",
-    "en": "Taps."
+    "en": "you."
   },
   {
     "offset": "0x0F4FF9",
@@ -387,19 +387,19 @@
     "offset": "0x0F500C",
     "max_bytes": 9,
     "jp": "<D3>アギ<D4>のばあいは",
-    "en": "For Agi,"
+    "en": "Agi"
   },
   {
     "offset": "0x0F5024",
     "max_bytes": 7,
     "jp": "つかったあとに",
-    "en": "it Taps"
+    "en": "and"
   },
   {
     "offset": "0x0F502D",
     "max_bytes": 11,
     "jp": "<D3>タップ<D4>しちゃうのよ",
-    "en": "after use!"
+    "en": "taps her!"
   },
   {
     "offset": "0x0F503B",
@@ -429,7 +429,7 @@
     "offset": "0x0F5066",
     "max_bytes": 5,
     "jp": " わかった",
-    "en": " Got!"
+    "en": " OK"
   },
   {
     "offset": "0x0F507C",
@@ -525,31 +525,31 @@
     "offset": "0x0F51AA",
     "max_bytes": 12,
     "jp": "ドゥンは HPが1だから",
-    "en": "Dullahan's"
+    "en": "Dawon has"
   },
   {
     "offset": "0x0F51B8",
     "max_bytes": 12,
     "jp": "あいてのナカマが いると",
-    "en": "1 HP, vs foe"
+    "en": "just 1 HP."
   },
   {
     "offset": "0x0F51C6",
     "max_bytes": 11,
     "jp": "アタックにいけないデフ",
-    "en": "no attack!"
+    "en": "Don't hit!"
   },
   {
     "offset": "0x0F51D4",
     "max_bytes": 9,
     "jp": "もしかしてドゥンは",
-    "en": "Dullahan"
+    "en": "Dawon"
   },
   {
     "offset": "0x0F51DF",
     "max_bytes": 13,
     "jp": "よわいような きがするデフ",
-    "en": "seems weak..."
+    "en": "looks weak..."
   },
   {
     "offset": "0x0F51EE",
@@ -573,7 +573,7 @@
     "offset": "0x0F5228",
     "max_bytes": 5,
     "jp": "ひいたのね",
-    "en": "Dulla"
+    "en": "Dawon"
   },
   {
     "offset": "0x0F5230",
@@ -621,19 +621,19 @@
     "offset": "0x0F5281",
     "max_bytes": 12,
     "jp": "<D3>アチェリ<D4>の<D3>アギ<D4>を",
-    "en": "Acheri's Agi"
+    "en": "Use Acheri's"
   },
   {
     "offset": "0x0F528F",
     "max_bytes": 7,
     "jp": "タイゾーくんの",
-    "en": "on his"
+    "en": "Agi on"
   },
   {
     "offset": "0x0F5298",
     "max_bytes": 10,
     "jp": "ドゥンに つかうのよ",
-    "en": "Dullahan!"
+    "en": "his Dawon!"
   },
   {
     "offset": "0x0F52A8",
@@ -681,7 +681,7 @@
     "offset": "0x0F5328",
     "max_bytes": 10,
     "jp": "ドゥンに つかうのよ",
-    "en": "Dullahan!"
+    "en": "Dawon!"
   },
   {
     "offset": "0x0F534C",
@@ -729,7 +729,7 @@
     "offset": "0x0F53B4",
     "max_bytes": 13,
     "jp": "ドゥンが のこっているわよ",
-    "en": "Dullahan out!"
+    "en": "Dawon out!"
   },
   {
     "offset": "0x0F53C4",
@@ -795,7 +795,7 @@
     "offset": "0x0F544C",
     "max_bytes": 10,
     "jp": "ドゥンに つかうのよ",
-    "en": "Dullahan!"
+    "en": "Dawon!"
   },
   {
     "offset": "0x0F5478",
@@ -825,7 +825,7 @@
     "offset": "0x0F54C2",
     "max_bytes": 12,
     "jp": "タイゾーくんじゃ なくて",
-    "en": "Dullahan,"
+    "en": "Dawon,"
   },
   {
     "offset": "0x0F54D0",
@@ -843,7 +843,7 @@
     "offset": "0x0F54FF",
     "max_bytes": 10,
     "jp": "ドゥンを えらぶのよ",
-    "en": "Dullahan!"
+    "en": "Dawon!"
   },
   {
     "offset": "0x0F551B",
@@ -861,7 +861,7 @@
     "offset": "0x0F5552",
     "max_bytes": 8,
     "jp": "ドゥンまで・・・",
-    "en": "Dullahan"
+    "en": "Dawon"
   },
   {
     "offset": "0x0F555C",
@@ -897,6 +897,6 @@
     "offset": "0x0F55C0",
     "max_bytes": 9,
     "jp": "てふだに ドゥンが",
-    "en": "Dullahan"
+    "en": "Dawon"
   }
 ]

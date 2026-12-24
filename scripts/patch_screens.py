@@ -46,13 +46,13 @@ def patch_ns_screens(rom_bytes: bytearray, enc: dict[str, int]) -> int:
         raw = bytearray(decompress_ns(bytes(rom_bytes), hdr_off))
         for r_idx, txt in row_map.items():
             raw[r_idx * 32 : (r_idx + 1) * 32] = _encode_row(txt, enc)
-        recomp = _pack_ns_stream(bytes(raw))
-        orig_csize = rom_bytes[hdr_off + 8] | (rom_bytes[hdr_off + 9] << 8)
-        if len(recomp) > orig_csize:
-            raise ValueError(f"{name} recompressed size {len(recomp)} > {orig_csize}")
-        rom_bytes[hdr_off + 0x20 : hdr_off + 0x20 + len(recomp)] = recomp
-        # Pad remaining compressed bytes with 0xFF
-        for pad in range(hdr_off + 0x20 + len(recomp), hdr_off + 0x20 + orig_csize):
-            rom_bytes[pad] = 0xFF
+        capacity = int.from_bytes(rom_bytes[hdr_off+8:hdr_off+10], "little")
+        recomp = _pack_ns_stream(bytes(raw), capacity)
+        if len(recomp) != capacity:
+            raise ValueError(f"{name} compressed length mismatch")
+        start = hdr_off + 0x20
+        rom_bytes[start:start+capacity] = recomp
+        if decompress_ns(bytes(rom_bytes), hdr_off) != raw:
+            raise ValueError(f"{name} failed decompression check")
         count += 1
     return count

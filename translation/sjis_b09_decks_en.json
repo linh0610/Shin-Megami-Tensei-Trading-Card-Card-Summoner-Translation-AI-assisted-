@@ -1,0 +1,146 @@
+[
+  {
+    "offset": "0x026747",
+    "max_bytes": 20,
+    "jp": "じっしゅうかいし！！",
+    "en": "Practice!"
+  },
+  {
+    "offset": "0x02675C",
+    "max_bytes": 16,
+    "jp": "かかってくるデフ",
+    "en": "Come on!"
+  },
+  {
+    "offset": "0x02676D",
+    "max_bytes": 14,
+    "jp": "おねがいします",
+    "en": "Please!"
+  },
+  {
+    "offset": "0x02677C",
+    "max_bytes": 16,
+    "jp": "こんどもかちます",
+    "en": "WinAgain"
+  },
+  {
+    "offset": "0x02678D",
+    "max_bytes": 16,
+    "jp": "こんどはかつデフ",
+    "en": "My Turn!"
+  },
+  {
+    "offset": "0x02679E",
+    "max_bytes": 14,
+    "jp": "おてやわらかに",
+    "en": "Easy!"
+  },
+  {
+    "offset": "0x0267AD",
+    "max_bytes": 22,
+    "jp": "ケケケ　たたきつぶすぜ",
+    "en": "Crush You!"
+  },
+  {
+    "offset": "0x0267DE",
+    "max_bytes": 12,
+    "jp": "かてるかな～",
+    "en": "Ready?"
+  },
+  {
+    "offset": "0x0267EB",
+    "max_bytes": 22,
+    "jp": "てめ～ほんきにさせたな",
+    "en": "No Mercy!"
+  },
+  {
+    "offset": "0x026802",
+    "max_bytes": 24,
+    "jp": "ガッタイナカマもらったよ",
+    "en": "New Fusion"
+  },
+  {
+    "offset": "0x02681B",
+    "max_bytes": 22,
+    "jp": "タイゾーくんのまごころ",
+    "en": "Kind Taizo"
+  },
+  {
+    "offset": "0x026832",
+    "max_bytes": 20,
+    "jp": "こんどは　まけね～ぜ",
+    "en": "My Rematch"
+  },
+  {
+    "offset": "0x02686B",
+    "max_bytes": 22,
+    "jp": "もう　おこったデフ！！",
+    "en": "Mad Now!"
+  },
+  {
+    "offset": "0x026882",
+    "max_bytes": 24,
+    "jp": "タイゾーなんてちょろいぜ",
+    "en": "Easy Taizo"
+  },
+  {
+    "offset": "0x02689B",
+    "max_bytes": 20,
+    "jp": "マカラで　いくデフ！",
+    "en": "Makara"
+  },
+  {
+    "offset": "0x0268B0",
+    "max_bytes": 20,
+    "jp": "ひこう＆ブレイクだぜ",
+    "en": "Air Break"
+  },
+  {
+    "offset": "0x0268C5",
+    "max_bytes": 22,
+    "jp": "りろんてきに　つくった",
+    "en": "By Design"
+  },
+  {
+    "offset": "0x0268DC",
+    "max_bytes": 20,
+    "jp": "てめ～には　まけね～",
+    "en": "No Losses"
+  },
+  {
+    "offset": "0x0268F1",
+    "max_bytes": 24,
+    "jp": "ボクチンは　リッチメ～ン",
+    "en": "Rich Man"
+  },
+  {
+    "offset": "0x02690A",
+    "max_bytes": 20,
+    "jp": "ブレイク　がくしゅう",
+    "en": "F-Break"
+  },
+  {
+    "offset": "0x02691F",
+    "max_bytes": 22,
+    "jp": "かつのは　わ・た・し仝",
+    "en": "I Win!"
+  },
+  {
+    "offset": "0x026936",
+    "max_bytes": 18,
+    "jp": "ほんきで　いくぜ！",
+    "en": "All Out!"
+  },
+  {
+    "offset": "0x026949",
+    "max_bytes": 14,
+    "jp": "クイズのデッキ",
+    "en": "Quiz"
+  },
+  {
+    "offset": "0x026958",
+    "max_bytes": 14,
+    "jp": "クイズのデッキ",
+    "en": "Quiz"
+  }
+]

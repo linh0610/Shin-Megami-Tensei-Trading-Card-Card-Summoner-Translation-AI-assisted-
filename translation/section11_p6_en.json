@@ -3,13 +3,13 @@
     "offset": "0x0C16FC",
     "max_bytes": 10,
     "jp": "ばに いる ナカマの",
-    "en": "demons on"
+    "en": "demons in"
   },
   {
     "offset": "0x0C1708",
     "max_bytes": 6,
     "jp": "ことデフか?",
-    "en": "field?"
+    "en": "play?"
   },
   {
     "offset": "0x0C1714",
@@ -21,43 +21,43 @@
     "offset": "0x0C171C",
     "max_bytes": 12,
     "jp": "てふだいがいの ナカマは",
-    "en": "Any non-hand"
+    "en": "Any demon"
   },
   {
     "offset": "0x0C172A",
     "max_bytes": 12,
     "jp": "<D3>ガッタイざいりょう<D4>に",
-    "en": "ally can be"
+    "en": "outside your"
   },
   {
     "offset": "0x0C1738",
     "max_bytes": 9,
     "jp": "することができるの",
-    "en": "material!"
+    "en": "hand fits"
   },
   {
     "offset": "0x0C1744",
     "max_bytes": 10,
     "jp": "<D3>タップじょうたい<D4>",
-    "en": "\"Tapped\","
+    "en": "Tapped,"
   },
   {
     "offset": "0x0C1750",
     "max_bytes": 12,
     "jp": "<D3>アンタップじょうたい<D4>",
-    "en": "\"Untapped\","
+    "en": "untapped,"
   },
   {
     "offset": "0x0C175E",
     "max_bytes": 11,
     "jp": "<D3>カードじょうたい<D4>の",
-    "en": "\"Card-form\""
+    "en": "even card"
   },
   {
     "offset": "0x0C176B",
     "max_bytes": 8,
     "jp": "どれでもいいのよ",
-    "en": "all OK!"
+    "en": "form!"
   },
   {
     "offset": "0x0C1779",
@@ -93,7 +93,7 @@
     "offset": "0x0C17A4",
     "max_bytes": 9,
     "jp": "ガッタイナカマって",
-    "en": "are Fused"
+    "en": "is fusion"
   },
   {
     "offset": "0x0C17AF",
@@ -105,43 +105,43 @@
     "offset": "0x0C17BA",
     "max_bytes": 4,
     "jp": "ツトムの",
-    "en": "Tsut"
+    "en": "Well"
   },
   {
     "offset": "0x0C17C0",
     "max_bytes": 8,
     "jp": "ガッタイナカマは",
-    "en": "'s Fused"
+    "en": "Tsutomu"
   },
   {
     "offset": "0x0C17CA",
     "max_bytes": 7,
     "jp": "つよそうだけど",
-    "en": "strong,"
+    "en": "used it"
   },
   {
     "offset": "0x0C17D3",
     "max_bytes": 10,
     "jp": "ツトムは まけたデフ",
-    "en": "but lost!"
+    "en": "and lost!"
   },
   {
     "offset": "0x0C17E3",
     "max_bytes": 10,
     "jp": "そうね でもやっぱり",
-    "en": "True, but"
+    "en": "Sure, but"
   },
   {
     "offset": "0x0C17EF",
     "max_bytes": 8,
     "jp": "ガッタイナカマの",
-    "en": "Fused is"
+    "en": "fusion"
   },
   {
     "offset": "0x0C17F9",
     "max_bytes": 9,
     "jp": "ほうが つよいわよ",
-    "en": "stronger!"
+    "en": "is strong"
   },
   {
     "offset": "0x0C1805",
@@ -633,7 +633,7 @@
     "offset": "0x0C1DE9",
     "max_bytes": 12,
     "jp": "<D3>プリペアーフェイズ<D4>ね",
-    "en": "PreparePhase"
+    "en": "Preparation"
   },
   {
     "offset": "0x0C1E0C",
@@ -651,25 +651,25 @@
     "offset": "0x0C1E32",
     "max_bytes": 4,
     "jp": "ここでは",
-    "en": "Here"
+    "en": "Your"
   },
   {
     "offset": "0x0C1E38",
     "max_bytes": 12,
     "jp": "タップしていた ナカマが",
-    "en": "Tapped ones"
+    "en": "tapped units"
   },
   {
     "offset": "0x0C1E46",
     "max_bytes": 6,
     "jp": "アンタップ!",
-    "en": "Untap!"
+    "en": "untap."
   },
   {
     "offset": "0x0C1E5A",
     "max_bytes": 8,
     "jp": "したり するのよ",
-    "en": "and more"
+    "en": "get MAG."
   },
   {
     "offset": "0x0C1E68",
@@ -681,13 +681,13 @@
     "offset": "0x0C1E71",
     "max_bytes": 12,
     "jp": "ナカマが つかえるように",
-    "en": "Means allies"
+    "en": "So they can"
   },
   {
     "offset": "0x0C1E7F",
     "max_bytes": 7,
     "jp": "なることデフね",
-    "en": "can act"
+    "en": "act?"
   },
   {
     "offset": "0x0C1E8C",
@@ -705,7 +705,7 @@
     "offset": "0x0C1E97",
     "max_bytes": 9,
     "jp": "<D3>ドローフェイズ<D4>",
-    "en": "DrawPhase"
+    "en": "Draw Step"
   },
   {
     "offset": "0x0C1EB7",
@@ -723,19 +723,19 @@
     "offset": "0x0C1EDD",
     "max_bytes": 4,
     "jp": "ここでは",
-    "en": "Here"
+    "en": "Draw"
   },
   {
     "offset": "0x0C1EE3",
     "max_bytes": 10,
     "jp": "カードを デッキから",
-    "en": "from deck,"
+    "en": "a card to"
   },
   {
     "offset": "0x0C1EEF",
     "max_bytes": 6,
     "jp": "ひいてくる!",
-    "en": "draw!"
+    "en": "play."
   },
   {
     "offset": "0x0C1EFB",
@@ -747,25 +747,25 @@
     "offset": "0x0C1F07",
     "max_bytes": 9,
     "jp": "<D3>メインフェイズ<D4>",
-    "en": "MainPhase"
+    "en": "Main Step"
   },
   {
     "offset": "0x0C1F12",
     "max_bytes": 4,
     "jp": "いちばん",
-    "en": "Most"
+    "en": "Time"
   },
   {
     "offset": "0x0C1F18",
     "max_bytes": 7,
     "jp": "いろいろできる",
-    "en": "active"
+    "en": "to take"
   },
   {
     "offset": "0x0C1F21",
     "max_bytes": 8,
     "jp": "<D3>フェイズ<D4>なの",
-    "en": "Phase!"
+    "en": "action!"
   },
   {
     "offset": "0x0C1F40",
@@ -789,31 +789,31 @@
     "offset": "0x0C1F77",
     "max_bytes": 8,
     "jp": "アタックよやく!",
-    "en": "Set Atk!"
+    "en": "use SP,"
   },
   {
     "offset": "0x0C1F81",
     "max_bytes": 12,
     "jp": "を することができるのよ",
-    "en": "can be done!"
+    "en": "or attack!"
   },
   {
     "offset": "0x0C1F93",
     "max_bytes": 12,
     "jp": "とうぜん アタックすると",
-    "en": "When you Atk"
+    "en": "Attack and"
   },
   {
     "offset": "0x0C1FA1",
     "max_bytes": 10,
     "jp": "あいては ブロックを",
-    "en": "foe can"
+    "en": "your foe"
   },
   {
     "offset": "0x0C1FAD",
     "max_bytes": 10,
     "jp": "することができるから",
-    "en": "Block, so"
+    "en": "can block."
   },
   {
     "offset": "0x0C1FBA",
@@ -825,19 +825,19 @@
     "offset": "0x0C1FC7",
     "max_bytes": 4,
     "jp": "あいての",
-    "en": "to"
+    "en": "ends"
   },
   {
     "offset": "0x0C1FCD",
     "max_bytes": 11,
     "jp": "<D3>ブロックフェイズ<D4>に",
-    "en": "Block Phase"
+    "en": "and Block"
   },
   {
     "offset": "0x0C1FDA",
     "max_bytes": 7,
     "jp": "きりかわるのよ",
-    "en": "shifts!"
+    "en": "begins."
   },
   {
     "offset": "0x0C1FF8",
@@ -855,25 +855,25 @@
     "offset": "0x0C2021",
     "max_bytes": 11,
     "jp": "<D3>ブロックフェイズ<D4>は",
-    "en": "Block Phase"
+    "en": "Your rival"
   },
   {
     "offset": "0x0C202E",
     "max_bytes": 10,
     "jp": "あいてがブロックする",
-    "en": "lets foe"
+    "en": "chooses"
   },
   {
     "offset": "0x0C203A",
     "max_bytes": 12,
     "jp": "ナカマを えらぶフェイズ",
-    "en": "pick blocker"
+    "en": "who blocks"
   },
   {
     "offset": "0x0C2048",
     "max_bytes": 3,
     "jp": "デフね",
-    "en": "yes"
+    "en": "now"
   },
   {
     "offset": "0x0C205D",
@@ -885,18 +885,18 @@
     "offset": "0x0C2063",
     "max_bytes": 12,
     "jp": "<D3>ディスカードフェイズ<D4>",
-    "en": "DiscardPhase"
+    "en": "Discard"
   },
   {
     "offset": "0x0C2072",
     "max_bytes": 10,
     "jp": "ここはてふだをすてる",
-    "en": "Drop hand"
+    "en": "Trim your"
   },
   {
     "offset": "0x0C207E",
     "max_bytes": 8,
     "jp": "<D3>フェイズ<D4>なの",
-    "en": "Phase!"
+    "en": "hand."
   }
 ]

@@ -301,12 +301,12 @@ def inject_english_font(rom_bytes: bytearray) -> None:
         rom_bytes[off : off + 16] = encode_2bpp_tile(LOWERCASE_GLYPHS[ch])
 
 
-    packed = _pack_ns_stream(bytes(rom_bytes[0x1B2000:0x1B3000]))
     capacity = int.from_bytes(rom_bytes[header+8:header+10], "little")
-    if len(packed) > capacity:
+    packed = _pack_ns_stream(bytes(rom_bytes[0x1B2000:0x1B3000]), capacity)
+    if len(packed) != capacity:
         raise ValueError("Opening font exceeds dfont.fnt allocation")
     start = header + 0x20
-    rom_bytes[start:start+capacity] = packed.ljust(capacity, b"\xff")
+    rom_bytes[start:start+capacity] = packed
     if decompress_ns(bytes(rom_bytes), header) != rom_bytes[0x1B2000:0x1B3000]:
         raise ValueError("Opening font failed round trip")
 
